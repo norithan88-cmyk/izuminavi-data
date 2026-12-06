@@ -1,33 +1,17 @@
 {
-  "updated_at": "2026-12-05T11:54:13.717+09:00",
+  "updated_at": "2026-12-06T11:19:04.432+09:00",
   "source_name": "安城市イベントカレンダー",
   "source_urls": [
     "https://www.city.anjo.aichi.jp/cgi-bin/event_cal_multi/calendar.cgi?month=12&type=2&year=2026",
     "https://www.city.anjo.aichi.jp/cgi-bin/event_cal_multi/calendar.cgi?month=1&type=2&year=2027"
   ],
-  "event_count": 15,
+  "event_count": 13,
   "events": [
-    {
-      "title": "～琉球の調べ～沖縄三線コンサート",
-      "url": "https://www.city.anjo.aichi.jp/event/08chubu-ryuukyuunoshirabeokinawasanshinkonsa-to-.html",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "category": "安城市公式",
-      "source": "安城市イベントカレンダー"
-    },
     {
       "title": "安祥公民館まつり",
       "url": "https://www.city.anjo.aichi.jp/event/08anshou-maturi.html",
-      "start_date": "2026-12-05",
+      "start_date": "2026-12-06",
       "end_date": "2026-12-06",
-      "category": "安城市公式",
-      "source": "安城市イベントカレンダー"
-    },
-    {
-      "title": "森谷ワカband JAZZライブ",
-      "url": "https://www.city.anjo.aichi.jp/event/seibuhureai2026winter-event.html",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
       "category": "安城市公式",
       "source": "安城市イベントカレンダー"
     },
