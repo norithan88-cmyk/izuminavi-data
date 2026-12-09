@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-08T16:06:17.995+09:00",
+  "updated_at": "2026-12-09T14:41:40.390+09:00",
   "source_name": "安城市イベントカレンダー",
   "source_urls": [
     "https://www.city.anjo.aichi.jp/cgi-bin/event_cal_multi/calendar.cgi?month=12&type=2&year=2026",
     "https://www.city.anjo.aichi.jp/cgi-bin/event_cal_multi/calendar.cgi?month=1&type=2&year=2027"
   ],
-  "event_count": 10,
+  "event_count": 11,
   "events": [
     {
       "title": "昭林クリスマスジャズコンサート",
@@ -52,6 +52,14 @@
       "url": "https://www.city.anjo.aichi.jp/event/08chubu-shinsyunjazzlive-.html",
       "start_date": "2027-01-09",
       "end_date": "2027-01-09",
+      "category": "安城市公式",
+      "source": "安城市イベントカレンダー"
+    },
+    {
+      "title": "令和9年安城市消防出初式",
+      "url": "https://www.city.anjo.aichi.jp/event/270110dezomeshiki.html",
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-10",
       "category": "安城市公式",
       "source": "安城市イベントカレンダー"
     },
