@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:54:18.647+09:00",
+  "updated_at": "2026-12-12T20:03:12.620+09:00",
   "source_name": "安城市イベントカレンダー",
   "source_urls": [
     "https://www.city.anjo.aichi.jp/cgi-bin/event_cal_multi/calendar.cgi?month=12&type=2&year=2026",
@@ -8,18 +8,18 @@
   "event_count": 12,
   "events": [
     {
-      "title": "特別展「葬送のかたち－弥生墳墓と古墳－」",
-      "url": "https://www.city.anjo.aichi.jp/event/20261205sousounokatachi.html",
-      "start_date": "2026-12-11",
-      "end_date": "2027-01-24",
-      "category": "安城市公式",
-      "source": "安城市イベントカレンダー"
-    },
-    {
       "title": "昭林クリスマスジャズコンサート",
       "url": "https://www.city.anjo.aichi.jp/event/26shokon1212.html",
       "start_date": "2026-12-12",
       "end_date": "2026-12-12",
+      "category": "安城市公式",
+      "source": "安城市イベントカレンダー"
+    },
+    {
+      "title": "特別展「葬送のかたち－弥生墳墓と古墳－」",
+      "url": "https://www.city.anjo.aichi.jp/event/20261205sousounokatachi.html",
+      "start_date": "2026-12-12",
+      "end_date": "2027-01-24",
       "category": "安城市公式",
       "source": "安城市イベントカレンダー"
     },
