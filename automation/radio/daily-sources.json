@@ -3,26 +3,26 @@
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
   "theme": "季節・趣味・ゆったりした話題",
-  "characters": 2119,
-  "estimated_minutes": 6.4,
+  "characters": 2179,
+  "estimated_minutes": 6.6,
   "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "和泉町名物の長そうめん。約3.6メートルもの驚きの長さになったきっかけは何でしょうか。1番、家の建築材の長さだった。2番、旅人の荷物の基準。3番、当時のお殿様の身長。",
-    "answer": "正解は1番、家の建築材の長さだった、でした！柱の間に通す木材が約3.6メートルだったからだに。お殿様の身長だったら巨人じゃん！",
+    "question": "和泉町名物「和泉手延べ長そうめん」の麺１本の長さはどれくらいでしょうか。１番、約90センチ。２番、約３メートル60センチ。３番、名古屋駅まで届く約30キロ。",
+    "answer": "正解は２番、約３メートル60センチでした！畳２畳分もある日本一の長さなんだよ。３番の名古屋駅は、さすがに茹でる鍋がないだら！",
     "source_ids": [
       2,
-      3,
-      5
+      5,
+      6
     ],
     "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1oLUEcIxeGPUiVniYzKycC8ARytDGNlqZBAjxgStv37m7fFWyK7IPMRXf-mlbBLBHaWaSEoiCRCgqGJ6KxdihgpcpWv1QgqHYkKsmAJhzcnDtEpEHVwhyTUZ4l8UlJymNAUwAcCTrnNa_i33Bx2_XPlVhXil-vge6enJ4KBEBTyskWt4=",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELJTja3V-SsgZPrOw4iW2RDBjSq0IJ-MhO5qS3M7lrVNEphYAOVjO_agOd2jUjOHf5kYe3sKAHh5OblQaWEr3XrcXsReaR-hSkZnEVkYi6h-S5dW4KMMt9U9BwMg==",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFg6ANjEEhHmUMxpgg4Gt2hXL4uQ5PRstfOz-4tcnVt1UqyYrqJF39ReDmSaPGSAoyyA_YhCq0xf_DmgwxsTvcenz_hqYpWGkZjbY1WCSTkpbXauQgjakJM_6hInCNp"
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWoXV0e1UuDXJQ8tZeaN5lu42P6wL22QaM8lqwKgV6-I5OIRDXV_4Br0T-VdI-RQzJXk5QMfJQfN2u3ZL91BSyZi3ZOPR0-FuPXBihTYCwz-AdNjZLBcWaw-_0",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNHG8d4N9eA27lzOjxI7-VkGAuVoUJoYsKLi9seAlUOjefF8Vd6Rs7VqId0jdZWwjkXRqDYMrDpOXrESYn2aJ8oVwbI8i82a4tSO08zRX0xCLe6sK94T8tQm36ri6aPeAyWBwI8i4-I5_scn4NVVAFKRRgmaBKkGx4hf1BUUUlSzllAQ==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERmrAjH3k_AL-6NF63gAMtGvU_wF_2RFaGNCO3eDHeC-tolVI3uF2tAAlKiQLRElejflQ8jkUJluvUqbHfs_nMudrgb36erCshmH1EbpA_WFi9K4zByTWgJ5FSceM="
     ]
   },
   "izumi": {
-    "text": "日曜の朝は、ゆったりお茶でも飲みたいじゃんね。そこでお茶といえばこの方、和泉町生まれのスーパーレジェンド、石川丈山のお話だに！丈山といえば大坂夏の陣で大暴れした元武士なんだけど、人生の後半がとにかく自由人。老いたお母さん孝行で広島で十三年間過ごしたあと、京都の一乗寺に山荘「凹凸窠」、のちの詩仙堂を建てたのが五十九歳。ここからがすごい！なんと詩仙堂でおよそ三十年、漢詩や書、庭づくり、そしてお茶に没頭したんだって。三十年って、趣味の域を完全に超えとるよね。しかも文献『煎茶綺言』では「煎茶の祖」の一人に数えられとるの。今で言えば、早期リタイアして古民家カフェのカリスマ店主になったようなもんじゃん！中国の詩人三十六人を選んで探幽に肖像画を描かせ、隷書で漢詩を書き、庭園設計の名手としても知られ、漢詩集『覆醤集』をまとめとる。そして亡くなったのは寛文十二年、なんと九十歳！江戸時代としてはものすごい長生きだに。自分の好きなものに囲まれて、美味しいお茶を飲んでのんびり暮らす。これ、現代の私たちが目指したい究極のシニアライフそのものだよね。和泉が生んだ丈山、お茶文化の偉大なる大先輩として誇らしいじゃんね！",
+    "text": "和泉町の生んだスーパースター、石川丈山のお話！丈山って若いころはバリバリの武士で、大坂夏の陣で命令を無視して一番乗りしちゃうくらいの熱血漢だったじゃんね。でも軍令違反でほうびがもらえず武士を辞め、浪人になって学問を修めたあと、お母さんのために広島で十三年仕えて、お母さんが亡くなってから京都へ戻ったんだわ。そして五十九歳のときに京都の一乗寺に建てた山荘が、のちの詩仙堂！ここからの後半生が、今でいう最高のアーリーリタイア生活なんだよね。狩野探幽に描かせた三十六人の詩人の絵に自分で隷書の漢詩を書いたり、庭を設計したり、漢詩集をまとめたり。なかでも夢中になったのが、当時としてはハイカラなお茶、煎茶だったの！江戸時代の文献には「煎茶の祖」の一人に数えられるほどで、お庭を眺めながら極上の一杯をすすって、なんと九十歳まで長生きしたんだよ。今の時代なら、定年後に京都へ移住して、こだわりの古民家カフェと庭づくりに没頭して大人気になっとるようなもんだら！戦場で暴れ回った前半生から一転、お茶とお庭を愛してのんびり人生を全うした丈山。日本のおしゃれなティータイム文化のルーツが、和泉町出身の丈山にあるなんて、めっちゃ誇らしいじゃんね！",
     "source_ids": [
       1
     ],
@@ -35,9 +35,9 @@
     }
   },
   "local": {
-    "text": "市民公募文化事業「安城の三河万歳後援会50周年・保存会60周年記念公演」が、12月20日に開催される予定だに。伝統の響きを感じられる特別な機会、ぜひチェックしてみてりん！",
+    "text": "十二月二十日に、市民公募文化事業の「安城の三河万歳後援会50周年・保存会60周年記念公演」が開催されるよ！国の重要無形民俗文化財にも指定されとる伝統の技が、節目の年にたっぷり披露される機会だね。気になる人はぜひチェックしてみてりん！",
     "source_ids": [
-      26
+      37
     ],
     "source_urls": [
       "https://www.city.anjo.aichi.jp/tanoshimu/bunka/koubojigyou/2026mikawamanzai.html"
@@ -45,265 +45,235 @@
   },
   "segments": [
     {
-      "topic": "昔のこたつの中はなぜ赤く光っていたのか？安城の技術との繋がり",
-      "text": "寒い朝、こたつに潜り込む瞬間って本当に幸せじゃんね。ところで、昔のこたつの中って真っ赤に光っとったのを覚えとる？最近のこたつを覗くと薄型で全然光らんの。えっ、なんで昔はあんなに真っ赤だったのん？って不思議に思わん？実はね、こたつを温める熱源は主に遠赤外線。でも赤外線って電磁波だから、人間の目には見えないの！そう、赤外線自体は赤くないんだに。じゃあなんで昔は赤かったのか。答えはなんと「演出」と「確認用」！光らないヒーターを開発したとき、お客さんから「光らんと温かく感じん」「電源が入っとるかわからんで不安」って声が続出したんだって。そこでメーカーが石英管にわざわざ赤いコーティングをしたりランプを付けたりして、温かそうに見える赤い光を作ったの！みおん、これ聞いたとき「えっ、雰囲気づくりだったの！？」って大声出ちゃったわ。手品みたいじゃんね。しかもこのこたつ用ヒーター、国内トップクラスのシェアを誇るメトロ電気工業は、なんと安城市横山町にある会社だだに！昭和三十八年からヒーターを作って日本の冬を支えてきたの。昭和のぬくもりを懐かしむ声に応えて、あえて赤く光る復刻ヒーターも作られたらしいよ。みんなの家のこたつにも、安城の技術と優しさが詰まっとるかもしれんね！",
+      "topic": "醤油なのに琥珀色に透き通る？西三河発祥「白醤油」の秘密",
+      "text": "お茶の話が出たついでに、台所の調味料の話をしちゃおうかの！愛知県の味付けっていうと、八丁味噌やたまり醤油みたいに、茶色くて黒くて濃厚なイメージを持たれがちじゃんね。でもちょっと待って！実は私たちのお隣、碧南市が日本一色が薄い醤油、白醤油の発祥の地だって知っとった？食卓で見ると、まるで上質なハチミツかウイスキーみたいに綺麗な琥珀色に透き通っとるんだわ。みおん、最初見たとき「えっ、薄めるの忘れた出汁じゃないの？」って二度見しちゃったもんね。手がないから二度見しかできんのだけど！一般的な濃口醤油は大豆と小麦を半分ずつ使うんだけど、白醤油は原料の90から95パーセントが小麦！大豆はごくわずかしか使わんのだに。大豆が多いと褐色化が進んじゃうから極限まで減らして、熟成期間も普通の半分以下の２、３か月に抑えとるんだって。だから小麦のデンプンが優しい甘みになって、食材の色をまったく邪魔せんの！全国の醤油の中で白醤油のシェアは１パーセント未満しかない激レア調味料なんだけど、その約半分を碧南市が作っとるんだよ。江戸時代にお味噌の上澄みをペロッとなめて大発見した昔の人、ナイスだよね！茶わん蒸しやお鍋に使うと料亭の味になるで、今夜のおかずに試してみてりん！",
       "source_ids": [
-        7,
-        8,
-        9
+        9,
+        10,
+        11,
+        12
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQPg5GJNS6BmSeVSKiT19zV3GsfKGvR2b7__H4r6GVf4GADFJYdNvsqzLVF8CLxbIrCNvlXwPwhU9Je4qL3ZsTgBna1UYYhc8tBNyVvYM87y9sU74oGnySpY-tHRbd2wt_Q96Yqlfjjtm9XyEZ65tTUeYD8a7SZQIN0G1A1SbqGw38StwdVoAJt2Ctsde92fkw_ZsD",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEoFrnojSBJzGNmulRfssrdy-A4JioOq7Gg5ltOqes-GvhXEf-NVBqH1QCLXifD-1X29nleX2iGA62t9fxB_D-tSOil29audlxKqCYSVp4ISb5QdEWLHExB80=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUFdO_YwtbvHbKJnwQlIxfZIGoj047TLwQb6qjRnRF5suaOMBZfubvkkNq9amdqn7cSX_z-GkEF_mZTxebKrI8UFwYlmVSnXsLOXEFxyJ1reGA4E09JnOS6WCyg-HilwBuacM="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfUVEFi5O-3Jd2J4jXPhZESelJPV2aXfx2YEywDDc4B6K1g2l2qkBxIfci2dYeqIul2iGbOIARQk5nvYSUeegM0UVqkyG6lWeFNydo-4dB_ZV0T-xJQQNrvKVvcrsY_YB6AOcLeUSe3GJ-Xc8u1Qd9sAMVhWd-pruxIxCGMTYIqr_TrA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHr7BLa8pnFp6L63Ijg0zv6cS-V7RiOGRYLY-4QukC2Dq5akKJSJ3JfqfUmuwX7awLsELd2TUA9kQyRSpZo5LEaEQ8TS56ROksOQ1mp-sbz94HacdztOxami8z00135L6U=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh6Sai2j8obd2rAcbvtcqxISBxOyMLlOK94xKejjjdNasgYgp3QjQB0nHn9hDPb5ND_k5HD6uGPNG9kJ-IjsD_WpbDZSr2a-VMUk3nG5u8D8D_64s=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERngTY-UVzz3M4SLNVa8XcEgqCPYsaTKB_24LCBs8tV2K7u0ldl0wMh86IvtLakiBTXXgMGc9O0GUBUsbO8QGZoUBZuVGHaeyVyulS5L54u747Fn-uqaHCpY6b"
       ]
     },
     {
-      "topic": "岡崎「八丁味噌」の桶に積まれた3トンの石が絶対に崩れない秘密",
-      "text": "こたつで温まったら、熱々のお味噌汁とか味噌煮込みうどんが恋しくなるじゃんね。お隣の岡崎名物・八丁味噌！味噌蔵に行くと、大人の背丈より高い巨大な木桶の上に、丸っこい石が山のように積み上げられとるのを見たことない？あの石、約三百五十個から五百個、重さにしてなんと約三トンもあるんだに！軽自動車三台分くらいの石がゴロゴロ積まれとるのに、大地震が来ても絶対に崩れんって知っとった？うそでしょ、接着剤で固めとるんじゃないのん！？って疑いたくなるけど、一切固めとらんの。秘密はお城の石垣と同じ「野面積み」！石を平らに積むんじゃなくて、外側の石を中心に向けて斜めに傾けて積むことで、全体の重心が真ん中に集まるんだって。だから揺れても石同士の摩擦と圧力で衝撃を吸収しちゃうの！しかもこの石積み、機械には絶対無理で、職人さんが十個以上の修行を積んで…って、十年だわ！十個積んだだけじゃ修行にならん！十年以上の修行を積んだ職人が手作業で積むんだに。使っとる石も、昔矢作川の船で重しとして使われた天然の川石を何百年も洗って受け継いどるの。岡崎の味噌の深みは、崩れない職人技と歴史の結晶だったんだね。今夜の味噌汁を飲むとき、家族に自慢しりん！",
+      "topic": "冬空の神秘！雪の結晶はなぜ必ず「六角形」なのか？",
+      "text": "お鍋で体が温まったところで、お次は冬の空を見上げてみりん！冬になるとチラチラ降ってくる雪だけど、顕微鏡で見るとどれもため息が出るくらい綺麗な六角形をしとるじゃんね。でもさ、五角形や八角形の雪の結晶はないのか、不思議に思ったことない？みおん、気になって調べてみたら、自然界には六角形以外の雪の結晶は絶対に存在せんのだって！うそでしょ、一個くらい気まぐれで星形にならんの？ってツッコミたくなったわ！理由は、水分子の結びつく角度が百四点五度って決まっとるから。雲の上で水蒸気が凍りついて手をつなぎ合うとき、一番安定して並ぶと、自然と百二十度の正六角形のリングになっちゃうんだに。ミクロの世界の積み木遊びが、そのまま目に見える六角形になるわけ！しかも、落ちてくる間に周りの温度と湿度がまったく同じ条件になるから、六本の枝が申し合わせたように同じペースで伸びて、綺麗な左右対称になるんだって。シンクロ率百パーセントのチームワークだよね！あの有名な木の枝みたいな六花になるのは、上空がマイナス十五度前後で水蒸気がたっぷりあるときだけっていう超レア現象なんだよ。江戸時代にはお殿様が顕微鏡でスケッチして、着物の柄で大ブームになったらしいわ。冬の空から降るアート、誰かに自慢したくならん？",
       "source_ids": [
-        11,
-        15
+        23,
+        31,
+        32
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3ELjkzL8VRRtNsdfJhvzmWlOu6L2WSa30iUsfSHrlNnIEpIFdLlBkM162exMhv2Iy4cNs3CBfPdLJC18I3jP7XK9Iyk70rxrDZ19jeUWaAsVD2u3EwBpTPSf31EXS3707JCPS",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqLiplWGYF7m3C4EEy7_LJV5T9ZL0q4cfb4VZFolgzniz4FQ4RLJfF0FwbXhAATAoRTs_CcraBjDtO2JY-Hp0_aOMUuc2YC0aBTkL-rbWmbnjp88-O-LJTOZV4Xo5RT-RQ5zIukjvDZtCZ_cmejfbx1OE1I9OwPV_CEJuUKozXAtUSxgCgcZ6PdYyVUQtF24cpKIIcncnSM67pU1UEvWYbtvVW"
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYkj8Fyrfd_umFDWpuqHu-D1UaTkPqUG1TllOOZLPk03zVuCfa1xPjY4-xvIg3GJ468F6rBZjt4evW6LVA8jz2S9YBkD7ERsCfJJVKOXx6mVzHtLnCFOOG9aNkipUOfJ208cDigKq9Hw-xjuqWfkWbzxNsI7rujFDBOTISOw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-PNkBXEMYx68Km6tmusI-mxsWOCpQBHX7ymAlJBbYjTixIaAfHrxKfCu0JSyvC86ob9Uf9UPjBEmb_OQLDpqNoGVl2cE1uQDT1EdUHQKlCmcwH3WyfMk-uduNMSYOY_GAbIU9",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwoYk9Y-ImskRLPlXmhFkcu32YQcwLI1BYKUjxlT_QjODFmwI1iaL4end_r0fhtTYjITHYRVjQiGFKpIm8kbFTEMtJgKfvqM-PKa8aA-QJzsLL6fhaRAAHWed1Rdkfu8KiOphPI8NiWUuKSUagYSkqfmQPqq1DTWg4BdNvDPc="
       ]
     }
   ],
-  "research": "日本時間2026年12月13日の放送を想定し、愛知県安城市和泉町の地域ラジオでお話しいただける「季節・趣味・ゆったりした話題」の調査メモを作成しました。安城・西三河の地域に根ざした冬の話題を中心に、公的機関や博物館、地元企業・自治体の記録を根拠に整理しています。\n\n---\n\n### 【話題1】安城市和泉町の名産「手延そうめん」は、なぜ冬ではなく「夏」に作られ、3.6メートルも長いのか？\n\n* **疑問の背景**  \n  そうめんといえば「寒風の吹く冬に干す」という全国的なイメージがありますが、安城市和泉町の伝統「和泉手延べ長そうめん」は、全国でも極めて珍しく「夏の限られた時期（6月〜8月中旬頃）」に製造され、しかも約3.6メートルという驚きの長さを誇ります。\n* **理由と具体的な数字・比較**  \n  和泉そうめんは一般的な乾麺と異なり、しなやかさを持つ「半生麺」です。麺の長さは「一丈（約3メートル）」を超える約3.6メートル（畳2畳分）もあり、日本一長い手延べそうめんとも称されます。一度乾燥させた麺に、三河湾方面から吹き込む湿った南東の風（地元で「そうめん風」と呼ばれる）や蒸気をあてて再び軟らかくする「半生もどし」製法によって、切らずに折りたたんで出荷できます。麺を約3.6メートルまで極限まで引き延ばすことで、小麦に含まれるグルテンの並びが均一になり、うどんのような強いコシと滑らかな喉ごしが生まれます。\n* **意外な点**  \n  約3.6メートルもの長さになった直接の理由は、味の追求だけでなく「使った道具の規格」にありました。昔、麺を伸ばす作業台の道具として、日本の伝統的な木造建築の柱と柱の間に通す水平材「貫（ぬき）」を転用したためです。この建築材の長さが当時の規格で「2間（にけん＝約3.6メートル）」あったことから、偶然この特大サイズが定着しました。\n* **歴史の裏話**  \n  起源は江戸時代中期の天明の飢饉（1782〜1788年）に遡ります。当時、矢作川の恩恵を受けられる明治用水が開削される前の和泉村は水利に乏しく、米作りが難しいために麦の栽培が盛んでした。飢饉に苦しむ農民たちが貧困から逃れるため、隣の鷲塚村（現在の碧南市）から技術を学び、収穫を終えた夏場の副業としてそうめん作りを始めたのが定着のきっかけです。\n* **出典・根拠**  \n  * 愛知県教育委員会「愛知エースネット（教材：和泉手延べ長そうめん）」  \n  * 安城市・間杉手延製麺所「和泉手延長そうめんの特徴と由来」  \n  * 和泉式古式手延麺「和泉そうめん丈山の里」公式資料\n\n---\n\n### 【話題2】昔のこたつの中はなぜ「赤く」光っていたのか？（安城市の技術との繋がり）\n\n* **疑問の背景**  \n  昭和から平成にかけて、冬の居間の主役だった「電気こたつ」の中を覗くと、真っ赤なランプが灯っていました。しかし、最新のこたつは平らなヒーターで光らないものが主流です。そもそも、なぜ昔のこたつは赤く光っていたのでしょうか？\n* **理由と具体的な数字・比較**  \n  電気こたつが体を温める熱源は主に「遠赤外線」ですが、赤外線は電磁波の一種であり、人間の目には見えません。つまり、赤外線自体が赤いわけではないのです。  \n  こたつの中が赤かった本当の理由は、**「利用者に温かさを感じさせる演出」**と、**「電源が入っているか外から見て確認できるパイロットランプ」**としての役割を持たせるためでした。\n* **意外な点**  \n  暖房器具の技術が進み、光を出さずに温められるヒーターが登場した際、初期のテストや販売現場で「光らないと温かく感じられない」「ついているか分からず不安」という声が消費者から多く上がりました。そのためメーカー各社は、石英管などに赤い着色コーティングを施したり、赤く光るランプを取り付けたりして、わざわざ「温かそうな赤い光」を作り出していました。\n* **歴史の裏話（安城とのゆかり）**  \n  国内のこたつ用ヒーターで長年トップクラスのシェアを誇るメーカー「メトロ電気工業」は、安城市横山町に本社を構えています。同社は昭和38年（1963年）からこたつ用ヒーターの製造を開始し、日本の冬の団らんを技術で支えてきました。近年は目立たない薄型カーボンヒーターやフラットヒーターが主流になりましたが、昭和のぬくもりを懐かしむ声に応え、あえて赤く光る復刻ヒーター「メトロレトロ」が記念企画として開発されるなど、文化としての赤い光が見直されています。\n* **出典・根拠**  \n  * メトロ電気工業株式会社（愛知県安城市）「メトロのこたつ技術解説／沿革」  \n  * 国立科学博物館 産業技術史資料「やぐらこたつ」関連資料  \n  * 家電専門家・技術史解説資料\n\n---\n\n### 【話題3】お隣・岡崎「八丁味噌」の巨大桶に積まれた「3トンの石」が、大地震でも絶対に崩れない秘密\n\n* **疑問の背景**  \n  西三河の冬の味覚・味噌煮込みうどんやおでんに欠かせない八丁味噌。岡崎の老舗味噌蔵を訪れると、巨大な木桶の上に大人の背丈ほどの高さまで丸い石がゴロゴロと円錐状に積み上げられています。なぜあの山のような石積みは、大地震が来ても崩れ落ちないのでしょうか？\n* **理由と具体的な数字・比較**  \n  八丁味噌の木桶には、味噌約6トンが仕込まれ、その上に**約350〜500個、重さにして約3トンもの天然の川石**が手作業で積み上げられます。一般的な米味噌と比べて仕込み水が極端に少ないため、強大な圧力をかけて味噌の水分を全体に均一に押し上げる必要があります。  \n  崩れない秘密は、お城の石垣に見られる**「野面積み（のづらづみ）」と同じ構造**にあります。石を水平に積むのではなく、外側の石の角度を内側（中心）に向けて斜めに傾け、全体の重心を中心へ集めることで、横揺れの衝撃を互いの摩擦と圧力で吸収・分散する仕組みになっています。\n* **意外な点**  \n  この石積みは機械化できず、現在もすべて職人の手作業で行われます。形の異なる自然石を瞬時に見極め、均等に圧力をかけながら絶対に崩れない円錐形に組む技術を身につけるには、「10年以上の修行」が必要とされています。\n* **歴史の裏話**  \n  使用されている重石は、矢作川の上流から運ばれてきた天然の川石です。かつて矢作川の水運を使い、上流から岡崎へ大豆などを船で運ぶ際、空船や積荷のバランスをとるための「重石（バラスト）」として使われていた石を味噌造りに転用したのが始まりで、何百年間も同じ石が代々洗われながら受け継がれています。\n* **出典・根拠**  \n  * 岡崎市公式資料「郷土食の八丁味噌造りにみる歴史的風致」  \n  * 合資会社八丁味噌（カクキュー）「カクキューの技術：石積み」公式解説  \n  * カクキュー史料館展示資料\n\n---\n\n### 【話題4】冬空から舞い降りる「雪の結晶」は、なぜ必ず綺麗な「六角形」なのか？\n\n* **疑問の背景**  \n  12月に入り、寒い日には三河地方でも雪が舞う季節になります。顕微鏡やルーペで覗く雪の結晶はどれも息をのむほど美しい形をしていますが、形に無数のバリエーションがあるにもかかわらず、なぜどれも必ず「六角形」を基本としているのでしょうか？\n* **理由と具体的な数字・比較**  \n  雪の結晶が六角形になる理由は、デザインではなく「水分子（H₂O）の結合角度」という物理化学の法則にあります。  \n  水分子は、1個の酸素原子と2個の水素原子が約104.5度の角度で結びついています。水蒸気が氷（結晶）へと凍りつく際、分子同士が「水素結合」で最も安定して結合すると、幾何学的な正四面体が連なり、全体として**「正六角形の蜂の巣のような環状構造」**を形成します。この極微の分子レベルの六角形がそのまま外側へ成長していくため、目に見える結晶も正確な六角形（6本の枝）になります。\n* **意外な点**  \n  6本の枝が左右対称に同じ模様を描くのは、落ちてくる途中で結晶の周囲の温度や湿度が刻一刻と変化する際、幅わずか数ミリの小さな結晶全体が「ほぼ同一の気象環境」に包まれるため、6方向へ同じスピード・同じ形で成長枝が伸びていくからです。最も枝葉が豊かに広がる星型の「樹枝状結晶」は、上空の気温が**「マイナス15℃前後」かつ水蒸気がたっぷりある環境**でのみ美しく育ちます。\n* **歴史の裏話**  \n  世界で初めて人工的に雪の結晶を作り出すことに成功したのは、日本の物理学者・中谷宇吉郎博士（1900〜1962年、北海道大学）です。博士は気温と湿度によって結晶の形がどう変わるかを体系化（中谷ダイヤグラム）し、地上に落ちてきた雪の結晶を観察すれば上空の気象条件が推理できることから、**「雪は天から送られた手紙である」**という有名な言葉を残しました。\n* **出典・根拠**  \n  * 気象庁気象研究所「雪結晶の観察・分類研究資料」  \n  * 北海道大学「中谷宇吉郎博士 人工雪誕生の歴史資料」  \n  * 三井化学・学術広報「雪の結晶はなぜ六角形になるの？水分子の構造解説」\n\n---\n\n### 【リスナー向け3択クイズ】（話題1：和泉手延べそうめん より）\n\nラジオ番組内のアクセントやプレゼントコーナー等でそのまま出題できるクイズ案です。\n\n* **問題**  \n  「安城市和泉町の名産『和泉手延べ長そうめん』。一般的なそうめんと違って約3.6メートルもの驚きの長さがありますが、昔、この長さになったきっかけは何だったでしょうか？」\n  * **1番：** お伊勢参りの旅人が背負う荷物の基準だったから  \n  * **2番：** 麺を伸ばすのに使った「家の建築材」の長さだったから  \n  * **3番：** 当時の和泉村のお殿様の身長に合わせたから  \n\n* **正解**  \n  **2番：麺を伸ばすのに使った「家の建築材」の長さだったから**\n\n* **解説トークのポイント**  \n  江戸時代、麺を細く長く引き延ばす道具として、木造家屋の柱と柱の間に通す木材「貫（ぬき）」を使いました。この建築材の長さが当時の寸法でちょうど「2間（にけん＝約3.6メートル）」あったことから、この日本一長いそうめんが誕生したと言われています。「地元の身近な道具の再利用から生まれた伝統の味」として、ご家族で話が弾む雑学です。",
+  "research": "愛知県安城市和泉町の地域ラジオ放送に向けて、冬の団らんや家族との会話が弾む「季節・趣味・ゆったりした話題」の調査メモを作成しました。お膝元である和泉町や西三河の食文化、そして冬の自然科学から4件を厳選しています。\n\n---\n\n# ラジオ制作用・調査メモ（2026年12月中旬向け）\n\n---\n\n### 【話題1】安城・和泉町特産「和泉手延長そうめん」は、なぜ日本一長く「夏」に作られるのか？\n\n* **理由**  \n  和泉そうめんは麺を延ばす乾燥用の棒として、木造建築の柱と柱の間に通す水平材「貫（ぬき）」を用いていたため、当時の建築基準の尺である「2間（約3.6m）」まで引き延ばして干すようになったのが発端です。麺を極限まで細く長く引き延ばすことで、小麦のタンパク質「グルテン」の網目構造が均一に整い、独特の強いコシとモチモチ感が生まれます。\n* **具体的な数字と特徴**  \n  一般的な素麺（乾麺）の長さが約19cmであるのに対し、和泉手延べ長そうめんは**長さ約3m60cm（約3.6m、畳2畳分）**におよび、「日本一長い手延べそうめん」と呼ばれています。さらに全国の素麺の多くが乾麺であるのに対し、一度乾燥させた麺にしなやかさを戻した希少な**「半生麺」**です。\n* **意外な点**  \n  「素麺作りは冬の寒風に晒す」という全国的な常識と真逆で、和泉そうめんは**「夏（6月〜8月中旬）」**に作られます。三河湾から夕方に吹き込む湿り気を含んだ東南の風「そうめん風（かぜ）」を利用し、乾燥した麺にしっとり蒸気を含ませて軟らかく戻す伝統の「半生もどし」製法が用いられているためです。\n* **歴史の裏話**  \n  江戸時代中期の天明の飢饉（1782〜1788年）の際、明治用水ができる前の和泉村は高台にあって水利に乏しく、米作りができず麦しか育ちませんでした。日々の食に困った農民たちが、隣の鷲塚村（現・碧南市）へ赴いて素麺作りを習い、収穫を終えた夏の副業として広めたのが始まりです。文化5年（1808年）には和泉村庄屋の都築孫助が刈谷の重原藩役所へ暑中見舞いとして地産素麺を贈った記録が残っています。\n* **出典・根拠**  \n  * 愛知県教育委員会 総合教育センター「愛知エースネット（教材：和泉手延べ長そうめん）」  \n  * 間杉手延製麺所「和泉手延長そうめん 由来と特徴」\n\n---\n\n### 【話題2】醤油なのに琥珀色に透き通る？西三河発祥「白醤油」の秘密\n\n* **理由**  \n  一般的な「濃口醤油」は大豆と小麦を「5：5」の割合で使いますが、碧南市発祥の「白醤油」は**原料の90〜95%が小麦**で、大豆はごくわずか（5〜10%）しか使いません。大豆のタンパク質がアミノ酸に分解されて糖と結びつくと褐色化（メイラード反応）が進むため、大豆を極力減らし、さらに半年〜1年かかる熟成期間を「2〜3か月」と極めて短くすることで、淡く透き通る琥珀色を保っています。\n* **具体的な数字と特徴**  \n  全国の醤油生産量の中で白醤油のシェアは**1%未満（約0.6〜0.7%）**という希少な調味料ですが、その約半分を西三河の碧南市が生産しています。大豆ではなく小麦のデンプンが分解されてブドウ糖になるため、独特の柔らかな甘みと芳醇な香りを持ちます。\n* **意外な点**  \n  愛知県・三河地域といえば「八丁味噌」や「たまり醤油」など“黒くて濃厚”な味付けのイメージを持たれがちですが、実はその真逆である「日本一色が薄い醤油（白醤油）」や、それをベースにした「白だし」の発祥の地でもあります。食材本来の色や美しさを邪魔しないため、料亭のお吸い物、茶わん蒸し、冬の白鍋などに重宝されてきました。\n* **歴史の裏話**  \n  白醤油の発祥は江戸時代の終わり（1802年頃）、碧南の醸造元が小麦麹で作る金山寺味噌を仕込んでいた際、桶の上澄みに溜まった黄金色の澄んだ液体を味見したところ「非常に美味しく調味料に使える」と発見した偶然の産物から生まれました。\n* **出典・根拠**  \n  * 愛知県教育委員会 総合教育センター「愛知エースネット（教材：碧南のしょうゆ）」  \n  * 愛知県味噌溜醤油工業協同組合「しろしょうゆについて」  \n  * ヤマシン醸造株式会社「白しょう油を知る」\n\n---\n\n### 【話題3】「八丁味噌」はあんなに黒いのに、実は辛口米味噌より「塩分が低い」！？\n\n* **理由**  \n  八丁味噌が黒いのは塩分が多いからではなく、**「メイラード反応（糖とアミノ酸の褐色変化）」**が極限まで進んでいるためです。八丁味噌は米や麦の麹を使わず、蒸した大豆のみを麹菌で発酵させる「大豆・塩・水」だけで仕込みます。これを大きな木桶に詰め、職人が円錐状に天然石を積み上げて、加温せず「2夏2冬（2年以上）」じっくり天然醸造させます。この気の遠くなるような時間の間に、大豆の豊富なタンパク質がアミノ酸へ分解され、糖と反応して「メラノイジン」という黒褐色の色素を大量に生み出すため黒くなります。\n* **具体的な数字と特徴**  \n  黒くて味が濃厚なため「塩辛い」と敬遠されることがありますが、文部科学省の日本食品標準成分表や味噌業界の分析データによると、一般的な信州味噌や仙台味噌などの辛口米味噌の塩分が**約12〜13%**であるのに対し、豆味噌（八丁味噌）の塩分は**約10.5〜11%**です。実は、一般的な辛口の味噌よりも塩分控えめなのです。\n* **意外な点**  \n  「しょっぱい」と感じる正体は塩分ではなく、2年以上の熟成で極限まで凝縮された「大豆の旨味成分」です。また、米味噌は加熱すると香りが飛びやすいため「味噌汁は沸騰させてはいけない」とされますが、八丁味噌は旨味成分が主体で熱に強いため、ぐつぐつ煮込んでも風味が落ちず、冬の「味噌煮込みうどん」や「どて煮」に最適という科学的利点があります。\n* **歴史の裏話**  \n  名前の由来は、徳川家康が生まれた岡崎城から西へ「八丁（約870m）」離れた東海道沿いの八丁村（現・八帖町）で作られていたことによります。戦国時代、水分が少なく固くて腐りにくい八丁味噌は、過酷な合戦場を駆け巡る三河武士の貴重な高栄養「兵糧」として天下取りを支えました。\n* **出典・根拠**  \n  * みそ健康づくり委員会「みそ大百科・Q&A」  \n  * 合資会社八丁味噌（カクキュー）「味噌の豆知識」  \n  * 株式会社まるや八丁味噌「みそソムリエのまめ知識」\n\n---\n\n### 【話題4】冬空の神秘：雪の結晶はなぜ必ず「六角形」なのか？五角形や八角形がない理由\n\n* **理由**  \n  雪の結晶の形を決めているのは、目に見えない**「水分子（H₂O）の結合角度」**です。水分子は1個の酸素原子に2個の水素原子が「104.5度」という固有の角度で結合しています。上空の雲の中で水蒸気が冷やされ、氷の核（氷晶）として水分子同士が「水素結合」で引き合って整列するとき、最もエネルギー的に安定して隙間なく結びつく骨組みが「正四面体の連結」、つまり平面で見ると**「120度の角度を持つ正六角形の環（六方晶系構造）」**になります。このミクロの分子の並び方が、そのまま目に見える結晶の形（六方向への成長）として現れるためです。\n* **具体的な数字と特徴**  \n  結合角104.5度から導き出される結晶構造の対称性により、自然界の雪の結晶には**五角形や七角形、八角形は絶対に存在しません**。また、結晶の形は気温と水蒸気量によって100種類以上（国際分類で121種）に変化しますが、最も有名な「綺麗な木の枝のような樹枝六花」ができるのは、上空が**「マイナス15℃前後かつ水蒸気が多いとき」**という極めて限られた気象条件のときだけです。\n* **意外な点**  \n  落ちてくる雪の6本の枝は、中心から離れた場所でそれぞれ勝手に成長しているように見えますが、左右対称でほぼ同じ長さに揃います。これは、雲から地上へと落下してくる間に「6本の枝がまったく同じ温度・湿度の変化を同時に経験しながら落ちてくる」ためです。\n* **歴史の裏話**  \n  世界で初めて人工雪の製作に成功した中谷宇吉郎博士は「雪は天から送られた手紙である」と語りましたが、それより100年前の江戸時代、日本で初めて雪の結晶を顕微鏡で観察した文化人がいました。下総古河藩の殿様・土井利位（どい としつら）です。彼は20年にわたり86種類もの結晶をスケッチした『雪華図説（せっかずせつ）』を刊行し、これがきっかけで江戸町衆の間で着物や帯に雪の結晶模様（雪華模様）を取り入れる空前の冬ブームが巻き起こりました。\n* **出典・根拠**  \n  * 気象庁 気象研究所「#関東雪結晶 プロジェクト解説資料」  \n  * 三井化学株式会社 公式広報「カガクのギモン：雪の結晶はなぜ六角形になるの？」  \n  * 国立研究開発法人 科学技術振興機構（JST）関連資料 / 中谷宇吉郎 雪の科学館\n\n---\n\n# リスナー向け 3択クイズ案（番組コーナー用）\n\n**【出題：地元・安城市和泉町の「和泉手延べ長そうめん」より】**\n\n* **問題**  \n  「ここ安城市和泉町が誇る名産品『和泉手延べ長そうめん』。職人さんが丹精込めて手作業で延ばして作られますが、麺1本の長さはどれくらいあるでしょうか？」\n  * ① 約90センチ（たたみ半畳分）\n  * ② 約1メートル80センチ（たたみ1畳分）\n  * ③ 約3メートル60センチ（たたみ2畳分）\n* **正解**  \n  **③ 約3メートル60センチ**\n* **解説トークのポイント**  \n  大工さんが木造家屋を建てるときに柱に通す建材「貫（ぬき）」の長さ（昔の尺度で2間＝約3.6m）を使って麺を干していたため、この長さになりました。大人がイスの上に立って箸で持ち上げても地面に届くほどの日本一の長さです。ご家庭で茹でるときはハサミで使いやすい長さに切ってからお鍋に入れてくださいね！",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%9B%AA%E3%81%AE%E7%B5%90%E6%99%B6+%E5%85%AD%E8%A7%92%E5%BD%A2+%E3%81%AA%E3%81%9C+%E6%B0%97%E8%B1%A1%E5%BA%81&client=app-vertex-grounding&safesearch=active\">雪の結晶 六角形 なぜ 気象庁</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%83%A1%E3%83%88%E3%83%AD%E9%9B%BB%E6%B0%97%E5%B7%A5%E6%A5%AD+%E3%81%93%E3%81%9F%E3%81%A4+%E3%83%92%E3%83%BC%E3%82%BF%E3%83%BC+%E5%AE%89%E5%9F%8E+%E8%B5%A4%E3%81%84+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">メトロ電気工業 こたつ ヒーター 安城 赤い 理由</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%92%8C%E6%B3%89%E6%89%8B%E5%BB%B6%E3%81%9D%E3%81%86%E3%82%81%E3%82%93+%E6%AD%B4%E5%8F%B2+%E5%AE%89%E5%9F%8E%E5%B8%82+%E7%89%B9%E5%BE%B4+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">和泉手延そうめん 歴史 安城市 特徴 理由</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%85%AB%E4%B8%81%E5%91%B3%E5%99%8C+%E9%87%8D%E7%9F%B3+%E5%B4%A9%E3%82%8C%E3%81%AA%E3%81%84+%E7%90%86%E7%94%B1+%E5%B2%A1%E5%B4%8E+%E7%9F%B3%E7%A9%8D%E3%81%BF&client=app-vertex-grounding&safesearch=active\">八丁味噌 重石 崩れない 理由 岡崎 石積み</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%81%BF%E3%81%9D%E5%81%A5%E5%BA%B7%E3%81%A5%E3%81%8F%E3%82%8A%E5%A7%94%E5%93%A1%E4%BC%9A+%E5%85%AB%E4%B8%81%E5%91%B3%E5%99%8C+%E8%B1%86%E3%81%BF%E3%81%9D+%E5%A1%A9%E5%88%86+%E6%AF%94%E8%BC%83&client=app-vertex-grounding&safesearch=active\">みそ健康づくり委員会 八丁味噌 豆みそ 塩分 比較</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%99%BD%E9%86%A4%E6%B2%B9+%E7%A2%A7%E5%8D%97+%E7%99%BA%E7%A5%A5+%E5%B0%8F%E9%BA%A6+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">白醤油 碧南 発祥 小麦 理由</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%92%8C%E6%B3%89%E3%81%9D%E3%81%86%E3%82%81%E3%82%93+%E6%89%8B%E5%BB%B6+%E5%AE%89%E5%9F%8E%E5%B8%82+%E7%89%B9%E5%BE%B4+%E7%94%B1%E6%9D%A5&client=app-vertex-grounding&safesearch=active\">和泉そうめん 手延 安城市 特徴 由来</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%85%AB%E4%B8%81%E5%91%B3%E5%99%8C+%E3%81%AA%E3%81%9C%E9%BB%92%E3%81%84+%E3%83%A1%E3%82%A4%E3%83%A9%E3%83%BC%E3%83%89%E5%8F%8D%E5%BF%9C+%E5%B2%A1%E5%B4%8E+%E5%91%B3%E5%99%8C&client=app-vertex-grounding&safesearch=active\">八丁味噌 なぜ黒い メイラード反応 岡崎 味噌</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%B0%97%E8%B1%A1%E5%BA%81+%E6%B0%97%E8%B1%A1%E7%A0%94%E7%A9%B6%E6%89%80+%E9%9B%AA%E3%81%AE%E7%B5%90%E6%99%B6+%E5%85%AD%E8%A7%92%E5%BD%A2+%E3%81%AA%E3%81%9C&client=app-vertex-grounding&safesearch=active\">気象庁 気象研究所 雪の結晶 六角形 なぜ</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%9B%AA%E3%81%AE%E7%B5%90%E6%99%B6+%E5%85%AD%E8%A7%92%E5%BD%A2+%E3%81%AA%E3%81%9C+%E6%B0%B4%E7%B4%A0%E7%B5%90%E5%90%88+%E6%B0%97%E8%B1%A1%E5%BA%81&client=app-vertex-grounding&safesearch=active\">雪の結晶 六角形 なぜ 水素結合 気象庁</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1oLUEcIxeGPUiVniYzKycC8ARytDGNlqZBAjxgStv37m7fFWyK7IPMRXf-mlbBLBHaWaSEoiCRCgqGJ6KxdihgpcpWv1QgqHYkKsmAJhzcnDtEpEHVwhyTUZ4l8UlJymNAUwAcCTrnNa_i33Bx2_XPlVhXil-vge6enJ4KBEBTyskWt4=",
-          "title": "aichi-c.ed.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELJTja3V-SsgZPrOw4iW2RDBjSq0IJ-MhO5qS3M7lrVNEphYAOVjO_agOd2jUjOHf5kYe3sKAHh5OblQaWEr3XrcXsReaR-hSkZnEVkYi6h-S5dW4KMMt9U9BwMg==",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWoXV0e1UuDXJQ8tZeaN5lu42P6wL22QaM8lqwKgV6-I5OIRDXV_4Br0T-VdI-RQzJXk5QMfJQfN2u3ZL91BSyZi3ZOPR0-FuPXBihTYCwz-AdNjZLBcWaw-_0",
           "title": "masugiseimen.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHatYvxxrBx1E0wEB6HQ6hokjKnxpdhs1FV0zzCRjoQAN4yRUKPxpF_3dK3g0kuRDSNgAMDzD9ytpKgtU1qGyQtCKi2SfOsaW5nUxPKI8CA04S2EZdUQsrWATuxrOSWlFqv1F_LB-tzrQLsTIJm55cJu0UMGVpw7g==",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJj1kYCkwFn7VLzbxMJRxA_AFB0UNqDOTi2el7g39QXzv-GEa5CkNCQx-GD8RqjLpuIKud6qblPHDUuHMxkthcZ2uuqp9xJhAzIDWN8u03YDcEhODf2RDlOOxJC7ZP6dfEJ5USNaTem-B8NGh1CCb_4YYVn_oN",
           "title": "hicbc.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFg6ANjEEhHmUMxpgg4Gt2hXL4uQ5PRstfOz-4tcnVt1UqyYrqJF39ReDmSaPGSAoyyA_YhCq0xf_DmgwxsTvcenz_hqYpWGkZjbY1WCSTkpbXauQgjakJM_6hInCNp",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDlgnEmNMWgOMFZCdi97yQgotj03n1xi4fUXn-Zbo0Ih4DmVk3Xwc2A3SZ_UUIBcsXV79EXj_qBEi2bSkiZeeq1a0wVXrBqzk12wcSSnTI8st5N9T5FXbF",
+          "title": "izumi-menten.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNHG8d4N9eA27lzOjxI7-VkGAuVoUJoYsKLi9seAlUOjefF8Vd6Rs7VqId0jdZWwjkXRqDYMrDpOXrESYn2aJ8oVwbI8i82a4tSO08zRX0xCLe6sK94T8tQm36ri6aPeAyWBwI8i4-I5_scn4NVVAFKRRgmaBKkGx4hf1BUUUlSzllAQ==",
+          "title": "aichi-c.ed.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERmrAjH3k_AL-6NF63gAMtGvU_wF_2RFaGNCO3eDHeC-tolVI3uF2tAAlKiQLRElejflQ8jkUJluvUqbHfs_nMudrgb36erCshmH1EbpA_WFi9K4zByTWgJ5FSceM=",
           "title": "izumi-somen.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6nWU2M0M1e_NGnLAp_-4gSpqxrE1e1YGkf96He5t9FPc-v4tsaaog_S8z0QBE6ax5qtsZwXE-5T4DUlfvK_hcThes2fp2XtYKOtuzVuMQNsa3faeuaVCllkFOFyRC7yc5",
-          "title": "jocr.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtzQQennH4BwsISNcgZC8JoQMCGod1jpgBNAr7A_0RrZACNLDHK5oCV_0hX4MfMyEC4nfaCNI5BMIGnTfg5SAzJlMwUJa9z7TbUvs-XXk6nNOqH8avNBhULcnD02hndbhrJLV3bbc-1oU=",
+          "title": "intojapanwaraku.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQPg5GJNS6BmSeVSKiT19zV3GsfKGvR2b7__H4r6GVf4GADFJYdNvsqzLVF8CLxbIrCNvlXwPwhU9Je4qL3ZsTgBna1UYYhc8tBNyVvYM87y9sU74oGnySpY-tHRbd2wt_Q96Yqlfjjtm9XyEZ65tTUeYD8a7SZQIN0G1A1SbqGw38StwdVoAJt2Ctsde92fkw_ZsD",
-          "title": "metro-co.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwEqZtKTddTaM2xsTvndCXB9qb7LStv_Fq6XnHTbHUAGhT8SJN65BVz-x5x85LW6oQcgn925wGI1Y2tvIzEjoJWVnRz8oKtmg-YU8FAEQxnX9pssZF9OBxbb1Z_hC8V7FK-UE=",
+          "title": "sp-senryaku.org"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEoFrnojSBJzGNmulRfssrdy-A4JioOq7Gg5ltOqes-GvhXEf-NVBqH1QCLXifD-1X29nleX2iGA62t9fxB_D-tSOil29audlxKqCYSVp4ISb5QdEWLHExB80=",
-          "title": "metro-co.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfUVEFi5O-3Jd2J4jXPhZESelJPV2aXfx2YEywDDc4B6K1g2l2qkBxIfci2dYeqIul2iGbOIARQk5nvYSUeegM0UVqkyG6lWeFNydo-4dB_ZV0T-xJQQNrvKVvcrsY_YB6AOcLeUSe3GJ-Xc8u1Qd9sAMVhWd-pruxIxCGMTYIqr_TrA==",
+          "title": "aichi-c.ed.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUFdO_YwtbvHbKJnwQlIxfZIGoj047TLwQb6qjRnRF5suaOMBZfubvkkNq9amdqn7cSX_z-GkEF_mZTxebKrI8UFwYlmVSnXsLOXEFxyJ1reGA4E09JnOS6WCyg-HilwBuacM=",
-          "title": "metro-co.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHr7BLa8pnFp6L63Ijg0zv6cS-V7RiOGRYLY-4QukC2Dq5akKJSJ3JfqfUmuwX7awLsELd2TUA9kQyRSpZo5LEaEQ8TS56ROksOQ1mp-sbz94HacdztOxami8z00135L6U=",
+          "title": "aichimisotamari.or.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4qp3qftumAbBs5sIgNdjPcjs3GosgGKMFA_fICjBP3A_F5q-OWmJrkV7xkjMoPotzADtUfacsLeJVrlWyYvdNbpVdUWEWR0ef1TofIe4iNOwzfZxoRxvKMlQPjgWBrvIh",
-          "title": "youtube.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh6Sai2j8obd2rAcbvtcqxISBxOyMLlOK94xKejjjdNasgYgp3QjQB0nHn9hDPb5ND_k5HD6uGPNG9kJ-IjsD_WpbDZSr2a-VMUk3nG5u8D8D_64s=",
+          "title": "hakkou.or.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3ELjkzL8VRRtNsdfJhvzmWlOu6L2WSa30iUsfSHrlNnIEpIFdLlBkM162exMhv2Iy4cNs3CBfPdLJC18I3jP7XK9Iyk70rxrDZ19jeUWaAsVD2u3EwBpTPSf31EXS3707JCPS",
-          "title": "kakukyu.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERngTY-UVzz3M4SLNVa8XcEgqCPYsaTKB_24LCBs8tV2K7u0ldl0wMh86IvtLakiBTXXgMGc9O0GUBUsbO8QGZoUBZuVGHaeyVyulS5L54u747Fn-uqaHCpY6b",
+          "title": "yamashin-shoyu.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkkuoUD0fRiSdnTF6YUEqB9TkEAdWztrbrvl-wANKvqBdgzEXNP3sEmeBtVr9x-NkgSbTFvo5Ns8I-fkN5uKj6VTz-JAwmlZGfpoeggLNpyxRVNNrZycjqy3hjKVL-vnw8D78M_w==",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQED0ThsZ8w_F-z1ZUTeGeD9ZDZt946q0jEluUBhNwFjfpn2zRCSyCaLCfGoeEX8ldYO_1ahthE_qBP_QYKYpTAEvvJ80IN52mvpd8RblCuwMU3DgkXMlL1SXBGXIbQMlNNl1I4PHRI=",
+          "title": "8miso.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRSF5sIyEEp0Ne0TB1T2uC1nXh1i1m3ZAtlggLT4RKeJrgusoprohJ4hNMtkF0D-Vpze9hzy-Y5Ci40PRIofBB5UnFptMmFHCARW42pyGDGjT4M3VNv8M=",
+          "title": "nibishi.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyfYh3H9hXBWziwpwFSjicg0n4vEfCnSw5DhT4bso1Cd2fHZ0IEYI3LBpOAGWE3l25jYyLVujsK1bhHpJB0DmpeiWe2P5s1prF7YJcD-DhoaFsvKr9dSjpNVDO-8v9eoTDK6BTO6D-F_tG",
+          "title": "okashin.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUwb1aI8Ymae1_Y3RhF-3SXdzKRizH-npzAkMlRSWcdvRTzSpzqlGI6Z0qQ-SF1j__ZpnzKkMCbOIgIpFJ7PWh-Y5HUUOwqLMDjsC79G3mdpvz0AYi-AaT1O0sm4BOOEyQ_Bdx",
           "title": "hakko-blend.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrMBwJEszfr6w7OJPJgQijwKiHoaYGGpVcmKali4Znajxact2ifAiDe7VNUV2t3BrhQo3zH7jx4h6efQOOOCH86Znbu56IOx7ZK4fT0bKLbrLKobYl4Vqn2pwl9AYhUMM0-69BUAolfl74jLVkPyds",
-          "title": "mirokukai.ne.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGggCOilh568tzh0mbw3Jn5OdDuEkQAbjxHCS6_EuzONZFg2JQ1AvutV6eXuxZzQyKxUWixdtzlH7M_P9cY6XvKnS1Y6ZEP5cwfYYyx-Jp808qneNiZlxA=",
+          "title": "kagamiso.or.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHu6K7IpwZN2DLw0mo_z7cBQCvA0bpffVMRUXmgxavvqRwWrDcVzlxkAEVtcXo1q0rLHUimo99AqOVgNlUqS93z3WfgJq6HpGPq78kLKM7yK36lVOzBmVqGXsTiUzLhmi7nAgO7m0kZa2wze6sCQk7XgRZuIHejMvjyZuGNky_uuSHhSPEG",
-          "title": "daiwahouse.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCy-oNnSIthXBomFXE7vlNzNWrA2E0Fn69oN58ThRSj0QyDBa3EjulYI_Se3zu-6lgliWSvqhxebp2Lv7AT4E007A0kB8mNIlktZ3yTXvGHcFMqQN0iK3SA1hyanJLppvM5NDx7_jiSoGCoRUBpCiSKs-bVQ==",
+          "title": "hikarimiso.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqLiplWGYF7m3C4EEy7_LJV5T9ZL0q4cfb4VZFolgzniz4FQ4RLJfF0FwbXhAATAoRTs_CcraBjDtO2JY-Hp0_aOMUuc2YC0aBTkL-rbWmbnjp88-O-LJTOZV4Xo5RT-RQ5zIukjvDZtCZ_cmejfbx1OE1I9OwPV_CEJuUKozXAtUSxgCgcZ6PdYyVUQtF24cpKIIcncnSM67pU1UEvWYbtvVW",
-          "title": "okazaki.lg.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKLd1PH_AYdF6zQoRdPqrQ67Vep0BLEzt2AzisKuc4e1uTdOqTnJ_tLDYUfR9Ko1hJMTT3ZAwaBnkcM0oSFQEtQSBUm0SYhNaQTYnPVRLUNf1qWOSsbkPWgBIVQhIBkiaXYOYlmzgEs4jYHKoiN3ZBfWdmjUjTumNIVg==",
+          "title": "miso.or.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaBjH0JUxpGRJ68XW_BPCiBrtjTNzvC0DBMmQHe4ybRCxjOhQwGdRP3dw3C4KH7pwfWBwfxK89G0uu3fABOcaBzvwsEZH7vROPjO3Pz4AcskHa2YGne52w742Q1RbJChn2vw==",
-          "title": "mizu.gr.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLNXV0z9ShEOu75p05l_TFiQBL-bB6dbuOpfMN5u91WIxLZlDyCibGwoX0PaOfWu9kTDDKvQKDFFTcdKVYUB-OkwxeeyTJ-3_8gdIZIyFM1p-f5uTML2KaKaj-",
+          "title": "delishkitchen.tv"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHl_o0T1hJkx84nIXMxMtlUe89s5FG3BhTnf0WcXlG_hU8NFNSp8hBCqCeBtIHa-Dsz-rW6lrmkaMMMaOEnILq6b_t7w-iMK2f_n3nY0KgXgK3L3Y8RrnK7pZcOMY0vMTo=",
-          "title": "youtube.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxRDZHygjW10Y5ftXuBqn63zTH3DSIgAspxvhpTAVmhlOS026JrhLa9vF110rGqmDOMyS50qdxdqFVQZo5WmzNXvzy--Uf5jbI0wiX67fy4_dAlo0TpDJGXXfbckTSYQ==",
+          "title": "kakukyu.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5nvJpeNH6zHLu8pd3Q7t8iR_IpSmtJV6cDE2HNVUe3IyGynoVj-erUMkQ1d4gLUeD0X1PY5UGMpPKPXHqJfPBzemo8ENf9Ugob92fjPUnZDZ3hr2ARQcKNk1z0tbgycrQZJv6hKdb0IK1uiRrr7QGar8Ofzr_8q1X3K4ga-w=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmC4KcFecftZaAEEz55FWRpnVLQzFIZKQWQfP4R3KPRGST2b6CMNixECMvwkhEgsIiusa1xhu8JOMBSyljWlOOltJckRAxRc1NdqJlXhtJnZHFri-bHIT9uPMeNU9LnIlJ0koNXcmm1AOuquTe",
+          "title": "okazaki-kanko.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYkj8Fyrfd_umFDWpuqHu-D1UaTkPqUG1TllOOZLPk03zVuCfa1xPjY4-xvIg3GJ468F6rBZjt4evW6LVA8jz2S9YBkD7ERsCfJJVKOXx6mVzHtLnCFOOG9aNkipUOfJ208cDigKq9Hw-xjuqWfkWbzxNsI7rujFDBOTISOw==",
           "title": "mitsuichemicals.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiFzmnCvISOWliaA4v0cqD76w6rwRaehmLmAhogwYnDKU89ur9RU6uK8qEOaHA-I4DjWcmpcW4BVk2yGROcMLU3fCx52Ta_MtreAeJfkf06Loh8kNy3_Sd2bjydMEF1B0A5Th58kG42UTuA7GeCJc=",
-          "title": "meiji.net"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtuvDY8NO_-4UdVKHZB9yNqHeulwgCBPlipP5nL3PoWzttgeHiZGNEqnyZAVhb9UPw7OfmoRUYspRnh-N0lxCEW5HKddz8MuFkwM8SUkrPJc9yvXwXaZ3H7XYVin6RKQ==",
+          "title": "sprix-academy.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNQBUtKmOR52dg5sAEtMs_HZoMM9QaO76VBcdNAbskZ4JT_p0DuMyJntGVPDZgdPyA_WbNpN5ai85SbekvutGRdz2BFyqrjmfDNVsx-AJa-1zHnB2uIoVI5-vktlNBXWOkb452HkU=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-q42_GDx204mNTyATOkJc2k63jSRh7OapEFbZ8cX3aG9nKM3HGNZwyaCgDkh-VyDyuN8txNQPKvS8hsJIGAed-oVTrpu5nlpMCUttkcCEqt9Ty5hxnZ_5Qa3uduRSNz6G_nEq7eY=",
+          "title": "su-gaku.net"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIsyXolcEW3RWzdBn_7xmPi3wwQtKT2Z5S0iEsrVo4UGWrNGIQtjKqoxznWks4gvlhAZpOB8Djn4Qhmxh87JdrfoWby24btTUzlDNho88FhQb8cU2eQM2fiIC7haeI34KRgXXcX440O7kYKv6YQI4ipjQ3JVwC",
+          "title": "shimadzu.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBfXLHIcNBMfcpscJ07lzsbj7oDRIscel5it2RMPlJPAXXjXZ87OIfDgYTAw6kwBoKVYgbDG0ARDF1rvFpoisbxXFA5Cf6Hao7X9VHTUbMFcnOP2X0p7qpKx7R_R4taXGC2Q==",
+          "title": "note.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu7w2g2nwnN-FPtEEZCWw_9Esp35ueu-ThSFuaUV8GCItgqvJKNyJom-tMrYEcNbNXmOBRVQpai0h7VMto7elXaO_O6niQN6XHB9J3Dvn7wcgXhq44dkLhLkmHJaBZVWCKYVpOSrhvv1Mogjs=",
+          "title": "outdoor50life.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqezeBMGqrmKKVGnwWYFpIsWAPfi-pcE2HYdwu2RMY2puKywHQP_H6cyB6Ne3JTuq8u_T1ix_UrGnqIxwyWGq9f9imCz3vBKIbKGS1y9EAFws3Su2i-Tq-xwFv9I98Uak8quiVh6o=",
           "title": "bluehub.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-ZIUUaDIHRBF9JKDfT79Uv2K349agTA_EFDiKJpRIMV3m2WpPw9EjcGnEAraduAl4KjDLU5vQSSDPVN9c1O3trYsKakaLIB4rHUh0f6PpNKla68-9pgY=",
-          "title": "bosai-hih.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF83CeMK7KOC2MSCYCnr7BSDX5-44YC1qRNz6GhDa2e_pzEP4CmHQcP-7AGWI0SMetNz5YX4bET88YLr_pCrWBy4EjUvs1ZKnbwsoJdJU4JIxoicsDMpZxFd7LRUPrVbrw=",
+          "title": "youtube.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-PNkBXEMYx68Km6tmusI-mxsWOCpQBHX7ymAlJBbYjTixIaAfHrxKfCu0JSyvC86ob9Uf9UPjBEmb_OQLDpqNoGVl2cE1uQDT1EdUHQKlCmcwH3WyfMk-uduNMSYOY_GAbIU9",
+          "title": "weathernews.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwoYk9Y-ImskRLPlXmhFkcu32YQcwLI1BYKUjxlT_QjODFmwI1iaL4end_r0fhtTYjITHYRVjQiGFKpIm8kbFTEMtJgKfvqM-PKa8aA-QJzsLL6fhaRAAHWed1Rdkfu8KiOphPI8NiWUuKSUagYSkqfmQPqq1DTWg4BdNvDPc=",
+          "title": "mitsuichemicals.com"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 564,
-          "endIndex": 914,
-          "text": "そうめんといえば「寒風の吹く冬に干す」という全国的なイメージがありますが、安城市和泉町の伝統「和泉手延べ長そうめん」は、全国でも極めて珍しく「夏の限られた時期（6月〜8月中旬頃）」に製造され、しかも約3.6メートルという驚きの長さを誇ります"
-        },
-        "groundingChunkIndices": [
-          0,
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 965,
-          "endIndex": 1064,
-          "text": "和泉そうめんは一般的な乾麺と異なり、しなやかさを持つ「半生麺」です"
-        },
-        "groundingChunkIndices": [
-          2,
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1067,
-          "endIndex": 1231,
-          "text": "麺の長さは「一丈（約3メートル）」を超える約3.6メートル（畳2畳分）もあり、日本一長い手延べそうめんとも称されます"
-        },
-        "groundingChunkIndices": [
-          2,
-          3,
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1234,
-          "endIndex": 1504,
-          "text": "一度乾燥させた麺に、三河湾方面から吹き込む湿った南東の風（地元で「そうめん風」と呼ばれる）や蒸気をあてて再び軟らかくする「半生もどし」製法によって、切らずに折りたたんで出荷できます"
-        },
-        "groundingChunkIndices": [
-          2,
-          3,
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1507,
-          "endIndex": 1714,
-          "text": "麺を約3.6メートルまで極限まで引き延ばすことで、小麦に含まれるグルテンの並びが均一になり、うどんのような強いコシと滑らかな喉ごしが生まれます"
-        },
-        "groundingChunkIndices": [
-          2,
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2053,
-          "endIndex": 2216,
-          "text": "この建築材の長さが当時の規格で「2間（にけん＝約3.6メートル）」あったことから、偶然この特大サイズが定着しました"
-        },
-        "groundingChunkIndices": [
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2246,
-          "endIndex": 2326,
-          "text": "起源は江戸時代中期の天明の飢饉（1782〜1788年）に遡ります"
-        },
-        "groundingChunkIndices": [
-          0,
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2329,
-          "endIndex": 2503,
-          "text": "当時、矢作川の恩恵を受けられる明治用水が開削される前の和泉村は水利に乏しく、米作りが難しいために麦の栽培が盛んでした"
-        },
-        "groundingChunkIndices": [
-          0,
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2506,
-          "endIndex": 2737,
-          "text": "飢饉に苦しむ農民たちが貧困から逃れるため、隣の鷲塚村（現在の碧南市）から技術を学び、収穫を終えた夏場の副業としてそうめん作りを始めたのが定着のきっかけです"
-        },
-        "groundingChunkIndices": [
-          0,
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2769,
-          "endIndex": 2868,
-          "text": "愛知県教育委員会「愛知エースネット（教材：和泉手延べ長そうめん）」"
+          "startIndex": 548,
+          "endIndex": 832,
+          "text": "和泉そうめんは麺を延ばす乾燥用の棒として、木造建築の柱と柱の間に通す水平材「貫（ぬき）」を用いていたため、当時の建築基準の尺である「2間（約3.6m）」まで引き延ばして干すようになったのが発端です"
         },
         "groundingChunkIndices": [
           0
@@ -311,19 +281,85 @@
       },
       {
         "segment": {
-          "startIndex": 2875,
-          "endIndex": 2959,
-          "text": "安城市・間杉手延製麺所「和泉手延長そうめんの特徴と由来」"
+          "startIndex": 835,
+          "endIndex": 1027,
+          "text": "麺を極限まで細く長く引き延ばすことで、小麦のタンパク質「グルテン」の網目構造が均一に整い、独特の強いコシとモチモチ感が生まれます"
         },
         "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1069,
+          "endIndex": 1301,
+          "text": "一般的な素麺（乾麺）の長さが約19cmであるのに対し、和泉手延べ長そうめんは**長さ約3m60cm（約3.6m、畳2畳分）**におよび、「日本一長い手延べそうめん」と呼ばれています"
+        },
+        "groundingChunkIndices": [
+          0,
           1
         ]
       },
       {
         "segment": {
-          "startIndex": 2966,
-          "endIndex": 3038,
-          "text": "和泉式古式手延麺「和泉そうめん丈山の里」公式資料"
+          "startIndex": 1304,
+          "endIndex": 1458,
+          "text": "さらに全国の素麺の多くが乾麺であるのに対し、一度乾燥させた麺にしなやかさを戻した希少な**「半生麺」**です"
+        },
+        "groundingChunkIndices": [
+          0,
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1485,
+          "endIndex": 1644,
+          "text": "「素麺作りは冬の寒風に晒す」という全国的な常識と真逆で、和泉そうめんは**「夏（6月〜8月中旬）」**に作られます"
+        },
+        "groundingChunkIndices": [
+          0,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1647,
+          "endIndex": 1905,
+          "text": "三河湾から夕方に吹き込む湿り気を含んだ東南の風「そうめん風（かぜ）」を利用し、乾燥した麺にしっとり蒸気を含ませて軟らかく戻す伝統の「半生もどし」製法が用いられているためです"
+        },
+        "groundingChunkIndices": [
+          0,
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1935,
+          "endIndex": 2135,
+          "text": "江戸時代中期の天明の飢饉（1782〜1788年）の際、明治用水ができる前の和泉村は高台にあって水利に乏しく、米作りができず麦しか育ちませんでした"
+        },
+        "groundingChunkIndices": [
+          0,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2138,
+          "endIndex": 2321,
+          "text": "日々の食に困った農民たちが、隣の鷲塚村（現・碧南市）へ赴いて素麺作りを習い、収穫を終えた夏の副業として広めたのが始まりです"
+        },
+        "groundingChunkIndices": [
+          0,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2324,
+          "endIndex": 2488,
+          "text": "文化5年（1808年）には和泉村庄屋の都築孫助が刈谷の重原藩役所へ暑中見舞いとして地産素麺を贈った記録が残っています"
         },
         "groundingChunkIndices": [
           3
@@ -331,83 +367,63 @@
       },
       {
         "segment": {
-          "startIndex": 3570,
-          "endIndex": 3723,
-          "text": "電気こたつが体を温める熱源は主に「遠赤外線」ですが、赤外線は電磁波の一種であり、人間の目には見えません"
+          "startIndex": 2520,
+          "endIndex": 2644,
+          "text": "愛知県教育委員会 総合教育センター「愛知エースネット（教材：和泉手延べ長そうめん）」"
         },
         "groundingChunkIndices": [
-          4
+          3
         ]
       },
       {
         "segment": {
-          "startIndex": 3797,
-          "endIndex": 4048,
-          "text": "こたつの中が赤かった本当の理由は、**「利用者に温かさを感じさせる演出」**と、**「電源が入っているか外から見て確認できるパイロットランプ」**としての役割を持たせるためでした"
+          "startIndex": 2651,
+          "endIndex": 2721,
+          "text": "間杉手延製麺所「和泉手延長そうめん 由来と特徴」"
         },
         "groundingChunkIndices": [
-          4
+          0
         ]
       },
       {
         "segment": {
-          "startIndex": 4357,
-          "endIndex": 4582,
-          "text": "そのためメーカー各社は、石英管などに赤い着色コーティングを施したり、赤く光るランプを取り付けたりして、わざわざ「温かそうな赤い光」を作り出していました"
+          "startIndex": 2845,
+          "endIndex": 3067,
+          "text": "一般的な「濃口醤油」は大豆と小麦を「5：5」の割合で使いますが、碧南市発祥の「白醤油」は**原料の90〜95%が小麦**で、大豆はごくわずか（5〜10%）しか使いません"
         },
         "groundingChunkIndices": [
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4639,
-          "endIndex": 4813,
-          "text": "国内のこたつ用ヒーターで長年トップクラスのシェアを誇るメーカー「メトロ電気工業」は、安城市横山町に本社を構えています"
-        },
-        "groundingChunkIndices": [
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4816,
-          "endIndex": 4960,
-          "text": "同社は昭和38年（1963年）からこたつ用ヒーターの製造を開始し、日本の冬の団らんを技術で支えてきました"
-        },
-        "groundingChunkIndices": [
-          6,
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4963,
-          "endIndex": 5293,
-          "text": "近年は目立たない薄型カーボンヒーターやフラットヒーターが主流になりましたが、昭和のぬくもりを懐かしむ声に応え、あえて赤く光る復刻ヒーター「メトロレトロ」が記念企画として開発されるなど、文化としての赤い光が見直されています"
-        },
-        "groundingChunkIndices": [
-          8,
+          5,
           6
         ]
       },
       {
         "segment": {
-          "startIndex": 5325,
-          "endIndex": 5430,
-          "text": "メトロ電気工業株式会社（愛知県安城市）「メトロのこたつ技術解説／沿革」"
+          "startIndex": 3070,
+          "endIndex": 3376,
+          "text": "大豆のタンパク質がアミノ酸に分解されて糖と結びつくと褐色化（メイラード反応）が進むため、大豆を極力減らし、さらに半年〜1年かかる熟成期間を「2〜3か月」と極めて短くすることで、淡く透き通る琥珀色を保っています"
         },
         "groundingChunkIndices": [
-          8,
+          5,
           7,
-          5
+          6
         ]
       },
       {
         "segment": {
-          "startIndex": 5437,
-          "endIndex": 5516,
-          "text": "国立科学博物館 産業技術史資料「やぐらこたつ」関連資料"
+          "startIndex": 3418,
+          "endIndex": 3608,
+          "text": "全国の醤油生産量の中で白醤油のシェアは**1%未満（約0.6〜0.7%）**という希少な調味料ですが、その約半分を西三河の碧南市が生産しています"
+        },
+        "groundingChunkIndices": [
+          7,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3611,
+          "endIndex": 3758,
+          "text": "大豆ではなく小麦のデンプンが分解されてブドウ糖になるため、独特の柔らかな甘みと芳醇な香りを持ちます"
         },
         "groundingChunkIndices": [
           8
@@ -415,206 +431,196 @@
       },
       {
         "segment": {
-          "startIndex": 5523,
-          "endIndex": 5562,
-          "text": "家電専門家・技術史解説資料"
+          "startIndex": 3785,
+          "endIndex": 4103,
+          "text": "愛知県・三河地域といえば「八丁味噌」や「たまり醤油」など“黒くて濃厚”な味付けのイメージを持たれがちですが、実はその真逆である「日本一色が薄い醤油（白醤油）」や、それをベースにした「白だし」の発祥の地でもあります"
         },
         "groundingChunkIndices": [
-          4
+          5,
+          7,
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 6161,
-          "endIndex": 6344,
-          "text": "八丁味噌の木桶には、味噌約6トンが仕込まれ、その上に**約350〜500個、重さにして約3トンもの天然の川石**が手作業で積み上げられます"
+          "startIndex": 4106,
+          "endIndex": 4253,
+          "text": "食材本来の色や美しさを邪魔しないため、料亭のお吸い物、茶わん蒸し、冬の白鍋などに重宝されてきました"
         },
         "groundingChunkIndices": [
           9,
+          10,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4283,
+          "endIndex": 4611,
+          "text": "白醤油の発祥は江戸時代の終わり（1802年頃）、碧南の醸造元が小麦麹で作る金山寺味噌を仕込んでいた際、桶の上澄みに溜まった黄金色の澄んだ液体を味見したところ「非常に美味しく調味料に使える」と発見した偶然の産物から生まれました"
+        },
+        "groundingChunkIndices": [
+          5,
           10
         ]
       },
       {
         "segment": {
-          "startIndex": 6347,
-          "endIndex": 6521,
-          "text": "一般的な米味噌と比べて仕込み水が極端に少ないため、強大な圧力をかけて味噌の水分を全体に均一に押し上げる必要があります"
+          "startIndex": 4643,
+          "endIndex": 4758,
+          "text": "愛知県教育委員会 総合教育センター「愛知エースネット（教材：碧南のしょうゆ）」"
         },
         "groundingChunkIndices": [
-          9,
-          11
+          7
         ]
       },
       {
         "segment": {
-          "startIndex": 6529,
-          "endIndex": 6656,
-          "text": "崩れない秘密は、お城の石垣に見られる**「野面積み（のづらづみ）」と同じ構造**にあります"
+          "startIndex": 4765,
+          "endIndex": 4843,
+          "text": "愛知県味噌溜醤油工業協同組合「しろしょうゆについて」"
         },
         "groundingChunkIndices": [
-          9
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 6659,
-          "endIndex": 6917,
-          "text": "石を水平に積むのではなく、外側の石の角度を内側（中心）に向けて斜めに傾け、全体の重心を中心へ集めることで、横揺れの衝撃を互いの摩擦と圧力で吸収・分散する仕組みになっています"
+          "startIndex": 4850,
+          "endIndex": 4910,
+          "text": "ヤマシン醸造株式会社「白しょう油を知る」"
         },
         "groundingChunkIndices": [
-          9,
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5055,
+          "endIndex": 5230,
+          "text": "八丁味噌が黒いのは塩分が多いからではなく、**「メイラード反応（糖とアミノ酸の褐色変化）」**が極限まで進んでいるためです"
+        },
+        "groundingChunkIndices": [
+          11,
           12
         ]
       },
       {
         "segment": {
-          "startIndex": 7040,
-          "endIndex": 7249,
-          "text": "形の異なる自然石を瞬時に見極め、均等に圧力をかけながら絶対に崩れない円錐形に組む技術を身につけるには、「10年以上の修行」が必要とされています"
+          "startIndex": 5233,
+          "endIndex": 5374,
+          "text": "八丁味噌は米や麦の麹を使わず、蒸した大豆のみを麹菌で発酵させる「大豆・塩・水」だけで仕込みます"
         },
         "groundingChunkIndices": [
-          9,
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7279,
-          "endIndex": 7375,
-          "text": "使用されている重石は、矢作川の上流から運ばれてきた天然の川石です"
-        },
-        "groundingChunkIndices": [
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7378,
-          "endIndex": 7708,
-          "text": "かつて矢作川の水運を使い、上流から岡崎へ大豆などを船で運ぶ際、空船や積荷のバランスをとるための「重石（バラスト）」として使われていた石を味噌造りに転用したのが始まりで、何百年間も同じ石が代々洗われながら受け継がれています"
-        },
-        "groundingChunkIndices": [
-          9,
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7740,
-          "endIndex": 7821,
-          "text": "岡崎市公式資料「郷土食の八丁味噌造りにみる歴史的風致」"
-        },
-        "groundingChunkIndices": [
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7828,
-          "endIndex": 7927,
-          "text": "合資会社八丁味噌（カクキュー）「カクキューの技術：石積み」公式解説"
-        },
-        "groundingChunkIndices": [
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7934,
-          "endIndex": 7970,
-          "text": "カクキュー史料館展示資料"
-        },
-        "groundingChunkIndices": [
+          13,
           14
         ]
       },
       {
         "segment": {
-          "startIndex": 8513,
-          "endIndex": 8668,
-          "text": "雪の結晶が六角形になる理由は、デザインではなく「水分子（H₂O）の結合角度」という物理化学の法則にあります"
+          "startIndex": 5377,
+          "endIndex": 5542,
+          "text": "これを大きな木桶に詰め、職人が円錐状に天然石を積み上げて、加温せず「2夏2冬（2年以上）」じっくり天然醸造させます"
         },
         "groundingChunkIndices": [
+          13,
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5545,
+          "endIndex": 5779,
+          "text": "この気の遠くなるような時間の間に、大豆の豊富なタンパク質がアミノ酸へ分解され、糖と反応して「メラノイジン」という黒褐色の色素を大量に生み出すため黒くなります"
+        },
+        "groundingChunkIndices": [
+          12,
           15,
           16
         ]
       },
       {
         "segment": {
-          "startIndex": 8676,
-          "endIndex": 8782,
-          "text": "水分子は、1個の酸素原子と2個の水素原子が約104.5度の角度で結びついています"
+          "startIndex": 5821,
+          "endIndex": 6180,
+          "text": "黒くて味が濃厚なため「塩辛い」と敬遠されることがありますが、文部科学省の日本食品標準成分表や味噌業界の分析データによると、一般的な信州味噌や仙台味噌などの辛口米味噌の塩分が**約12〜13%**であるのに対し、豆味噌（八丁味噌）の塩分は**約10.5〜11%**です"
         },
         "groundingChunkIndices": [
+          17,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6183,
+          "endIndex": 6255,
+          "text": "実は、一般的な辛口の味噌よりも塩分控えめなのです"
+        },
+        "groundingChunkIndices": [
+          13,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6282,
+          "endIndex": 6427,
+          "text": "「しょっぱい」と感じる正体は塩分ではなく、2年以上の熟成で極限まで凝縮された「大豆の旨味成分」です"
+        },
+        "groundingChunkIndices": [
+          13,
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6430,
+          "endIndex": 6775,
+          "text": "また、米味噌は加熱すると香りが飛びやすいため「味噌汁は沸騰させてはいけない」とされますが、八丁味噌は旨味成分が主体で熱に強いため、ぐつぐつ煮込んでも風味が落ちず、冬の「味噌煮込みうどん」や「どて煮」に最適という科学的利点があります"
+        },
+        "groundingChunkIndices": [
+          13,
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6805,
+          "endIndex": 6998,
+          "text": "名前の由来は、徳川家康が生まれた岡崎城から西へ「八丁（約870m）」離れた東海道沿いの八丁村（現・八帖町）で作られていたことによります"
+        },
+        "groundingChunkIndices": [
+          13,
+          20
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7001,
+          "endIndex": 7193,
+          "text": "戦国時代、水分が少なく固くて腐りにくい八丁味噌は、過酷な合戦場を駆け巡る三河武士の貴重な高栄養「兵糧」として天下取りを支えました"
+        },
+        "groundingChunkIndices": [
+          20,
           16
         ]
       },
       {
         "segment": {
-          "startIndex": 8785,
-          "endIndex": 9041,
-          "text": "水蒸気が氷（結晶）へと凍りつく際、分子同士が「水素結合」で最も安定して結合すると、幾何学的な正四面体が連なり、全体として**「正六角形の蜂の巣のような環状構造」**を形成します"
+          "startIndex": 7225,
+          "endIndex": 7282,
+          "text": "みそ健康づくり委員会「みそ大百科・Q&A」"
         },
         "groundingChunkIndices": [
+          17,
           16
         ]
       },
       {
         "segment": {
-          "startIndex": 9044,
-          "endIndex": 9210,
-          "text": "この極微の分子レベルの六角形がそのまま外側へ成長していくため、目に見える結晶も正確な六角形（6本の枝）になります"
-        },
-        "groundingChunkIndices": [
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9237,
-          "endIndex": 9572,
-          "text": "6本の枝が左右対称に同じ模様を描くのは、落ちてくる途中で結晶の周囲の温度や湿度が刻一刻と変化する際、幅わずか数ミリの小さな結晶全体が「ほぼ同一の気象環境」に包まれるため、6方向へ同じスピード・同じ形で成長枝が伸びていくからです"
-        },
-        "groundingChunkIndices": [
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9575,
-          "endIndex": 9767,
-          "text": "最も枝葉が豊かに広がる星型の「樹枝状結晶」は、上空の気温が**「マイナス15℃前後」かつ水蒸気がたっぷりある環境**でのみ美しく育ちます"
-        },
-        "groundingChunkIndices": [
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9797,
-          "endIndex": 9973,
-          "text": "世界で初めて人工的に雪の結晶を作り出すことに成功したのは、日本の物理学者・中谷宇吉郎博士（1900〜1962年、北海道大学）です"
-        },
-        "groundingChunkIndices": [
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9976,
-          "endIndex": 10295,
-          "text": "博士は気温と湿度によって結晶の形がどう変わるかを体系化（中谷ダイヤグラム）し、地上に落ちてきた雪の結晶を観察すれば上空の気象条件が推理できることから、**「雪は天から送られた手紙である」**という有名な言葉を残しました"
-        },
-        "groundingChunkIndices": [
-          18,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10327,
-          "endIndex": 10396,
-          "text": "気象庁気象研究所「雪結晶の観察・分類研究資料」"
+          "startIndex": 7289,
+          "endIndex": 7358,
+          "text": "合資会社八丁味噌（カクキュー）「味噌の豆知識」"
         },
         "groundingChunkIndices": [
           19
@@ -622,29 +628,163 @@
       },
       {
         "segment": {
-          "startIndex": 10403,
-          "endIndex": 10476,
-          "text": "北海道大学「中谷宇吉郎博士 人工雪誕生の歴史資料」"
+          "startIndex": 7365,
+          "endIndex": 7437,
+          "text": "株式会社まるや八丁味噌「みそソムリエのまめ知識」"
         },
         "groundingChunkIndices": [
-          15
+          11
         ]
       },
       {
         "segment": {
-          "startIndex": 10558,
-          "endIndex": 10585,
-          "text": "水分子の構造解説」"
+          "startIndex": 7588,
+          "endIndex": 7702,
+          "text": "雪の結晶の形を決めているのは、目に見えない**「水分子（H₂O）の結合角度」**です"
         },
         "groundingChunkIndices": [
-          16
+          21,
+          22
         ]
       },
       {
         "segment": {
-          "startIndex": 11344,
-          "endIndex": 11430,
-          "text": "**2番：麺を伸ばすのに使った「家の建築材」の長さだったから**"
+          "startIndex": 7705,
+          "endIndex": 7823,
+          "text": "水分子は1個の酸素原子に2個の水素原子が「104.5度」という固有の角度で結合しています"
+        },
+        "groundingChunkIndices": [
+          21,
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7826,
+          "endIndex": 8202,
+          "text": "上空の雲の中で水蒸気が冷やされ、氷の核（氷晶）として水分子同士が「水素結合」で引き合って整列するとき、最もエネルギー的に安定して隙間なく結びつく骨組みが「正四面体の連結」、つまり平面で見ると**「120度の角度を持つ正六角形の環（六方晶系構造）」**になります"
+        },
+        "groundingChunkIndices": [
+          21,
+          24,
+          25,
+          26,
+          27
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8205,
+          "endIndex": 8343,
+          "text": "このミクロの分子の並び方が、そのまま目に見える結晶の形（六方向への成長）として現れるためです"
+        },
+        "groundingChunkIndices": [
+          22,
+          28
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8385,
+          "endIndex": 8559,
+          "text": "結合角104.5度から導き出される結晶構造の対称性により、自然界の雪の結晶には**五角形や七角形、八角形は絶対に存在しません**"
+        },
+        "groundingChunkIndices": [
+          24,
+          26,
+          29
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8562,
+          "endIndex": 8904,
+          "text": "また、結晶の形は気温と水蒸気量によって100種類以上（国際分類で121種）に変化しますが、最も有名な「綺麗な木の枝のような樹枝六花」ができるのは、上空が**「マイナス15℃前後かつ水蒸気が多いとき」**という極めて限られた気象条件のときだけです"
+        },
+        "groundingChunkIndices": [
+          24,
+          26,
+          30
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8931,
+          "endIndex": 9112,
+          "text": "落ちてくる雪の6本の枝は、中心から離れた場所でそれぞれ勝手に成長しているように見えますが、左右対称でほぼ同じ長さに揃います"
+        },
+        "groundingChunkIndices": [
+          29
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9320,
+          "endIndex": 9587,
+          "text": "世界で初めて人工雪の製作に成功した中谷宇吉郎博士は「雪は天から送られた手紙である」と語りましたが、それより100年前の江戸時代、日本で初めて雪の結晶を顕微鏡で観察した文化人がいました"
+        },
+        "groundingChunkIndices": [
+          23,
+          27,
+          28
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9978,
+          "endIndex": 10056,
+          "text": "気象庁 気象研究所「#関東雪結晶 プロジェクト解説資料」"
+        },
+        "groundingChunkIndices": [
+          27
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10063,
+          "endIndex": 10175,
+          "text": "三井化学株式会社 公式広報「カガクのギモン：雪の結晶はなぜ六角形になるの？」"
+        },
+        "groundingChunkIndices": [
+          21
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10182,
+          "endIndex": 10286,
+          "text": "国立研究開発法人 科学技術振興機構（JST）関連資料 / 中谷宇吉郎 雪の科学館"
+        },
+        "groundingChunkIndices": [
+          27
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10870,
+          "endIndex": 10905,
+          "text": "**③ 約3メートル60センチ**"
+        },
+        "groundingChunkIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10947,
+          "endIndex": 11150,
+          "text": "大工さんが木造家屋を建てるときに柱に通す建材「貫（ぬき）」の長さ（昔の尺度で2間＝約3.6m）を使って麺を干していたため、この長さになりました"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11153,
+          "endIndex": 11258,
+          "text": "大人がイスの上に立って箸で持ち上げても地面に届くほどの日本一の長さです"
         },
         "groundingChunkIndices": [
           1
@@ -652,19 +792,9 @@
       },
       {
         "segment": {
-          "startIndex": 11473,
-          "endIndex": 11623,
-          "text": "江戸時代、麺を細く長く引き延ばす道具として、木造家屋の柱と柱の間に通す木材「貫（ぬき）」を使いました"
-        },
-        "groundingChunkIndices": [
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11626,
-          "endIndex": 11825,
-          "text": "この建築材の長さが当時の寸法でちょうど「2間（にけん＝約3.6メートル）」あったことから、この日本一長いそうめんが誕生したと言われています"
+          "startIndex": 11261,
+          "endIndex": 11375,
+          "text": "ご家庭で茹でるときはハサミで使いやすい長さに切ってからお鍋に入れてくださいね"
         },
         "groundingChunkIndices": [
           1
@@ -672,10 +802,12 @@
       }
     ],
     "webSearchQueries": [
-      "雪の結晶 六角形 なぜ 気象庁",
-      "メトロ電気工業 こたつ ヒーター 安城 赤い 理由",
-      "和泉手延そうめん 歴史 安城市 特徴 理由",
-      "八丁味噌 重石 崩れない 理由 岡崎 石積み"
+      "みそ健康づくり委員会 八丁味噌 豆みそ 塩分 比較",
+      "白醤油 碧南 発祥 小麦 理由",
+      "和泉そうめん 手延 安城市 特徴 由来",
+      "八丁味噌 なぜ黒い メイラード反応 岡崎 味噌",
+      "気象庁 気象研究所 雪の結晶 六角形 なぜ",
+      "雪の結晶 六角形 なぜ 水素結合 気象庁"
     ]
   }
 }
