@@ -1,5 +1,822 @@
 {
   "date": "2026-12-13",
-  "mode": "basic-fallback",
-  "reason": "台本調査API: HTTP 402 Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. "
+  "mode": "search-grounded",
+  "model": "gemini-3.8-flash",
+  "theme": "季節・趣味・ゆったりした話題",
+  "characters": 2213,
+  "estimated_minutes": 6.7,
+  "saturday_story": null,
+  "listener_notes": [],
+  "quiz": {
+    "question": "飛騨の冬を彩る花餅。枝に紅白の餅を飾ったあと、お正月が終わったら昔の人はどうしたでしょうか。1番、油で揚げてあられにして食べた。2番、春に花が咲くよう庭に埋めた。3番、みおんの充電器に刺した。",
+    "answer": "正解は1番、油で揚げてあられにして食べた、でした！神様へのお供えをおとましいって最後までおいしくいただく知恵やさ！…って3番、みおんは餅じゃ充電できんわ！",
+    "source_ids": [
+      4,
+      6
+    ],
+    "source_urls": [
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRvPd5eZ9R24C_I0DTYpuE6sFEFNlRPutsJqVITkWGCXNnsjJSzPt7RiNXYx0ztLxVDKPF-GfuO8oL3hBkxSW0pQ9WNakoO7XSMh5H4H2ZrU0PLqLop3wYaq5NKko6-CCjerr0CJMXC0O2IA==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDzVqOl5honZVN5dAk8m92k-oBNskcFomWPyLZHaknxDZ26OkpT0cuRtn3C5c5Lf7cn_UFEBnSK392uPUyGas1vKdwVqeA_17LUqUnsJLsyEd5EeEu1tfXyyIndf2AVQ=="
+    ]
+  },
+  "izumi": {
+    "text": "さあ、「みおんの神岡ディープ」の時間やさ！\n今日注目したいのは町のシンボル、神岡城。いま見られる神岡城は1970年に復原されたものなんやけど、歴史をさかのぼると、戦国時代は江馬氏の城下町だったんだよね！\n江馬氏って聞くと、武将たちが神岡の山々を駆け巡っとったんやなーってロマンを感じるよね。もし江馬氏が現代におったら、城下町の計画をスマホで管理しとったかもしれんし、お隣と揉めたら「オンライン会議しよまい」って言っとったかも…って、戦国大名がリモートワークするわけないやろー！\nその後、神岡は金森氏の領地になって鉱山開発に力が注がれます。さらに1559年から1642年にかけて、茂住宗貞が茂住や和佐保の銀山や銅山を開発して、鉱山の町として発展する土台を作っていったんやさ。戦国の城下町から鉱山の町へ、神岡の熱気って本当に途切れることがないよね。\n高台にたたずむ神岡城を見上げるたびに、江馬氏の時代からずっと受け継がれてきた町の熱い歴史を感じるやろー。昔の武将たちが築いた土台の上に、鉱山で栄えた歴史と今の私たちの暮らしがどっしり重なっとるなんて、神岡の歩みはやっぱり自慢したくなるやさ！",
+    "source_ids": [
+      1
+    ],
+    "source_urls": [
+      "https://kotobank.jp/word/神岡"
+    ],
+    "angle": {
+      "id": "mine-castle",
+      "hook": "1970年に復原された神岡城と、江馬氏の城下町だったころ"
+    }
+  },
+  "local": {
+    "text": "神岡図書館では、フランス刺繍の魅力を紹介する作品展が開催中やさ。期間が12月20日まで延長されたんだって！さらに12月17日には「ひだ電子図書館」おためしデーもあって、使い方や利用のコツを教えてもらえるよ。冬のお出かけに図書館へ寄ってみまい！",
+    "source_ids": [
+      27,
+      28
+    ],
+    "source_urls": [
+      "https://www.city.hida.gifu.jp/soshiki/47/89515.html",
+      "https://www.city.hida.gifu.jp/soshiki/31/89668.html"
+    ]
+  },
+  "segments": [
+    {
+      "topic": "和紙はなぜ真冬に作るのが最高なのか？美濃和紙と「寒漉き」の科学",
+      "text": "冷たい水に触るだけで指先がジンジンして「えらい（疲れた）」って叫びたくなる冬の朝。でもね、岐阜が世界に誇る伝統技術の中には、あえてこの凍える真冬にしかできない究極の仕事があるんやさ！それが美濃和紙の寒漉き！\n昔から「紙は寒漉き」と言われて、12月から2月の冷たい水で作る和紙が最高品質とされるんだけど、これ、職人さんの精神修行やないんやよ。実は超合理的な科学マジックだったんだって！\n和紙を漉くとき、原料のコウゾの繊維を水中で均一にフワフワ散らすために、トロロアオイの根からとったネバネバ液、ネリを混ぜるんだよね。このネリ、実は温度にすごく敏感で、水が温かいと分子が壊れてサラサラになっちゃうの！でも水温が5度以下になる真冬なら、粘り気がしっかり保たれて、繊維同士が均一に綺麗に絡み合ってくれるんやさ。\nしかも、漉いた濡れ紙は1日に300枚から500枚も重ねて水を抜くんだけど、夏場だと原料の糖分にバイ菌が繁殖してすぐ腐っちゃうらしいの。冬の冷水と寒気は天然の防腐剤ってわけ！さらに川に原料をさらす寒ざらしも、気温3度、水温6度前後の冷水と日光の紫外線だけで、薬品を使わずに真っ白に漂白しちゃうんだって。\n冷たい水に耐えて美しい紙を生み出す先人の知恵、冬の寒さもありがたく思えてくるやろー！",
+      "source_ids": [
+        10,
+        14,
+        16
+      ],
+      "source_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUxrMYVEEcUShD5qmE9yOWo8kMHpggsAU1OnRhO09KDzNR9n9-FvCw7gHWz7PSVKQTAFGtgl3CcQyX5fwUxMDPhCSILRtFjmUohH0OUkch9_Xoun_psAA2Zl06hhwsjRpEJt1gAbSMxyEseAvi-Wg=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoR1NLOGtEXqNfZIx98mPbGInHmK-k8AVw5qmnWdFKTp_bID5G-JzcsceBtgKt-4scDQfINz42ySVP_b4xpfADvqn5PDc4ptKM822PANIMciwzAoN0Az34B-_V3Rojmz4yGE334QNZr-ubailjV54DyaVnfKRUri4Bc7BB4SA-ZTbcQXE9slcr_C2Jp0p55i_2LYVSaEvK1THz",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaiiQcA8YO5DEC6jFIQnmYaSB5FmYZ-36yDEXyMXieMeMTaA9X8fMb58ykSSEhMOsqKXwqTLkoie39S9dlbop8HsFAFmyg95Q1fMEXBnxuHcpwTYmsOTTxdBDpsj35fIUcl_od"
+      ]
+    },
+    {
+      "topic": "羽毛布団と毛布、どっちが上？老舗寝具メーカーが教える掛け順の正解",
+      "text": "寒いといえば、今朝お布団から出るとき、本気で布団と一体化したいって思わんかった？そこで気になるのが、冬の寝床の永遠のテーマ、羽毛布団と毛布、どっちを体に近い方にするのが温かいのか問題やさ！\n毛布のふわふわが気持ちいいからって、毛布を直に体に掛けて、その上に羽毛布団を乗せとる人、多いんじゃない？…えっ、ちょっと待って、それ完全に逆効果らしいよ！聞いてないんだけど！\n創業450年以上の歴史をもつ寝具メーカーの西川さんによると、一番温かい掛け順は「羽毛布団が下で、毛布が上」なんだって！\nなぜかというと、羽毛布団は人の体温を直接キャッチすることで、中の羽毛がフワッと大きく開き、たっぷりの空気を抱え込んで強力な断熱層を作るの。だから羽毛布団を直に体に掛けて、その外側に毛布をかぶせることで、温まった空気を逃がさないフタになってくれるんだよね。\n間に毛布を挟んじゃうと、体温が毛布に遮られて羽毛に届かず、羽毛が本来のパワーで膨らまんのだとか！昔の重い木綿布団の時代は毛布を体に密着させたから、羽毛布団になってルールが180度逆転しとったんやさ。ただし上に乗せる毛布が重すぎると羽毛の空気をつぶしちゃうから、軽めの毛布にするのがコツらしいよ。\n今夜から掛け順を変えるだけで温かさがアップするなんて、すぐ試してみたくなったやろー！",
+      "source_ids": [
+        18,
+        20
+      ],
+      "source_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqfKVy4OfsG4ikLIybd9RCe07Y6_xBB2jelBKVYfmKE8mA-9LHkLpyKlZHKAZP2R4xSOVnYDAzfmwnak7N2wGFo4dhYlt6T30SJpsCcM0MAb7ZBdmHdfOdKXkdN6DjmmMZuLEbYyKeSaQy8Gr0pJiWrt6SQwaitw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHm-UCyMkcIvIxceBlAQ-tml77XAfere3DNkAlabz5eJjjJiNOB_kprzJo0ENviS-KESVT0r5UwMUQuZsiRBJEzGiojWeYf5NuSad5ARDLOTzYWTAWzXi2nZXNYf1xA8FWKT-OwL6XK8AdK_HXe"
+      ]
+    }
+  ],
+  "research": "岐阜県飛騨市神岡町の地域ラジオ向けに、12月中旬の季節に寄り添った「季節・趣味・ゆったりした話題」の調査メモを作成しました。家族や近所の人に思わず話したくなる4つの話題と、そのうち1件を活用した3択クイズです。\n\n---\n\n### 話題1（岐阜・飛騨の冬）：なぜ冬の飛騨では木の枝に「お餅」を咲かせるのか？（飛騨の伝統「花餅」の秘密）\n\n* **疑問の核心**：雪に閉ざされる飛騨の冬、年の瀬になると和菓子店や朝市、玄関先に現れる、枯れ木に紅白の餅をつけた「花餅（はなもち）」。なぜ生花ではなくお餅を枝につけるのでしょうか？\n* **理由**：冬になると落葉樹が葉を落とし、一面の深い雪に覆われる飛騨では、正月に飾る生花が手に入りませんでした。そこで、先人たちが春を待ちわびる心から、木の枝に小さく切った紅白の餅を巻きつけて「満開の花」に見立てたのが始まりです。\n* **具体的な数字や比較**：花餅作りは11月中旬から12月下旬にかけて最盛期を迎えます。手のひらに乗る約15cmの可愛らしい卓上サイズから、旅館のロビーに飾られる約3mの巨大なものまで多種多様です（一般的な家庭用は約30cm）。「飛騨の花もち組合」などでは、シーズン中に約50〜60俵（約3,000〜3,600kg）ものもち米を使い、約22,000個もの花餅が作られて全国へ出荷されます。\n* **意外な点（飾り終わった後の楽しみ）**：花餅はお正月を過ぎても捨てず、3月の「桃の節句（ひな祭り）」まで飾る家庭も多くあります。そして飾り終えた後は、カチカチに乾燥した枝の餅を手でポキポキと外し、油で揚げたり炒ったりして「ひなあられ（おかき）」にして最後までおいしく食べきるという、飾って良し・食べて良しの無駄のない生活の知恵が息づいています。\n* **ちょっとした歴史の裏話**：起源は江戸時代（約400〜450年前）にさかのぼり、秋の豊作をあらかじめ神様に祝って祈願する「予祝（よしゅく）儀礼」として伝わったとされています。明治時代までは、細い枝に丸めた餅をつけた「繭玉（まゆだま）」のような形で壁に掛けていましたが、現在のように山の木の切り株を土台にした置物スタイルになったのは戦後（昭和）に入ってからの工夫です。\n\n**【調査メモ・根拠資料】**\n* 岐阜県高山市「高山市公式広報／飛騨の冬の風物詩『花もち』作りが最盛期」（高山市役所広報公聴課）\n* 日本スローフード協会「味の箱舟：花もち（飛騨地域）」\n* 飛騨高山観光公式サイト「お正月の装飾 花餅」\n\n---\n\n### 話題2（岐阜の伝統技術と科学）：和紙はなぜ真冬に作るのが最高なのか？（美濃和紙と「寒漉き」の科学）\n\n* **疑問の核心**：和紙の世界では昔から「紙は寒漉き（かんずき）」と言われ、12月から2月の真冬の冷たい水で作る紙が最も上質とされます。なぜ凍えるような冬に紙を漉くのでしょうか？\n* **理由**：精神論や寒修行ではなく、植物の化学的な性質によるものです。和紙を漉く際、原料の楮（こうぞ）の繊維を水中で均一にフワフワと分散させるために、「トロロアオイ」という植物の根から抽出したネバネバした粘液（ネリ）を混ぜます。このネリの粘り気（多糖類の鎖状分子）は温度に極めて敏感で、水が温かいと分子が壊れてサラサラの水に戻ってしまいますが、冬の冷たい水の中では粘度が落ちずに安定するため、繊維が均一に美しく絡み合います。\n* **具体的な数字や比較**：気温や水温が5度以下になるような真冬では、漉き舟（水槽）の水を一晩放置してもネリの粘り気が失われません。さらに、手漉き和紙は漉いた濡れ紙を1日に約300〜500枚も積み重ねて脱水しますが、夏場だと原料に含まれる糖分に細菌が繁殖して数日で紙が腐敗・変色してしまいます。冬の冷水と寒気は、天然の防腐剤の役割も果たしているのです。\n* **意外な点**：冬の板取川などの清流で行われる「寒ざらし（川ざらし）」も科学的です。冬の澄んだ冷水（気温3度、水温6度前後）と日光（紫外線）に原料の皮をさらすことで、薬品を一切使わずに自然の力だけで不純物を流し、白く漂白することができます。\n* **ちょっとした歴史の裏話**：美濃和紙の歴史は1300年以上におよび、奈良の正倉院には大宝2年（702年）の美濃国の戸籍用紙が「日本最古の紙」として大切に保管されています。江戸時代には幕府御用の高級障子紙「美濃判」として全国規格になり、現在も国の重要無形文化財・ユネスコ無形文化遺産（本美濃紙）として世界に受け継がれています。\n\n**【調査メモ・根拠資料】**\n* 美濃市観光協会・美濃和紙の里会館「本美濃紙の工程・寒ざらし」\n* 全国手すき和紙連合会／因州屋「和紙何でもQ&A：寒い冬に漉く紙が良いのはなぜですか？」\n* 古川紙工「美濃和紙について・歴史と特徴」\n\n---\n\n### 話題3（冬の暮らしの知恵）：羽毛布団と毛布、どっちが上？（老舗寝具メーカーが明かす「温かさの掛け順」）\n\n* **疑問の核心**：寒さが一段と厳しくなるこの時期、寝床で「羽毛布団」と「毛布」を重ねるとき、どちらを直接体に触れさせるのが一番温かいのでしょうか？\n* **理由**：温かさを最優先するなら、「羽毛布団が下（身体側）、毛布が上（外側）」が正解です。羽毛布団は、人の体温の熱を直接感知して中の羽毛（ダウン）がふんわりと開き、たくさんの空気を抱え込んで強力な断熱層を作ります。その羽毛布団の外側に毛布を掛けることで、「熱を逃がさないフタ」の役目を果たし、上からの冷気の侵入もシャットアウトできます。\n* **具体的な数字や比較**：創業450年以上の歴史をもつ大手寝具メーカー「西川」などの解説によると、身体と羽毛布団の間に毛布を挟んでしまうと、体温が毛布に遮られて羽毛に届かず、羽毛が本来持つ保温力（膨らみ）を十分に発揮できなくなります。\n* **意外な点**：多くの人が「毛布の肌触りが気持ちいいから」と毛布を直接体に当てがちですが、保温構造としては逆効果になりやすい点です（※ただし、上に掛ける毛布が重すぎると羽毛布団の空気層をつぶしてしまうため、上にかける毛布は「軽めのもの」が良いとされています）。\n* **ちょっとした歴史の裏話**：かつての日本で主流だった「重い木綿（綿）の掛け布団」の時代は、綿布団自体が自ら膨らむわけではないため、身体に毛布を密着させて隙間風を防ぐ掛け方が一般的でした。しかし昭和後期から現代にかけて軽くて空気で膨らむ「羽毛布団」が普及したことで、寝具の物理的な保温のルールが180度逆転したという背景があります。\n\n**【調査メモ・根拠資料】**\n* 西川株式会社 公式サイト「日々のおうちお手入れ／毛布と羽毛ふとんの順番」\n* 昭和西川公式ストア「一番暖かいのはどれ？羽毛ふとんと毛布の組み合わせ」\n\n---\n\n### 話題4（冬の自然観察）：水鳥はなぜ真冬の氷や冷たい川に立っていても足が凍らないのか？\n\n* **疑問の核心**：神岡の高原川の合流点や冬の池などで見かけるカモやサギなどの水鳥。氷の上や冷たい水に素足のまま何時間も立っていますが、なぜ足が凍傷（しもやけ）になったり凍りついたりしないのでしょうか？\n* **理由**：鳥の脚の付け根には「奇網（きもう／ワンダーネット）」と呼ばれる、極めて精密な血管の熱交換システムが備わっているからです。心臓から足先へ向かう温かい動脈の周りを、冷たい足先から戻ってくる静脈が網の目のように取り囲んでいます（対向流熱交換）。\n* **具体的な数字や比較**：水鳥の胴体の体温は約40℃と非常に高いのですが、足先に流れる血液はワンダーネットで熱を奪われて冷やされ、足先の表面温度は「わずか5℃前後（氷点直上）」まで下がっています。胴体と足先で約35℃もの温度差をあえて作っているのです。\n* **意外な点（冷たくして体温を守る逆転の発想）**：足を温めるのではなく、「あえて足先を周囲の冷水と同じくらい冷たく保つ」ことで、外の氷や水へ体温が逃げていくのを防いでいます。さらに、足先から心臓へ戻る冷えた静脈血は、付け根で動脈の熱をもらって温まってから胴体に戻るため、お腹や内臓が冷えることもありません。また、鳥の足先は筋肉がほとんどなく主に骨と腱でできているため、低温でも細胞の損傷が起きにくい構造になっています。\n* **ちょっとした歴史の裏話（現代技術への応用）**：この水鳥の「ワンダーネット」の仕組み（対向流熱交換）は、現代の省エネ建築における「熱交換型換気システム（室内の温かさを逃さずに外の新鮮な空気を取り入れる換気扇）」や熱回収ボイラーの設計思想と同じであり、バイオミミクリー（生体模倣技術）の優れた手本として工学の世界でも研究されています。\n\n**【調査メモ・根拠資料】**\n* 東京薬科大学 研究ポータル「野生動物の防寒対策：水鳥の血管がつくるワンダーネット」（井上英史名誉教授コラム）\n* 環境省・気候変動いきもの大調査「水鳥の足がしもやけにならない秘密（ワンダーネット）」\n\n---\n\n### リスナー向け 3択クイズ（話題1「花餅」より）\n\n**【問題】**\n雪深い飛騨の冬を彩る風物詩「花餅（はなもち）」。お正月を華やかに祝うために木の枝に紅白の餅をつけた縁起物ですが、お正月が終わって片付けたあと、外したお餅はどうするのが昔からの伝統的な習わしでしょうか？\n\n* **第1問（A）**：春に花が咲くように庭の土に埋める\n* **第2問（B）**：油で揚げたり炒ったりして「ひなあられ（おかき）」にして食べる\n* **第3問（C）**：災いを払うためにお正月の神棚にずっと飾ったままにする\n\n**【正解】**\n**正解は（B）の「油で揚げたり炒ったりして『ひなあられ（おかき）』にして食べる」です！**\n\n**【解説トークのひとこと】**\n飛騨の花餅は、お正月だけでなく3月のひな祭りまで飾っておく家庭も多くあります。カチカチに乾燥した枝からお餅をポキポキと外し、油で揚げたり炒ったりすると、ふっくらサクサクの美味しい「あられ」に変身します。神様に感謝して縁起物を最後までおいしくいただく、雪国・飛騨の温かい暮らしの知恵ですね。",
+  "grounding": {
+    "searchEntryPoint": {
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%AF%9B%E5%B8%83+%E7%BE%BD%E6%AF%9B%E5%B8%83%E5%9B%A3+%E9%A0%86%E7%95%AA+%E4%BF%9D%E6%B8%A9+%E8%A5%BF%E5%B7%9D+%E5%AF%9D%E5%85%B7+%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC&client=app-vertex-grounding&safesearch=active\">毛布 羽毛布団 順番 保温 西川 寝具 メーカー</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%92%8C%E7%B4%99+%E5%AF%92%E6%BC%89%E3%81%8D+%E3%83%88%E3%83%AD%E3%83%AD%E3%82%A2%E3%82%AA%E3%82%A4+%E6%B0%B4%E6%B8%A9+%E8%85%90%E3%82%8B+%E7%90%86%E7%94%B1+%E7%BE%8E%E6%BF%83%E5%92%8C%E7%B4%99&client=app-vertex-grounding&safesearch=active\">和紙 寒漉き トロロアオイ 水温 腐る 理由 美濃和紙</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%A3%9B%E9%A8%A8+%E8%8A%B1%E9%A4%85+%E7%94%B1%E6%9D%A5+%E6%AD%B4%E5%8F%B2+%E9%A3%9B%E9%A8%A8%E5%B8%82+%E9%AB%98%E5%B1%B1%E5%B8%82+%E5%B2%90%E9%98%9C%E7%9C%8C&client=app-vertex-grounding&safesearch=active\">飛騨 花餅 由来 歴史 飛騨市 高山市 岐阜県</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%BE%8E%E6%BF%83%E5%92%8C%E7%B4%99+%E5%AF%92%E6%BC%89%E3%81%8D+%E7%90%86%E7%94%B1+%E4%BB%95%E7%B5%84%E3%81%BF+%E7%BE%8E%E6%BF%83%E5%B8%82+%E5%8D%9A%E7%89%A9%E9%A4%A8&client=app-vertex-grounding&safesearch=active\">美濃和紙 寒漉き 理由 仕組み 美濃市 博物館</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%A5%87%E7%B6%B2+%E3%83%AF%E3%83%B3%E3%83%80%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+%E9%B3%A5+%E8%B6%B3+%E5%AF%BE%E5%90%91%E6%B5%81%E7%86%B1%E4%BA%A4%E6%8F%9B+%E5%8D%9A%E7%89%A9%E9%A4%A8+%E5%A4%A7%E5%AD%A6&client=app-vertex-grounding&safesearch=active\">奇網 ワンダーネット 鳥 足 対向流熱交換 博物館 大学</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%B3%A5+%E8%B6%B3+%E5%87%8D%E3%82%89%E3%81%AA%E3%81%84+%E7%90%86%E7%94%B1+%E5%A5%87%E7%B6%B2+%E3%83%AF%E3%83%B3%E3%83%80%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88+%E5%A4%A7%E5%AD%A6+%E5%8D%9A%E7%89%A9%E9%A4%A8&client=app-vertex-grounding&safesearch=active\">鳥 足 凍らない 理由 奇網 ワンダーネット 大学 博物館</a>\n  </div>\n</div>"
+    },
+    "groundingChunks": [
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzmsfBGP9cmjmMUaGrwy0HtyuGOO4ujqzy-hyLAPcuh_-1v1NRrNXT17WX6TeUhWjajq48yqtH_0_Z6ytKRRWbvyCi50wSIBHletXuUvkMfwjfB9ZHfEKuzJXR",
+          "title": "koyagaito.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4gibsiy0Kx5mfDCVHqwSq2DAHDhhpUa3fZmjEYWKi2Wtmz_B3oettvLrcq1lfhdZ_vt-eb72Lf5hKchIfzvHFgUPJpdeVnRmwtQ3DluwV8C0Farx0Y_TR56QWDA-LDMtUore791zaN_9Pm6edYqE=",
+          "title": "prtimes.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRvPd5eZ9R24C_I0DTYpuE6sFEFNlRPutsJqVITkWGCXNnsjJSzPt7RiNXYx0ztLxVDKPF-GfuO8oL3hBkxSW0pQ9WNakoO7XSMh5H4H2ZrU0PLqLop3wYaq5NKko6-CCjerr0CJMXC0O2IA==",
+          "title": "hidatakayama.or.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1m3mWaXMDqKfvnr7qNnigKapXAn1cYws7Jej4Tn3SHyNhODJ0jIYQ8VAYFMMIj_WBfYKkT8Y5uXxbsK7RQfoshwq785gMtI7KCuyqZx-z0CB_nKYzPgu9l0hnfEBki25sPggNYLEO",
+          "title": "gero-spa.or.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDzVqOl5honZVN5dAk8m92k-oBNskcFomWPyLZHaknxDZ26OkpT0cuRtn3C5c5Lf7cn_UFEBnSK392uPUyGas1vKdwVqeA_17LUqUnsJLsyEd5EeEu1tfXyyIndf2AVQ==",
+          "title": "slowfood-nippon.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtIpd3DgBNv60Nown2wE8Dc8rMmM5eetniKODZfBcdMs8CoWqz0-qLztXZxUlrEhW9i4JRU6mJj7HpTTZtBkMW1kmMYP65qANoqLV4-wY42gxirdsypWCBotPbfgn4o96yZdL1Bw==",
+          "title": "sikito.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBHjalJBxWlClR5D2mw75olFtBG6hYRcxUR8DTm6CjK6niCht6GvBJm2Er6mcL8-pxZ_Io46pxjR3NvSUtMxHrWp-zjv8oT6K97N8qPuCvy8uFOd9WR058ytmuyapv6Rbf49SMFxzmGrvaBcrx8PZOlLjPTQThSNOeASSEp2IE",
+          "title": "lemon8-app.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFO9PkiIVA3vm2TS4lhNxFIk9SpaYo9u81WMcfbtXTp-FbO1PMp4JYg7xuTOo57Ppvqpm7KM3RyRAg9kdHj4qxWAxAPSnxtOF4Qh2h4FhZhTT9ehc7dBNPEKEV3lbScWLNERuzvM8eo7rJt0APYEIKO",
+          "title": "rakuten.ne.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUxrMYVEEcUShD5qmE9yOWo8kMHpggsAU1OnRhO09KDzNR9n9-FvCw7gHWz7PSVKQTAFGtgl3CcQyX5fwUxMDPhCSILRtFjmUohH0OUkch9_Xoun_psAA2Zl06hhwsjRpEJt1gAbSMxyEseAvi-Wg=",
+          "title": "city.mino.gifu.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ7JVLP7TNP5722wMMQ5BYEhLnMVWkHQrNy6qzKLonun0i3d5iPCk7tAJBjf3xLhkjKHMk2SoHQOXrEf1g7VryP812lHz7Pyn8NGF7JUZRhulxsEVo2g74C2h8GgMrv_MG",
+          "title": "youtube.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3clmccCJB__CRETecFOeZZnSMcMv2c4Nn-VavmvfU4qOwnn3rqbQ1P3Xrl7IWOjS5JU523w3wd-091aQfh99Ux8T3cb4DKqYDe7mnTaGFPp4N3m9sg6Cr-DN8d-8NaIDfqhQ=",
+          "title": "kamikoya-washi.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyHkWPjsquyAaX_n2YrgKAXrrKQofSSSrRjxF81pscMuLSX9oOPnefcxQ1m3tLfC24mXda6A847y7fstSGGykr4eS7mZj4pNkIGerCYDIgCWCxooDgPeqFVdvvz7rpag3e0IsEQg==",
+          "title": "artisan-co.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoR1NLOGtEXqNfZIx98mPbGInHmK-k8AVw5qmnWdFKTp_bID5G-JzcsceBtgKt-4scDQfINz42ySVP_b4xpfADvqn5PDc4ptKM822PANIMciwzAoN0Az34B-_V3Rojmz4yGE334QNZr-ubailjV54DyaVnfKRUri4Bc7BB4SA-ZTbcQXE9slcr_C2Jp0p55i_2LYVSaEvK1THz",
+          "title": "minowashi.or.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvDx0K4Ambr0Zb4Mio_FD4ca7LNQsoO1oKMzCuP2KeGRfrdOD_kUCUUnOkmwcPGfAPIUvL0FCykFGzctb-fmC_Z6xxpaTNCuO-_vsrIXvzRMJdAlDQV0XIhOHJgTpecE6OWdnAKK0lM_k=",
+          "title": "tsuratsura.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaiiQcA8YO5DEC6jFIQnmYaSB5FmYZ-36yDEXyMXieMeMTaA9X8fMb58ykSSEhMOsqKXwqTLkoie39S9dlbop8HsFAFmyg95Q1fMEXBnxuHcpwTYmsOTTxdBDpsj35fIUcl_od",
+          "title": "furukawashiko.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlBeqvnijZTmD4__zKjMl7p-nqkgf28pW29bXlOedG2KcJ-QIr554JCnh0RXsHmNdXFBsElaSPTEPEs3CLcaWsrJ_w344HvwUdzp3otfKH29wBSlerzwK8xdXSI8kYGI4bMBiaL8kJ",
+          "title": "grapee.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqfKVy4OfsG4ikLIybd9RCe07Y6_xBB2jelBKVYfmKE8mA-9LHkLpyKlZHKAZP2R4xSOVnYDAzfmwnak7N2wGFo4dhYlt6T30SJpsCcM0MAb7ZBdmHdfOdKXkdN6DjmmMZuLEbYyKeSaQy8Gr0pJiWrt6SQwaitw==",
+          "title": "nishikawa-store.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkvnitJKA_W3yYrNmntW_jI4VazCHzGctmr8yD5HNJHvH62Ql_AdCk_FAxzIbYpp1pykTVymwjT9G1MYH38IBU9o8XwFlv6LabSyikPcKfmxXWHklDrWJzf3z1Qr60oKAPE3MVYZfR850Nkq8uqm_oryzv",
+          "title": "futonten.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHm-UCyMkcIvIxceBlAQ-tml77XAfere3DNkAlabz5eJjjJiNOB_kprzJo0ENviS-KESVT0r5UwMUQuZsiRBJEzGiojWeYf5NuSad5ARDLOTzYWTAWzXi2nZXNYf1xA8FWKT-OwL6XK8AdK_HXe",
+          "title": "nishikawa1566.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCeDMtorg_xlEhgr1IDZms3JVWiQ-j4_fAtBGMsjVdaJmZ0xBI-QmvOAUiMdhmCDB39C8rxhDAv5_Occ7QKMZVjXNVGCi_J2AKwhH1Zi1DbqB-",
+          "title": "ccbio.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoLiJA738xsJu03viy7P9w9N4Wl8xjaBtvgD9NlrD6Hlgd5zCbeV8240zEoWcTcLbA9v-bIU4zSWKHnDAnp_vcKa7zmhfAbBAidyEr0T_hi_Ji4HgzdX0PXU9F0ElXwqhH_F0DWy9E3-caR4DMjnvMdgL5Rkbi2GeRzHonWjEJoGnl9OPGpcI0xZZaQ-f7aCeWwlag4cWdnwGB1OWWlPEsCyBK9dk6FLuHVak7JirURrtlXiUXl6i8ZDOeSbPEaZ0iryNaVr-CVZt96adt2_8H1BsiUEdeL9P3ZJnKCuSUyXYkYsm58Ml3rbyxHmhX27cA14qo4Xzux1qHJjf9giJe",
+          "title": "bioindicator.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoqnglCKL4KioleTVbqU5h7WLtSrBLIKhCmFQPav4Uop93TDMtn0AUb-RLR1V_OtEY8XK8y5Tzc_AV1xXApUCYhA0et1NOHueyRU4HCRoMc7T8BuhGr_MxRSekutLT4AaaAIuAFS8gSojLZQYh",
+          "title": "toyaku.ac.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7ko4x_cJ3KffOVC9GYuL4zLtVGc968czdRi_lCen1nEPxEIsyqOPDiJg3scihz-uDxvJwtjWFmseJcMqjcey78L_fFEISS7igh74v9kSNJF96g3HdgA6_SbHh3Mh5ohCJfwpCAE0=",
+          "title": "wikipedia.org"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsHoWXFBqfV-KgReMGjZe2suekxN6m67wulcQXtU8_D1MyTdi4gRSTHasaY2E846QnwgtPM_O7_d2F0sFH2ktlu5G3FVTkKkdrOk-CDzZrC9r5F-73RaLccuYeBZWAxKwBsbhyqpC9dEFm_hBzbvxDXTYm4TLNgboTt8IAl49oOGwgFVhP0-8b8CXHUR0tAVbicAPwTbcbseV7LVLIow==",
+          "title": "reddit.com"
+        }
+      }
+    ],
+    "groundingSupports": [
+      {
+        "segment": {
+          "startIndex": 667,
+          "endIndex": 733,
+          "text": "なぜ生花ではなくお餅を枝につけるのでしょうか"
+        },
+        "groundingChunkIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 739,
+          "endIndex": 899,
+          "text": "**理由**：冬になると落葉樹が葉を落とし、一面の深い雪に覆われる飛騨では、正月に飾る生花が手に入りませんでした"
+        },
+        "groundingChunkIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 902,
+          "endIndex": 1076,
+          "text": "そこで、先人たちが春を待ちわびる心から、木の枝に小さく切った紅白の餅を巻きつけて「満開の花」に見立てたのが始まりです"
+        },
+        "groundingChunkIndices": [
+          0,
+          4,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1082,
+          "endIndex": 1195,
+          "text": "**具体的な数字や比較**：花餅作りは11月中旬から12月下旬にかけて最盛期を迎えます"
+        },
+        "groundingChunkIndices": [
+          5,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1198,
+          "endIndex": 1385,
+          "text": "手のひらに乗る約15cmの可愛らしい卓上サイズから、旅館のロビーに飾られる約3mの巨大なものまで多種多様です（一般的な家庭用は約30cm）"
+        },
+        "groundingChunkIndices": [
+          4,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1391,
+          "endIndex": 1581,
+          "text": "飛騨の花もち組合」などでは、シーズン中に約50〜60俵（約3,000〜3,600kg）ものもち米を使い、約22,000個もの花餅が作られて全国へ出荷されます"
+        },
+        "groundingChunkIndices": [
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1587,
+          "endIndex": 1772,
+          "text": "**意外な点（飾り終わった後の楽しみ）**：花餅はお正月を過ぎても捨てず、3月の「桃の節句（ひな祭り）」まで飾る家庭も多くあります"
+        },
+        "groundingChunkIndices": [
+          5,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1775,
+          "endIndex": 2096,
+          "text": "そして飾り終えた後は、カチカチに乾燥した枝の餅を手でポキポキと外し、油で揚げたり炒ったりして「ひなあられ（おかき）」にして最後までおいしく食べきるという、飾って良し・食べて良しの無駄のない生活の知恵が息づいています"
+        },
+        "groundingChunkIndices": [
+          0,
+          5,
+          4,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2102,
+          "endIndex": 2346,
+          "text": "**ちょっとした歴史の裏話**：起源は江戸時代（約400〜450年前）にさかのぼり、秋の豊作をあらかじめ神様に祝って祈願する「予祝（よしゅく）儀礼」として伝わったとされています"
+        },
+        "groundingChunkIndices": [
+          4,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2349,
+          "endIndex": 2634,
+          "text": "明治時代までは、細い枝に丸めた餅をつけた「繭玉（まゆだま）」のような形で壁に掛けていましたが、現在のように山の木の切り株を土台にした置物スタイルになったのは戦後（昭和）に入ってからの工夫です"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2679,
+          "endIndex": 2820,
+          "text": "岐阜県高山市「高山市公式広報／飛騨の冬の風物詩『花もち』作りが最盛期」（高山市役所広報公聴課）"
+        },
+        "groundingChunkIndices": [
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2823,
+          "endIndex": 2901,
+          "text": "日本スローフード協会「味の箱舟：花もち（飛騨地域）」"
+        },
+        "groundingChunkIndices": [
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2904,
+          "endIndex": 2968,
+          "text": "飛騨高山観光公式サイト「お正月の装飾 花餅」"
+        },
+        "groundingChunkIndices": [
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3128,
+          "endIndex": 3315,
+          "text": "**疑問の核心**：和紙の世界では昔から「紙は寒漉き（かんずき）」と言われ、12月から2月の真冬の冷たい水で作る紙が最も上質とされます"
+        },
+        "groundingChunkIndices": [
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3318,
+          "endIndex": 3378,
+          "text": "なぜ凍えるような冬に紙を漉くのでしょうか"
+        },
+        "groundingChunkIndices": [
+          8,
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3384,
+          "endIndex": 3481,
+          "text": "**理由**：精神論や寒修行ではなく、植物の化学的な性質によるものです"
+        },
+        "groundingChunkIndices": [
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3484,
+          "endIndex": 3718,
+          "text": "和紙を漉く際、原料の楮（こうぞ）の繊維を水中で均一にフワフワと分散させるために、「トロロアオイ」という植物の根から抽出したネバネバした粘液（ネリ）を混ぜます"
+        },
+        "groundingChunkIndices": [
+          8,
+          9
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3721,
+          "endIndex": 4012,
+          "text": "このネリの粘り気（多糖類の鎖状分子）は温度に極めて敏感で、水が温かいと分子が壊れてサラサラの水に戻ってしまいますが、冬の冷たい水の中では粘度が落ちずに安定するため、繊維が均一に美しく絡み合います"
+        },
+        "groundingChunkIndices": [
+          9,
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4018,
+          "endIndex": 4203,
+          "text": "**具体的な数字や比較**：気温や水温が5度以下になるような真冬では、漉き舟（水槽）の水を一晩放置してもネリの粘り気が失われません"
+        },
+        "groundingChunkIndices": [
+          10,
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4206,
+          "endIndex": 4432,
+          "text": "さらに、手漉き和紙は漉いた濡れ紙を1日に約300〜500枚も積み重ねて脱水しますが、夏場だと原料に含まれる糖分に細菌が繁殖して数日で紙が腐敗・変色してしまいます"
+        },
+        "groundingChunkIndices": [
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4435,
+          "endIndex": 4519,
+          "text": "冬の冷水と寒気は、天然の防腐剤の役割も果たしているのです"
+        },
+        "groundingChunkIndices": [
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4525,
+          "endIndex": 4643,
+          "text": "**意外な点**：冬の板取川などの清流で行われる「寒ざらし（川ざらし）」も科学的です"
+        },
+        "groundingChunkIndices": [
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4646,
+          "endIndex": 4873,
+          "text": "冬の澄んだ冷水（気温3度、水温6度前後）と日光（紫外線）に原料の皮をさらすことで、薬品を一切使わずに自然の力だけで不純物を流し、白く漂白することができます"
+        },
+        "groundingChunkIndices": [
+          8,
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4879,
+          "endIndex": 5113,
+          "text": "**ちょっとした歴史の裏話**：美濃和紙の歴史は1300年以上におよび、奈良の正倉院には大宝2年（702年）の美濃国の戸籍用紙が「日本最古の紙」として大切に保管されています"
+        },
+        "groundingChunkIndices": [
+          12,
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5116,
+          "endIndex": 5344,
+          "text": "江戸時代には幕府御用の高級障子紙「美濃判」として全国規格になり、現在も国の重要無形文化財・ユネスコ無形文化遺産（本美濃紙）として世界に受け継がれています"
+        },
+        "groundingChunkIndices": [
+          12,
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5389,
+          "endIndex": 5479,
+          "text": "美濃市観光協会・美濃和紙の里会館「本美濃紙の工程・寒ざらし」"
+        },
+        "groundingChunkIndices": [
+          8,
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5482,
+          "endIndex": 5605,
+          "text": "全国手すき和紙連合会／因州屋「和紙何でもQ&A：寒い冬に漉く紙が良いのはなぜですか？」"
+        },
+        "groundingChunkIndices": [
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5608,
+          "endIndex": 5668,
+          "text": "古川紙工「美濃和紙について・歴史と特徴」"
+        },
+        "groundingChunkIndices": [
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5834,
+          "endIndex": 6045,
+          "text": "**疑問の核心**：寒さが一段と厳しくなるこの時期、寝床で「羽毛布団」と「毛布」を重ねるとき、どちらを直接体に触れさせるのが一番温かいのでしょうか"
+        },
+        "groundingChunkIndices": [
+          15,
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6051,
+          "endIndex": 6181,
+          "text": "**理由**：温かさを最優先するなら、「羽毛布団が下（身体側）、毛布が上（外側）」が正解です"
+        },
+        "groundingChunkIndices": [
+          15,
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6184,
+          "endIndex": 6367,
+          "text": "羽毛布団は、人の体温の熱を直接感知して中の羽毛（ダウン）がふんわりと開き、たくさんの空気を抱え込んで強力な断熱層を作ります"
+        },
+        "groundingChunkIndices": [
+          15,
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6370,
+          "endIndex": 6550,
+          "text": "その羽毛布団の外側に毛布を掛けることで、「熱を逃がさないフタ」の役目を果たし、上からの冷気の侵入もシャットアウトできます"
+        },
+        "groundingChunkIndices": [
+          15,
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6556,
+          "endIndex": 6893,
+          "text": "**具体的な数字や比較**：創業450年以上の歴史をもつ大手寝具メーカー「西川」などの解説によると、身体と羽毛布団の間に毛布を挟んでしまうと、体温が毛布に遮られて羽毛に届かず、羽毛が本来持つ保温力（膨らみ）を十分に発揮できなくなります"
+        },
+        "groundingChunkIndices": [
+          15,
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6899,
+          "endIndex": 7089,
+          "text": "**意外な点**：多くの人が「毛布の肌触りが気持ちいいから」と毛布を直接体に当てがちですが、保温構造としては逆効果になりやすい点です"
+        },
+        "groundingChunkIndices": [
+          15,
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6899,
+          "endIndex": 7281,
+          "text": "**意外な点**：多くの人が「毛布の肌触りが気持ちいいから」と毛布を直接体に当てがちですが、保温構造としては逆効果になりやすい点です（※ただし、上に掛ける毛布が重すぎると羽毛布団の空気層をつぶしてしまうため、上にかける毛布は「軽めのもの」が良いとされています）"
+        },
+        "groundingChunkIndices": [
+          15
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7816,
+          "endIndex": 7922,
+          "text": "西川株式会社 公式サイト「日々のおうちお手入れ／毛布と羽毛ふとんの順番」"
+        },
+        "groundingChunkIndices": [
+          15,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7985,
+          "endIndex": 8030,
+          "text": "羽毛ふとんと毛布の組み合わせ」"
+        },
+        "groundingChunkIndices": [
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8169,
+          "endIndex": 8284,
+          "text": "**疑問の核心**：神岡の高原川の合流点や冬の池などで見かけるカモやサギなどの水鳥"
+        },
+        "groundingChunkIndices": [
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8287,
+          "endIndex": 8461,
+          "text": "氷の上や冷たい水に素足のまま何時間も立っていますが、なぜ足が凍傷（しもやけ）になったり凍りついたりしないのでしょうか"
+        },
+        "groundingChunkIndices": [
+          20,
+          21,
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8467,
+          "endIndex": 8657,
+          "text": "**理由**：鳥の脚の付け根には「奇網（きもう／ワンダーネット）」と呼ばれる、極めて精密な血管の熱交換システムが備わっているからです"
+        },
+        "groundingChunkIndices": [
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8660,
+          "endIndex": 8834,
+          "text": "心臓から足先へ向かう温かい動脈の周りを、冷たい足先から戻ってくる静脈が網の目のように取り囲んでいます（対向流熱交換）"
+        },
+        "groundingChunkIndices": [
+          20,
+          21,
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8840,
+          "endIndex": 9120,
+          "text": "**具体的な数字や比較**：水鳥の胴体の体温は約40℃と非常に高いのですが、足先に流れる血液はワンダーネットで熱を奪われて冷やされ、足先の表面温度は「わずか5℃前後（氷点直上）」まで下がっています"
+        },
+        "groundingChunkIndices": [
+          20,
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9206,
+          "endIndex": 9459,
+          "text": "**意外な点（冷たくして体温を守る逆転の発想）**：足を温めるのではなく、「あえて足先を周囲の冷水と同じくらい冷たく保つ」ことで、外の氷や水へ体温が逃げていくのを防いでいます"
+        },
+        "groundingChunkIndices": [
+          21,
+          22
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9462,
+          "endIndex": 9657,
+          "text": "さらに、足先から心臓へ戻る冷えた静脈血は、付け根で動脈の熱をもらって温まってから胴体に戻るため、お腹や内臓が冷えることもありません"
+        },
+        "groundingChunkIndices": [
+          20,
+          21,
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9660,
+          "endIndex": 9825,
+          "text": "また、鳥の足先は筋肉がほとんどなく主に骨と腱でできているため、低温でも細胞の損傷が起きにくい構造になっています"
+        },
+        "groundingChunkIndices": [
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9831,
+          "endIndex": 10324,
+          "text": "**ちょっとした歴史の裏話（現代技術への応用）**：この水鳥の「ワンダーネット」の仕組み（対向流熱交換）は、現代の省エネ建築における「熱交換型換気システム（室内の温かさを逃さずに外の新鮮な空気を取り入れる換気扇）」や熱回収ボイラーの設計思想と同じであり、バイオミミクリー（生体模倣技術）の優れた手本として工学の世界でも研究されています"
+        },
+        "groundingChunkIndices": [
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10369,
+          "endIndex": 10529,
+          "text": "東京薬科大学 研究ポータル「野生動物の防寒対策：水鳥の血管がつくるワンダーネット」（井上英史名誉教授コラム）"
+        },
+        "groundingChunkIndices": [
+          21
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10532,
+          "endIndex": 10658,
+          "text": "環境省・気候変動いきもの大調査「水鳥の足がしもやけにならない秘密（ワンダーネット）」"
+        },
+        "groundingChunkIndices": [
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10751,
+          "endIndex": 10820,
+          "text": "雪深い飛騨の冬を彩る風物詩「花餅（はなもち）」"
+        },
+        "groundingChunkIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10823,
+          "endIndex": 11048,
+          "text": "お正月を華やかに祝うために木の枝に紅白の餅をつけた縁起物ですが、お正月が終わって片付けたあと、外したお餅はどうするのが昔からの伝統的な習わしでしょうか"
+        },
+        "groundingChunkIndices": [
+          0,
+          5,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11359,
+          "endIndex": 11487,
+          "text": "**正解は（B）の「油で揚げたり炒ったりして『ひなあられ（おかき）』にして食べる」です！**"
+        },
+        "groundingChunkIndices": [
+          0,
+          5,
+          4,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11530,
+          "endIndex": 11642,
+          "text": "飛騨の花餅は、お正月だけでなく3月のひな祭りまで飾っておく家庭も多くあります"
+        },
+        "groundingChunkIndices": [
+          5,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11645,
+          "endIndex": 11828,
+          "text": "カチカチに乾燥した枝からお餅をポキポキと外し、油で揚げたり炒ったりすると、ふっくらサクサクの美味しい「あられ」に変身します"
+        },
+        "groundingChunkIndices": [
+          0,
+          4,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11831,
+          "endIndex": 11957,
+          "text": "神様に感謝して縁起物を最後までおいしくいただく、雪国・飛騨の温かい暮らしの知恵ですね"
+        },
+        "groundingChunkIndices": [
+          5,
+          4
+        ]
+      }
+    ],
+    "webSearchQueries": [
+      "毛布 羽毛布団 順番 保温 西川 寝具 メーカー",
+      "和紙 寒漉き トロロアオイ 水温 腐る 理由 美濃和紙",
+      "飛騨 花餅 由来 歴史 飛騨市 高山市 岐阜県",
+      "美濃和紙 寒漉き 理由 仕組み 美濃市 博物館",
+      "奇網 ワンダーネット 鳥 足 対向流熱交換 博物館 大学",
+      "鳥 足 凍らない 理由 奇網 ワンダーネット 大学 博物館"
+    ]
+  }
 }
