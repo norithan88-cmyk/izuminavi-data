@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T11:03:14.309Z",
+  "updated_at": "2026-12-13T09:05:42.888Z",
   "source_name": "安城市公式サイト 新着情報RSS",
   "source_urls": [
     "https://www.city.anjo.aichi.jp/kurasu/shinchaku.xml",
@@ -9,6 +9,30 @@
   ],
   "news_count": 40,
   "news": [
+    {
+      "title": "第59回安城矢作川マラソン",
+      "url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/marason/59marathon.html",
+      "summary": "",
+      "category": "文化・スポーツ",
+      "published_at": "2026-12-13T16:20:25+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "文化センターご利用案内",
+      "url": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/kouminkan/bunkacenter/bunkacenter-riyouannai.html",
+      "summary": "",
+      "category": "市政",
+      "published_at": "2026-12-12T17:24:56+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "安祥公民館講座",
+      "url": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/ansho-kouza.html",
+      "summary": "",
+      "category": "市政",
+      "published_at": "2026-12-12T15:54:01+09:00",
+      "source": "安城市公式サイト"
+    },
     {
       "title": "安城シティマラソン・安城市民デンパーク駅伝大会",
       "url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/sportsshinkoukanrenjigyou/marasonekiden.html",
@@ -106,22 +130,6 @@
       "source": "安城市公式サイト"
     },
     {
-      "title": "安城市企業版ふるさと納税のご案内について",
-      "url": "https://www.city.anjo.aichi.jp/shisei/jouhou-hassin/2024koe/0208.html",
-      "summary": "",
-      "category": "市政",
-      "published_at": "2026-12-11T15:48:14+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "外国人支援の現状と将来について",
-      "url": "https://www.city.anjo.aichi.jp/shisei/jouhou-hassin/2024koe/0207.html",
-      "summary": "",
-      "category": "市政",
-      "published_at": "2026-12-11T15:48:00+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
       "title": "安城のローマ字表記について",
       "url": "https://www.city.anjo.aichi.jp/shisei/jouhou-hassin/2024koe/0206.html",
       "summary": "",
@@ -191,6 +199,22 @@
       "summary": "",
       "category": "くらし",
       "published_at": "2026-12-11T12:09:14+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "第58回安城矢作川マラソン",
+      "url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/marason/58marathon.html",
+      "summary": "",
+      "category": "文化・スポーツ",
+      "published_at": "2026-12-11T11:23:58+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "第57回安城シティマラソン",
+      "url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/marason/57marathon.html",
+      "summary": "",
+      "category": "文化・スポーツ",
+      "published_at": "2026-12-11T11:23:12+09:00",
       "source": "安城市公式サイト"
     },
     {
@@ -303,30 +327,6 @@
       "summary": "",
       "category": "くらし",
       "published_at": "2026-12-10T14:25:19+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "認知症高齢者等個人賠償責任保険",
-      "url": "https://www.city.anjo.aichi.jp/kurasu/fukushikaigo/koureisya/koureifukushi/hoken.html",
-      "summary": "",
-      "category": "くらし",
-      "published_at": "2026-12-10T13:25:28+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "交通安全市民運動",
-      "url": "https://www.city.anjo.aichi.jp/kurasu/bosaibohan/kotsuanzen/undo.html",
-      "summary": "",
-      "category": "くらし",
-      "published_at": "2026-12-10T11:59:01+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "スポーツ施設について",
-      "url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/sportstop.html",
-      "summary": "",
-      "category": "文化・スポーツ",
-      "published_at": "2026-12-10T09:07:13+09:00",
       "source": "安城市公式サイト"
     }
   ]
