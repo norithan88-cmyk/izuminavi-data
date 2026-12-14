@@ -1,41 +1,17 @@
 {
-  "updated_at": "2026-12-13T18:05:41.282+09:00",
+  "updated_at": "2026-12-14T18:30:14.270+09:00",
   "source_name": "安城市イベントカレンダー",
   "source_urls": [
     "https://www.city.anjo.aichi.jp/cgi-bin/event_cal_multi/calendar.cgi?month=12&type=2&year=2026",
     "https://www.city.anjo.aichi.jp/cgi-bin/event_cal_multi/calendar.cgi?month=1&type=2&year=2027"
   ],
-  "event_count": 11,
+  "event_count": 8,
   "events": [
-    {
-      "title": "市民公募文化事業「安城市少年少女合唱団第22回演奏会」",
-      "url": "https://www.city.anjo.aichi.jp/tanoshimu/bunka/2026bgs22.html",
-      "start_date": "2026-12-13",
-      "end_date": "2026-12-13",
-      "category": "安城市公式",
-      "source": "安城市イベントカレンダー"
-    },
-    {
-      "title": "市民公募文化事業「音楽でつながるクリスマスのひととき」",
-      "url": "https://www.city.anjo.aichi.jp/tanoshimu/bunka/2026blume.html",
-      "start_date": "2026-12-13",
-      "end_date": "2026-12-13",
-      "category": "安城市公式",
-      "source": "安城市イベントカレンダー"
-    },
     {
       "title": "特別展「葬送のかたち－弥生墳墓と古墳－」",
       "url": "https://www.city.anjo.aichi.jp/event/20261205sousounokatachi.html",
-      "start_date": "2026-12-13",
+      "start_date": "2026-12-14",
       "end_date": "2027-01-24",
-      "category": "安城市公式",
-      "source": "安城市イベントカレンダー"
-    },
-    {
-      "title": "北部こどもウィンターフェスタ",
-      "url": "https://www.city.anjo.aichi.jp/event/20261213hokubukodomowinntafesuta.html",
-      "start_date": "2026-12-13",
-      "end_date": "2026-12-13",
       "category": "安城市公式",
       "source": "安城市イベントカレンダー"
     },
