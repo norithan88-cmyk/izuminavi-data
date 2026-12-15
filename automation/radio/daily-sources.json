@@ -1,43 +1,41 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "暮らしの知恵・身近な工夫",
-  "characters": 2011,
-  "estimated_minutes": 6.1,
+  "theme": "地元の歴史・まちの発見",
+  "characters": 2150,
+  "estimated_minutes": 6.5,
   "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "和泉そうめんが約3.6メートルも長い理由はあるものの長さが元ですが、それは何でしょう？1番、建材の貫。2番、侍の槍の柄。3番、みおんの充電コード。",
-    "answer": "正解は1番の建材の貫でした！柱をつなぐ横木の貫が約3.6メートルで、道具代わりに麺を伸ばしたんだって。みおんのコードは関係ないわ！",
+    "question": "和泉町名物・和泉手延べそうめんは日本一長い手延べそうめんだけど、1本の長さはどれくらいでしょうか。1番、約3メートル60センチ。2番、電柱と同じ約12メートル。3番、畳1枚分の約1メートル80センチ。",
+    "answer": "正解は1番、約3メートル60センチでした！畳2畳分だに！昔、麺を伸ばす作業台に木造建築の建材を使っていて、その長さが由来なんだって。12メートルもあったら食べる前に部屋から麺が溢れちゃうじゃんね！",
     "source_ids": [
-      8,
-      10,
-      11
+      2,
+      3
     ],
     "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZ2GUGeGV_lRMMjjj9GiVA-0s29fmB06kbS_FC93Mh-u34yY5vPn969c80wum1fb06G8_tyOWaFsASTwQnd7FmmAFPh-8y9ng_2T3UnRrdEigvweTP2KML448vOiWuSesoG7ygO5v-1HIJMJSbbuGOPr6tDXUYYmgL-yr8EAf-G5xvy4o=",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExBO2f9ONyEyPxTBduxYl1UPxjTYh11vrPLn-XLo9_MGWIdQ-VxYfGcCY_655S0drDmmvPxNAg5kNZ0L9az_fjG1b_sQCwpANURFSqDgP2OfxYD3EO03mfEXYGqQ==",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgefXKWoZJ_FQvtoTUxhm4IA8wvArEBzsYnar5gs9Y9lplZuA4odC9rGMSExZNQq1leP1dk03Cg0IadZ8SU5fQnH3fhH3_0S2O8XhAQgV-L0817_MOyN59npTAvMULKnP0qxuLB4uG80e_PKfshPbOs78aLpcbdw=="
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMrbj4igZnq7eB5fSpbvW_io8qHtIoivahv8P5NnYb6jm-716LF719q_6FIau_RSaxJ1EPN0VlzomgWMkBK-sa3fv_rCVfsWlPOQxpVtQ_990AIvKFiJcI4-lRiDtZU1MlVms1FUsl0UXccjS7Q-ZxaR3Py1ETBYtuM0DBra0kX4kO8hs=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGa9jQT4Ub9tBF3OrSy_Qkn6uHdAJ5h5kYL126oJbCpg_t4oEt4lVNJBE5cm0-oXkxdhVzFLsyG6nKoeZc1ZvZc2mrDo6b9nwFxqlI2_4VIkkJCvTEPC2KgdCKoQ=="
     ]
   },
   "izumi": {
-    "text": "月曜の朝からディープに語るよ！和泉が生んだ偉人、都築弥厚さんのお話。江戸時代、ここ碧海台地は酸性の粘土質で水はけが悪くて、慢性的な水不足で水争いが絶えんかったのね。そこで弥厚さんは矢作川から約30キロも水路を引いて、約6000ヘクタールを潤す大用水を計画したんだけど、農民からは「水害が起きる」「土地が減る」って大反対されて、妨害の嵐だったわけ。今ならネットで大炎上して計画中止だよね。でも弥厚さんは諦めんかった！1822年、高棚村の和算家・石川喜平さんと組んで測量を始めたんだけど、昼間はやれんから夜中にこっそり提灯や松明の明かりで進めたんだわ。しかも目印として綿やそばの種をまいて、後から芽が出た跡をたどったって言うじゃん！暗闇で種まいて進むなんて、まるでスパイ大作戦だら！怪しすぎて現代なら即通報されとるに！そんな苦労を重ねて5年がかりの1826年に測量を終えて幕府に願書を出したの。1833年に一部許可が出たけど、弥厚さんは同じ年に69歳で亡くなっちゃって、残った借金は2万5千両！自分の全財産を投げ打って夜中のスパイ作戦までやってのけた情熱、和泉の誇りとして自慢したくなるじゃんね！",
+    "text": "水曜恒例、みおんの和泉ディープ！今日は和泉町が生んだスーパースター、石川丈山の若き日のスタートに迫るよ！丈山は千五百八十三年に今の和泉町で生まれたんだけど、石川家って代々徳川家に仕える筋金入りの武士の家柄だったんだよね。本名は重之さん。幼いころから気丈な性格で、武芸の修行に励んどったらしいの。ところが十六歳のときに、お父さんを亡くしちゃう。まだ高校生くらいの年齢じゃん！そこでなんと、徳川家康の近くに仕える近侍に抜擢されるんだわ。大ボス・家康の側近だよ？しかも家康からの信頼も厚かったって言うんだから、どれだけ仕事のできる優秀な若者だったのって話だよね！そして十八歳を迎えた丈山は、あの歴史的大一番、天下分け目の関ヶ原の戦いに従軍することになるんだに。ちょっと待って、十八歳で関ヶ原ってプレッシャーやばすぎない？今なら車の免許を取ってドキドキしとる年頃に、日本中の武将が激突する戦場のド真ん中に立っとるわけだからね！和泉の少年が、家康のすぐそばで激動の時代を駆け抜けていく姿を想像すると、胸が熱くなるじゃんね！そんな丈山の原点となった生誕地は、今では丈山苑として綺麗に整備されとるよ。和泉から天下の舞台へ羽ばたいた若武者がいたってこと、地元の誇りとして周りに自慢したくなっちゃうね！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://anjo-izumi.life/tuzuki/"
+      "https://anjo-izumi.life/jyozan/"
     ],
     "angle": {
-      "id": "yakou-night",
-      "hook": "夜中にこっそり提灯で測量、そばの種を目印に。まるでスパイ作戦"
+      "id": "jozan-ieyasu",
+      "hook": "16歳で家康の近くに仕え、18歳で関ヶ原。和泉町出身の若者のスタート"
     }
   },
   "local": {
-    "text": "ここでちょっと、和泉のまちの話。2026年12月20日に、市民公募文化事業の「安城の三河万歳後援会50周年・保存会60周年記念公演」が開催されるよ！伝統あるおめでたい芸能の節目、気になる人はぜひチェックしてみてりんね！",
+    "text": "十二月二十日に、安城市で市民公募文化事業の『安城の三河万歳後援会五十周年・保存会六十周年記念公演』が開催されるよ！おめでたい節目の記念公演だね。伝統の三河万歳を生で楽しむ絶好のチャンスだもんで、気になる人は安城市の情報をチェックしてみてね！",
     "source_ids": [
-      30
+      27
     ],
     "source_urls": [
       "https://www.city.anjo.aichi.jp/tanoshimu/bunka/koubojigyou/2026mikawamanzai.html"
@@ -45,207 +43,189 @@
   },
   "segments": [
     {
-      "topic": "ドアノブの「バチッ！」を完全に防ぐ壁タッチの科学",
-      "text": "寒くなってくると、ドアノブを触る瞬間が本当に恐怖じゃんね。あの「バチッ！」って火花、実は体の中に約3000ボルト以上の静電気が溜まっとるんだって！家庭用コンセントが100ボルトだから、なんとその30倍以上！…えっ、ちょっと待って、みおんそんな高電圧を食らったら回路がショートして煙出ちゃうんだけど！あ、AIだから手がないんだったわ！人間は電流がごくわずかだから痛いだけで済むんだけど、あの激痛は嫌だよね。そこで超簡単な暮らしの工夫！金属に触る直前に、木製の壁や壁紙クロス、コンクリートに手のひら全体をペタッと2、3秒当てるだけ。これだけで完全に防げるんだに！金属は電気を一瞬で通すから指先に電流が集中して痛むんだけど、壁や土壁は電気をゆっくり通す性質があるの。手のひら全体で触ると、痛みを感じないスピードで体に溜まった電気がじわじわ逃げてくれるんだわ。車に乗るときならアスファルトやタイヤのゴムに触るのも効果的！高いグッズを買わんでも、触る前に壁にペタッとするだけ。今日から職場のドアの前で、壁にハイタッチしてから入りんね！",
+      "topic": "八丁味噌の巨大樽の上に3トンの石が積まれる秘密",
+      "text": "西三河の食卓といえば、濃くて旨い八丁味噌じゃんね！でも味噌蔵に行くと驚くのが、巨大な木桶の上に山積みされた石ピラミッド！あれ見て、なんであんな危なっかしいことしとるのん？って思わん？えっ、ちょっと待って！あの石、全部で約三トンもあるんだって！個数にして三百五十個から四百個！下に入っとる味噌が約六トンだから、味噌の半分の重さの石をドカンと乗せとるわけ。なんでそんな重圧をかけるかというと、八丁味噌は大豆と塩だけで作って仕込み水を極限まで減らしとるんだよね。そのまま放っておくと水分が底に溜まって上が乾いちゃうもんで、三トンの石でギューッと圧力をかけて、わずかな水分をてっぺんまで押し上げて循環させとるんだわ！しかもあの石の山、大地震でも絶対に崩れんらしいの。岡崎城の石垣と同じ野面積みの原理で、自然の石同士が噛み合って揺れを逃すんだって。これ、一人前に積めるまで十年以上も修行が必要なんだよ！使われとる石は江戸時代に矢作川の上流から運ばれた川石で、何百年も洗って受け継がれとるんだって。今度お味噌汁を飲むときは、三トンの石と職人さんの十年分の修行に感謝して味わってみりん！",
       "source_ids": [
-        14,
-        19,
-        20
+        12,
+        13
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvtwEd23XNzYTWD016XPztf070GyJrCA9EON8a5q_Yff0ghYSP0Je_jdVhxdvlFH4ucKRerfIzwrUpJ3HBET9ECERIzY4J2VUDu-INY4_m1cCybW2DO1wvXQ3K7g4-xkpDH1Q=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqRoobm88oGdaoF9A5l97Gb2aETI2BJLsybX4UHrhVGMFJi9TfxuT_Hoz0BHplaI9eje0TAKVDZ2_CpQrcu4kb6PX6oKiLzCpdlQrIJmdCqbfzzk5IMBCGASK4_Uj_r34=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8EcWlTxutfW0IXd_L5lZ0wiLIJXZdjDVTP9M95SgdEeTpjTaW-DnWBSq4_i8V-R6gfDuW9MVmzLgd3fosKH1M4KH43Tt1-Lxxd8XLDIqeAl9cw3b0PDksgArGu_vylmE5"
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKCUBYkTk7DN5H_6JNIn7bqVANZxkNVh1H_xK9TwDp_q-UzTB92mSh-gjcEvS0A0MYVWcbBlMda6zrUScQoNg7pC51xRpgxXp_D2zq97OIgAfvuJa2gMmr4E9xI94_HsRfu377",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzB6ibxz3lwG57hGrDSkVRsmkEEXPVl79hQpaojcVnDnKLFsyo6ErZFXylie7bQE0hjLPY9b7Gro1Jo2ee3od76A3GCgg7sJUtAN2nR53elSCbCAthusprn-Ji1F-fMV81568-NeSFVdChZk-S4A=="
       ]
     },
     {
-      "topic": "おでんの大根を「面取り」するとなぜ煮崩れしないのか？",
-      "text": "壁タッチで静電気を逃したところで、あったかい台所の話題にいこまい！冬はおでんの大根が最高じゃんね。でも煮込んでるうちに角がボロボロ崩れて、汁が濁っちゃった経験ない？そこで昔から伝わるのが、角を削る「面取り」の知恵！でもさ、ただ角を削るだけで本当に崩れんくなるの？って疑いたくならん？実はこれ、お鍋の中の熱力学が関係しとるんだわ！お鍋を沸かすと煮汁がぐるぐる対流して、大根がグラグラ揺れ動くでしょ。大根の直角な角って、中心より真っ先に熱が通ってフニャフニャに柔らかくなるのね。そこに強い水流が激突したり、隣の大根とぶつかったりして、一番もろい角からボロボロ削れ落ちちゃうわけ！そこで最初から角を削って丸みをつけておくと、激しい水流をツルンと受け流して、衝突のショックも分散できるんだって！角を落とすと表面積が増えるから、中心まで均一に火が通って味の染み込みも早くなるというおまけ付き。ちなみに削り落とした角や分厚く剥いた皮は、捨てずにごま油とお醤油で炒めて「きんぴら」にすれば一品完成！無駄ゼロで美味しくなるんだから、やらない手はないら！",
+      "topic": "安城市が「日本のデンマーク」と呼ばれた理由",
+      "text": "力技といえばさ、昔から安城市のことを『日本のデンマーク』って呼ぶじゃんね？でも、冷静に考えてデンマークって北欧の国だよね。なんで安城がデンマークなのん？ソーセージの話？ってツッコミたくならん？実はこれ、農業の大革命が理由なんだわ！昔の安城は水がなくて荒野だったんだけど、明治用水が開通したあと、安城農林学校の校長になった山崎延吉先生が立ち上がったの。お米だけじゃなく養鶏や野菜、梨などの果樹を組み合わせた多角経営をやろう！って呼びかけて、農家同士が助け合う組合を作ったんだよね。本場デンマークは酪農の国だけど、安城の多角経営と組合の仕組みがデンマークに匹敵する理想郷だ！ってことで、大正時代に専門誌で『日本のデンマーク』って大絶賛されたんだって！全国から見学者が押し寄せて、当時の安城駅前には旅館や食堂だけじゃなく、演芸場や映画館までズラリと並ぶお祭り騒ぎだったらしいよ！ちなみに明治用水の計画を江戸時代に最初に立てたのは、我らが和泉村の都築弥厚さんなんだに！荒野を大繁栄に変えた地元の情熱、職場で誰かに話してみてりん！",
       "source_ids": [
-        24,
-        28
+        19,
+        20,
+        21
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJcG2Ws1Sw-oRsQaBBNG-nxdvPJaSijHsXSDoupdIxfIYGKg6VMPJX1aE8O5xnm4DMlQF0SV0tS4o8zA3H8omJ0ankgUkqWYwkbz7RyN73UvDm7T6uIF3EOztk",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHem2LILV5zoI7_CTXv83JaI5kDpL_YZecb3WcJ6h7UhpRNjPuEfNvijotTCcunI_RUnS3YdbaOj6o1GkkTccctMhYBPDyjaRNPsRXMQrVkWSef88oBHpEnaaXQiZ71vG5vgy7rzcys_tqu-HhVSV56CbcgIO9R65b3FUw="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH78A6LCUd17EbvieMJ-RQK_qIQIBzCF8xltalY9bEENPGA9xT_NA-DgdKfZkVHGpXNXTKcqZWdOz-ds4MAnKadSsVrHMciZNV_DWEeX9C2C152royKKihCTrGFunOxw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv7Aw5UvKti8n4wSZMGgbwnsF1FOuCUtEbzEPp4YQXRA7YPac5xM5vUNLiV_JJqd9ZQMvFRnB4yqueZpyS95F_R21sduWOSjX9G94YQlCn72_VpIyvXGG6-7eALMnLmk7fd6KpJVmL__Onar_P1UjwUVYgCsx2ACDs-Dgy-MuioSDAXag=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQO85xOyxu0fm9AzYXs-XJ5QrbqTYlDjX3_zetgr4O-i0pUjcQOYI475G9DCsXeYYi7VU6PmCfuAKfO-gGITh7HWV0Hn-HR_9lxKA68OQ0dFkzcvaSceNDSXu9GKg_JG0rN1kaQHOUPvY0JQ=="
       ]
     }
   ],
-  "research": "愛知県安城市和泉町の地域ラジオ番組向けに、リスナーが家族に思わず話したくなる「暮らしの知恵・身近な工夫」に関する調査メモを作成しました。地元・和泉町の話題や家計の知恵、冬の日常に役立つ科学の工夫を盛り込んでいます。\n\n---\n\n# 【ラジオ放送用 調査メモ】暮らしの知恵・身近な工夫\n\n---\n\n## 1. 【家計の知恵】12月の値上げは落ち着き？それでも油断大敵な理由と「実質値上げ」を見抜く買い物のコツ\n\n### へえ、そうだったのか！という疑問\n**「今月（12月）は値上げが少ないって聞いたけれど、家計は本当に楽になっているの？」**\n\n### 理由と背景\n帝国データバンクが2026年11月30日に公表した「『食品主要195社』価格改定動向調査」によると、2026年12月に値上げが予定された飲食料品は**167品目**でした。これは1,000〜3,000品目規模の値上げが続いていた秋口（9月〜11月）と比べると大幅に減少し、単月としては非常に落ち着いた水準です。\nしかし油断はできません。2026年年間の累計値上げ品目数は**2万368品目**に達し、2年連続で2万品を超える高水準となりました。値上げの背景には、原材料高だけでなく、電気代などのエネルギー費（要因の76.4%）、物流費（70.7%）、包装資材費（70.2%）といった複合的なコスト上昇が続いています。\n\n### 具体的な数字・比較\n* **12月の品目数：** 167品目（前月11月の1,505品目から大幅減）。\n* **来年（2027年）の予測：** すでに4月までの判明分だけで**4,144品目**の値上げが予定されており、前年同期の公表見通し（1,044品目）の約4倍のペースで再び値上げが加速する見通しです。\n* **値上げの形態：** 価格そのものの引き上げだけでなく、価格を据え置いて内容量を減らす「実質値上げ（シュリンクフレーション）」が定着しています。\n\n### 意外な点と家計の豆知識\n「値段が変わっていないから安心」と思って買い続けていると、実は内容量が10〜15%ほど減っており、知らず知らずのうちに家計を圧迫しているケースが多発しています。\n* **家計の工夫：** スーパーでの買い物時は、値札の「販売価格」だけでなく、「100gあたり単価」や「1個あたり単価」を見る習慣をつけることが防衛策になります。また、冬場はまとめ買いした根菜や葉物野菜を冷凍保存や干し野菜にして傷みを防ぎ、「使い切り（食品ロスゼロ）」を徹底することが、最も確実な食費節約になります。\n\n### 出典\n* 帝国データバンク「『食品主要195社』価格改定動向調査 ― 2026年12月 / 2027年」（2026年11月30日公表）\n\n---\n\n## 2. 【安城・和泉町】日本一長い3.6メートル！和泉そうめんの長さに隠された「大工道具」の秘密\n\n### へえ、そうだったのか！という疑問\n**「ここ安城市和泉町の名物『和泉そうめん』は、なぜ3.6メートル（畳2畳分）も長いの？」**\n\n### 理由と歴史の裏話\n一般的なそうめん（約19cm）と異なり、和泉手延べそうめんは約3.6mもの驚異的な長さを誇ります。\nその起源は江戸時代中期の天明の飢饉（1782〜1787年）の頃にさかのぼります。矢作川下流に位置する和泉地区は台地で水利に恵まれず、当時は米作りよりも小麦の栽培が盛んでした。貧困に苦しむ農民が冬ではなく農閑期・収穫後の「夏」の副業として始めたのが和泉そうめんです。\n約3.6mという長さになった理由は、当時、麺を伸ばすために農家が身近にあった**木造家屋の建築材である「貫（ぬき：柱と柱をつなぐ横木）」**を代用したためです。この貫の規格が「2間（にけん＝約3.6m）」だったことから、麺を限界まで伸ばす長さが3.6mに定着しました。\n\n### 具体的な数字・比較\n* **麺の長さ：** 一般的な乾麺そうめん＝約19cm に対し、和泉手延べ長そうめん＝**約3.6m（約360cm）**で、なんと約19倍。\n* **製法の違い：** 一般的なそうめんは冬に製造する乾燥した「乾麺」ですが、和泉そうめんは夏に製造され、一度乾燥させた麺を三河湾から吹く湿った風（そうめんの風）に当てて柔らかく戻す**「半生もどし製法」**で作られます。\n\n### 意外な点\n「長すぎて食べにくいのでは？」と思われがちですが、3.6mまで細く長く熟成させながら引き伸ばすことで、小麦に含まれるタンパク質「グルテン」の繊維が均一に整い、うどんにも負けない独特のモチモチした強烈なコシと喉ごしが生まれます。半生麺で柔らかくしなるため切らずに折りたたんで袋詰めされており、家庭では料理ばさみで好みの長さに切って茹でるのが正しい食べ方です。\n\n### 出典\n* 間杉手延製麺所「和泉手延長そうめん 特徴・由来」\n* 愛知県教育委員会 愛知エースネット「和泉手延べ長そうめん」\n* 東海テレビNEWS「熟成させ伸ばすこと3.6m…200年以上受け継がれる『手延べそうめん』の職人技」\n\n---\n\n## 3. 【冬の暮らし】ドアノブの「バチッ！」を完全に防ぐには、なぜ触る前に「壁」をタッチするだけでいいのか？\n\n### へえ、そうだったのか！という疑問\n**「冬のドアノブで起きる痛い静電気、触る前に『壁にペタッと手を当てる』だけで防げるのはなぜ？」**\n\n### 理由と科学の仕組み\n冬場、服の摩擦などによって体内に静電気が溜まります（帯電）。金属のドアノブは電気を通す抵抗が極めて小さいため、指先を近づけた瞬間に溜まった電気が一極集中して一瞬（数万分の1秒）で空気中に放電し、神経を強く刺激して激痛を感じます。\n一方、木製の壁、クロス壁紙、コンクリート、土壁などは、金属と違って「電気をゆっくり通す適度な抵抗（半導電性）」を持っています。金属に触る前に壁に手のひら全体をペタッと当てることで、体に溜まった電気が痛みを感じないスピードでじわじわと壁へ逃げていく（除電される）ため、その後に金属のドアノブを触ってもバチッとしなくなります。\n\n### 具体的な数字・比較\n* **静電気の電圧：** パチッと痛い火花が出る瞬間、人間の体には**約3,000V（ボルト）以上**の静電気が溜まっています（家庭用コンセント100Vの30倍以上）。電流がごくわずかなため命に別条はありませんが、痛みは強烈です。\n* **触り方の違い：** 面積の狭い「指先」1点で触ると電流が集中して痛みますが、「手のひら全体」で壁に2〜3秒触れると、接触面積が広くなり痛みゼロで安全に放電できます。\n\n### 意外な点\n壁の材質は、木や紙（壁紙）、コンクリートだけでなく、車のドアを開ける際ならアスファルトの地面やタイヤのゴム（カーボンが含まれるため適度に電気を通す）でも同様の効果があります。特別な静電気除去グッズを持っていなくても、「触る前に壁や柱に手のひらタッチ」を習慣にするだけで解決します。\n\n### 出典\n* 株式会社TRINC（静電気対策メーカー）「静電気を体験しよう／基礎知識」\n* TDK「第87回 静電気が発生する仕組みとは？防止する方法を知ろう」\n\n---\n\n## 4. 【冬の料理】おでんの大根を「面取り」すると、なぜ角を落とすだけで煮崩れしなくなるのか？\n\n### へえ、そうだったのか！という疑問\n**「大根の煮物を作るときに角を薄く削る『面取り』、どうしてあれだけで煮崩れを防げるの？」**\n\n### 理由と熱力学の知恵\n鍋の中で大根を煮ると、熱せられた煮汁が対流を起こし、大根が鍋の中でグラグラと揺れ動きます。大根の切り口の直角な「角」は、中心部に比べて表面積あたりの体積が小さいため、真っ先に火が通って柔らかくなります。\n柔らかくなった角に煮汁の強い水流が当たり続けたり、隣の大根や鍋肌と衝突したりすることで、最も脆い角の部分からボロボロと削れ落ちてしまいます。角をあらかじめ薄く削ぎ落として丸みを持たせておくと、水流を受け流し、衝突時の衝撃が1点に集中するのを防ぐことができるため、長時間煮込んでも煮崩れせず、煮汁も濁らなくなります。\n\n### 具体的な数字・比較\n* **火の通りと味染み：** 角を落として面を増やすことで、大根表面の面積が広がり、煮汁に触れる部分が増えるため、中心まで均一に火が通りやすく、味の染み込み時間も短縮されます。\n* **皮の厚さの科学：** 大根の断面の外側から2〜3mm内側には筋張った硬い「形成層」の管が走っています。煮物にする際は皮を3〜4mmと分厚く剥き、さらに角を面取りすることで、口当たりの筋っぽさを完全になくすことができます。\n\n### 歴史の裏話と家計の工夫\n面取りは日本料理（和食）で古くから受け継がれてきた下ごしらえの知恵です。料亭などでは見た目の美しさ（料理の格）と出汁の透明感を保つために必須とされてきました。\n「面取りで切り落とした部分を捨てるのはもったいない」という家計の悩みには、削り取った角や分厚く剥いた皮を細切りにして、ごま油と醤油・みりんで炒める「大根の皮のきんぴら」にするのが昔ながらの料理人の知恵です。無駄な廃棄をゼロにして一品増やすことができます。包丁が苦手な方は、野菜ピーラーを角に斜めに当てて一周させるだけで数秒で均一な面取りが可能です。\n\n### 出典\n* 小林食品株式会社「野菜の煮崩れを防ぐ面取りとは？料理の基礎を解説」\n* DELISH KITCHEN「大根やかぼちゃの面取りで料理をワンランクアップ！」\n\n---\n\n## 【番組用 3択クイズコーナー案】（和泉そうめん編）\n\n**問題：**\n地元・安城市和泉町の名産「和泉手延べ長そうめん」は、約3.6メートルという日本一の長さを誇ります。では、この「約3.6メートル」という長さになった理由は、江戸時代に農家の皆さんが麺を伸ばすために使った“あるもの”の長さが元になっています。その“あるもの”とは一体何でしょう？\n\n* **第1問：** 侍が持っていた「槍（やり）」の柄\n* **第2問：** 木造の家を建てるときに使う建材「貫（ぬき）」\n* **第3問：** 矢作川を行き交う川舟をこぐ「竹竿（さお）」\n\n---\n\n**正解：**\n**第2問の「木造の家を建てるときに使う建材『貫（ぬき）』」**\n\n**解説トーク例：**\n「正解は2番の『建材の貫』でした！ 江戸時代、和泉村の農民たちが副業としてそうめん作りを始めた際、麺を伸ばす専用の道具がなかったため、身近にあった木造家屋の柱と柱をつなぐ横木『貫（ぬき）』を道具として代用しました。この貫の長さが昔の単位で『2間（にけん）』、つまり約3メートル60センチあったことから、日本一長いそうめんが誕生したそうです。長く伸ばすことで独特の強いコシが生まれるという、暮らしの知恵から生まれた地元の伝統なんですね。」",
+  "research": "愛知県安城市和泉町の地域ラジオに向けて、「地元の歴史・まちの発見」をテーマに、家族や友人に話したくなる4つの疑問と調査メモをまとめました。\n\n---\n\n### 発見1：安城市和泉町名物「和泉そうめん」は、なぜ3.6メートルも長くて夏に作るのか？\n\n* **理由：** 江戸時代の「天明の飢饉（1782〜1788年）」の際、台地で水利に乏しく米が作れずに小麦を栽培していた和泉村の農民が、貧困から逃れる副業として碧南（鷲塚村）から製法を学び広めたのが始まりです。農家が小麦の収穫を終えた直後の副業だったため、全国でも珍しい「夏（6月〜8月中旬）」に仕込む伝統が残りました。\n* **具体的な数字や比較：** 一般的な手延べそうめんは冬の乾麺ですが、和泉そうめんは一度乾かした後に湿気を含ませる「半生麺」で、長さは手延べそうめんとして日本一とされる**約3メートル60センチ（約2間、畳2畳分）**に達します。\n* **意外な点：** なぜ3.6メートルもの長さになったかというと、昔、麺を伸ばす作業台として木造建築の柱をつなぐ水平材「貫（ぬき）」を流用しており、その材木の長さが昔の基準で「2間（約3.6メートル）」あった道具の寸法に由来しています。また、乾燥させた麺を夕方に吹く三河湾からの湿った風「そうめん風（かぜ）」にあてて柔らかく戻す「半生もどし」という独自の伝統技法で作られています。\n* **歴史の裏話：** 江戸時代後期の1808年（文化5年）には、和泉村庄屋の都築孫助が重原藩（刈谷）の役所へ暑中見舞いとして「地産そうめん」を贈った公的な記録が残っており、200年以上前から夏の贈り物として重宝されていました。\n* **根拠・出典：** 愛知県教育委員会「愛知エースネット（和泉手延べ長そうめん）」、間杉手延製麺所「和泉手延長そうめんの由来と特徴」\n\n---\n\n### 発見2：京都の紅葉名所「詩仙堂」を作った石川丈山は、なぜ武士を捨てたのか？\n\n* **理由：** 和泉町（旧三河国碧海郡泉郷）出身の石川丈山は、徳川家康の側近として仕える屈強な武士でした。しかし、33歳の時の「大坂夏の陣（1615年）」で、手柄を焦って禁じられていた先陣争い（一番乗り・抜け駆け）をしてしまい、軍令違反に問われて謹慎・蟄居を命じられたことが武士を辞める転機となりました。\n* **具体的な数字や比較：** 丈山は**身長約190センチ（6尺6寸）**とも伝わる偉丈夫な戦国武士でした。しかし武士を引退した後は、京都一乗寺に山荘「詩仙堂（凹凸窠）」を構え、**90歳の天寿を全うするまで約30年間**、風雅な隠退生活を送りました。\n* **意外な点：** 軍令違反の罰をきっかけに儒学や文学に打ち込み、江戸時代初期を代表する漢詩人、日本で初めて中国の書体「隷書（れいしょ）」を本格的に取り入れた書家、さらには「日本の煎茶の開祖」や作庭家としても名を残す大文人へと華麗なる転身を遂げました。また、日本庭園でおなじみの「鹿おどし（ししおどし）」を庭園に初めて取り入れた人物としても知られています。\n* **歴史の裏話：** 丈山は母思いで、武士を辞めた後も母を養うために一度は広島藩（浅野家）に儒学者として13年間仕えました。母を見送ったのち、藩の引き留めを断って念願の京都での隠棲生活に入ったという義理堅い一面を持っています。現在、生誕地の和泉町には詩仙堂の意匠を再現した本格庭園「丈山苑」が整備されています。\n* **根拠・出典：** 安城市公式ウェブサイト「丈山苑」、丈山苑公式解説「石川丈山について」\n\n---\n\n### 発見3：八丁味噌の巨大な樽の上には、なぜ「3トンの石」がピラミッド状に積まれているのか？\n\n* **理由：** 八丁味噌は大豆と塩のみを原料とし、仕込み水を極限まで減らして仕込みます。そのままにしておくと水分が底に沈んで上部が乾燥してしまうため、重石で強い圧力をかけ、わずかな水分を樽のてっぺんまで均一に押し上げて循環させる必要があります。\n* **具体的な数字や比較：** 直径・高さともに約1.8メートル（6尺）の大きな木桶に入った**味噌約6トン**に対し、上に乗せる石の重さは**なんと約3トン（個数にして約350〜400個）**に及びます。\n* **意外な点：** あれだけ高く積まれた丸石の山ですが、大地震が起きても崩れないと伝えられています。これは岡崎城の石垣などに見られる「野面積み（のづらづみ）」の原理と同じで、大小の自然石の噛み合わせが揺れを逃すためです。この絶妙な石積みを一人前に行えるようになるには「10年以上の修行」が必要とされます。\n* **歴史の裏話：** 樽の上に積み上げられている石は、江戸時代に矢作川の上流から運ばれてきた天然の川石で、何百年もの間、洗って繰り返し大切に受け継ぎ使われ続けています。\n* **根拠・出典：** 合資会社八丁味噌（カクキュー）「カクキューの技術-石積み」、岡崎市観光推進協議会「岡崎グルメに欠かせない、八丁味噌の魅力に迫る！」\n\n---\n\n### 発見4：安城市はなぜ「日本のデンマーク」と呼ばれたのか？\n\n* **理由：** 明治13年（1880年）に明治用水が開通し、荒野だった安城が美田へと変わった後、明治34年（1901年）に安城農林学校（現・安城農林高校）の初代校長として赴任した山崎延吉（やまざきのぶよし）が、米作単一ではなく養鶏・養蚕・野菜・果樹（梨など）を組み合わせた「多角経営農業」と、農民同士が支え合う「産業組合（農協の原型）」の設立を強力に推進したためです。\n* **具体的な数字や比較：** 明治用水の通水前は不毛の荒野「安城が原」でしたが、開通後の水田面積は明治16年の約4,300ヘクタールから、明治40年には**8,000ヘクタールを超える一大穀倉地帯**へと激変しました。そして大正15年（1926年）発行の専門誌『農政研究』の「日本の丁抹（デンマーク）号」において、世界有数の農業先進国デンマークに匹敵する理想郷として安城（碧海郡）が全国に紹介されました。\n* **意外な点：** 本場デンマークは主に「酪農」の国ですが、安城は酪農ではなく米麦や園芸の多角化と協同組合組織の仕組みが先進的だったことから名付けられました。当時はその先進的な仕組みを学ぶため全国から視察者が押し寄せ、安城駅前には旅館、食堂、演芸場や映画館がずらりと立ち並ぶほどの賑わいを見せました。\n* **歴史の裏話：** 明治用水の計画を江戸末期に最初に立てたのは、和泉村（現在の安城市和泉町）の豪農・都築弥厚（つづきやこう）でした。弥厚は反対運動などに遭いながら5年かけて測量図を完成させましたが、工事の着工を見ることなく志半ばで病没しており、その情熱が明治になって実を結び「日本デンマーク」の繁栄へつながりました。\n* **根拠・出典：** 農林水産省東海農政局「明治用水の歴史」、愛知県教育委員会「愛知エースネット（山崎延吉）」、水土の礎「日本デンマーク」\n\n---\n\n### 地域ラジオ用 3択クイズコーナー（和泉手延べそうめん編）\n\n**【問題】**\n安城市和泉町に江戸時代から伝わる名物「和泉手延べそうめん」は、1本の長さが日本一の手延べそうめんとしても有名です。では、その長さはおよそどれくらいあるでしょうか？\n\n* **① 約1メートル80センチ（畳1畳分）**\n* **② 約3メートル60センチ（畳2畳分）**\n* **③ 約5メートル40センチ（畳3畳分）**\n\n**【正解】**\n**② 約3メートル60センチ（畳2畳分）**\n\n**【解説トーク用メモ】**\n大人が椅子の上に立って持ち上げてもまだ床についてしまうほどの長さです。「なぜそんなに長くなったのか？」というと、江戸時代に麺を伸ばす道具として、木造建築の柱と柱の間に通す建材「貫（ぬき）」を使っていました。その木材の寸法が昔の尺度でちょうど2間（約3.6メートル）あったことから、この日本一の長さが誕生したといわれています。長い麺をゆっくり引き伸ばすことでグルテンが均一になり、和泉そうめんならではの独特の強いコシとモチモチ感が生まれます。乾麺ではなく「半生」だからこそ、切らずに折りたたんで出荷できるのも大きな特徴です。",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%92%8C%E6%B3%89%E6%89%8B%E5%BB%B6%E3%81%9D%E3%81%86%E3%82%81%E3%82%93+%E7%89%B9%E5%BE%B4+%E9%95%B7%E3%81%95+%E8%A3%BD%E6%B3%95+%E4%B9%BE%E7%87%A5+%E5%AE%89%E5%9F%8E%E5%B8%82+%E6%AD%B4%E5%8F%B2&client=app-vertex-grounding&safesearch=active\">和泉手延そうめん 特徴 長さ 製法 乾燥 安城市 歴史</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%B8%9D%E5%9B%BD%E3%83%87%E3%83%BC%E3%82%BF%E3%83%90%E3%83%B3%E3%82%AF+%E9%A3%9F%E5%93%81%E4%B8%BB%E8%A6%81195%E7%A4%BE+%E4%BE%A1%E6%A0%BC%E6%94%B9%E5%AE%9A%E5%8B%95%E5%90%91+2024%E5%B9%B412%E6%9C%88&client=app-vertex-grounding&safesearch=active\">帝国データバンク 食品主要195社 価格改定動向 2024年12月</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%9D%99%E9%9B%BB%E6%B0%97+%E3%83%89%E3%82%A2%E3%83%8E%E3%83%96+%E8%A7%A6%E3%82%8B%E5%89%8D+%E5%A3%81+%E7%90%86%E7%94%B1+%E6%94%BE%E9%9B%BB+%E7%94%A3%E6%A5%AD%E6%8A%80%E8%A1%93%E7%B7%8F%E5%90%88%E7%A0%94%E7%A9%B6%E6%89%80+OR+%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC&client=app-vertex-grounding&safesearch=active\">静電気 ドアノブ 触る前 壁 理由 放電 産業技術総合研究所 OR メーカー</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%A4%A7%E6%A0%B9+%E7%85%AE%E7%89%A9+%E9%9D%A2%E5%8F%96%E3%82%8A+%E9%9A%A0%E3%81%97%E5%8C%85%E4%B8%81+%E3%81%AA%E3%81%9C+%E7%A7%91%E5%AD%A6+%E7%90%86%E7%94%B1+%E8%BE%B2%E6%9E%97%E6%B0%B4%E7%94%A3%E7%9C%81+OR+%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC&client=app-vertex-grounding&safesearch=active\">大根 煮物 面取り 隠し包丁 なぜ 科学 理由 農林水産省 OR メーカー</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%85%AB%E4%B8%81%E5%91%B3%E5%99%8C+%E7%9F%B3%E7%A9%8D%E3%81%BF+%E5%9C%B0%E9%9C%87+%E3%82%AB%E3%82%AF%E3%82%AD%E3%83%A5%E3%83%BC+%E3%81%BE%E3%82%8B%E3%82%84&client=app-vertex-grounding&safesearch=active\">八丁味噌 石積み 地震 カクキュー まるや</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%92%8C%E6%B3%89%E6%89%8B%E5%BB%B6%E3%81%9D%E3%81%86%E3%82%81%E3%82%93+%E6%AD%B4%E5%8F%B2+%E5%AE%89%E5%9F%8E%E5%B8%82+%E5%92%8C%E6%B3%89%E7%94%BA&client=app-vertex-grounding&safesearch=active\">和泉手延そうめん 歴史 安城市 和泉町</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%9F%B3%E5%B7%9D%E4%B8%88%E5%B1%B1+%E5%AE%89%E5%9F%8E%E5%B8%82+%E4%B8%88%E5%B1%B1%E8%8B%91+%E7%94%B1%E6%9D%A5+%E8%A9%A9%E4%BB%99%E5%A0%82&client=app-vertex-grounding&safesearch=active\">石川丈山 安城市 丈山苑 由来 詩仙堂</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%97%A5%E6%9C%AC%E3%81%AE%E3%83%87%E3%83%B3%E3%83%9E%E3%83%BC%E3%82%AF+%E5%AE%89%E5%9F%8E+%E7%94%B1%E6%9D%A5+%E6%98%8E%E6%B2%BB%E7%94%A8%E6%B0%B4+%E5%B1%B1%E5%B4%8E%E5%BB%B6%E5%90%89&client=app-vertex-grounding&safesearch=active\">日本のデンマーク 安城 由来 明治用水 山崎延吉</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx1pN890d123vv_Ewh1l6UHavvM3mrrfH8QSeCNNGZLN8ep0BV9H_oWwPUHxuR4rFqEJvET3JLb_biTkgqMhhyII1ZANNoHssxppGW6yya-FsNzrEMVNQ8rcGTTDAmk5Sw6mg=",
-          "title": "risktaisaku.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlixc-uf1jqHVNkLsIfcAh35htVtmqQPePuujKH98LwhbpmkGRzC8vZbcPMFJyRp17l5fnJSVAkkhd0jsC3jqeNIR8Rac-cEty1yRZX2D4oPofom4lk6YqqnUGqO7bULBPGPvXbPVkNBf1obwWFmHf",
-          "title": "tdb.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwhSnhZxS-y-US6TUIO2T37p6rOYjXMCGUbKJzexpEpPu0PfBy36eITK2IP6ZJd7-hoswPpS016aqk2Icd2P-5Z8g9bY8Pxg5-qMzQWPMOjiyUFJqF6baY",
-          "title": "suikei.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9O9UIEbbfPUoVb8VmX4sOccmcPTgwp2WTnOSTYgTmfJQayyyozgFpgjk5NDQiyXg5bvGrbHSzJpN9q_TuukUcnUFhlJLvT1PsNOcgpw__5YYFbezXQLt5goSiSgYut-ycbBFFpdFz29s46MM91vA=",
-          "title": "nri.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVs_hNtlQlAhf19q2l-H-izF4i1AxH54Ap6SH__scwsFO5UUYrGV2LwmGREqMUpDx7DNUdpLkh5Wfvlx_ASkMldYekAG__EGj-mxajLk-HEll22MSovG2JW0zF48OD",
-          "title": "dxmagazine.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgic5N-TaoKbF99uB-wtlS8l2ccqi6_6hDug-X1VKWyonHL3F4H3v8sMtmxVMJfPEiIfW7pzHrAQpwEDj7vyXuKH2IIkpRKOR46R6q0vZEM9QpFPtUFqsKQjQhatqsWc0wA_yaNyUXVGWQokg=",
-          "title": "tdb.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZ2GUGeGV_lRMMjjj9GiVA-0s29fmB06kbS_FC93Mh-u34yY5vPn969c80wum1fb06G8_tyOWaFsASTwQnd7FmmAFPh-8y9ng_2T3UnRrdEigvweTP2KML448vOiWuSesoG7ygO5v-1HIJMJSbbuGOPr6tDXUYYmgL-yr8EAf-G5xvy4o=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMrbj4igZnq7eB5fSpbvW_io8qHtIoivahv8P5NnYb6jm-716LF719q_6FIau_RSaxJ1EPN0VlzomgWMkBK-sa3fv_rCVfsWlPOQxpVtQ_990AIvKFiJcI4-lRiDtZU1MlVms1FUsl0UXccjS7Q-ZxaR3Py1ETBYtuM0DBra0kX4kO8hs=",
           "title": "aichi-c.ed.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQg3cy0Cv2PW8HThv2AB9JmT3kHkQYpSB3sKSfneQv6mIjIVs_KbBFhPmro-9misVxZDQYXWj7r3ZB9YrRFZO0UVobWcDJh90W2c5T5xEuvKaU6p-9_CvhQ858qdJKyb2wqmR46vHOJzAgNMc9PXo3TXo8Xxo7fw==",
-          "title": "hicbc.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExBO2f9ONyEyPxTBduxYl1UPxjTYh11vrPLn-XLo9_MGWIdQ-VxYfGcCY_655S0drDmmvPxNAg5kNZ0L9az_fjG1b_sQCwpANURFSqDgP2OfxYD3EO03mfEXYGqQ==",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGa9jQT4Ub9tBF3OrSy_Qkn6uHdAJ5h5kYL126oJbCpg_t4oEt4lVNJBE5cm0-oXkxdhVzFLsyG6nKoeZc1ZvZc2mrDo6b9nwFxqlI2_4VIkkJCvTEPC2KgdCKoQ==",
           "title": "masugiseimen.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgefXKWoZJ_FQvtoTUxhm4IA8wvArEBzsYnar5gs9Y9lplZuA4odC9rGMSExZNQq1leP1dk03Cg0IadZ8SU5fQnH3fhH3_0S2O8XhAQgV-L0817_MOyN59npTAvMULKnP0qxuLB4uG80e_PKfshPbOs78aLpcbdw==",
-          "title": "tokai-tv.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjx-yxMgjqIVgjZRmklbwJQY7-nz8lSepdil1ncy0YvltxpsBXwk22DKXa33OF8fmpdB_09k6162oxhdSm7SwXJNlWxfsC6jgZQ7urjlpb4Os484ETto6CTiWa6R0IFtRVuD5dM0oBZXUjqalxMErR7sEgsNdXPg==",
+          "title": "hicbc.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrnjbsOCC4rodkBkwj9z6sfv2mQS0x-Sj2OD5nNOwtlAJuRf0Oi0YfCtlROdG4CU8qyhFxDx1gWG2PSjWQ8kGtd-SEbTq9Yv20CLXXPWNyd22F9M_oMRblhEWnWNvt",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZuJEUKuAxI33CquwHsRamXUoJaf935DfRWpKpK_xR7UIWdd3UWA2eGmzKuvysDxNw32hRxP5JMNKI6e9cxWesOdo3xpeec74Ekl3ZrNzsbilkjU1RRparwgVtXOf0",
           "title": "izumi-somen.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNxyaIyvLskOPPjU8_3sj0NOQpoOSxSCaTpKjinqLH100MeTRmNt98yj_PGSzagDxKbEGCNbRZo3yHell7tO3Wu5v7_fPu71OFjlCwD2BtNBxQe1zRvTnTRqZHZeIaQTep5u1vp9Mf-bRfGOF2xRLm",
-          "title": "katch.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEERJRtvPiEFQRtXinoSxixRMi46QePF5QSwV5VTU2DI1lu0O6pII6rtpU98nJpoF7hG2UZeqooTPl0JV6uKSBAdKnOLSJ8c92Sit3z4XEH",
+          "title": "jozanen.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvtwEd23XNzYTWD016XPztf070GyJrCA9EON8a5q_Yff0ghYSP0Je_jdVhxdvlFH4ucKRerfIzwrUpJ3HBET9ECERIzY4J2VUDu-INY4_m1cCybW2DO1wvXQ3K7g4-xkpDH1Q=",
-          "title": "tdk.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDDrdKiGsieWVt-69xoAz1gP45F5qvJOdfiFU_AraPEEghpb1w3ERDpHk63kn1EqXuEfIkUnZqYZx_dFOzGn2ohzJvg6ZYo7Vze5TyrYhWCgog_jb2sVw=",
+          "title": "kyotolove.kyoto"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAHfYkXLzJ3SHZhIfYoVXsNsksSrqeU439jD2O28kXZCD72AauiX072_PiJub6PaUyKRf4F6G0eIXwpYUvc2o5PhDCKU-pLFbA1QdNe0bXz-di",
-          "title": "saita-puls.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_Od26CP4Nhd3uVxzeAQscEqiM03SALmWXVQGS4kzWUrJoyDO9Fx52Ko-5WUc0yx9Ii9GbblgSa_eN-3fB3dVLR9wYczQKLB7snxDVk22LUQa1Ye76HWrSKaBqh0cdod7li6KvFtueaq-gqGop2KD5dn2f5_FfOEheu0tPbVhr-w==",
-          "title": "japan-chemitech.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEA2jUuNJu3G6eNzjYPup4_oKrJ2vsFHf-uVNP5XmIiBMSGy-OtdIgh0s7CNJcSpZsi5w-1gDQkBO5VS75fjw3V1UUVNXewiUnUFlcvoQ5eRuNKK1ZN_5BZiMybv8NhYt7m7zsoe-KFyO8jAHi9DGsqdu0=",
-          "title": "seikatsu110.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEe2xXQJsb_Hm4aE-NJ1geFrH5RA6WpV-HmvFmbRGcBtUBJzYlLRuhiYzvgV76vd_fA-r8qdhfiLMu9r2OuYBPKzgBUaEeJN_PyCwE4pucDw-yD",
-          "title": "sho.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqRoobm88oGdaoF9A5l97Gb2aETI2BJLsybX4UHrhVGMFJi9TfxuT_Hoz0BHplaI9eje0TAKVDZ2_CpQrcu4kb6PX6oKiLzCpdlQrIJmdCqbfzzk5IMBCGASK4_Uj_r34=",
-          "title": "trinc.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8EcWlTxutfW0IXd_L5lZ0wiLIJXZdjDVTP9M95SgdEeTpjTaW-DnWBSq4_i8V-R6gfDuW9MVmzLgd3fosKH1M4KH43Tt1-Lxxd8XLDIqeAl9cw3b0PDksgArGu_vylmE5",
-          "title": "bestcarweb.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHO8DHmESsyrQ-_5LLPaNRkrBjKS3MCPC5BVUVEk8DFoP--pFVg9TsoS2bMiJMuwSX66VO51XhgxeLfArU8Rzpn9exlhJBUBlcNrxXb9pXFT9mBYCPzdOuVy7JUXLfxtR7kjBviuwWl2BUOC2TaM-y-yXrwPzRrE7Uw5uQRd4_zipsMwfEzeK-uZ03rFdvAoeA=",
-          "title": "yahoo.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeG9MVV1lKhCHSFsjLtPkufhFIcehzWnFB6odVBLmJCyDYtlrse20wa0F1j55cHYm_SpDronRwwUp-W6Squ0Wmw4oqnNOpFUBccdtg3G725hI5za9LF7Zdc3WV__cG9MzjAxLmOwdwgWwIfsqvnsYTlV7uWX5azblCBQ==",
-          "title": "yahoo.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzgMtcDZk37Gbcy52JN8GysXWYd4ec-_5eHGblYusZq5MVtkvpFq6DQacfTO4dlPxQE1BaZigiFqVzG2w__ftEc6mJf7iXrS3ZbvAXU9R1tA==",
-          "title": "macaro-ni.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJcG2Ws1Sw-oRsQaBBNG-nxdvPJaSijHsXSDoupdIxfIYGKg6VMPJX1aE8O5xnm4DMlQF0SV0tS4o8zA3H8omJ0ankgUkqWYwkbz7RyN73UvDm7T6uIF3EOztk",
-          "title": "delishkitchen.tv"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHcppBmkmlkKJMOXlv75mlfCv8wToYNrioNy6GO_pUj_xHtA-vnTPAwR6F07GQUqbSti1BvvdYV3g_pY_LuFBBZDqUet7EMtqOPNH3D6zBGAoxqo8_EFEMxlNpEt0skvc=",
-          "title": "youtube.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoWa8VEp0bl3JWbfl-KYwSiRCFt-JufEuLRob8RoEKwFU0ph_82q6k5THvqaMKsBfqIIknXoF0516mA7Lz3as0Pd3fqcv8hWSREW-Eg-0PF3Ag5UaJ6Ws5ZU-2Vw==",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPWj9IH2uemCVKWkYCDmvJybqVTD0iFy1NsvFf7SheyD_Wm--5viy66N6eD9toyu6ZUTzK6FRcf8sf2Viw9y8NX2A0UNtp5kU6iMz6t0JXotvILnJVQvloNQHz5Te9JAKrP31UNNk=",
           "title": "note.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUoAw88hjGwlg__6NGz6DVDLoUHjAJg1VKJtscHB34Yp26T0nKJZLkp3RaQtdW8lmvdsSw8QNwkpzlaoaFW4YotNXxNYIEC8QB03FrhfQhEJ-Xb4sfNiEfTj7P5Iy9oUHU-JQF79yf6FAsoA7J1ZeWvfZJdhwf",
-          "title": "olive-hitomawashi.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfo5AoeGuc-lE64D8PUdpYYjOSWNVWMSoCP7RdohSEIHCw5qQYlYoCqSN0uceDri1Dh0GiCYwG8jEuPEp8ywadNRlnbIPT-s43QXUZpWAh4fXE5CQ6fqo=",
+          "title": "kyoto-shisendo.net"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHem2LILV5zoI7_CTXv83JaI5kDpL_YZecb3WcJ6h7UhpRNjPuEfNvijotTCcunI_RUnS3YdbaOj6o1GkkTccctMhYBPDyjaRNPsRXMQrVkWSef88oBHpEnaaXQiZ71vG5vgy7rzcys_tqu-HhVSV56CbcgIO9R65b3FUw=",
-          "title": "kobayashi-foods.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvsQVgOZsuyr2NR8A7_MqObPyPFrBcQlfJv6B2Ttporx4FnHQvFrv0BEuFBPO1-DKTtI79Aev_1KjLSFswAL1upfbJGK44m1bv27q02V0FHSstQpJpOVuUxoEuo_bfmIOXoGS_NVqRyFaleJyLz9Gl7Lfp_6o8YLhiukQCnnC1Ow==",
+          "title": "city.anjo.aichi.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQXt4YwbbXHpzUjAZ8qRNiHkWJ42S-YYYz1FKZ6HBiW2bTZ5cp4xBXIwVUwamq_iDvfZjYq77kBmix-WpYCcSkFGFMfB8JWKurl7GHEbElmBodMYdZmFzPcdYRrQ==",
+          "title": "kyoto-art.ac.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKCUBYkTk7DN5H_6JNIn7bqVANZxkNVh1H_xK9TwDp_q-UzTB92mSh-gjcEvS0A0MYVWcbBlMda6zrUScQoNg7pC51xRpgxXp_D2zq97OIgAfvuJa2gMmr4E9xI94_HsRfu377",
+          "title": "kakukyu.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzB6ibxz3lwG57hGrDSkVRsmkEEXPVl79hQpaojcVnDnKLFsyo6ErZFXylie7bQE0hjLPY9b7Gro1Jo2ee3od76A3GCgg7sJUtAN2nR53elSCbCAthusprn-Ji1F-fMV81568-NeSFVdChZk-S4A==",
+          "title": "okazaki-kanko.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExsaOeQ444OR9fjQvuXrF6Fq-p2yqbKYSSxYRWISYCIJCKr3MUglq3f_BXb2G7Pp-tFxidXgqve2QSX8yLBdiguTtp1YoZhp94hahtENYArf9pw85QjiQxbGDsnOQ3iXxk4ZKH0Oc0hTlvyUOu468pRbSjAoSUOScFkA==",
+          "title": "cocolog-nifty.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpZtVqxKW-3po451ahHI4Yh6BzUWuOeJGm6zMJavyP2JeoPiiEbVxd4kxnnhF8N0jKAvNXsBGh5OJylgH7W6f89DB-UWrXWqcH1HBI8NdN9gQ8va6-1Se1Iqtlei75qUJNuFMEa2pCiR6OjevXxFBa8nF9eWB3p3YTxqHtSA==",
+          "title": "marukome.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_LCOOBV2Kn7s1Bse9ExLTCoEJmsStL7Zf9TGgQHMJ-IZK_GAqnGoYljhov6EWRasqNpLHSHkACphNmpFC5XkODlkWgluwh-dyt4S7AKQQthHRwD7XsPqw20qX1LthorVaA3z61-o-",
+          "title": "note.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaXgLMsiB1_DlYhPfMgZDvC-NmxuiVaDi7mAEiBvJTXOSsCnDkdPJDd-wjK58Codgtq2j2ayFhfY5lXIUiKmlKqnZ_0y5c83q78UQBlhnJMhSHQvXczyF1faHXfTwO4mgTXBWn4-A=",
+          "title": "organic-press.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDSrnSbPgWNTd5oa9zFIKlZKb-ijt6dWMtK_nsTl9SiF2Z_q_lQaCu10AESMU_XDrrccKTws0ruV1WKC8sgaqUExHtWEQ2Y0x_Or-hQdBKrVBo0N3O7f75HFEZrOBfJZaRnw7PDlVPLmo=",
+          "title": "midorinet-meiji.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH78A6LCUd17EbvieMJ-RQK_qIQIBzCF8xltalY9bEENPGA9xT_NA-DgdKfZkVHGpXNXTKcqZWdOz-ds4MAnKadSsVrHMciZNV_DWEeX9C2C152royKKihCTrGFunOxw==",
+          "title": "suido-ishizue.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv7Aw5UvKti8n4wSZMGgbwnsF1FOuCUtEbzEPp4YQXRA7YPac5xM5vUNLiV_JJqd9ZQMvFRnB4yqueZpyS95F_R21sduWOSjX9G94YQlCn72_VpIyvXGG6-7eALMnLmk7fd6KpJVmL__Onar_P1UjwUVYgCsx2ACDs-Dgy-MuioSDAXag=",
+          "title": "aichi-c.ed.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQO85xOyxu0fm9AzYXs-XJ5QrbqTYlDjX3_zetgr4O-i0pUjcQOYI475G9DCsXeYYi7VU6PmCfuAKfO-gGITh7HWV0Hn-HR_9lxKA68OQ0dFkzcvaSceNDSXu9GKg_JG0rN1kaQHOUPvY0JQ==",
+          "title": "maff.go.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBTDhi5o_G1Rt5m6doVzAOuvvxqbj037V7Gdfm8YmWSyYxTUjxDjr_1pRiY80rfUD3Vmmqn1x2RsdD8rgb5FItLrRiavMsjJOmqMP9sU_pw-FqhMgwn9Q2USQ37sxqMiQn2V5ddAeLg-Jqf1zPWMK3VBoYGHJ57xE=",
+          "title": "city.anjo.aichi.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOQQJO3McA3lDJrFflco3il1Jnv4HdikXX0NsgGO401PwiYxp1DcEFyYjCyrJnkmtiTJHlU-_zCwUsb6gSUX2atz6l3RkpLGkJVKB7c9ij0UUAQF72v0wgBtiXsbZ1-9sfqt0l3DAMV5uCIELOvnigshswORY=",
+          "title": "hatenablog.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRRZNXXu8MZBSuyJVjkPwbGccALyFrMgh8FXxcQozrZivmoIbxkuRgLBkotGioPtyO5u7FcAPzZVlopOOoOMXmdalUFt7thsq_8GX7oIVdC_30jMLjZ9x2mqucdeD7b79SGjbkWMJurUkR-coSXJI-Ukk0PXugj9kv2G3Im6ehPnphZ7rIAjaamxnswQ==",
+          "title": "city.anjo.aichi.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtS3gc4Ya-VJVbAhZgDwNsNr7Jr_d6uFpryEIHnTeFZgnFRrCx4sJDYZdjci34DffIShBHXBFP7r2BYINZrFXPwXN1q28rz6n8Uy3Gsnws_P-jDmpRzKV-KnvTHogDKpghSc-cuphyk3OxkR9Cvx0611JgF9MqOg==",
+          "title": "tokai-tv.com"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 759,
-          "endIndex": 966,
-          "text": "帝国データバンクが2026年11月30日に公表した「『食品主要195社』価格改定動向調査」によると、2026年12月に値上げが予定された飲食料品は**167品目**でした"
+          "startIndex": 338,
+          "endIndex": 621,
+          "text": "**理由：** 江戸時代の「天明の飢饉（1782〜1788年）」の際、台地で水利に乏しく米が作れずに小麦を栽培していた和泉村の農民が、貧困から逃れる副業として碧南（鷲塚村）から製法を学び広めたのが始まりです"
         },
         "groundingChunkIndices": [
           0,
@@ -254,20 +234,9 @@
       },
       {
         "segment": {
-          "startIndex": 969,
-          "endIndex": 1147,
-          "text": "これは1,000〜3,000品目規模の値上げが続いていた秋口（9月〜11月）と比べると大幅に減少し、単月としては非常に落ち着いた水準です"
-        },
-        "groundingChunkIndices": [
-          2,
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1187,
-          "endIndex": 1318,
-          "text": "2026年年間の累計値上げ品目数は**2万368品目**に達し、2年連続で2万品を超える高水準となりました"
+          "startIndex": 624,
+          "endIndex": 782,
+          "text": "農家が小麦の収穫を終えた直後の副業だったため、全国でも珍しい「夏（6月〜8月中旬）」に仕込む伝統が残りました"
         },
         "groundingChunkIndices": [
           0,
@@ -276,9 +245,21 @@
       },
       {
         "segment": {
-          "startIndex": 1321,
-          "endIndex": 1546,
-          "text": "値上げの背景には、原材料高だけでなく、電気代などのエネルギー費（要因の76.4%）、物流費（70.7%）、包装資材費（70.2%）といった複合的なコスト上昇が続いています"
+          "startIndex": 788,
+          "endIndex": 1102,
+          "text": "**具体的な数字や比較：** 一般的な手延べそうめんは冬の乾麺ですが、和泉そうめんは一度乾かした後に湿気を含ませる「半生麺」で、長さは手延べそうめんとして日本一とされる**約3メートル60センチ（約2間、畳2畳分）**に達します"
+        },
+        "groundingChunkIndices": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1108,
+          "endIndex": 1435,
+          "text": "**意外な点：** なぜ3.6メートルもの長さになったかというと、昔、麺を伸ばす作業台として木造建築の柱をつなぐ水平材「貫（ぬき）」を流用しており、その材木の長さが昔の基準で「2間（約3.6メートル）」あった道具の寸法に由来しています"
         },
         "groundingChunkIndices": [
           1
@@ -286,19 +267,40 @@
       },
       {
         "segment": {
-          "startIndex": 1585,
-          "endIndex": 1665,
-          "text": "**12月の品目数：** 167品目（前月11月の1,505品目から大幅減）"
+          "startIndex": 1438,
+          "endIndex": 1651,
+          "text": "また、乾燥させた麺を夕方に吹く三河湾からの湿った風「そうめん風（かぜ）」にあてて柔らかく戻す「半生もどし」という独自の伝統技法で作られています"
         },
         "groundingChunkIndices": [
+          1,
           3
         ]
       },
       {
         "segment": {
-          "startIndex": 1671,
-          "endIndex": 1918,
-          "text": "**来年（2027年）の予測：** すでに4月までの判明分だけで**4,144品目**の値上げが予定されており、前年同期の公表見通し（1,044品目）の約4倍のペースで再び値上げが加速する見通しです"
+          "startIndex": 1657,
+          "endIndex": 1967,
+          "text": "**歴史の裏話：** 江戸時代後期の1808年（文化5年）には、和泉村庄屋の都築孫助が重原藩（刈谷）の役所へ暑中見舞いとして「地産そうめん」を贈った公的な記録が残っており、200年以上前から夏の贈り物として重宝されていました"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1973,
+          "endIndex": 2086,
+          "text": "**根拠・出典：** 愛知県教育委員会「愛知エースネット（和泉手延べ長そうめん）」"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1973,
+          "endIndex": 2161,
+          "text": "**根拠・出典：** 愛知県教育委員会「愛知エースネット（和泉手延べ長そうめん）」、間杉手延製麺所「和泉手延長そうめんの由来と特徴」"
         },
         "groundingChunkIndices": [
           1
@@ -306,9 +308,19 @@
       },
       {
         "segment": {
-          "startIndex": 1924,
-          "endIndex": 2130,
-          "text": "**値上げの形態：** 価格そのものの引き上げだけでなく、価格を据え置いて内容量を減らす「実質値上げ（シュリンクフレーション）」が定着しています"
+          "startIndex": 2285,
+          "endIndex": 2431,
+          "text": "**理由：** 和泉町（旧三河国碧海郡泉郷）出身の石川丈山は、徳川家康の側近として仕える屈強な武士でした"
+        },
+        "groundingChunkIndices": [
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2434,
+          "endIndex": 2716,
+          "text": "しかし、33歳の時の「大坂夏の陣（1615年）」で、手柄を焦って禁じられていた先陣争い（一番乗り・抜け駆け）をしてしまい、軍令違反に問われて謹慎・蟄居を命じられたことが武士を辞める転機となりました"
         },
         "groundingChunkIndices": [
           4,
@@ -317,270 +329,296 @@
       },
       {
         "segment": {
-          "startIndex": 2173,
-          "endIndex": 2400,
-          "text": "「値段が変わっていないから安心」と思って買い続けていると、実は内容量が10〜15%ほど減っており、知らず知らずのうちに家計を圧迫しているケースが多発しています"
+          "startIndex": 2722,
+          "endIndex": 2853,
+          "text": "**具体的な数字や比較：** 丈山は**身長約190センチ（6尺6寸）**とも伝わる偉丈夫な戦国武士でした"
         },
         "groundingChunkIndices": [
-          4
+          5
         ]
       },
       {
         "segment": {
-          "startIndex": 2406,
-          "endIndex": 2623,
-          "text": "**家計の工夫：** スーパーでの買い物時は、値札の「販売価格」だけでなく、「100gあたり単価」や「1個あたり単価」を見る習慣をつけることが防衛策になります"
+          "startIndex": 2856,
+          "endIndex": 3053,
+          "text": "しかし武士を引退した後は、京都一乗寺に山荘「詩仙堂（凹凸窠）」を構え、**90歳の天寿を全うするまで約30年間**、風雅な隠退生活を送りました"
         },
         "groundingChunkIndices": [
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2872,
-          "endIndex": 3006,
-          "text": "帝国データバンク「『食品主要195社』価格改定動向調査 ― 2026年12月 / 2027年」（2026年11月30日公表）"
-        },
-        "groundingChunkIndices": [
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3356,
-          "endIndex": 3484,
-          "text": "一般的なそうめん（約19cm）と異なり、和泉手延べそうめんは約3.6mもの驚異的な長さを誇ります"
-        },
-        "groundingChunkIndices": [
-          6,
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3488,
-          "endIndex": 3589,
-          "text": "その起源は江戸時代中期の天明の飢饉（1782〜1787年）の頃にさかのぼります"
-        },
-        "groundingChunkIndices": [
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3592,
-          "endIndex": 3730,
-          "text": "矢作川下流に位置する和泉地区は台地で水利に恵まれず、当時は米作りよりも小麦の栽培が盛んでした"
-        },
-        "groundingChunkIndices": [
-          6,
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3733,
-          "endIndex": 3865,
-          "text": "貧困に苦しむ農民が冬ではなく農閑期・収穫後の「夏」の副業として始めたのが和泉そうめんです"
-        },
-        "groundingChunkIndices": [
-          6,
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3869,
-          "endIndex": 4090,
-          "text": "約3.6mという長さになった理由は、当時、麺を伸ばすために農家が身近にあった**木造家屋の建築材である「貫（ぬき：柱と柱をつなぐ横木）」**を代用したためです"
-        },
-        "groundingChunkIndices": [
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4093,
-          "endIndex": 4234,
-          "text": "この貫の規格が「2間（にけん＝約3.6m）」だったことから、麺を限界まで伸ばす長さが3.6mに定着しました"
-        },
-        "groundingChunkIndices": [
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4273,
-          "endIndex": 4427,
-          "text": "**麺の長さ：** 一般的な乾麺そうめん＝約19cm に対し、和泉手延べ長そうめん＝**約3.6m（約360cm）**で、なんと約19倍"
-        },
-        "groundingChunkIndices": [
-          9,
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4433,
-          "endIndex": 4742,
-          "text": "**製法の違い：** 一般的なそうめんは冬に製造する乾燥した「乾麺」ですが、和泉そうめんは夏に製造され、一度乾燥させた麺を三河湾から吹く湿った風（そうめんの風）に当てて柔らかく戻す**「半生もどし製法」**で作られます"
-        },
-        "groundingChunkIndices": [
-          6,
-          10,
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4809,
-          "endIndex": 5092,
-          "text": "と思われがちですが、3.6mまで細く長く熟成させながら引き伸ばすことで、小麦に含まれるタンパク質「グルテン」の繊維が均一に整い、うどんにも負けない独特のモチモチした強烈なコシと喉ごしが生まれます"
-        },
-        "groundingChunkIndices": [
-          9,
-          7,
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5095,
-          "endIndex": 5287,
-          "text": "半生麺で柔らかくしなるため切らずに折りたたんで袋詰めされており、家庭では料理ばさみで好みの長さに切って茹でるのが正しい食べ方です"
-        },
-        "groundingChunkIndices": [
-          7,
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5305,
-          "endIndex": 5375,
-          "text": "間杉手延製麺所「和泉手延長そうめん 特徴・由来」"
-        },
-        "groundingChunkIndices": [
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5378,
-          "endIndex": 5463,
-          "text": "愛知県教育委員会 愛知エースネット「和泉手延べ長そうめん」"
-        },
-        "groundingChunkIndices": [
+          4,
           6
         ]
       },
       {
         "segment": {
-          "startIndex": 5466,
-          "endIndex": 5594,
-          "text": "東海テレビNEWS「熟成させ伸ばすこと3.6m…200年以上受け継がれる『手延べそうめん』の職人技」"
+          "startIndex": 3059,
+          "endIndex": 3424,
+          "text": "**意外な点：** 軍令違反の罰をきっかけに儒学や文学に打ち込み、江戸時代初期を代表する漢詩人、日本で初めて中国の書体「隷書（れいしょ）」を本格的に取り入れた書家、さらには「日本の煎茶の開祖」や作庭家としても名を残す大文人へと華麗なる転身を遂げました"
         },
         "groundingChunkIndices": [
-          9
+          4
         ]
       },
       {
         "segment": {
-          "startIndex": 5988,
-          "endIndex": 6075,
-          "text": "冬場、服の摩擦などによって体内に静電気が溜まります（帯電）"
+          "startIndex": 3427,
+          "endIndex": 3580,
+          "text": "また、日本庭園でおなじみの「鹿おどし（ししおどし）」を庭園に初めて取り入れた人物としても知られています"
+        },
+        "groundingChunkIndices": [
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3586,
+          "endIndex": 3755,
+          "text": "**歴史の裏話：** 丈山は母思いで、武士を辞めた後も母を養うために一度は広島藩（浅野家）に儒学者として13年間仕えました"
+        },
+        "groundingChunkIndices": [
+          4,
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3758,
+          "endIndex": 3908,
+          "text": "母を見送ったのち、藩の引き留めを断って念願の京都での隠棲生活に入ったという義理堅い一面を持っています"
+        },
+        "groundingChunkIndices": [
+          4,
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3911,
+          "endIndex": 4034,
+          "text": "現在、生誕地の和泉町には詩仙堂の意匠を再現した本格庭園「丈山苑」が整備されています"
+        },
+        "groundingChunkIndices": [
+          4,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4040,
+          "endIndex": 4111,
+          "text": "**根拠・出典：** 安城市公式ウェブサイト「丈山苑」"
+        },
+        "groundingChunkIndices": [
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4040,
+          "endIndex": 4165,
+          "text": "**根拠・出典：** 安城市公式ウェブサイト「丈山苑」、丈山苑公式解説「石川丈山について」"
+        },
+        "groundingChunkIndices": [
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4308,
+          "endIndex": 4427,
+          "text": "**理由：** 八丁味噌は大豆と塩のみを原料とし、仕込み水を極限まで減らして仕込みます"
+        },
+        "groundingChunkIndices": [
+          9,
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4430,
+          "endIndex": 4661,
+          "text": "そのままにしておくと水分が底に沈んで上部が乾燥してしまうため、重石で強い圧力をかけ、わずかな水分を樽のてっぺんまで均一に押し上げて循環させる必要があります"
+        },
+        "groundingChunkIndices": [
+          11,
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4667,
+          "endIndex": 4920,
+          "text": "**具体的な数字や比較：** 直径・高さともに約1.8メートル（6尺）の大きな木桶に入った**味噌約6トン**に対し、上に乗せる石の重さは**なんと約3トン（個数にして約350〜400個）**に及びます"
         },
         "groundingChunkIndices": [
           12,
+          10,
           13
         ]
       },
       {
         "segment": {
-          "startIndex": 6078,
-          "endIndex": 6325,
-          "text": "金属のドアノブは電気を通す抵抗が極めて小さいため、指先を近づけた瞬間に溜まった電気が一極集中して一瞬（数万分の1秒）で空気中に放電し、神経を強く刺激して激痛を感じます"
+          "startIndex": 4926,
+          "endIndex": 5063,
+          "text": "**意外な点：** あれだけ高く積まれた丸石の山ですが、大地震が起きても崩れないと伝えられています"
         },
         "groundingChunkIndices": [
           14,
-          13,
           15
         ]
       },
       {
         "segment": {
-          "startIndex": 6329,
-          "endIndex": 6515,
-          "text": "一方、木製の壁、クロス壁紙、コンクリート、土壁などは、金属と違って「電気をゆっくり通す適度な抵抗（半導電性）」を持っています"
+          "startIndex": 5066,
+          "endIndex": 5243,
+          "text": "これは岡崎城の石垣などに見られる「野面積み（のづらづみ）」の原理と同じで、大小の自然石の噛み合わせが揺れを逃すためです"
+        },
+        "groundingChunkIndices": [
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5246,
+          "endIndex": 5365,
+          "text": "この絶妙な石積みを一人前に行えるようになるには「10年以上の修行」が必要とされます"
+        },
+        "groundingChunkIndices": [
+          11,
+          10,
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5371,
+          "endIndex": 5610,
+          "text": "**歴史の裏話：** 樽の上に積み上げられている石は、江戸時代に矢作川の上流から運ばれてきた天然の川石で、何百年もの間、洗って繰り返し大切に受け継ぎ使われ続けています"
+        },
+        "groundingChunkIndices": [
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5616,
+          "endIndex": 5724,
+          "text": "**根拠・出典：** 合資会社八丁味噌（カクキュー）「カクキューの技術-石積み」"
+        },
+        "groundingChunkIndices": [
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5616,
+          "endIndex": 5832,
+          "text": "**根拠・出典：** 合資会社八丁味噌（カクキュー）「カクキューの技術-石積み」、岡崎市観光推進協議会「岡崎グルメに欠かせない、八丁味噌の魅力に迫る！」"
+        },
+        "groundingChunkIndices": [
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5929,
+          "endIndex": 6444,
+          "text": "**理由：** 明治13年（1880年）に明治用水が開通し、荒野だった安城が美田へと変わった後、明治34年（1901年）に安城農林学校（現・安城農林高校）の初代校長として赴任した山崎延吉（やまざきのぶよし）が、米作単一ではなく養鶏・養蚕・野菜・果樹（梨など）を組み合わせた「多角経営農業」と、農民同士が支え合う「産業組合（農協の原型）」の設立を強力に推進したためです"
         },
         "groundingChunkIndices": [
           16,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6518,
-          "endIndex": 6809,
-          "text": "金属に触る前に壁に手のひら全体をペタッと当てることで、体に溜まった電気が痛みを感じないスピードでじわじわと壁へ逃げていく（除電される）ため、その後に金属のドアノブを触ってもバチッとしなくなります"
-        },
-        "groundingChunkIndices": [
           17,
-          14,
-          16,
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6848,
-          "endIndex": 7052,
-          "text": "**静電気の電圧：** パチッと痛い火花が出る瞬間、人間の体には**約3,000V（ボルト）以上**の静電気が溜まっています（家庭用コンセント100Vの30倍以上）"
-        },
-        "groundingChunkIndices": [
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7151,
-          "endIndex": 7384,
-          "text": "**触り方の違い：** 面積の狭い「指先」1点で触ると電流が集中して痛みますが、「手のひら全体」で壁に2〜3秒触れると、接触面積が広くなり痛みゼロで安全に放電できます"
-        },
-        "groundingChunkIndices": [
-          13,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7406,
-          "endIndex": 7664,
-          "text": "壁の材質は、木や紙（壁紙）、コンクリートだけでなく、車のドアを開ける際ならアスファルトの地面やタイヤのゴム（カーボンが含まれるため適度に電気を通す）でも同様の効果があります"
-        },
-        "groundingChunkIndices": [
-          16,
           18,
           19
         ]
       },
       {
         "segment": {
-          "startIndex": 7667,
-          "endIndex": 7823,
-          "text": "特別な静電気除去グッズを持っていなくても、「触る前に壁や柱に手のひらタッチ」を習慣にするだけで解決します"
+          "startIndex": 6450,
+          "endIndex": 6728,
+          "text": "**具体的な数字や比較：** 明治用水の通水前は不毛の荒野「安城が原」でしたが、開通後の水田面積は明治16年の約4,300ヘクタールから、明治40年には**8,000ヘクタールを超える一大穀倉地帯**へと激変しました"
         },
         "groundingChunkIndices": [
           17,
-          13,
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6731,
+          "endIndex": 6995,
+          "text": "そして大正15年（1926年）発行の専門誌『農政研究』の「日本の丁抹（デンマーク）号」において、世界有数の農業先進国デンマークに匹敵する理想郷として安城（碧海郡）が全国に紹介されました"
+        },
+        "groundingChunkIndices": [
+          20
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7001,
+          "endIndex": 7225,
+          "text": "**意外な点：** 本場デンマークは主に「酪農」の国ですが、安城は酪農ではなく米麦や園芸の多角化と協同組合組織の仕組みが先進的だったことから名付けられました"
+        },
+        "groundingChunkIndices": [
+          21,
+          22
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7228,
+          "endIndex": 7438,
+          "text": "当時はその先進的な仕組みを学ぶため全国から視察者が押し寄せ、安城駅前には旅館、食堂、演芸場や映画館がずらりと立ち並ぶほどの賑わいを見せました"
+        },
+        "groundingChunkIndices": [
+          16,
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7444,
+          "endIndex": 7632,
+          "text": "**歴史の裏話：** 明治用水の計画を江戸末期に最初に立てたのは、和泉村（現在の安城市和泉町）の豪農・都築弥厚（つづきやこう）でした"
+        },
+        "groundingChunkIndices": [
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7635,
+          "endIndex": 7906,
+          "text": "弥厚は反対運動などに遭いながら5年かけて測量図を完成させましたが、工事の着工を見ることなく志半ばで病没しており、その情熱が明治になって実を結び「日本デンマーク」の繁栄へつながりました"
+        },
+        "groundingChunkIndices": [
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7912,
+          "endIndex": 7992,
+          "text": "**根拠・出典：** 農林水産省東海農政局「明治用水の歴史」"
+        },
+        "groundingChunkIndices": [
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7912,
+          "endIndex": 8067,
+          "text": "**根拠・出典：** 農林水産省東海農政局「明治用水の歴史」、愛知県教育委員会「愛知エースネット（山崎延吉）」"
+        },
+        "groundingChunkIndices": [
           18
         ]
       },
       {
         "segment": {
-          "startIndex": 7841,
-          "endIndex": 7939,
-          "text": "株式会社TRINC（静電気対策メーカー）「静電気を体験しよう／基礎知識」"
+          "startIndex": 7912,
+          "endIndex": 8109,
+          "text": "**根拠・出典：** 農林水産省東海農政局「明治用水の歴史」、愛知県教育委員会「愛知エースネット（山崎延吉）」、水土の礎「日本デンマーク」"
         },
         "groundingChunkIndices": [
           17
@@ -588,201 +626,73 @@
       },
       {
         "segment": {
-          "startIndex": 7999,
-          "endIndex": 8032,
-          "text": "防止する方法を知ろう」"
+          "startIndex": 8642,
+          "endIndex": 8693,
+          "text": "**② 約3メートル60センチ（畳2畳分）**"
         },
         "groundingChunkIndices": [
-          12
+          1,
+          2
         ]
       },
       {
         "segment": {
-          "startIndex": 8396,
-          "endIndex": 8528,
-          "text": "鍋の中で大根を煮ると、熱せられた煮汁が対流を起こし、大根が鍋の中でグラグラと揺れ動きます"
+          "startIndex": 8730,
+          "endIndex": 8832,
+          "text": "大人が椅子の上に立って持ち上げてもまだ床についてしまうほどの長さです"
         },
         "groundingChunkIndices": [
-          20
+          2
         ]
       },
       {
         "segment": {
-          "startIndex": 8531,
-          "endIndex": 8696,
-          "text": "大根の切り口の直角な「角」は、中心部に比べて表面積あたりの体積が小さいため、真っ先に火が通って柔らかくなります"
+          "startIndex": 8883,
+          "endIndex": 9036,
+          "text": "というと、江戸時代に麺を伸ばす道具として、木造建築の柱と柱の間に通す建材「貫（ぬき）」を使っていました"
         },
         "groundingChunkIndices": [
-          21,
-          22
+          1
         ]
       },
       {
         "segment": {
-          "startIndex": 8700,
-          "endIndex": 8907,
-          "text": "柔らかくなった角に煮汁の強い水流が当たり続けたり、隣の大根や鍋肌と衝突したりすることで、最も脆い角の部分からボロボロと削れ落ちてしまいます"
+          "startIndex": 9039,
+          "endIndex": 9205,
+          "text": "その木材の寸法が昔の尺度でちょうど2間（約3.6メートル）あったことから、この日本一の長さが誕生したといわれています"
         },
         "groundingChunkIndices": [
-          21,
-          20,
-          22
+          1
         ]
       },
       {
         "segment": {
-          "startIndex": 8910,
-          "endIndex": 9166,
-          "text": "角をあらかじめ薄く削ぎ落として丸みを持たせておくと、水流を受け流し、衝突時の衝撃が1点に集中するのを防ぐことができるため、長時間煮込んでも煮崩れせず、煮汁も濁らなくなります"
+          "startIndex": 9208,
+          "endIndex": 9379,
+          "text": "長い麺をゆっくり引き伸ばすことでグルテンが均一になり、和泉そうめんならではの独特の強いコシとモチモチ感が生まれます"
         },
         "groundingChunkIndices": [
-          20,
-          23,
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9205,
-          "endIndex": 9453,
-          "text": "**火の通りと味染み：** 角を落として面を増やすことで、大根表面の面積が広がり、煮汁に触れる部分が増えるため、中心まで均一に火が通りやすく、味の染み込み時間も短縮されます"
-        },
-        "groundingChunkIndices": [
-          21,
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9459,
-          "endIndex": 9597,
-          "text": "**皮の厚さの科学：** 大根の断面の外側から2〜3mm内側には筋張った硬い「形成層」の管が走っています"
-        },
-        "groundingChunkIndices": [
+          1,
           23
         ]
       },
       {
         "segment": {
-          "startIndex": 9600,
-          "endIndex": 9766,
-          "text": "煮物にする際は皮を3〜4mmと分厚く剥き、さらに角を面取りすることで、口当たりの筋っぽさを完全になくすことができます"
+          "startIndex": 9382,
+          "endIndex": 9502,
+          "text": "乾麺ではなく「半生」だからこそ、切らずに折りたたんで出荷できるのも大きな特徴です"
         },
         "groundingChunkIndices": [
-          23
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9809,
-          "endIndex": 9914,
-          "text": "面取りは日本料理（和食）で古くから受け継がれてきた下ごしらえの知恵です"
-        },
-        "groundingChunkIndices": [
-          21,
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9917,
-          "endIndex": 10043,
-          "text": "料亭などでは見た目の美しさ（料理の格）と出汁の透明感を保つために必須とされてきました"
-        },
-        "groundingChunkIndices": [
-          21,
-          20
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10356,
-          "endIndex": 10425,
-          "text": "無駄な廃棄をゼロにして一品増やすことができます"
-        },
-        "groundingChunkIndices": [
-          20,
-          24
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10428,
-          "endIndex": 10566,
-          "text": "包丁が苦手な方は、野菜ピーラーを角に斜めに当てて一周させるだけで数秒で均一な面取りが可能です"
-        },
-        "groundingChunkIndices": [
-          21,
-          25
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10656,
-          "endIndex": 10683,
-          "text": "料理の基礎を解説」"
-        },
-        "groundingChunkIndices": [
-          26
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10686,
-          "endIndex": 10778,
-          "text": "DELISH KITCHEN「大根やかぼちゃの面取りで料理をワンランクアップ！」"
-        },
-        "groundingChunkIndices": [
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11527,
-          "endIndex": 11613,
-          "text": "**第2問の「木造の家を建てるときに使う建材『貫（ぬき）』」**"
-        },
-        "groundingChunkIndices": [
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11691,
-          "endIndex": 11955,
-          "text": "江戸時代、和泉村の農民たちが副業としてそうめん作りを始めた際、麺を伸ばす専用の道具がなかったため、身近にあった木造家屋の柱と柱をつなぐ横木『貫（ぬき）』を道具として代用しました"
-        },
-        "groundingChunkIndices": [
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11958,
-          "endIndex": 12136,
-          "text": "この貫の長さが昔の単位で『2間（にけん）』、つまり約3メートル60センチあったことから、日本一長いそうめんが誕生したそうです"
-        },
-        "groundingChunkIndices": [
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 12139,
-          "endIndex": 12277,
-          "text": "長く伸ばすことで独特の強いコシが生まれるという、暮らしの知恵から生まれた地元の伝統なんですね"
-        },
-        "groundingChunkIndices": [
-          9,
-          8
+          1,
+          2
         ]
       }
     ],
     "webSearchQueries": [
-      "和泉手延そうめん 特徴 長さ 製法 乾燥 安城市 歴史",
-      "帝国データバンク 食品主要195社 価格改定動向 2024年12月",
-      "静電気 ドアノブ 触る前 壁 理由 放電 産業技術総合研究所 OR メーカー",
-      "大根 煮物 面取り 隠し包丁 なぜ 科学 理由 農林水産省 OR メーカー"
+      "八丁味噌 石積み 地震 カクキュー まるや",
+      "和泉手延そうめん 歴史 安城市 和泉町",
+      "石川丈山 安城市 丈山苑 由来 詩仙堂",
+      "日本のデンマーク 安城 由来 明治用水 山崎延吉"
     ]
   }
 }
