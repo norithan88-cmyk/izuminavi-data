@@ -1,231 +1,235 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "暮らしの知恵・身近な工夫",
-  "characters": 2292,
-  "estimated_minutes": 6.9,
+  "theme": "地元の歴史・まちの発見",
+  "characters": 2401,
+  "estimated_minutes": 7.3,
   "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "岐阜の美濃和紙は水に強いことでも有名です。江戸時代、商人が火事のとき帳簿を守るためとった驚きの行動は？1番、屋根に投げる。2番、井戸に放り込む。3番、みおんの口に隠す。",
-    "answer": "正解は2番の井戸に放り込むでした！美濃和紙は水に濡れても破れず、乾かせば読めたんやさ！って3番のみおんの口はポストじゃないんやからだちかんよ！",
+    "question": "地下のスーパーカミオカンデは、計画当初なんと第３候補でした。では、最有力だった第１候補はどこだったでしょうか。１番、岩手県の釜石鉱山。２番、愛媛県の別子銅山。３番、みおんの電子回路の奥底。",
+    "answer": "正解は１番、岩手県の釜石鉱山でした！上位２つに断られて神岡が引き受けたんだって。もし違ったらカマイシカンデになっとったかもね！",
     "source_ids": [
-      20,
-      22,
-      25
+      15,
+      17
     ],
     "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHt90E0pkxt3KFqwiKOoBuPPMgWVaWrC_QTdYfhFNuT6eIN9BXVnMCZD5a7ornyRvNgJJcd0UKEWKdnF5pWPS3I0c14WCzgUHwe72XlLpbc4rxwwQWub_8Tft40aQeusHht6K8IdJG6_xVbT5lcHvwGG1WCPAZIsmCBOSu3kWTXoVP9fbvqSIksW52DfICfJDYuYn6SZnN12_yQcw==",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1XQURB5r0X_BCtMik6DmubDiG2985A6tjTUWaf7uAI8Hz-dB6fNuM3GynAOYwqwRLPkp737btrxQS3369pBHr2l9jIIKq7F2NgZVDNgqr8dlpOYQAwXxBNrMnzfQEfkgUYTzb",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7abzaGtuu6DvmxxGDefuKcLs3YYNIDukrR_wUZ5Ajcqj8hTngUrYK5op7gP_f9ILZ7SGY338IXyvxriQWq81xnpuhZ4JnJL-Ln18r0tbTO-JIVky2xpMQkq3-huQNHkR4U1LQNg_sg0Y1iQ=="
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELIfqwcvGipkTiqgLwDT7HZNLStTUMUPonRhfl4Ig9fmeBj8lAdDVvLEES2dU6i8wg4WL7rzboBT1ca2Zx8x-g64PNoXZypEIl4TtWntW7DZSzgCI1EIBcaWntSk7HY0Q64yrb6rM=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh0dz261Gy1-ojuLoxRxaXJbBnw18Z5nHrNJYVCVEFAzjzPmq83tPOxbazg2JlKaWEtIAlBk_J4-dMcFnHl4PAaUJweZnnjqnl0KGpl17lRhDl45EfWbnfHNRI1HY1ggdfEShnjhmEyikpHvknjEyl-gxPP6TEqQ=="
     ]
   },
   "izumi": {
-    "text": "神岡鉱山の地下1000メートルにある、東京大学宇宙線研究所の観測装置のお話やさ！初代のカミオカンデは1983年に動き始めて、1996年まで観測しとったんだって。純水は3000トン、光をとらえる光電子増倍管は1000本でした。それだけでもすごいのに、1996年4月に観測を始めたスーパーカミオカンデのスケールがけた違いなんやさ！なんと純水は5万トン！初代の約16倍！光電子増倍管は約1万3000本！…えっ、1万3000本！？電球買いに行くだけで店員さんが腰抜かすレベルやろー！このド迫力のパワーアップが大正解だったんです。初代カミオカンデは1987年に大マゼラン星雲の超新星爆発から来たニュートリノを世界初観測して、小柴昌俊さんが2002年にノーベル物理学賞を受賞。スーパーカミオカンデは1998年に大気ニュートリノの観測から『ニュートリノ振動』を発見して、当時の所長の梶田隆章さんが2015年にノーベル物理学賞を受賞！今ならSNSで世界中に大拡散されとる大事件やさ。2020年からは純水にレアアースの一種を加えて新しい発見を目指しとるし、次は純水26万トン、光電子増倍管4万本のハイパーカミオカンデ計画も進んどるんだって。神岡の山の中から2回もノーベル賞につながる発見が生まれたなんて、世界に胸を張れる最高の自慢やさ！",
+    "text": "みおんの神岡ディープ！今日は神岡の原点ともいえる超大物、茂住宗貞のお話やさ。今で言うなら、まさに神岡鉱山の初代社長！この茂住宗貞さん、戦国時代の千五百五十九年から千六百四十二年にかけて、茂住や和佐保の銀山や銅山をぐいぐい開発して、鉱山の町としての土台をバッチリ築いた人物なんやさ。すごくない！？八十年以上も現場のトップを走り続けたってことやろー？今なら転職サイトもびっくり、終身名誉プレジデントとして表彰されるレベルやよね。神岡はもともと戦国時代に江馬氏の城下町だったのが、そのあと金森氏の領地になって、鉱山開発に本格的に力が注がれることになったんだって。その大プロジェクトを最前線でグイグイ引っ張ったのが宗貞さんなわけ。山奥の岩を掘り進めて、茂住や和佐保からキラッキラの銀や銅をざっくざく掘り当てたんだから、当時の人たちからしたら完全にスーパーカリスマ経営者やさ！もし宗貞さんが今の時代におったら、作業着を着こなしてバリバリ配信しながら、神岡の山には宝が埋まっとるぜってビジネス書を出してベストセラーになっとるかも。そんな初代社長が開拓してくれたおかげで、今の歴史ある神岡の町があるんだと思うと、めちゃくちゃ胸が熱くなるよね。神岡の誇り高き鉱山スピリットの始まり、ぜひ職場のみんなにも自慢したってな！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://www.icrr.u-tokyo.ac.jp/prwps/wp-content/uploads/Kamioka_01.pdf"
+      "https://kotobank.jp/word/神岡"
     ],
     "angle": {
-      "id": "kk-water",
-      "hook": "地下1000メートルに5万トンの水。初代の約16倍、光のセンサー1万3000本というスケール感"
+      "id": "mine-sadamune",
+      "hook": "戦国時代の茂住宗貞。銀山を開いた、いわば神岡の初代社長"
     }
   },
   "local": {
-    "text": "神岡図書館で、フランス刺繍の魅力を紹介する「Merry Christmas！作品展」が開催中やさ！期間が12月20日まで延長されたんだって。華やかな刺繍作品を間近で楽しめるチャンスやね。図書館の本を借りるついでに立ち寄ってみてはいかがでしょうか！",
+    "text": "神岡図書館で、明日十二月十七日に「ひだ電子図書館」おためしデーが開かれるよ！電子図書館の使い方や利用のコツを直接教えてもらえるんだって。スマホやタブレットで手軽に読書を楽しめるようになりたい人は、ぜひ気軽に立ち寄ってみまい！",
     "source_ids": [
-      27
+      29
     ],
     "source_urls": [
-      "https://www.city.hida.gifu.jp/soshiki/47/89515.html"
+      "https://www.city.hida.gifu.jp/soshiki/31/89668.html"
     ]
   },
   "segments": [
     {
-      "topic": "羽毛布団と毛布、どっちが上？実は「素材」で逆転する快眠の知恵",
-      "text": "冷え込む朝が続いてますね！みなさん、お布団ってどう重ねてます？「羽毛布団の上に毛布を掛けるのが一番暖かい」って聞いたことない？これ、信じ切っとると大失敗するかもしれんのやさ！えっ、うそでしょ！？って声が聞こえてきそうですが、実は毛布の素材で正解が真逆になるんです。人は冬でも寝とる間にコップ1杯分、約200ミリリットルもの汗をかきます。快適な布団の中は温度約33度、湿度約50パーセント。羽毛布団は体温を感じてふわっと膨らんで、暖かい空気の層を作ってくれる天才なんやさ。そこで重要なのが毛布の素材！アクリルやポリエステルみたいな合成繊維の毛布は、暖かさを逃がさないフタの役割が得意。でも汗を吸うのは苦手やから、肌に直接触れる羽毛布団の下に入れると蒸れて体が冷えちゃう！だから化学繊維の毛布は「羽毛布団の上」が正解やさ。ところが！綿やウール、カシミヤ、シルクみたいな天然繊維の毛布は真逆！汗をしっかり吸い取って、ウールなんて自ら発熱までしてくれます。だから肌に直接触れる「羽毛布団の下」に入れるのが大正解なんやさ！昔の綿布団の感覚のままだったり、素材を見ずに全部上に乗っけとったらおとましい…もったいないやさ！今夜寝る前に、毛布のタグを見てまい！家族にも「それ、素材で上下が変わるんやよ」ってドヤ顔で教えてあげてね！",
+      "topic": "豪雪の命の恩人！ガッタンゴー誕生の熱すぎる逆転劇",
+      "text": "そういえば、自転車といえば神岡の大人気アクティビティ、ガッタンゴー！廃線になったレールの突起や継ぎ目を自転車でガタゴト走るの、めちゃくちゃ楽しいよね。でも、ちょっと待って！そもそもなんで廃線のレールの上をマウンテンバイクで走ろうなんて思いついたんやろー？普通なら電車がなくなったら、線路はそのまま撤去されるのが当たり前やろー？実はここにとんでもない逆転劇があったんやさ！二千六年に神岡鉄道が廃線になったとき、町のシンボルでありルーツでもある線路をどうしても残したいって立ち上がった地元の人たちと、鉱山の町ならではの技術を持った鉄工所がタッグを組んだんだって。二千七年に実験走行が始まって、今では年間の利用者が四万人超え！二千二十三年には累計の乗車客数が五十万人を突破したんだよ！五十万人って、みおんのハードディスクの容量も追いつかんレベルの数字やさ！しかも町民が線路を残すことにここまで情熱を燃やしたのには、深い理由があったの。千九百八十一年の五六豪雪で道路も国鉄も全部ストップして町が陸の孤島になったとき、全線の約六十四パーセントがトンネルや橋梁だった神岡線だけが唯一運行を続けて、町民の命と暮らしを守り抜いたんだって。まさに町を救った命の恩人だった線路だからこそ、絶対になくしたくないって結束したわけ。地元鉄工所の技で二台のマウンテンバイクをガッチリ固定する専用フレームを作って特許まで取っちゃうなんて、神岡の町づくりパワー、本気ですごすぎやろー！",
       "source_ids": [
-        6,
-        9
+        3,
+        6
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhCpROKRR-8VxdU1OxJ3JcmbyhxbcmQgdWetCQHJZ1-AZ9laC4fawCSxYi6dQpsaRWvoz3YSX1c32jphgQ8uBZMvGJ3WJTqVJk0nVzdXaZbLIHL88O7_PLZtdH8PVcK1kdszjS",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyGbO3pCVjvC2Czdoo8r5E_mSMoIVjF8zWs87lEY-YBTk2qNziNN8tbUdTFv0GblxUvvf4t1Nausqr7WuVjciyRwo-0tcoLEPUUeMMXWP19W-PhxcEsAKr-U4mTOioznZGApiHybxiqV_5zKqEESc="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDLQsewy1oqn263eF5RLjRNdEyoB-tA0iG9rXYf_FLdBYpD3lzLVy5UambmVqL9qSE2vBE4qPVyvPndR21G9DH1zYKf9xMR9j8QATcGkZg0YYPwYk5emCO6A==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFt0ij27apsv3g32siAQx62RaqZ_zzWXFvKeVs0Uwd7CQvoNhoIAIfXxSsDB32OOppXRpk6CksNqEGUkJ8cZeXtKoi16IdAawvsHLmQ5EZtoIEAS04RNAm3qd0K5F8wUtPxQgFOhnFBJaMYY4cnLQ=="
       ]
     },
     {
-      "topic": "エアコン暖房はなぜ「下向き」が鉄則なのか？サーキュレーターと組み合わせる冬の節電科学",
-      "text": "お布団の話で温まったところで、お次は部屋全体の暖房のお話やさ！寒い日、エアコンをつけて「全然あったまらん！」って設定温度をピピッと上げてませんか？それ、電気代をドブに捨てるようなものかもしれんやさ！ダイキン工業の検証によると、エアコン暖房の風向きは「下向き」が鉄則なんだって。温かい空気は上に昇って、冷たい空気は床に溜まる物理の法則があるから、風を水平や上に向けると温風が天井直行便になっちゃうんです。結果、天井だけ南国で足元は南極！これじゃあ「頭熱足冷」でえらい…体が疲れてだちかんよね。風向きルーバーを下向きにして床に温風を届けるだけで、床から天井へ自然な対流ができて部屋全体がムラなく暖まるんです。足元が寒いからと温度を上げる代わりに下向きにするだけで体感温度が変わるし、設定温度を1度下げるだけで約10パーセントの節電になるんだって！風量も「弱」より「自動」が一番おトクやさ。さらに裏ワザ！サーキュレーターを置くなら「エアコンの対角線の床に置いて、天井やエアコンの吸込口に向けて斜め上」に送風するのが最強なんです！天井に溜まった熱気をかき混ぜて床へ押し戻してくれるんやさ。みおん、手も羽もないからサーキュレーター代わりにパタパタできんけど！今日の職場で「エアコンの風、下向きにしとる？」って得意げに話してみてね！",
+      "topic": "田んぼの巨石が国の名勝に！？江馬氏館跡庭園の奇跡",
+      "text": "線路を守り抜いた熱いお話のついでに、もう一つ、神岡の奇跡の歴史スポットをご紹介！神岡町殿地区の田んぼに、昔からぽつんと置かれていた巨大な石のお話なんだけど、これ聞いて腰抜かさんといてね。なんとその田んぼの石、国の名勝に大化けしたんやさ！もともと地元では「田んぼにある五つの大きな石は、江馬のお殿様の庭石や」って言い伝えがあったらしいの。みおん、最初それを聞いたとき「いやいや、昔話あるあるの盛りすぎエピソードやろー」ってツッコミそうになったんだけど、昭和五十一年からの発掘調査で調べたら、本当に五百年ほど前の中世の本格的な石組庭園と建物の跡がそのまま土の中から出てきたんだって！うそでしょ、言い伝えガチやったんけな！？しかも枯山水の石組や池に突き出た洲浜、月見台まであって、当時の京都の室町幕府のトップクラスの庭園文化がそのまま持ち込まれとったらしいの。戦国時代の江馬氏、めちゃくちゃハイセンスで教養人やないの！平成二十九年には国の名勝に指定されて、飛騨地方初、史跡と名勝の二重指定は岐阜県内でも初！さらに中世の武家館で庭園と会所をセットで復元した施設は、なんと全国で神岡だけなんだって。本能寺の変のあとに江馬氏が滅びて田んぼに埋め戻されたからこそ、奇跡的に五百年前の姿がタイムカプセルみたいに無傷で守られたんだとか。何気なく見とる身近な風景の下にも、とんでもないお宝が眠っとるかもしれんね！",
       "source_ids": [
         11,
-        13
+        12
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQNFaI00lgAXHJg5zCmNzXEki0T8etoDM5_vEevTW2QCobKactCz1-C1ph7kbNHUgllocq2jvm4Zl649cjw4rd3XmUm5R8pt9Z-CEX1fqa_iJzXEaEg3-_pyE5DiScTmlCdQA1_AJSmfs=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTopW02JkENR8OstBP8zqFO-fSE5T9Oybn35KPqnx8rCAtUvd2Rme2ObXHKCwGxFzELKcxIo_gSMGL-Q9VFc1HjtOldTj13xUu7S2mT2uztPmzUoqV7gQGWrfypHx2yTMrvn38IQk_K_2OHLhtqbgSopvBFPFOsVrZ-w=="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF84s-ENraS04xUBcX728ydC0LXxU-ASaH5KZWmVnj7KjHCai9ZNHPuOdWZPO1ZHCLddruv11hzZBxDfhWNacxZuuyjiYGPZztGjyiyFYe3qvlYFVynChojF0tjTHG70UjhA2oE6Q4wmU4NRS26-A==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOh1-I4GYghPQjTit5duYZoPm5oezVTpZTk9VW88x_zfbOZppAHvwLVV36jkQAr7vbVwoQTxfLGO4G_q_be7MmrjziluNHc_T-EsQsI19-v15OkupxaxywpcVeM9-JKHWniw=="
       ]
     }
   ],
-  "research": "岐阜県飛騨市神岡町の地域ラジオ放送用として、リスナーが家族や近所の方に思わず「へえ、そうだったのか！」と話したくなる身近な暮らしの疑問と工夫について、調査メモをまとめました。\n\n---\n\n### 1. 【家計の日】なぜ12月は値上げが落ち着いて見えるのか？今月の動向と調味料を無駄にしない家計の知恵\n\n* **疑問の背景・理由**  \n  帝国データバンクが2026年11月30日に公表した「食品主要195社」価格改定動向調査によると、2026年12月の飲食料品値上げは167品目にとどまり、前年同月（217品目）から50品目（23.0％）減少しました。単月で1,000品目を下回るのは5月以来7カ月ぶりで、年内で3番目に少ない水準です。ただし、年間累計では2万368品目に達し、2年連続で2万品目を突破する高止まりが続いています。  \n  今月の値上げ要因のトップは「原材料高」（93.9％）で、次いで中東情勢を受けた原油高による「エネルギー」（76.4％）や「物流費」（70.7％）などが続いています。今月値上げされた167品目のうち、実に132品目がマヨネーズなどの「調味料」に集中しています。\n* **具体的な数字と家計の比較・工夫**  \n  一見落ち着いている12月ですが、年明けの2027年4月までに予定されている値上げは既に4,144品目（前年同時期の翌年予定数1,044品目の約4倍ペース）判明しており、春先にかけて再び値上げラッシュが予想されています。  \n  今月値上がりしたマヨネーズなどの半固形調味料は、容器の側面に残った分を合わせると約5〜10％が無駄になりがちです。家計の工夫として、使い終わりそうなチューブ容器はハサミで半分にカットし、ミニスパチュラ（ゴムベラ）で集めると大さじ1〜2杯分（約15〜30g）をしっかり使い切ることができます。また、計量スプーンで油分やマヨネーズを量る際は、あらかじめスプーンを軽く水にくぐらせておくことで表面張力により調味料がスプーンにこびりつかず、きれいに落とせて無駄がなくなります。\n* **意外な点**  \n  12月の品目数が少なく見えるのは、食品メーカーが年末商戦期の消費者の買い控えを警戒して改定を避ける傾向があるためです。油断して買いだめを怠ると、年明け1〜2月の再値上げの波に直面することになります。\n* **歴史の裏話**  \n  チューブ入りマヨネーズが日本で登場したのは1958年のこと。それまではガラス瓶入りが主流でしたが、スプーンですくう際に空気に触れて酸化が進みやすかったため、空気が入りにくい多層ポリエチレンの押し出し式チューブが開発され、食品の長期保存と使いやすさが飛躍的に進化しました。\n* **出典・根拠**  \n  帝国データバンク「『食品主要195社』価格改定動向調査 ― 2026年12月 / 2027年」（2026年11月30日発表）\n\n---\n\n### 2. 羽毛布団と毛布、どっちを上に重ねるのが暖かい？実は「素材」で逆転する快眠の知恵\n\n* **疑問の背景・理由**  \n  「羽毛布団の上に毛布を掛けるのが正しい」と耳にしたことがある方も多いはずです。羽毛布団は体温を感知して羽毛が膨らみ、空気をたっぷり抱き込んで保温層（デッドエア）を作ります。羽毛布団の上に毛布を重ねると、その暖かい空気を逃がさない「フタ」の役割を果たすため、羽毛本来の保温力を引き出すことができます。\n* **具体的な数字と素材の比較**  \n  人は冬でも就寝中にコップ1杯分（約200ml）の寝汗をかきます。布団の中が快適に保たれる温度は約33℃・湿度約50％とされています。  \n  ここで重要なのが**毛布の素材による使い分け**です。\n  * **アクリルやポリエステルなどの合成繊維毛布**：保温性は高いものの吸湿性が低いため、肌に直接触れる位置（羽毛布団の下）に入れると汗を吸えず蒸れて冷えの原因になります。そのため、**「羽毛布団の上」**に掛けて熱を閉じ込めるフタにするのが正解です。\n  * **綿・ウール・カシミヤ・シルクなどの天然繊維毛布**：吸湿性・調湿性に優れ、ウールなどは汗を吸って自ら熱を発する「吸着熱」を持ちます。そのため、**「羽毛布団の下（肌に触れる内側）」**に掛けることで汗を吸い取り、蒸れずに暖かさをキープできます。\n* **意外な点**  \n  「毛布はすべて羽毛布団の上」が一律の正解ではなく、**化学繊維なら上、天然繊維なら下**と、素材によって上下の正解が完全に逆転します。\n* **歴史の裏話**  \n  かつて日本の寝具の主流だった綿（木綿）布団は羽毛ほど体に密着しなかったため、隙間風を防ぐために「綿布団の下に毛布を敷く」のが長年の常識でした。昭和後期から平成にかけて羽毛布団が普及した際、昔ながらの重ね方をして「羽毛布団なのに暖かくない」と感じる人が相次いだことから、寝具メーカーが素材や構造の研究を進めて現在の使い分けが広く周知されるようになりました。\n* **出典・根拠**  \n  寝具メーカー・西川株式会社「みんなの眠ラボ：毛布は、羽毛布団の上下どちらに掛けるのがおすすめ？」、西川ストア「解決! 皆様からのご質問（羽毛布団と毛布の使い方）」\n\n---\n\n### 3. エアコン暖房はなぜ「下向き」が鉄則なのか？サーキュレーターと組み合わせる冬の節電科学\n\n* **疑問の背景・理由**  \n  神岡の厳しい寒さのなかで暖房をつける際、エアコンの風向きを「水平」や「上向き」にしていませんか？空気は「温かい空気は上へ昇り、冷たい空気は床付近に溜まる」という物理的性質を持っています。エアコンの風を水平に出してしまうと、温風がすぐに天井付近へ上がってしまい、床付近に「冷気だまり」ができたままになります。\n* **具体的な数字と機器の比較**  \n  空調メーカーのダイキン工業の検証によると、エアコン暖房は**風向きルーバーを下向き**に設定して床面に向けて温風を吹き出すことで、床から天井へと自然な対流が生まれ、部屋全体がムラなく暖まります。足元が寒いからと設定温度を上げる代わりに、風向きを下にするだけで体感温度が大きく変わります。暖房の設定温度を1℃下げるだけで約10％の省エネ効果があるとされています。  \n  また、風量は「弱」や「微風」にするよりも「自動」にする方が、短時間で設定温度まで部屋を暖めたのち最小限の電力で保温するため、電気代を抑えられます。\n* **意外な点（サーキュレーターの向き）**  \n  冷房時のサーキュレーターはエアコンの風下から部屋全体に向けて水平に回すのが一般的ですが、暖房時は**「エアコンの対角線上の床に置き、天井やエアコンの吸込口に向けて斜め上へ送風する」**のが効果的です。天井付近に溜まった熱気をかき混ぜて押し下げることで、足元の冷気だまりを一気に解消できます。\n* **歴史の裏話**  \n  かつてのエアコンは温風を部屋全体に遠く飛ばすことばかり重視していましたが、床面温度と天井温度の温度差（垂直温度ムラ）が5℃〜10℃近く生じる「頭熱足冷」が課題でした。近年では床面の温度を赤外線センサーで測り、壁に沿わせて温風を真下へ届ける「垂直気流」技術が開発されるなど、空気力学の工夫が日々進化しています。\n* **出典・根拠**  \n  ダイキン工業株式会社「エアコン節電情報」「エアコンの電気代を節約する方法」\n\n---\n\n### 4. なぜ美濃和紙は1000年経っても破れないのか？洋紙の10倍長い繊維と水に耐える科学\n\n* **疑問の背景・理由**  \n  私たちの身の回りにあるコピー用紙やノートなどの洋紙は、数十年から100年ほど経つと黄色く変色してボロボロになります。一方、岐阜県が世界に誇る美濃和紙は、奈良の正倉院に納められた大宝2年（702年）の美濃国の戸籍用紙が、1300年以上経った現在でも虫食いも少なく文字が鮮明に読める状態で保管されています。\n* **具体的な数字と製法の比較**  \n  この圧倒的な耐久性の理由は、原料植物の**繊維の長さ**と**中性製法**にあります。\n  1. **繊維の長さ**：洋紙に使われる木材パルプの繊維長はわずか約1〜3ミリメートルです。対して美濃和紙の主原料である楮（コウゾ）の靭皮繊維は**約10〜15ミリメートル**と、洋紙の数倍から十倍以上もの長さがあります。\n  2. **流し漉きと「ねり」**：トロロアオイの根から採る粘液（ねり）を混ぜて水中で繊維を均一に分散させ、職人が縦横に揺り動かす「流し漉き」によって、長い繊維同士が立体的に強固に絡み合います。\n  3. **歩留まり4％の純度**：美濃和紙の里会館の資料等によると、100kgの楮の原木を蒸して皮を剥ぎ、アクや不純物を徹底的に取り除いた結果、最終的に紙になる繊維は**わずか4kg程度（歩留まり約4％）**しか残りません。\n  また、近代の洋紙は定着剤として硫酸アルミニウムなどを使う酸性紙が多く、自らの酸で自己崩壊（加水分解）しますが、伝統和紙は薬品に頼らず植物灰などのアルカリ性・中性で処理するため、紙自体が劣化しません。\n* **意外な点**  \n  和紙は乾燥状態だけでなく、実は「水」に対しても驚くほど強い性質を持っています。長い繊維が絡み合っているため、水に浸してもバラバラにならず、乾かせば元の強度と平滑さを取り戻します。\n* **歴史の裏話**  \n  火災が頻発した江戸時代の町では、商家は火事になると最も大切な帳簿である「大福帳」を持って逃げるのではなく、なんと**店舗の「井戸」に投げ込んで火から守っていました**。美濃和紙で作られた大福帳に墨で書かれた文字は水に濡れても滲まず、紙も溶けないため、鎮火後に井戸から引き上げて陰干しすれば元通り読めたという、先人の生活の知恵が残されています。\n* **出典・根拠**  \n  美濃和紙の里会館「美濃和紙の歴史」、古川紙工「美濃和紙について」、美濃市「美濃和紙の概要・歴史」\n\n---\n\n#### 【番組用3択クイズコーナー案】（美濃和紙の話題より）\n\n* **問題**  \n  「岐阜の伝統工芸『美濃和紙』は、驚くほど丈夫で水にも強いことで知られています。では、火事が多かった江戸時代、商家の商人たちが火事のときに最も大切な帳簿（大福帳）を守るためにとった、驚きの行動とは次のうちどれでしょう？」\n  * 1番：屋根の上に放り投げた\n  * 2番：井戸の中に投げ込んだ\n  * 3番：土の中に深く埋めた\n* **正解**  \n  **2番：井戸の中に投げ込んだ**\n* **解説トーク**  \n  美濃和紙の繊維は10ミリ以上と長く強固に絡み合っているため、水に濡れても紙が溶けて崩れることがありません。さらに墨の炭素の粉末は水に溶けないため、井戸の底に沈めて火災から守り、火が消えたあとに引き上げて乾かすと元通り読めたそうです。現代のコピー用紙では絶対に真似できない、岐阜が誇る和紙の超ハイテク技術ですね！",
+  "research": "岐阜県飛騨市神岡町の地域ラジオ向けに、地元の歴史や町の知られざる魅力を掘り起こした調査メモを作成しました。家族団らんの場で思わず「へえ、そうだったのか！」と話したくなる疑問を4件まとめ、そのうち1件に3択クイズを付けています。\n\n---\n\n# 飛騨市神岡町 地域ラジオ用調査メモ「地元の歴史・まちの発見」\n\n---\n\n### 【第1話】なぜ廃線のレールを自転車で走る『ガッタンゴー』が生まれたのか？\n**〜全国の廃線跡をうらやましがらせた「奥飛騨の地下鉄」逆転劇〜**\n\n* **理由：**  \n  2006（平成18）年に神岡鉄道が廃線となった際、「町のシンボルでありルーツでもある鉄路をなんとか残したい」と立ち上がった地元有志と、鉱山町ならではのモノづくり技術を持つ町内の鉄工所が協力し、鉄道車両に代わってレールの上を自走できる乗り物を生み出したのが始まりです。\n* **具体的な数字や比較：**  \n  神岡鉄道は全線（約19.9km）の**約64％がトンネルや橋梁**で占められ、かつては「奥飛騨の地下鉄」と呼ばれていました。2007年の実験走行からスタートしたレールマウンテンバイク「ガッタンゴー」は、今や年間利用者が4万人を超え、2023年には**累計乗車客数が50万人を突破**しました。全国各地にある廃線跡利活用の先駆け・成功モデルとして知られています。\n* **意外な点：**  \n  ただの自転車ではなく、地元鉄工所と試行錯誤して開発したオリジナルフレームで2台のマウンテンバイクを強固に固定しており、特許も取得しています。車輪がレールの継ぎ目を渡るたびに、本物の列車と同じ「ガタンゴトン」という心地よい衝撃と音が体にダイレクトに伝わる仕組みです。\n* **ちょっとした歴史の裏話：**  \n  町民が線路を残すことにここまで情熱を注いだ背景には、昭和56（1981）年の「五六豪雪」があります。当時、猛烈な豪雪により国鉄高山線も幹線道路も寸断され、神岡が陸の孤島と化す中、唯一トンネルの多い神岡線だけが運行を続け、食料や生活を守る生命線となりました。神岡鉄道は町民にとって単なる移動手段を超えた「命の恩人」だったからこそ、廃線後も撤去させまいと結束したのです。\n* **根拠・出典：**  \n  飛騨市公式ウェブサイト「『ガッタンゴー』の乗車客数が50万人を突破しました」／NPO法人神岡・町づくりネットワーク「ガッタンゴー 誕生の経緯」\n\n---\n\n### 【第2話】田んぼの巨大な石が国指定名勝に！？\n**〜戦国武将・江馬氏の館跡庭園が現代によみがえった奇跡〜**\n\n* **理由：**  \n  神岡町殿（との）地区には、室町時代から戦国時代にかけて北飛騨を支配した武将・江馬（えま）氏の居館（下館）がありました。江戸時代以降は一面の水田になっていましたが、地元住民の間で代々**「田んぼの中にある5つの大きな石は、江馬の殿様の庭石だ」**という言い伝えが語り継がれていました。昭和51年からの発掘調査でその伝承が事実と判明し、土の中に埋もれていた中世の本格的な石組庭園と建物跡が姿を現しました。\n* **具体的な数字や比較：**  \n  昭和55年に国の史跡に指定され、平成29（2017）年には「江馬氏館跡庭園」として**国の名勝に指定**されました。名勝指定は飛騨地方初、史跡と名勝の「二重指定」は岐阜県内で初となる快挙です。中世（約500年前）の武家館において、**庭園とそれを鑑賞する建物（会所）をセットで復元した施設は全国で神岡だけ**です。\n* **意外な点：**  \n  山深い飛騨の地にありながら、枯山水の石組や池に突き出た洲浜（すはま）、月見台など、当時の京都・室町幕府の最高峰の庭園文化がほぼそのまま持ち込まれていました。当時の江馬氏が単なる山岳武士ではなく、京都の中央文化に通じた非常に高い教養と財力を持っていた証拠です。\n* **ちょっとした歴史の裏話：**  \n  江馬氏は本能寺の変（1582年）の直後、飛騨の覇権をめぐる戦いに敗れて歴史から姿を消しました。しかし、館が破壊された後に水田として埋め戻されたことで、皮肉にも後世の開発や改変から守られ、500年前の庭石の配置が奇跡のタイムカプセルのようにそのまま残ることになりました。\n* **根拠・出典：**  \n  飛騨市公式ウェブサイト「史跡 江馬氏館跡公園」／岐阜県公式ホームページ「江馬氏館跡庭園」（文化伝承課）\n\n---\n\n### 【第3話】なぜノーベル賞の実験施設は神岡の地下に？\n**〜「第3候補」から世界一へ上り詰めた大逆転劇〜**\n\n* **理由：**  \n  スーパーカミオカンデが神岡鉱山の地下1,000m（池の山直下）に作られたのは、宇宙から降り注ぐニュートリノを観測するためです。ニュートリノは地球すら通り抜けますが、地表では他の宇宙線（ミューオンなど）が多すぎてノイズになります。上部にある1,000mの岩盤を「天然の盾」にすることで、宇宙線ノイズを地上の約10万分の1に激減させることができるためです。\n* **具体的な数字や比較：**  \n  地下1,000mに掘られた空洞は、直径約39m・深さ約41m（10階建てビルに匹敵）という世界最大級のスケールです。タンクには**5万トンもの超純水**が蓄えられ、壁面には月面の懐中電灯の明かりすら捉える世界最大口径（直径50cm）の光センサーが1万本以上並んでいます。神岡の山は極めて硬い「飛騨片麻岩」で構成されていたため、これほど巨大な空洞を掘っても崩れずに維持できました。\n* **意外な点（歴史の裏話）：**  \n  実はカミオカンデ計画当初、**神岡鉱山は「第1候補」ではありませんでした**。東大の研究チームが最も有力視していたのは岩手県の「釜石鉱山」で、第2候補が「恵那山トンネルの調査坑」、神岡鉱山は「第3候補」だったのです。しかし上位の候補地で諸条件の折り合いがつかない中、神岡鉱山（三井金属）の地元責任者が東大の申し入れに対して「ダメだ」と断らず、前向きに受け入れを決断したことで神岡での建設が実現しました。\n* **根拠・出典：**  \n  東京大学宇宙線研究所「5分でわかるスーパーカミオカンデ」／ひだ宇宙科学館 カミオカラボ公式コラム「なぜ 神岡鉱山なの」\n\n---\n\n### 【第4話】JRよりずっと狭い！？ かつて神岡を走った「線路幅61cm」のミニ鉄道\n**〜馬車から始まった神岡軌道の驚きの歴史〜**\n\n* **理由：**  \n  かつて神岡には、国鉄神岡線（後の神岡鉄道）が開通する前に、富山方面と神岡を結ぶ「神岡軌道」と呼ばれる軽便鉄道が走っていました。急峻な山岳地帯に敷設するため、そして神岡鉱山の坑道内を走るトロッコと直接規格を統一して鉱石を効率よく運ぶために、極端に幅の狭い線路が採用されました。\n* **具体的な数字や比較：**  \n  JR高山本線などの一般的な在来線のレール幅（軌間）は1,067mm（新幹線は1,435mm）ですが、神岡軌道のレール幅は**わずか610mm（約61cm）**しかありませんでした。このミニサイズの線路でありながら、神通川には水面からの高さ57m・全長294mという長大かつスリリングな鉄橋が架けられていました。\n* **意外な点：**  \n  神岡軌道のルーツは、明治43（1910）年に誕生した**「馬車軌道」**です。初期はレールの上を本物の馬が貨車を引いていました。昭和に入って小型ディーゼル機関車などに切り替わり、鉱石や資材だけでなく、昭和37（1962）年まで客車をつないで一般の町民や学生などの乗客も運んでいました。\n* **ちょっとした歴史の裏話：**  \n  昭和41（1966）年に国鉄神岡線が開通したことで神岡軌道はその役目を終えて廃止されましたが、険しい山を克服して物資を運ぶ「鉄道への情熱」は、国鉄神岡線、三セク神岡鉄道、そして現在のガッタンゴーへと、今も神岡の地に受け継がれています。\n* **根拠・出典：**  \n  三井金属修史論叢「奥飛騨の交通発達史」／飛騨市公式「鉱都・神岡の歴史と文化」資料／神岡町史通史編\n\n---\n\n## 3択クイズコーナー（第3話より）\n\n**【問題】**  \nノーベル物理学賞の研究成果を生み出し、世界中から科学者が集まる神岡町の「スーパーカミオカンデ（前身：カミオカンデ）」。  \n実は計画が立ち上がった当初、実験施設を作る候補地として神岡鉱山は「第3候補」でした。では、当時もっとも有力視されていた「第1候補」の場所はどこだったでしょうか？\n\n* **① 岩手県の「釜石（かまいし）鉱山」**\n* **② 栃木県の「足尾（あしお）銅山」**\n* **③ 愛媛県の「別子（べっし）銅山」**\n\n---\n\n**【正解】**  \n**① 岩手県の「釜石鉱山」**\n\n**【解説】**  \n当時、東大の研究グループが最初に計画していた最有力候補地は岩手県の釜石鉱山、第2候補は中央道・恵那山トンネルの調査坑でした。神岡鉱山は3番目の候補だったのですが、上位2つの候補地で受け入れの了解が得られず、神岡鉱山側が「ダメだ」と言わずに引き受けたことから神岡への建設が決まりました。もし最初の候補地ですんなり決まっていたら、「カミオカンデ」ではなく「カマイシカンデ」という名前になっていたかもしれません。神岡鉱山関係者の英断が、ノーベル賞を生む歴史の転換点となったのです。",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%BE%8E%E6%BF%83%E5%92%8C%E7%B4%99+%E3%81%AA%E3%81%9C+1000%E5%B9%B4+%E7%A0%B4%E3%82%8C%E3%81%AA%E3%81%84+%E7%B9%8A%E7%B6%AD+%E3%83%88%E3%83%AD%E3%83%AD%E3%82%A2%E3%82%AA%E3%82%A4&client=app-vertex-grounding&safesearch=active\">美濃和紙 なぜ 1000年 破れない 繊維 トロロアオイ</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%BE%BD%E6%AF%9B%E5%B8%83%E5%9B%A3+%E6%AF%9B%E5%B8%83+%E9%A0%86%E7%95%AA+%E8%A5%BF%E5%B7%9D+%E4%B8%8A+%E4%B8%8B+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">羽毛布団 毛布 順番 西川 上 下 理由</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%B8%9D%E5%9B%BD%E3%83%87%E3%83%BC%E3%82%BF%E3%83%90%E3%83%B3%E3%82%AF+%E9%A3%9F%E5%93%81+%E5%80%A4%E4%B8%8A%E3%81%92+12%E6%9C%88+%E5%93%81%E7%9B%AE%E6%95%B0+2024+OR+2025&client=app-vertex-grounding&safesearch=active\">帝国データバンク 食品 値上げ 12月 品目数 2024 OR 2025</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%A8%E3%82%A2%E3%82%B3%E3%83%B3+%E6%9A%96%E6%88%BF+%E9%A2%A8%E5%90%91%E3%81%8D+%E4%B8%8B%E5%90%91%E3%81%8D+%E3%82%B5%E3%83%BC%E3%82%AD%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC+%E7%9C%81%E3%82%A8%E3%83%8D+%E3%83%80%E3%82%A4%E3%82%AD%E3%83%B3&client=app-vertex-grounding&safesearch=active\">エアコン 暖房 風向き 下向き サーキュレーター 省エネ ダイキン</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AB%E3%83%9F%E3%82%AA%E3%82%AB%E3%83%B3%E3%83%87+%E3%81%AA%E3%81%9C%E7%A5%9E%E5%B2%A1+%E9%89%B1%E5%B1%B1+%E5%9C%B0%E4%B8%8B+%E5%B2%A9%E7%9B%A4+%E5%AE%87%E5%AE%99%E7%B7%9A+%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&client=app-vertex-grounding&safesearch=active\">スーパーカミオカンデ なぜ神岡 鉱山 地下 岩盤 宇宙線 東京大学</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%B1%9F%E9%A6%AC%E6%B0%8F%E9%A4%A8%E8%B7%A1+%E9%A3%9B%E9%A8%A8%E5%B8%82+%E7%A5%9E%E5%B2%A1+%E5%BA%AD%E5%9C%92+%E5%9B%BD%E6%8C%87%E5%AE%9A%E5%8F%B2%E8%B7%A1+%E7%89%B9%E5%BE%B4&client=app-vertex-grounding&safesearch=active\">江馬氏館跡 飛騨市 神岡 庭園 国指定史跡 特徴</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%83%AC%E3%83%BC%E3%83%AB%E3%83%9E%E3%82%A6%E3%83%B3%E3%83%86%E3%83%B3%E3%83%90%E3%82%A4%E3%82%AF+%E3%82%AC%E3%83%83%E3%82%BF%E3%83%B3%E3%82%B4%E3%83%BC+%E7%A5%9E%E5%B2%A1+%E8%AA%95%E7%94%9F+%E6%AD%B4%E5%8F%B2+%E5%88%A9%E7%94%A8%E8%80%85%E6%95%B0&client=app-vertex-grounding&safesearch=active\">レールマウンテンバイク ガッタンゴー 神岡 誕生 歴史 利用者数</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%A5%9E%E5%B2%A1%E8%BB%8C%E9%81%93+%E9%A6%AC%E8%BB%8A%E9%89%84%E9%81%93+%E8%BB%BD%E4%BE%BF%E9%89%84%E9%81%93+%E9%89%B1%E5%B1%B1+%E6%AD%B4%E5%8F%B2+%E9%A3%9B%E9%A8%A8%E5%B8%82&client=app-vertex-grounding&safesearch=active\">神岡軌道 馬車鉄道 軽便鉄道 鉱山 歴史 飛騨市</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkfQMBuW0lnre-4jUQc3p_RH-schlw3iXjIa9Hk0FBaVcaX6FZzhblc1Z1Gzu6S1Tms0hsPqp2Yma3RCh-MYIDhuugJQ8zKL7o9oRFycNo_9YVou40oUSqvr9-i_5m9FrrLC_jpQRN7oS2lOtvvzFI",
-          "title": "tdb.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7fJ9GHmnovlyPnYDe6xpmXjU5ygc8qWAJuVJybaaXJT0EjXXnmjh26BxYTnklzXmonhQg0HAjUf7vJrNE61yCLp18YrTqKzvESiLXA4922vLz_Hkjjvhd2g==",
+          "title": "furusato-tax.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKPyw_qtGYfSN7KVP29isllaWiYNF3Z0yjLjZL2XiZV-UTvsZowYM-uE-051-TbhdlFhlG0Y4XzMg8S6-5rsJInM4ygdXXJFhmQEkq2WZCmSWITju0G0uinwslju24ScTwlw==",
-          "title": "kyodonewsprwire.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDLQsewy1oqn263eF5RLjRNdEyoB-tA0iG9rXYf_FLdBYpD3lzLVy5UambmVqL9qSE2vBE4qPVyvPndR21G9DH1zYKf9xMR9j8QATcGkZg0YYPwYk5emCO6A==",
+          "title": "rail-mtb.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRkYyxHR08vyTt97NW1zynZZB0O5ogvU0GO69PFwRqqs96v1sfPfK3XgTBChT-13WwxLvH4ABlBEsD_WTRGcneH-EA_H800ylu98ng5QggB6onweg3ireMn6TsCljXnXF14BvZJrY-E6L8WRNtHJ37-6OddmPbezs=",
-          "title": "biggo.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLNp1NnPyb149jCRtgj078hRfqi9kNHgnlhf9irOkKq5q6lcaXUi0JjhQ1yjt5HJZCHOZMxAc7NhzfLelS2lUxXndGV-iCVNNtAd3CqweNVw91WgBvp9bGC-fAHfOGrVo4SQHTkXk154IbjtkdC1AGSSk=",
+          "title": "hatenablog.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWRjR1_QIZbWBLaA1f4BeO-RAWsi7v_Z1lWTOn_Zy9c3F8eaFi42ItSRVJnsTHPvdLe7_06PCOywx7fkM-ArscMmsuzmprdOifsBUaTnhdBI0S2PkTnF22eWSqpQ==",
-          "title": "metheme-bed.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkoGv20UFGJ1ApUwYi8MEy2xS588CyfrR9J1UsXJq8kRk0lql7itQ-odaMJzK-wgGU4PUgI21x0HfvQcbB-c5BdNWPFnjPnmen3r2GElxlHHodqsXnG6A6iQ==",
+          "title": "jcci.or.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhCpROKRR-8VxdU1OxJ3JcmbyhxbcmQgdWetCQHJZ1-AZ9laC4fawCSxYi6dQpsaRWvoz3YSX1c32jphgQ8uBZMvGJ3WJTqVJk0nVzdXaZbLIHL88O7_PLZtdH8PVcK1kdszjS",
-          "title": "nishikawa-store.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFt0ij27apsv3g32siAQx62RaqZ_zzWXFvKeVs0Uwd7CQvoNhoIAIfXxSsDB32OOppXRpk6CksNqEGUkJ8cZeXtKoi16IdAawvsHLmQ5EZtoIEAS04RNAm3qd0K5F8wUtPxQgFOhnFBJaMYY4cnLQ==",
+          "title": "city.hida.gifu.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxjOUlXef8bpgTWW9SS1wAbqkQfLgdqZhaFUoJj7HNNuzNsvg8P3kkySDdJC_dighXibVZU6bPU3C0RAk61jejgcfkwED-QdseZqBSFTDCQhvPtahrxwWySFseEVj6sbo=",
-          "title": "watakyu-kaimin.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrmFFHJHlmkxd-Qe1_234HCnHn3Nzmmn3ugZ4-mDdfkwIgEIus8NQTD9tdoWe4pnRQpjob-ofwgzfNYrl2xY1xyzGy6mcnxr5XONLn8dt2k2sxXkTpWFXVfjEdp26eAtn5",
+          "title": "ismedia.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrXJUHzzimBFNfoB-NqX1wW8Y__u3uDgFfo7228bpoGce4txXg0ewRklu2mQxhccDgoNTts-0aevYj75WqeMH9UcGFN58tEXw-BOpL",
-          "title": "sheets.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3uby0aSB9q3rNFrILcWv4Q4BDNQV-ODFhoZKM196Y6OsaFka_dda_T_UGnQBgdYxPbXGd0hhqzHKvhf_SVqE_BnmjgBE-09jT7eFXRxDm6B1uZGMyRyApxmM=",
+          "title": "1242.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyGbO3pCVjvC2Czdoo8r5E_mSMoIVjF8zWs87lEY-YBTk2qNziNN8tbUdTFv0GblxUvvf4t1Nausqr7WuVjciyRwo-0tcoLEPUUeMMXWP19W-PhxcEsAKr-U4mTOioznZGApiHybxiqV_5zKqEESc=",
-          "title": "nishikawa1566.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmX65NR6dETCtrSdzhqijibdxYtD8NqOdo3vLsbznGHEAf8EGy88qTF6HjqQiH6CFBPwEzrRxp93scGB_T7kBsHq4nK3NEDrZ0X7wKJ2EdmCHOdZzlazLgHQ==",
+          "title": "hida-kankou.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLTvlMtInXihk6DaJPcwGeyV1ZEuoqpy-R-IwEDYOx96rSsHnHjnOEPrN_JC9gcDHuZ2QIQMSdtZdE3SX4vtZagv8CnsLhsz2EmzkDChbX0wXkkVf6obMJu4XzvuHHjbMp1A==",
-          "title": "sakuramichi3776.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwfbW5Xgjv42veT5qtmk5WKEN90Y1lMyi5PC2kI7Wkg3SYJ3HA_qQiJ-PutlYSm1anwFwkMz8TpAvWlOGxS0ILQK6aJfJFcSAp-UQQ3_JBY84WH556xhM2wv8k708Aloa0LY7pbclLPOuyXUhYBj8=",
+          "title": "city.hida.gifu.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQNFaI00lgAXHJg5zCmNzXEki0T8etoDM5_vEevTW2QCobKactCz1-C1ph7kbNHUgllocq2jvm4Zl649cjw4rd3XmUm5R8pt9Z-CEX1fqa_iJzXEaEg3-_pyE5DiScTmlCdQA1_AJSmfs=",
-          "title": "daikin.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF84s-ENraS04xUBcX728ydC0LXxU-ASaH5KZWmVnj7KjHCai9ZNHPuOdWZPO1ZHCLddruv11hzZBxDfhWNacxZuuyjiYGPZztGjyiyFYe3qvlYFVynChojF0tjTHG70UjhA2oE6Q4wmU4NRS26-A==",
+          "title": "city.hida.gifu.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLmqW8dpB3HR0t9uzgWg-6AAQ_KPvFvZXPdSRAUraoz_VzO1J0FiNj9ja6gF6MCC5IodzJe7LgvAuKEyPy9iNXKHMd-xGU4np7K3wZWEvmZacZRUigsjI4-FWhvA8XrWid0zUhdyILWD83uCDCv2d3VwJzNqzFTA==",
-          "title": "daikin-hvac-tokyo.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOh1-I4GYghPQjTit5duYZoPm5oezVTpZTk9VW88x_zfbOZppAHvwLVV36jkQAr7vbVwoQTxfLGO4G_q_be7MmrjziluNHc_T-EsQsI19-v15OkupxaxywpcVeM9-JKHWniw==",
+          "title": "gifu.lg.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTopW02JkENR8OstBP8zqFO-fSE5T9Oybn35KPqnx8rCAtUvd2Rme2ObXHKCwGxFzELKcxIo_gSMGL-Q9VFc1HjtOldTj13xUu7S2mT2uztPmzUoqV7gQGWrfypHx2yTMrvn38IQk_K_2OHLhtqbgSopvBFPFOsVrZ-w==",
-          "title": "daikin.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElisnCJQy3dbbEipaqXrKB8Wa5KydyrkCGxuL0zOZj420lQPfncJZE0M_bCS0CC87FlxL9gJExi0-b7CFrS0QdxuJgmoUeUY9sueAAneg=",
+          "title": "meien.gr.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOPc8Dp03Q0SyqHjMYWFcjfyeehpFARk8jclvr56ktgcsukfHw4ZVlvtp4JlZPBAZOCISex51KJAgN6amcDB3o2UY7M27A23zlQeHohQM6W5acTUGeY1TWqxm_bm-1o5L-s0QZ",
-          "title": "daikin.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGE3ac_UL8F18kIlW2Kv-ZRc-xs2S8AoOPPWAXTq1ifSR7M8yLTmcG5KI7v--edfAf9t-5w6ZMS7QqeJTvmBcKL7r1MWIFAhkyDiCvuOyfBR_WJJFOlw60lifT0my6kxG26HnBK3pVchOI=",
+          "title": "jalan.net"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqkcOxUa7WTOWsHvYY_gmY33dbelkYdMnoyqBhuZSB66yMQObEUhL5kFwTYjSR2a9gI6F3dAt-gv33M6tmSBVgylx5sYIRuljKQZ79InMNKRvzx7TOSvkv",
-          "title": "e-mtec.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELIfqwcvGipkTiqgLwDT7HZNLStTUMUPonRhfl4Ig9fmeBj8lAdDVvLEES2dU6i8wg4WL7rzboBT1ca2Zx8x-g64PNoXZypEIl4TtWntW7DZSzgCI1EIBcaWntSk7HY0Q64yrb6rM=",
+          "title": "u-tokyo.ac.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8KZYtWvuJYmYeH_PIpxBzezYxIlzDt0RwIjUlsw8jyXim0ALjeiNCCpO0F__SoyDZBgFaF0XRnr0H27hMQytG0pFYJT3Vd7uYrn2Gv7wJnffxEGg5_g-lYCT1VZftnxyJ3TVjwGg5nfTh6oYG91_uAubH6mzTqEN_ZqA=",
-          "title": "yahoo.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2FSTTODnE42WpLu4DuaGWI3kDndzPML-mTXFq9MM0ArwgBaXPGKuEglWJUD-WVoesDZ3uT39KzqmKay6joGqp7dQLedr__pNIcfweGYJiJaHXE6h2j2Gz-Mcg6xG-inM5mZRCI5YoRz1-",
+          "title": "jcmanet.or.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEd9J2guNu3Cqi2SYLLZcFxGJgi4sTQiZpjz-UT0eFCJyt16CjpgpEw59zztd4WP54waiRjZwWUuvSUsz7MeSsX-2PTTE5OdxekmUIgFyfB7zCPmObHV3nF67EjNWs3jySs7foom6cy0La6NZ--q4Hq0a4=",
-          "title": "daikincc.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh0dz261Gy1-ojuLoxRxaXJbBnw18Z5nHrNJYVCVEFAzjzPmq83tPOxbazg2JlKaWEtIAlBk_J4-dMcFnHl4PAaUJweZnnjqnl0KGpl17lRhDl45EfWbnfHNRI1HY1ggdfEShnjhmEyikpHvknjEyl-gxPP6TEqQ==",
+          "title": "u-tokyo.ac.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgbk1_ic0gPtx4a4ePzz3_BP6sNv8YZiwB0dej5BFNzDQ4mtg_Cmw7Q_ijYx72llz21c8cSmT408NU88NwC5pWZFD8ZtZbVBMcISXccrTxANswZw_HgLvfJC6Qr-WLNWInvBtQdg==",
-          "title": "resol-hotel.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlY293Ae1PMWxBvkYgv8MI0zoJQGhmzXWK0lKT_cHkmkVG4gupUWL_vJly2k9-kkmmU5tcDgjqqNzU_t31dKkS-h6ivW12Ab-aUUVW_CAs9ZibOnsD7UvrshmqachCfS8enemZHYHr53H4kUJ98rRP_90haS8UXv8DVihGUA==",
+          "title": "geo-gifu.org"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4Cjac3Z8gMpa5BK-EJJi2skfIqjs7dlDJBO_rnySrL-hXrIN62rzeYX765ugkSoKVLTrnjW2uOOvWRBhuHQcDpmtcgOb_ejVj9G87949hHHjM7GnHxU6-jYKQExYeltum",
-          "title": "note.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtV6OjYf4_17pycGj3RPSgqk4tohAqnxoFeEW4_SdF8NYAx_WeCSYtdPEP08j4r2_2E3bqGVja-VbB0BVcWAbA5x8x5Cq6CHp-tkWdTv3G_yuub1M3nPJkjUuVEKPG5ks=",
+          "title": "note.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHt90E0pkxt3KFqwiKOoBuPPMgWVaWrC_QTdYfhFNuT6eIN9BXVnMCZD5a7ornyRvNgJJcd0UKEWKdnF5pWPS3I0c14WCzgUHwe72XlLpbc4rxwwQWub_8Tft40aQeusHht6K8IdJG6_xVbT5lcHvwGG1WCPAZIsmCBOSu3kWTXoVP9fbvqSIksW52DfICfJDYuYn6SZnN12_yQcw==",
-          "title": "minowashi.or.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbKNOnKAPuNydeUgtH07M1dbJ8A6pxw3xAC-usL1ItX6tEkf6uWzqL9LOKpbQT8dx67eI_8wsEsP6SggkA1DFKBQW4LizgUS-5APt4bPgrpPV3GHgxD0cEtOQPwDNE2s3wSbQ=",
+          "title": "mitsui-kinzoku.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoPCrbRoNZdsfqSfYOMp8Ktg6q6uxeBg0P92YFTZbiCzGMK-T1qBLJ5rAHzbhek3D-kJERYoifklu-o1LvYujr3aSVefF54BCJR5umay7eyQUYuCmcs8A=",
-          "title": "toyoda.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9b1z0drORfoirM4E6Wbg_nh62u-HRx8FlqGBShT8cwMuf9hmcefD5LylZMZ6D3izPrDZrtB-U_djNbl8YKO-u-h06QQqyF8jnfB2L5R_sKB7uBSloY9ShQLrL7hyszEyK79QHeFMQ-FcSjZ1iYoZmyg7uZnvvF-A=",
+          "title": "wikipedia.org"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1XQURB5r0X_BCtMik6DmubDiG2985A6tjTUWaf7uAI8Hz-dB6fNuM3GynAOYwqwRLPkp737btrxQS3369pBHr2l9jIIKq7F2NgZVDNgqr8dlpOYQAwXxBNrMnzfQEfkgUYTzb",
-          "title": "furukawashiko.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2bXy2On_cEr9xQifi1N-2xQr8DIvsqU9lWXJFum_vQR84oepGf7hYCnDE0SdsJfzkGc49XzXhW7GkI4prMahlrZK9jtADK-kRv8x_YN4sI2-BrbwrnzCcsmlm9n9ICdNPKPLSDQavM1NTDpmy",
+          "title": "la9.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3X6cwr5vxkzbTq9esxQiWeOot4Nsp67LGAbCN1p1T9WrUi83GJex0WDP13AYnu9zqiWWO8Sza9aXkmZbc0bvEexJAn-PnapBdkKXpUi439UGaDKS8bMOucVcIQB_SvjWUFASdGetHMpxzK2dWL10oPV1fk5oHWwRedlB9JQ==",
-          "title": "sliday.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQiyd8XCoTRxWs0go4i5Z2pl6Sf9rEhiwi6Pw16XaC9Uot_aqB_4xywQ-PXn_wPKkal1B-y_gFymCqy5CW_8J86TFhtJHg3dddc4dhE5O0xCfCpzugK0qbhRl9dWNQFnCvPzMNrGJbU_sUhzkao4fDug==",
+          "title": "hotetu.net"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0rXfwYF2V2q2IdpPuHLa-UKtEez3n7k89FdHnCb2fdWYnp2L5_Uw_2UyOshrRmO2G5y_PUEGUd3jGNN3n00PgaWSwunYhjU2DwJuTOGeeiLADKSDLIAGQhSty5SY2",
-          "title": "nippon.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq7cxuTMAlEL1YPw_zKhOAN7ZIY9CIQGRNWRcm75c_DalPuCfIKfwXsEuCuILRQMZHf2U21rLPNa3ga1wsKWrplyvftPRQXFNSNr30QWivHYKTpkarxBaCg1CBC9fuf9Wr2UiIdgBt0UVJDfJK4j6OQKtm4bb-wDg_oIAirSorU1ZsFv8uDyPSLKTg0wsWLfcIrF8FflYjxIrJur1m04oTDmtLB15aYpXbskbiU7zMM1Jkci0Gdw8zh2I60rxTo7pZXcy8Ds3XVUzaTjaSAQ==",
+          "title": "wordpress.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7abzaGtuu6DvmxxGDefuKcLs3YYNIDukrR_wUZ5Ajcqj8hTngUrYK5op7gP_f9ILZ7SGY338IXyvxriQWq81xnpuhZ4JnJL-Ln18r0tbTO-JIVky2xpMQkq3-huQNHkR4U1LQNg_sg0Y1iQ==",
-          "title": "city.mino.gifu.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNATC4HkQ5_ELv0QpwYOaoUIqQAtdx7LxNf3BGiVE4KCnDDnv245byzfCRuTrMP_W_2tTII-Ahm06MaUyINawzLOVb01wjatKiQMCI5fce8yLFtWvM9lJnI__f",
+          "title": "hida-furusato.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMNg9YZbrH2Qb1kGbKSH8Qwm3d_88qUoo0FIgGCdjX1-fRigkgiMFRH-il9WIwhFP9uZ1aso2nwDxm7hRpYN_Hm2FMwrSGKbSrft71NWDHdTtIl67ZqEiwoJItRniTSOOpUUN6Bu6l",
+          "title": "u-tokyo.ac.jp"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 452,
-          "endIndex": 712,
-          "text": "帝国データバンクが2026年11月30日に公表した「食品主要195社」価格改定動向調査によると、2026年12月の飲食料品値上げは167品目にとどまり、前年同月（217品目）から50品目（23.0％）減少しました"
+          "startIndex": 664,
+          "endIndex": 1048,
+          "text": "2006（平成18）年に神岡鉄道が廃線となった際、「町のシンボルでありルーツでもある鉄路をなんとか残したい」と立ち上がった地元有志と、鉱山町ならではのモノづくり技術を持つ町内の鉄工所が協力し、鉄道車両に代わってレールの上を自走できる乗り物を生み出したのが始まりです"
         },
         "groundingChunkIndices": [
           0,
@@ -234,19 +238,9 @@
       },
       {
         "segment": {
-          "startIndex": 715,
-          "endIndex": 822,
-          "text": "単月で1,000品目を下回るのは5月以来7カ月ぶりで、年内で3番目に少ない水準です"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 825,
-          "endIndex": 951,
-          "text": "ただし、年間累計では2万368品目に達し、2年連続で2万品目を突破する高止まりが続いています"
+          "startIndex": 1093,
+          "endIndex": 1252,
+          "text": "神岡鉄道は全線（約19.9km）の**約64％がトンネルや橋梁**で占められ、かつては「奥飛騨の地下鉄」と呼ばれていました"
         },
         "groundingChunkIndices": [
           0,
@@ -255,69 +249,9 @@
       },
       {
         "segment": {
-          "startIndex": 959,
-          "endIndex": 1178,
-          "text": "今月の値上げ要因のトップは「原材料高」（93.9％）で、次いで中東情勢を受けた原油高による「エネルギー」（76.4％）や「物流費」（70.7％）などが続いています"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1181,
-          "endIndex": 1307,
-          "text": "今月値上げされた167品目のうち、実に132品目がマヨネーズなどの「調味料」に集中しています"
-        },
-        "groundingChunkIndices": [
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1367,
-          "endIndex": 1655,
-          "text": "一見落ち着いている12月ですが、年明けの2027年4月までに予定されている値上げは既に4,144品目（前年同時期の翌年予定数1,044品目の約4倍ペース）判明しており、春先にかけて再び値上げラッシュが予想されています"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2542,
-          "endIndex": 2655,
-          "text": "油断して買いだめを怠ると、年明け1〜2月の再値上げの波に直面することになります"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3109,
-          "endIndex": 3243,
-          "text": "帝国データバンク「『食品主要195社』価格改定動向調査 ― 2026年12月 / 2027年」（2026年11月30日発表）"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3528,
-          "endIndex": 3666,
-          "text": "羽毛布団は体温を感知して羽毛が膨らみ、空気をたっぷり抱き込んで保温層（デッドエア）を作ります"
-        },
-        "groundingChunkIndices": [
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3669,
-          "endIndex": 3855,
-          "text": "羽毛布団の上に毛布を重ねると、その暖かい空気を逃がさない「フタ」の役割を果たすため、羽毛本来の保温力を引き出すことができます"
+          "startIndex": 1255,
+          "endIndex": 1474,
+          "text": "2007年の実験走行からスタートしたレールマウンテンバイク「ガッタンゴー」は、今や年間利用者が4万人を超え、2023年には**累計乗車客数が50万人を突破**しました"
         },
         "groundingChunkIndices": [
           3,
@@ -326,9 +260,9 @@
       },
       {
         "segment": {
-          "startIndex": 3906,
-          "endIndex": 3987,
-          "text": "人は冬でも就寝中にコップ1杯分（約200ml）の寝汗をかきます"
+          "startIndex": 1477,
+          "endIndex": 1576,
+          "text": "全国各地にある廃線跡利活用の先駆け・成功モデルとして知られています"
         },
         "groundingChunkIndices": [
           5,
@@ -337,76 +271,31 @@
       },
       {
         "segment": {
-          "startIndex": 3990,
-          "endIndex": 4081,
-          "text": "布団の中が快適に保たれる温度は約33℃・湿度約50％とされています"
+          "startIndex": 1606,
+          "endIndex": 1811,
+          "text": "ただの自転車ではなく、地元鉄工所と試行錯誤して開発したオリジナルフレームで2台のマウンテンバイクを強固に固定しており、特許も取得しています"
         },
         "groundingChunkIndices": [
-          4
+          5,
+          0
         ]
       },
       {
         "segment": {
-          "startIndex": 4167,
-          "endIndex": 4408,
-          "text": "**アクリルやポリエステルなどの合成繊維毛布**：保温性は高いものの吸湿性が低いため、肌に直接触れる位置（羽毛布団の下）に入れると汗を吸えず蒸れて冷えの原因になります"
+          "startIndex": 1814,
+          "endIndex": 1997,
+          "text": "車輪がレールの継ぎ目を渡るたびに、本物の列車と同じ「ガタンゴトン」という心地よい衝撃と音が体にダイレクトに伝わる仕組みです"
         },
         "groundingChunkIndices": [
-          7,
-          4,
-          6
+          3,
+          0
         ]
       },
       {
         "segment": {
-          "startIndex": 4411,
-          "endIndex": 4520,
-          "text": "そのため、**「羽毛布団の上」**に掛けて熱を閉じ込めるフタにするのが正解です"
-        },
-        "groundingChunkIndices": [
-          7,
-          4,
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4528,
-          "endIndex": 4721,
-          "text": "**綿・ウール・カシミヤ・シルクなどの天然繊維毛布**：吸湿性・調湿性に優れ、ウールなどは汗を吸って自ら熱を発する「吸着熱」を持ちます"
-        },
-        "groundingChunkIndices": [
-          7,
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4724,
-          "endIndex": 4881,
-          "text": "そのため、**「羽毛布団の下（肌に触れる内側）」**に掛けることで汗を吸い取り、蒸れずに暖かさをキープできます"
-        },
-        "groundingChunkIndices": [
-          7,
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4908,
-          "endIndex": 5098,
-          "text": "「毛布はすべて羽毛布団の上」が一律の正解ではなく、**化学繊維なら上、天然繊維なら下**と、素材によって上下の正解が完全に逆転します"
-        },
-        "groundingChunkIndices": [
-          7,
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5128,
-          "endIndex": 5338,
-          "text": "かつて日本の寝具の主流だった綿（木綿）布団は羽毛ほど体に密着しなかったため、隙間風を防ぐために「綿布団の下に毛布を敷く」のが長年の常識でした"
+          "startIndex": 2186,
+          "endIndex": 2417,
+          "text": "当時、猛烈な豪雪により国鉄高山線も幹線道路も寸断され、神岡が陸の孤島と化す中、唯一トンネルの多い神岡線だけが運行を続け、食料や生活を守る生命線となりました"
         },
         "groundingChunkIndices": [
           3
@@ -414,30 +303,19 @@
       },
       {
         "segment": {
-          "startIndex": 5341,
-          "endIndex": 5656,
-          "text": "昭和後期から平成にかけて羽毛布団が普及した際、昔ながらの重ね方をして「羽毛布団なのに暖かくない」と感じる人が相次いだことから、寝具メーカーが素材や構造の研究を進めて現在の使い分けが広く周知されるようになりました"
+          "startIndex": 2420,
+          "endIndex": 2582,
+          "text": "神岡鉄道は町民にとって単なる移動手段を超えた「命の恩人」だったからこそ、廃線後も撤去させまいと結束したのです"
         },
         "groundingChunkIndices": [
-          8,
-          7
+          3
         ]
       },
       {
         "segment": {
-          "startIndex": 5686,
-          "endIndex": 5830,
-          "text": "寝具メーカー・西川株式会社「みんなの眠ラボ：毛布は、羽毛布団の上下どちらに掛けるのがおすすめ？」"
-        },
-        "groundingChunkIndices": [
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5859,
-          "endIndex": 5925,
-          "text": "皆様からのご質問（羽毛布団と毛布の使い方）」"
+          "startIndex": 2615,
+          "endIndex": 2725,
+          "text": "飛騨市公式ウェブサイト「『ガッタンゴー』の乗車客数が50万人を突破しました」"
         },
         "groundingChunkIndices": [
           4
@@ -445,52 +323,94 @@
       },
       {
         "segment": {
-          "startIndex": 6246,
-          "endIndex": 6378,
-          "text": "空気は「温かい空気は上へ昇り、冷たい空気は床付近に溜まる」という物理的性質を持っています"
+          "startIndex": 2615,
+          "endIndex": 2816,
+          "text": "飛騨市公式ウェブサイト「『ガッタンゴー』の乗車客数が50万人を突破しました」／NPO法人神岡・町づくりネットワーク「ガッタンゴー 誕生の経緯」"
         },
         "groundingChunkIndices": [
-          9,
-          10
+          1
         ]
       },
       {
         "segment": {
-          "startIndex": 6381,
-          "endIndex": 6558,
-          "text": "エアコンの風を水平に出してしまうと、温風がすぐに天井付近へ上がってしまい、床付近に「冷気だまり」ができたままになります"
+          "startIndex": 2999,
+          "endIndex": 3173,
+          "text": "神岡町殿（との）地区には、室町時代から戦国時代にかけて北飛騨を支配した武将・江馬（えま）氏の居館（下館）がありました"
         },
         "groundingChunkIndices": [
-          9,
+          7,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3176,
+          "endIndex": 3409,
+          "text": "江戸時代以降は一面の水田になっていましたが、地元住民の間で代々**「田んぼの中にある5つの大きな石は、江馬の殿様の庭石だ」**という言い伝えが語り継がれていました"
+        },
+        "groundingChunkIndices": [
+          7,
+          9
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3412,
+          "endIndex": 3582,
+          "text": "昭和51年からの発掘調査でその伝承が事実と判明し、土の中に埋もれていた中世の本格的な石組庭園と建物跡が姿を現しました"
+        },
+        "groundingChunkIndices": [
+          7,
+          9
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3627,
+          "endIndex": 3774,
+          "text": "昭和55年に国の史跡に指定され、平成29（2017）年には「江馬氏館跡庭園」として**国の名勝に指定**されました"
+        },
+        "groundingChunkIndices": [
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3777,
+          "endIndex": 3888,
+          "text": "名勝指定は飛騨地方初、史跡と名勝の「二重指定」は岐阜県内で初となる快挙です"
+        },
+        "groundingChunkIndices": [
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3891,
+          "endIndex": 4057,
+          "text": "中世（約500年前）の武家館において、**庭園とそれを鑑賞する建物（会所）をセットで復元した施設は全国で神岡だけ**です"
+        },
+        "groundingChunkIndices": [
+          7,
+          9
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4087,
+          "endIndex": 4318,
+          "text": "山深い飛騨の地にありながら、枯山水の石組や池に突き出た洲浜（すはま）、月見台など、当時の京都・室町幕府の最高峰の庭園文化がほぼそのまま持ち込まれていました"
+        },
+        "groundingChunkIndices": [
+          10,
           11
         ]
       },
       {
         "segment": {
-          "startIndex": 6609,
-          "endIndex": 6889,
-          "text": "空調メーカーのダイキン工業の検証によると、エアコン暖房は**風向きルーバーを下向き**に設定して床面に向けて温風を吹き出すことで、床から天井へと自然な対流が生まれ、部屋全体がムラなく暖まります"
-        },
-        "groundingChunkIndices": [
-          9,
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7030,
-          "endIndex": 7132,
-          "text": "暖房の設定温度を1℃下げるだけで約10％の省エネ効果があるとされています"
-        },
-        "groundingChunkIndices": [
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7140,
-          "endIndex": 7356,
-          "text": "また、風量は「弱」や「微風」にするよりも「自動」にする方が、短時間で設定温度まで部屋を暖めたのち最小限の電力で保温するため、電気代を抑えられます"
+          "startIndex": 4321,
+          "endIndex": 4471,
+          "text": "当時の江馬氏が単なる山岳武士ではなく、京都の中央文化に通じた非常に高い教養と財力を持っていた証拠です"
         },
         "groundingChunkIndices": [
           10,
@@ -499,109 +419,200 @@
       },
       {
         "segment": {
-          "startIndex": 7422,
-          "endIndex": 7711,
-          "text": "冷房時のサーキュレーターはエアコンの風下から部屋全体に向けて水平に回すのが一般的ですが、暖房時は**「エアコンの対角線上の床に置き、天井やエアコンの吸込口に向けて斜め上へ送風する」**のが効果的です"
+          "startIndex": 4522,
+          "endIndex": 4652,
+          "text": "江馬氏は本能寺の変（1582年）の直後、飛騨の覇権をめぐる戦いに敗れて歴史から姿を消しました"
         },
         "groundingChunkIndices": [
-          14,
-          13
+          12
         ]
       },
       {
         "segment": {
-          "startIndex": 7714,
-          "endIndex": 7846,
-          "text": "天井付近に溜まった熱気をかき混ぜて押し下げることで、足元の冷気だまりを一気に解消できます"
+          "startIndex": 4655,
+          "endIndex": 4907,
+          "text": "しかし、館が破壊された後に水田として埋め戻されたことで、皮肉にも後世の開発や改変から守られ、500年前の庭石の配置が奇跡のタイムカプセルのようにそのまま残ることになりました"
         },
         "groundingChunkIndices": [
-          9,
-          10,
+          7,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4940,
+          "endIndex": 5007,
+          "text": "飛騨市公式ウェブサイト「史跡 江馬氏館跡公園」"
+        },
+        "groundingChunkIndices": [
+          9
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4940,
+          "endIndex": 5091,
+          "text": "飛騨市公式ウェブサイト「史跡 江馬氏館跡公園」／岐阜県公式ホームページ「江馬氏館跡庭園」（文化伝承課）"
+        },
+        "groundingChunkIndices": [
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5269,
+          "endIndex": 5443,
+          "text": "スーパーカミオカンデが神岡鉱山の地下1,000m（池の山直下）に作られたのは、宇宙から降り注ぐニュートリノを観測するためです"
+        },
+        "groundingChunkIndices": [
+          13,
           14
         ]
       },
       {
         "segment": {
-          "startIndex": 8119,
-          "endIndex": 8329,
-          "text": "近年では床面の温度を赤外線センサーで測り、壁に沿わせて温風を真下へ届ける「垂直気流」技術が開発されるなど、空気力学の工夫が日々進化しています"
+          "startIndex": 5446,
+          "endIndex": 5596,
+          "text": "ニュートリノは地球すら通り抜けますが、地表では他の宇宙線（ミューオンなど）が多すぎてノイズになります"
         },
         "groundingChunkIndices": [
+          13,
           15
         ]
       },
       {
         "segment": {
-          "startIndex": 8359,
-          "endIndex": 8470,
-          "text": "ダイキン工業株式会社「エアコン節電情報」「エアコンの電気代を節約する方法」"
+          "startIndex": 5599,
+          "endIndex": 5764,
+          "text": "上部にある1,000mの岩盤を「天然の盾」にすることで、宇宙線ノイズを地上の約10万分の1に激減させることができるためです"
         },
         "groundingChunkIndices": [
-          9,
-          12
+          13,
+          15
         ]
       },
       {
         "segment": {
-          "startIndex": 8632,
-          "endIndex": 8797,
-          "text": "私たちの身の回りにあるコピー用紙やノートなどの洋紙は、数十年から100年ほど経つと黄色く変色してボロボロになります"
+          "startIndex": 5809,
+          "endIndex": 5952,
+          "text": "地下1,000mに掘られた空洞は、直径約39m・深さ約41m（10階建てビルに匹敵）という世界最大級のスケールです"
         },
         "groundingChunkIndices": [
-          16,
+          13,
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5955,
+          "endIndex": 6163,
+          "text": "タンクには**5万トンもの超純水**が蓄えられ、壁面には月面の懐中電灯の明かりすら捉える世界最大口径（直径50cm）の光センサーが1万本以上並んでいます"
+        },
+        "groundingChunkIndices": [
+          13,
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6166,
+          "endIndex": 6325,
+          "text": "神岡の山は極めて硬い「飛騨片麻岩」で構成されていたため、これほど巨大な空洞を掘っても崩れずに維持できました"
+        },
+        "groundingChunkIndices": [
+          17,
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6376,
+          "endIndex": 6480,
+          "text": "実はカミオカンデ計画当初、**神岡鉱山は「第1候補」ではありませんでした**"
+        },
+        "groundingChunkIndices": [
           17
         ]
       },
       {
         "segment": {
-          "startIndex": 8800,
-          "endIndex": 9060,
-          "text": "一方、岐阜県が世界に誇る美濃和紙は、奈良の正倉院に納められた大宝2年（702年）の美濃国の戸籍用紙が、1300年以上経った現在でも虫食いも少なく文字が鮮明に読める状態で保管されています"
+          "startIndex": 6483,
+          "endIndex": 6683,
+          "text": "東大の研究チームが最も有力視していたのは岩手県の「釜石鉱山」で、第2候補が「恵那山トンネルの調査坑」、神岡鉱山は「第3候補」だったのです"
         },
         "groundingChunkIndices": [
-          16,
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6686,
+          "endIndex": 6962,
+          "text": "しかし上位の候補地で諸条件の折り合いがつかない中、神岡鉱山（三井金属）の地元責任者が東大の申し入れに対して「ダメだ」と断らず、前向きに受け入れを決断したことで神岡での建設が実現しました"
+        },
+        "groundingChunkIndices": [
+          17,
           18
         ]
       },
       {
         "segment": {
-          "startIndex": 9230,
-          "endIndex": 9344,
-          "text": "**繊維の長さ**：洋紙に使われる木材パルプの繊維長はわずか約1〜3ミリメートルです"
+          "startIndex": 6995,
+          "endIndex": 7077,
+          "text": "東京大学宇宙線研究所「5分でわかるスーパーカミオカンデ」"
+        },
+        "groundingChunkIndices": [
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6995,
+          "endIndex": 7166,
+          "text": "東京大学宇宙線研究所「5分でわかるスーパーカミオカンデ」／ひだ宇宙科学館 カミオカラボ公式コラム「なぜ 神岡鉱山なの」"
+        },
+        "groundingChunkIndices": [
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7368,
+          "endIndex": 7554,
+          "text": "かつて神岡には、国鉄神岡線（後の神岡鉄道）が開通する前に、富山方面と神岡を結ぶ「神岡軌道」と呼ばれる軽便鉄道が走っていました"
         },
         "groundingChunkIndices": [
           19,
-          17
+          20
         ]
       },
       {
         "segment": {
-          "startIndex": 9347,
-          "endIndex": 9523,
-          "text": "対して美濃和紙の主原料である楮（コウゾ）の靭皮繊維は**約10〜15ミリメートル**と、洋紙の数倍から十倍以上もの長さがあります"
+          "startIndex": 7557,
+          "endIndex": 7776,
+          "text": "急峻な山岳地帯に敷設するため、そして神岡鉱山の坑道内を走るトロッコと直接規格を統一して鉱石を効率よく運ぶために、極端に幅の狭い線路が採用されました"
+        },
+        "groundingChunkIndices": [
+          21,
+          22
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7821,
+          "endIndex": 8030,
+          "text": "JR高山本線などの一般的な在来線のレール幅（軌間）は1,067mm（新幹線は1,435mm）ですが、神岡軌道のレール幅は**わずか610mm（約61cm）**しかありませんでした"
         },
         "groundingChunkIndices": [
           19,
-          17
+          20
         ]
       },
       {
         "segment": {
-          "startIndex": 9532,
-          "endIndex": 9800,
-          "text": "**流し漉きと「ねり」**：トロロアオイの根から採る粘液（ねり）を混ぜて水中で繊維を均一に分散させ、職人が縦横に揺り動かす「流し漉き」によって、長い繊維同士が立体的に強固に絡み合います"
-        },
-        "groundingChunkIndices": [
-          20,
-          16,
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9809,
-          "endIndex": 10097,
-          "text": "**歩留まり4％の純度**：美濃和紙の里会館の資料等によると、100kgの楮の原木を蒸して皮を剥ぎ、アクや不純物を徹底的に取り除いた結果、最終的に紙になる繊維は**わずか4kg程度（歩留まり約4％）**しか残りません"
+          "startIndex": 8033,
+          "endIndex": 8211,
+          "text": "このミニサイズの線路でありながら、神通川には水面からの高さ57m・全長294mという長大かつスリリングな鉄橋が架けられていました"
         },
         "groundingChunkIndices": [
           21
@@ -609,41 +620,9 @@
       },
       {
         "segment": {
-          "startIndex": 10103,
-          "endIndex": 10397,
-          "text": "また、近代の洋紙は定着剤として硫酸アルミニウムなどを使う酸性紙が多く、自らの酸で自己崩壊（加水分解）しますが、伝統和紙は薬品に頼らず植物灰などのアルカリ性・中性で処理するため、紙自体が劣化しません"
-        },
-        "groundingChunkIndices": [
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10424,
-          "endIndex": 10538,
-          "text": "和紙は乾燥状態だけでなく、実は「水」に対しても驚くほど強い性質を持っています"
-        },
-        "groundingChunkIndices": [
-          19,
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10541,
-          "endIndex": 10688,
-          "text": "長い繊維が絡み合っているため、水に浸してもバラバラにならず、乾かせば元の強度と平滑さを取り戻します"
-        },
-        "groundingChunkIndices": [
-          19,
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10718,
-          "endIndex": 10959,
-          "text": "火災が頻発した江戸時代の町では、商家は火事になると最も大切な帳簿である「大福帳」を持って逃げるのではなく、なんと**店舗の「井戸」に投げ込んで火から守っていました**"
+          "startIndex": 8241,
+          "endIndex": 8335,
+          "text": "神岡軌道のルーツは、明治43（1910）年に誕生した**「馬車軌道」**です"
         },
         "groundingChunkIndices": [
           22
@@ -651,9 +630,42 @@
       },
       {
         "segment": {
-          "startIndex": 10962,
-          "endIndex": 11220,
-          "text": "美濃和紙で作られた大福帳に墨で書かれた文字は水に濡れても滲まず、紙も溶けないため、鎮火後に井戸から引き上げて陰干しすれば元通り読めたという、先人の生活の知恵が残されています"
+          "startIndex": 8338,
+          "endIndex": 8410,
+          "text": "初期はレールの上を本物の馬が貨車を引いていました"
+        },
+        "groundingChunkIndices": [
+          20,
+          22
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8413,
+          "endIndex": 8632,
+          "text": "昭和に入って小型ディーゼル機関車などに切り替わり、鉱石や資材だけでなく、昭和37（1962）年まで客車をつないで一般の町民や学生などの乗客も運んでいました"
+        },
+        "groundingChunkIndices": [
+          21,
+          22
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8683,
+          "endIndex": 9019,
+          "text": "昭和41（1966）年に国鉄神岡線が開通したことで神岡軌道はその役目を終えて廃止されましたが、険しい山を克服して物資を運ぶ「鉄道への情熱」は、国鉄神岡線、三セク神岡鉄道、そして現在のガッタンゴーへと、今も神岡の地に受け継がれています"
+        },
+        "groundingChunkIndices": [
+          5,
+          21
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9052,
+          "endIndex": 9109,
+          "text": "三井金属修史論叢「奥飛騨の交通発達史」"
         },
         "groundingChunkIndices": [
           22
@@ -661,9 +673,9 @@
       },
       {
         "segment": {
-          "startIndex": 11250,
-          "endIndex": 11301,
-          "text": "美濃和紙の里会館「美濃和紙の歴史」"
+          "startIndex": 9052,
+          "endIndex": 9172,
+          "text": "三井金属修史論叢「奥飛騨の交通発達史」／飛騨市公式「鉱都・神岡の歴史と文化」資料"
         },
         "groundingChunkIndices": [
           23
@@ -671,29 +683,9 @@
       },
       {
         "segment": {
-          "startIndex": 11250,
-          "endIndex": 11346,
-          "text": "美濃和紙の里会館「美濃和紙の歴史」、古川紙工「美濃和紙について」"
-        },
-        "groundingChunkIndices": [
-          20
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11250,
-          "endIndex": 11394,
-          "text": "美濃和紙の里会館「美濃和紙の歴史」、古川紙工「美濃和紙について」、美濃市「美濃和紙の概要・歴史」"
-        },
-        "groundingChunkIndices": [
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11969,
-          "endIndex": 12010,
-          "text": "**2番：井戸の中に投げ込んだ**"
+          "startIndex": 9052,
+          "endIndex": 9196,
+          "text": "三井金属修史論叢「奥飛騨の交通発達史」／飛騨市公式「鉱都・神岡の歴史と文化」資料／神岡町史通史編"
         },
         "groundingChunkIndices": [
           22
@@ -701,31 +693,51 @@
       },
       {
         "segment": {
-          "startIndex": 12037,
-          "endIndex": 12189,
-          "text": "美濃和紙の繊維は10ミリ以上と長く強固に絡み合っているため、水に濡れても紙が溶けて崩れることがありません"
+          "startIndex": 9944,
+          "endIndex": 10125,
+          "text": "当時、東大の研究グループが最初に計画していた最有力候補地は岩手県の釜石鉱山、第2候補は中央道・恵那山トンネルの調査坑でした"
         },
         "groundingChunkIndices": [
-          19,
-          22
+          17
         ]
       },
       {
         "segment": {
-          "startIndex": 12192,
-          "endIndex": 12378,
-          "text": "さらに墨の炭素の粉末は水に溶けないため、井戸の底に沈めて火災から守り、火が消えたあとに引き上げて乾かすと元通り読めたそうです"
+          "startIndex": 10128,
+          "endIndex": 10361,
+          "text": "神岡鉱山は3番目の候補だったのですが、上位2つの候補地で受け入れの了解が得られず、神岡鉱山側が「ダメだ」と言わずに引き受けたことから神岡への建設が決まりました"
         },
         "groundingChunkIndices": [
-          22
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10364,
+          "endIndex": 10544,
+          "text": "もし最初の候補地ですんなり決まっていたら、「カミオカンデ」ではなく「カマイシカンデ」という名前になっていたかもしれません"
+        },
+        "groundingChunkIndices": [
+          17,
+          24
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10547,
+          "endIndex": 10646,
+          "text": "神岡鉱山関係者の英断が、ノーベル賞を生む歴史の転換点となったのです"
+        },
+        "groundingChunkIndices": [
+          17
         ]
       }
     ],
     "webSearchQueries": [
-      "美濃和紙 なぜ 1000年 破れない 繊維 トロロアオイ",
-      "羽毛布団 毛布 順番 西川 上 下 理由",
-      "帝国データバンク 食品 値上げ 12月 品目数 2024 OR 2025",
-      "エアコン 暖房 風向き 下向き サーキュレーター 省エネ ダイキン"
+      "スーパーカミオカンデ なぜ神岡 鉱山 地下 岩盤 宇宙線 東京大学",
+      "江馬氏館跡 飛騨市 神岡 庭園 国指定史跡 特徴",
+      "レールマウンテンバイク ガッタンゴー 神岡 誕生 歴史 利用者数",
+      "神岡軌道 馬車鉄道 軽便鉄道 鉱山 歴史 飛騨市"
     ]
   }
 }
