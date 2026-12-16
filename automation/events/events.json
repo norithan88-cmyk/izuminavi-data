@@ -1,12 +1,20 @@
 {
-  "updated_at": "2026-12-16T00:24:24.965+09:00",
+  "updated_at": "2026-12-16T18:29:44.689+09:00",
   "source_name": "安城市イベントカレンダー",
   "source_urls": [
     "https://www.city.anjo.aichi.jp/cgi-bin/event_cal_multi/calendar.cgi?month=12&type=2&year=2026",
     "https://www.city.anjo.aichi.jp/cgi-bin/event_cal_multi/calendar.cgi?month=1&type=2&year=2027"
   ],
-  "event_count": 8,
+  "event_count": 9,
   "events": [
+    {
+      "title": "アリーナ・シーホース三河・アリーザ愛知PR企画展",
+      "url": "https://www.city.anjo.aichi.jp/event/ari-natenn2026.html",
+      "start_date": "2026-12-16",
+      "end_date": "2027-01-31",
+      "category": "安城市公式",
+      "source": "安城市イベントカレンダー"
+    },
     {
       "title": "特別展「葬送のかたち－弥生墳墓と古墳－」",
       "url": "https://www.city.anjo.aichi.jp/event/20261205sousounokatachi.html",
