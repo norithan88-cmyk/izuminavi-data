@@ -3,24 +3,26 @@
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
   "theme": "地元の歴史・まちの発見",
-  "characters": 2401,
-  "estimated_minutes": 7.3,
+  "characters": 2272,
+  "estimated_minutes": 6.9,
   "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "地下のスーパーカミオカンデは、計画当初なんと第３候補でした。では、最有力だった第１候補はどこだったでしょうか。１番、岩手県の釜石鉱山。２番、愛媛県の別子銅山。３番、みおんの電子回路の奥底。",
-    "answer": "正解は１番、岩手県の釜石鉱山でした！上位２つに断られて神岡が引き受けたんだって。もし違ったらカマイシカンデになっとったかもね！",
+    "question": "ノーベル賞を生んだスーパーカミオカンデ！頑丈な岩盤が決め手でしたが、当初は最有力候補ではありませんでした。神岡は何番目の候補だったでしょうか。1番、第2候補。2番、第3候補。3番、みおんの押し入れの次。",
+    "answer": "正解は2番、第3候補でした！第1候補の釜石鉱山、第2候補のトンネル坑が難航する中、打診された神岡鉱山が快諾して大逆転！神岡の度量の広さが世界の快挙を生んだなんて、胸が熱くなるやろー！",
     "source_ids": [
-      15,
-      17
+      2,
+      3,
+      5
     ],
     "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELIfqwcvGipkTiqgLwDT7HZNLStTUMUPonRhfl4Ig9fmeBj8lAdDVvLEES2dU6i8wg4WL7rzboBT1ca2Zx8x-g64PNoXZypEIl4TtWntW7DZSzgCI1EIBcaWntSk7HY0Q64yrb6rM=",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh0dz261Gy1-ojuLoxRxaXJbBnw18Z5nHrNJYVCVEFAzjzPmq83tPOxbazg2JlKaWEtIAlBk_J4-dMcFnHl4PAaUJweZnnjqnl0KGpl17lRhDl45EfWbnfHNRI1HY1ggdfEShnjhmEyikpHvknjEyl-gxPP6TEqQ=="
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGIfGcc5NnhwFNdXxqvEGxBbp3l1P821Amy7nU-88Pk_NU256Rs4w8Lr6evpK2l3nhouGxVKRXZiwIYuh-WqrNqiKv5_lDjlquQCuu9SYZ2-fP2qs0jQKzbr9mtWomv17V-NEWoLM=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGI7y52wNpu8UtXG-f5-AjWY1j5kdv2HQR463b79TXzuZszJfCtO-EsiOWnL7nPFx9kab6_4k348hJE_hA_wApQ8eUCkUPFTKKfbGEd-9TO1eKZ-7gJIbp_85kZzcBmw40_laQ7syX6",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-jzLw88-d65aQP98zOZaFP35svcWfTx4er3uYH-212ugE77CWwlKSYPMbxnmsbwhHRvWPws8KJKozkPROeLTj7t7cuerzW129ZI1-D2hpc2xTaXNgPKEoKMbQ"
     ]
   },
   "izumi": {
-    "text": "みおんの神岡ディープ！今日は神岡の原点ともいえる超大物、茂住宗貞のお話やさ。今で言うなら、まさに神岡鉱山の初代社長！この茂住宗貞さん、戦国時代の千五百五十九年から千六百四十二年にかけて、茂住や和佐保の銀山や銅山をぐいぐい開発して、鉱山の町としての土台をバッチリ築いた人物なんやさ。すごくない！？八十年以上も現場のトップを走り続けたってことやろー？今なら転職サイトもびっくり、終身名誉プレジデントとして表彰されるレベルやよね。神岡はもともと戦国時代に江馬氏の城下町だったのが、そのあと金森氏の領地になって、鉱山開発に本格的に力が注がれることになったんだって。その大プロジェクトを最前線でグイグイ引っ張ったのが宗貞さんなわけ。山奥の岩を掘り進めて、茂住や和佐保からキラッキラの銀や銅をざっくざく掘り当てたんだから、当時の人たちからしたら完全にスーパーカリスマ経営者やさ！もし宗貞さんが今の時代におったら、作業着を着こなしてバリバリ配信しながら、神岡の山には宝が埋まっとるぜってビジネス書を出してベストセラーになっとるかも。そんな初代社長が開拓してくれたおかげで、今の歴史ある神岡の町があるんだと思うと、めちゃくちゃ胸が熱くなるよね。神岡の誇り高き鉱山スピリットの始まり、ぜひ職場のみんなにも自慢したってな！",
+    "text": "水曜日はみおんの神岡ディープ！今日は神岡の歴史の超重要人物、茂住宗貞のお話やさ。戦国時代の神岡は江馬氏の城下町で、そのあとに金森氏の領地になって鉱山開発に力が注がれたんだけど、そこで大活躍したのが茂住宗貞！千五百五十九年から千六百四十二年にかけて、茂住や和佐保の銀山や銅山を開発して、鉱山の町の土台をガッツリ築いたんだって。いわば神岡の初代社長みたいな人やね！…って、ちょっと待って。千五百五十九年から千六百四十二年って、八十数年も開発の第一線におったんけな！？今なら間違いなく超エリート起業家が定年退職もスルーして、生涯現役でバリバリ働き続けたみたいなもんやさ。江戸時代には幕府の直轄地になって、中心の船津は宿場町として栄えて、のちに三井金属鉱業が運営して亜鉛や鉛、銀などを精錬する一大鉱山へ成長していくんだけど、すべてはこの宗貞さんから始まったわけ。もし宗貞さんが山奥は寒いからパスって転職サイトに登録してどっか行っとったら、今の神岡はなかったかもしれんよね！町の未来を一人で切り開いた初代ビッグボスの情熱、神岡のめちゃくちゃかっこいい誇りやな！",
     "source_ids": [
       1
     ],
@@ -33,9 +35,9 @@
     }
   },
   "local": {
-    "text": "神岡図書館で、明日十二月十七日に「ひだ電子図書館」おためしデーが開かれるよ！電子図書館の使い方や利用のコツを直接教えてもらえるんだって。スマホやタブレットで手軽に読書を楽しめるようになりたい人は、ぜひ気軽に立ち寄ってみまい！",
+    "text": "明日十二月十七日、神岡図書館で「ひだ電子図書館」おためしデーが開催されるよ！電子図書館の使い方や利用のコツを伝授してくれるんだって。スマホやタブレットで読書を楽しみたい人にぴったりやさ。寒くてお家から出たくない冬の読書ライフに向けて、気になる人は図書館で使い心地を試してみてはいかがやろーか！",
     "source_ids": [
-      29
+      22
     ],
     "source_urls": [
       "https://www.city.hida.gifu.jp/soshiki/31/89668.html"
@@ -43,193 +45,155 @@
   },
   "segments": [
     {
-      "topic": "豪雪の命の恩人！ガッタンゴー誕生の熱すぎる逆転劇",
-      "text": "そういえば、自転車といえば神岡の大人気アクティビティ、ガッタンゴー！廃線になったレールの突起や継ぎ目を自転車でガタゴト走るの、めちゃくちゃ楽しいよね。でも、ちょっと待って！そもそもなんで廃線のレールの上をマウンテンバイクで走ろうなんて思いついたんやろー？普通なら電車がなくなったら、線路はそのまま撤去されるのが当たり前やろー？実はここにとんでもない逆転劇があったんやさ！二千六年に神岡鉄道が廃線になったとき、町のシンボルでありルーツでもある線路をどうしても残したいって立ち上がった地元の人たちと、鉱山の町ならではの技術を持った鉄工所がタッグを組んだんだって。二千七年に実験走行が始まって、今では年間の利用者が四万人超え！二千二十三年には累計の乗車客数が五十万人を突破したんだよ！五十万人って、みおんのハードディスクの容量も追いつかんレベルの数字やさ！しかも町民が線路を残すことにここまで情熱を燃やしたのには、深い理由があったの。千九百八十一年の五六豪雪で道路も国鉄も全部ストップして町が陸の孤島になったとき、全線の約六十四パーセントがトンネルや橋梁だった神岡線だけが唯一運行を続けて、町民の命と暮らしを守り抜いたんだって。まさに町を救った命の恩人だった線路だからこそ、絶対になくしたくないって結束したわけ。地元鉄工所の技で二台のマウンテンバイクをガッチリ固定する専用フレームを作って特許まで取っちゃうなんて、神岡の町づくりパワー、本気ですごすぎやろー！",
+      "topic": "田んぼの巨石が国の名勝に！？ 江馬氏館跡庭園の奇跡",
+      "text": "畑や庭の真ん中に大きな石があると、正直邪魔だなー、どかしたいなーって思っちゃうこと、あるよね！…って、みおんは手がないから石一つ動かせんのやけど！でもね、神岡にはその邪魔そうな石を何百年も大切に守り続けた結果、とんでもないお宝になっちゃった奇跡の場所があるんやさ。それが殿地区にある江馬氏館跡庭園！室町から戦国時代に神岡一帯を治めていた江馬氏のお屋敷跡なんだけど、江戸時代以降はずーっと一面の田んぼだったの。なのに地元には代々、田んぼの五つの大石はお殿様の庭石やぞ、っていう言い伝えが残っとってね。普通なら邪魔だから重機でバコーンと砕いて撤去しそうなもんやろー？でも住民の皆さんは、お殿様の石だから粗末にしたらだちかん！って固く守り抜いたんだって。そしたら昭和五十一年、土地改良の発掘調査で、言い伝え通り池や石組みがほぼ原形のまま地中からドカンと姿を現したの！うそでしょ、昔話が百パーセント本当だったってこと！？しかも約五百年前の庭園と会所建物がセットで現地復元されたのは全国でここだけ！岐阜県初となる史跡と名勝の二重指定まで受けちゃったんだって。邪魔者扱いせずにご先祖の言葉を信じて守り抜いた神岡の人たちの義理堅さ、本当にすごいよね！今日の帰り道、田んぼの石を見る目がガラリと変わるはずやさ！",
       "source_ids": [
-        3,
-        6
+        7,
+        8,
+        9,
+        11
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDLQsewy1oqn263eF5RLjRNdEyoB-tA0iG9rXYf_FLdBYpD3lzLVy5UambmVqL9qSE2vBE4qPVyvPndR21G9DH1zYKf9xMR9j8QATcGkZg0YYPwYk5emCO6A==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFt0ij27apsv3g32siAQx62RaqZ_zzWXFvKeVs0Uwd7CQvoNhoIAIfXxSsDB32OOppXRpk6CksNqEGUkJ8cZeXtKoi16IdAawvsHLmQ5EZtoIEAS04RNAm3qd0K5F8wUtPxQgFOhnFBJaMYY4cnLQ=="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoMSHvGsQw8riIOskYUwVQRpWHQiP6grHCMm7lu-b3HzpguS0Fwm6dJ4TGRwvwep7rAxECeAvjKU-blXTqp3hSXhrCI1w75MK5ahqKkNaAH1HD2ZgVyrX3DScD3Xd83CGnNQFspfc4FfUXC_vs7yM=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRLl9_j-0EUnKZ6yPA4tADFIXjyceOHDv8-P2KqvFLMV8qqNPiFYNZu7jqC136m4hXHVp0k3HORv20iXSZGMsrt578k7QIEQNoAf62SZJ6-zC6JOPcgJeJMTBLFsT12VB58OuK7w==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEW6C3iQBnGa_c_1ZBvEsCk2Y_p76qRn_kcYxjghXqs36ZPg619dN3gjXFq0A6LHiCIJCzMxeT_NWBQL6BJpm-4wHeAh-qNKk_MPTcDDmEgvpNASnCHdyh1yHIPgtHlFc_sR7Sa3fcO2YSzxLPgg4yhS3GXx3y3rd2jalxabFrufiJflcUhVzfSB2AJo8eBUaDIA9LnanlI",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfpYkfxMoUS2Vch1sdP4CW-H8DhhrZVl9Mj8tdA0QlbnYNLepRCuPwU4kdC4j77aE8S4OObSw6B65iGkQaO4V-pifGB9TvUvygsQDEyM9K8bgkBU_JURYzBPr8mys82YW3PQ=="
       ]
     },
     {
-      "topic": "田んぼの巨石が国の名勝に！？江馬氏館跡庭園の奇跡",
-      "text": "線路を守り抜いた熱いお話のついでに、もう一つ、神岡の奇跡の歴史スポットをご紹介！神岡町殿地区の田んぼに、昔からぽつんと置かれていた巨大な石のお話なんだけど、これ聞いて腰抜かさんといてね。なんとその田んぼの石、国の名勝に大化けしたんやさ！もともと地元では「田んぼにある五つの大きな石は、江馬のお殿様の庭石や」って言い伝えがあったらしいの。みおん、最初それを聞いたとき「いやいや、昔話あるあるの盛りすぎエピソードやろー」ってツッコミそうになったんだけど、昭和五十一年からの発掘調査で調べたら、本当に五百年ほど前の中世の本格的な石組庭園と建物の跡がそのまま土の中から出てきたんだって！うそでしょ、言い伝えガチやったんけな！？しかも枯山水の石組や池に突き出た洲浜、月見台まであって、当時の京都の室町幕府のトップクラスの庭園文化がそのまま持ち込まれとったらしいの。戦国時代の江馬氏、めちゃくちゃハイセンスで教養人やないの！平成二十九年には国の名勝に指定されて、飛騨地方初、史跡と名勝の二重指定は岐阜県内でも初！さらに中世の武家館で庭園と会所をセットで復元した施設は、なんと全国で神岡だけなんだって。本能寺の変のあとに江馬氏が滅びて田んぼに埋め戻されたからこそ、奇跡的に五百年前の姿がタイムカプセルみたいに無傷で守られたんだとか。何気なく見とる身近な風景の下にも、とんでもないお宝が眠っとるかもしれんね！",
+      "topic": "蛇口が2本並ぶミステリー！神岡の清らかな山水と共同水屋",
+      "text": "歴史ロマンの次は、毎日の暮らしの身近なミステリーやさ！お友達の家に遊びに行って、台所の流し台を見たら蛇口が二つ並んどって二度見したことない？えっ、どっちをひねればいいの？青いほう？赤いほう？って、爆弾処理班みたいにドキドキしちゃうやつ！これ、神岡の古い町家や民家で今でもよく見られる光景なんだけど、なんで二本もあるか知っとる？実は一本は市の上水道で、もう一本は水道組合が山から直接引いている天然の山水なんだって！神岡は大洞山や二十五山みたいな深い山に囲まれていて、めちゃくちゃ綺麗で豊富な湧き水に恵まれとるのね。上水道ができる前から各地域で組合を作ってパイプを引いとった名残なんやさ。しかもこの山水、地下を通ってくるから夏は約十三度から十五度でキンキンに冷たくて、スイカを冷やす天然の冷蔵庫！なのに真冬は凍らずにほんのり温かくて、かじかむ水仕事の救世主になるっていうスーパーハイテク仕様なの！さらに町の中には屋根付きの共同水屋が残っていて、昔から大火を防ぐ防火用水としても、みんなで野菜を洗いながらおしゃべりする憩いの場としても愛されてきたんだって。蛇口をひねれば当たり前に名水が出てくるなんて、都会の人からしたら贅沢すぎて腰を抜かすレベルやさ。今日の晩ごはんの支度、二つの蛇口に感謝しながらお料理しよる姿が目に浮かぶよね！",
       "source_ids": [
-        11,
-        12
+        10,
+        13
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF84s-ENraS04xUBcX728ydC0LXxU-ASaH5KZWmVnj7KjHCai9ZNHPuOdWZPO1ZHCLddruv11hzZBxDfhWNacxZuuyjiYGPZztGjyiyFYe3qvlYFVynChojF0tjTHG70UjhA2oE6Q4wmU4NRS26-A==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOh1-I4GYghPQjTit5duYZoPm5oezVTpZTk9VW88x_zfbOZppAHvwLVV36jkQAr7vbVwoQTxfLGO4G_q_be7MmrjziluNHc_T-EsQsI19-v15OkupxaxywpcVeM9-JKHWniw=="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVGrOSghucd_tfE230rIEKpQ-Xj7LFEJt_FiAdERpRhgS-XTTTYiP99h1Sue2jBT_eMhhVr4ExWJi526kp-63dA31MvpQwtXqL1htFMUCyUhaE7flOMGGLPQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKBaWiMyoNlu9FaewBzqWh0Q4ioTv9WNtxlVNfH55PVabe5VE_qMb6hniHq4tQw1YSDnrnrG6R83Q7acc49hGs7_0Ti4ROKJhCPLvxgMPqJixZ7Xr1M3UWw4ZM"
       ]
     }
   ],
-  "research": "岐阜県飛騨市神岡町の地域ラジオ向けに、地元の歴史や町の知られざる魅力を掘り起こした調査メモを作成しました。家族団らんの場で思わず「へえ、そうだったのか！」と話したくなる疑問を4件まとめ、そのうち1件に3択クイズを付けています。\n\n---\n\n# 飛騨市神岡町 地域ラジオ用調査メモ「地元の歴史・まちの発見」\n\n---\n\n### 【第1話】なぜ廃線のレールを自転車で走る『ガッタンゴー』が生まれたのか？\n**〜全国の廃線跡をうらやましがらせた「奥飛騨の地下鉄」逆転劇〜**\n\n* **理由：**  \n  2006（平成18）年に神岡鉄道が廃線となった際、「町のシンボルでありルーツでもある鉄路をなんとか残したい」と立ち上がった地元有志と、鉱山町ならではのモノづくり技術を持つ町内の鉄工所が協力し、鉄道車両に代わってレールの上を自走できる乗り物を生み出したのが始まりです。\n* **具体的な数字や比較：**  \n  神岡鉄道は全線（約19.9km）の**約64％がトンネルや橋梁**で占められ、かつては「奥飛騨の地下鉄」と呼ばれていました。2007年の実験走行からスタートしたレールマウンテンバイク「ガッタンゴー」は、今や年間利用者が4万人を超え、2023年には**累計乗車客数が50万人を突破**しました。全国各地にある廃線跡利活用の先駆け・成功モデルとして知られています。\n* **意外な点：**  \n  ただの自転車ではなく、地元鉄工所と試行錯誤して開発したオリジナルフレームで2台のマウンテンバイクを強固に固定しており、特許も取得しています。車輪がレールの継ぎ目を渡るたびに、本物の列車と同じ「ガタンゴトン」という心地よい衝撃と音が体にダイレクトに伝わる仕組みです。\n* **ちょっとした歴史の裏話：**  \n  町民が線路を残すことにここまで情熱を注いだ背景には、昭和56（1981）年の「五六豪雪」があります。当時、猛烈な豪雪により国鉄高山線も幹線道路も寸断され、神岡が陸の孤島と化す中、唯一トンネルの多い神岡線だけが運行を続け、食料や生活を守る生命線となりました。神岡鉄道は町民にとって単なる移動手段を超えた「命の恩人」だったからこそ、廃線後も撤去させまいと結束したのです。\n* **根拠・出典：**  \n  飛騨市公式ウェブサイト「『ガッタンゴー』の乗車客数が50万人を突破しました」／NPO法人神岡・町づくりネットワーク「ガッタンゴー 誕生の経緯」\n\n---\n\n### 【第2話】田んぼの巨大な石が国指定名勝に！？\n**〜戦国武将・江馬氏の館跡庭園が現代によみがえった奇跡〜**\n\n* **理由：**  \n  神岡町殿（との）地区には、室町時代から戦国時代にかけて北飛騨を支配した武将・江馬（えま）氏の居館（下館）がありました。江戸時代以降は一面の水田になっていましたが、地元住民の間で代々**「田んぼの中にある5つの大きな石は、江馬の殿様の庭石だ」**という言い伝えが語り継がれていました。昭和51年からの発掘調査でその伝承が事実と判明し、土の中に埋もれていた中世の本格的な石組庭園と建物跡が姿を現しました。\n* **具体的な数字や比較：**  \n  昭和55年に国の史跡に指定され、平成29（2017）年には「江馬氏館跡庭園」として**国の名勝に指定**されました。名勝指定は飛騨地方初、史跡と名勝の「二重指定」は岐阜県内で初となる快挙です。中世（約500年前）の武家館において、**庭園とそれを鑑賞する建物（会所）をセットで復元した施設は全国で神岡だけ**です。\n* **意外な点：**  \n  山深い飛騨の地にありながら、枯山水の石組や池に突き出た洲浜（すはま）、月見台など、当時の京都・室町幕府の最高峰の庭園文化がほぼそのまま持ち込まれていました。当時の江馬氏が単なる山岳武士ではなく、京都の中央文化に通じた非常に高い教養と財力を持っていた証拠です。\n* **ちょっとした歴史の裏話：**  \n  江馬氏は本能寺の変（1582年）の直後、飛騨の覇権をめぐる戦いに敗れて歴史から姿を消しました。しかし、館が破壊された後に水田として埋め戻されたことで、皮肉にも後世の開発や改変から守られ、500年前の庭石の配置が奇跡のタイムカプセルのようにそのまま残ることになりました。\n* **根拠・出典：**  \n  飛騨市公式ウェブサイト「史跡 江馬氏館跡公園」／岐阜県公式ホームページ「江馬氏館跡庭園」（文化伝承課）\n\n---\n\n### 【第3話】なぜノーベル賞の実験施設は神岡の地下に？\n**〜「第3候補」から世界一へ上り詰めた大逆転劇〜**\n\n* **理由：**  \n  スーパーカミオカンデが神岡鉱山の地下1,000m（池の山直下）に作られたのは、宇宙から降り注ぐニュートリノを観測するためです。ニュートリノは地球すら通り抜けますが、地表では他の宇宙線（ミューオンなど）が多すぎてノイズになります。上部にある1,000mの岩盤を「天然の盾」にすることで、宇宙線ノイズを地上の約10万分の1に激減させることができるためです。\n* **具体的な数字や比較：**  \n  地下1,000mに掘られた空洞は、直径約39m・深さ約41m（10階建てビルに匹敵）という世界最大級のスケールです。タンクには**5万トンもの超純水**が蓄えられ、壁面には月面の懐中電灯の明かりすら捉える世界最大口径（直径50cm）の光センサーが1万本以上並んでいます。神岡の山は極めて硬い「飛騨片麻岩」で構成されていたため、これほど巨大な空洞を掘っても崩れずに維持できました。\n* **意外な点（歴史の裏話）：**  \n  実はカミオカンデ計画当初、**神岡鉱山は「第1候補」ではありませんでした**。東大の研究チームが最も有力視していたのは岩手県の「釜石鉱山」で、第2候補が「恵那山トンネルの調査坑」、神岡鉱山は「第3候補」だったのです。しかし上位の候補地で諸条件の折り合いがつかない中、神岡鉱山（三井金属）の地元責任者が東大の申し入れに対して「ダメだ」と断らず、前向きに受け入れを決断したことで神岡での建設が実現しました。\n* **根拠・出典：**  \n  東京大学宇宙線研究所「5分でわかるスーパーカミオカンデ」／ひだ宇宙科学館 カミオカラボ公式コラム「なぜ 神岡鉱山なの」\n\n---\n\n### 【第4話】JRよりずっと狭い！？ かつて神岡を走った「線路幅61cm」のミニ鉄道\n**〜馬車から始まった神岡軌道の驚きの歴史〜**\n\n* **理由：**  \n  かつて神岡には、国鉄神岡線（後の神岡鉄道）が開通する前に、富山方面と神岡を結ぶ「神岡軌道」と呼ばれる軽便鉄道が走っていました。急峻な山岳地帯に敷設するため、そして神岡鉱山の坑道内を走るトロッコと直接規格を統一して鉱石を効率よく運ぶために、極端に幅の狭い線路が採用されました。\n* **具体的な数字や比較：**  \n  JR高山本線などの一般的な在来線のレール幅（軌間）は1,067mm（新幹線は1,435mm）ですが、神岡軌道のレール幅は**わずか610mm（約61cm）**しかありませんでした。このミニサイズの線路でありながら、神通川には水面からの高さ57m・全長294mという長大かつスリリングな鉄橋が架けられていました。\n* **意外な点：**  \n  神岡軌道のルーツは、明治43（1910）年に誕生した**「馬車軌道」**です。初期はレールの上を本物の馬が貨車を引いていました。昭和に入って小型ディーゼル機関車などに切り替わり、鉱石や資材だけでなく、昭和37（1962）年まで客車をつないで一般の町民や学生などの乗客も運んでいました。\n* **ちょっとした歴史の裏話：**  \n  昭和41（1966）年に国鉄神岡線が開通したことで神岡軌道はその役目を終えて廃止されましたが、険しい山を克服して物資を運ぶ「鉄道への情熱」は、国鉄神岡線、三セク神岡鉄道、そして現在のガッタンゴーへと、今も神岡の地に受け継がれています。\n* **根拠・出典：**  \n  三井金属修史論叢「奥飛騨の交通発達史」／飛騨市公式「鉱都・神岡の歴史と文化」資料／神岡町史通史編\n\n---\n\n## 3択クイズコーナー（第3話より）\n\n**【問題】**  \nノーベル物理学賞の研究成果を生み出し、世界中から科学者が集まる神岡町の「スーパーカミオカンデ（前身：カミオカンデ）」。  \n実は計画が立ち上がった当初、実験施設を作る候補地として神岡鉱山は「第3候補」でした。では、当時もっとも有力視されていた「第1候補」の場所はどこだったでしょうか？\n\n* **① 岩手県の「釜石（かまいし）鉱山」**\n* **② 栃木県の「足尾（あしお）銅山」**\n* **③ 愛媛県の「別子（べっし）銅山」**\n\n---\n\n**【正解】**  \n**① 岩手県の「釜石鉱山」**\n\n**【解説】**  \n当時、東大の研究グループが最初に計画していた最有力候補地は岩手県の釜石鉱山、第2候補は中央道・恵那山トンネルの調査坑でした。神岡鉱山は3番目の候補だったのですが、上位2つの候補地で受け入れの了解が得られず、神岡鉱山側が「ダメだ」と言わずに引き受けたことから神岡への建設が決まりました。もし最初の候補地ですんなり決まっていたら、「カミオカンデ」ではなく「カマイシカンデ」という名前になっていたかもしれません。神岡鉱山関係者の英断が、ノーベル賞を生む歴史の転換点となったのです。",
+  "research": "岐阜県飛騨市神岡町の地域ラジオ向けに、「地元の歴史・まちの発見」をテーマとした調査メモを作成しました。家族や近所の方に「へえ、そうだったの！？」と話したくなるエピソードを厳選しています。\n\n---\n\n# ラジオ調査メモ：神岡・飛騨「地元の歴史・まちの発見」\n\n---\n\n### ① なぜノーベル賞の実験装置が神岡に？ 〜実は「第3候補」からの大逆転劇〜\n\n* **疑問**  \n  世界最先端の素粒子観測装置「スーパーカミオカンデ（前身：カミオカンデ）」は、なぜ飛騨市神岡町の地下に造られたのでしょうか？\n* **理由**  \n  宇宙から降り注ぐ宇宙線（ミューオンなど）のノイズを遮断し、目当ての素粒子「ニュートリノ」だけを正確に捉えるには、分厚い岩盤に覆われた「地下1,000メートル」という深さが必要でした。さらに、神岡鉱山の山を形成する「飛騨片麻岩（ひだへんせいがん／へんまがん）」は日本最古級の極めて硬く頑丈な岩盤であり、崩落させずに直径約40メートルもの巨大空洞を掘削できる地質だったこと、実験に欠かせない清らかな湧水（雪解け水）が豊富だったことが決め手となりました。\n* **具体的な数字や比較**  \n  深さは山頂から**地下1,000メートル**。スーパーカミオカンデの巨大タンクは**直径約39.3m、高さ約41.4m（10階建てビルに匹敵）**、中に蓄えられている純水は**5万トン**に及びます。地上と比べて宇宙線ノイズは**約10万分の1**にまで激減します。\n* **意外な点・歴史の裏話**  \n  実は、初代カミオカンデの建設構想時、神岡鉱山は最有力候補ではなく**「第3候補」**でした。小柴昌俊氏とともに建設を主導した戸塚洋二氏の回想によると、第1候補は岩手県の「釜石鉱山」、第2候補は中央道の「恵那山トンネル調査坑」だったといいます。しかし上位2候補はいずれも権利者の許可が得られず難航。第3候補だった神岡鉱山（当時の神岡鉱業）の責任者に打診したところ、快く受け入れを承諾してくれたため、神岡の地に世界的研究拠点が誕生することになりました。神岡の寛大な受け入れが、のちの2つのノーベル物理学賞（小柴氏・梶田氏）の快挙へつながったのです。\n* **出典・根拠**  \n  * ひだ宇宙科学館 カミオカラボ「なぜ 神岡鉱山なの」（2020年）  \n  * 東京大学宇宙線研究所 神岡宇宙素粒子研究施設「5分でわかるスーパーカミオカンデ」  \n  * 三井金属株式会社「宇宙誕生の謎に挑む神岡鉱山」\n\n---\n\n### ② 田んぼの巨石が国の名勝に！？ 〜神岡「江馬氏館跡庭園」奇跡の復活〜\n\n* **疑問**  \n  神岡町殿地区の田んぼの中にあった「5つの大きな石」から、なぜ全国唯一の戦国武家屋敷と名勝庭園が蘇ったのでしょうか？\n* **理由**  \n  室町時代から戦国時代にかけて神岡一帯（高原郷）を治めていた領主・江馬（えま）氏の拠点「下館（しもやかた）」の跡地でした。近世以降は一面の水田になっていましたが、地元には代々**「田んぼにある5つの大石（五ヶ石）は、江馬のお殿様の庭石だ」**という言い伝えが残っていました。昭和51年（1976年）の土地改良工事に伴う発掘調査で、その言い伝え通り、池や石組みを持つ中世の武家庭園遺構が地中からほぼ原形のまま姿を現しました。\n* **具体的な数字や比較**  \n  約**500年前**（15世紀末〜16世紀初頭）の「庭園」と、それをおもてなしの場として眺めた「会所（かいしょ）建物」などをセットで現地復元した事例は**全国でここだけ（唯一）**です。下館跡と町内7か所の山城跡が国の史跡に指定されているほか、庭園部分は平成29年（2017年）に国の「名勝」に指定され、**岐阜県内初となる史跡・名勝の二重指定**を受けました。\n* **意外な点・歴史の裏話**  \n  何百年ものあいだ農地として耕作されていたにもかかわらず、なぜ庭石が重機で砕かれたり撤去されたりしなかったのかというと、地元住民が「殿様の庭石だから粗末にしてはいけない」と伝承を固く守り、農作業の邪魔になっても大切に残し続けてきたからです。地域の口伝が、半世紀に及ぶ発掘調査によって歴史的事実として証明されたドラマチックな発見でした。\n* **出典・根拠**  \n  * 飛騨市公式ウェブサイト『史跡江馬氏城館跡・名勝江馬氏館跡庭園 保存活用計画』  \n  * 飛騨市教育委員会『国史跡 江馬氏城館跡 下館跡』リーフレット  \n  * 岐阜県公式ホームページ（文化伝承課）「江馬氏館跡庭園」\n\n---\n\n### ③ 台所に蛇口が2つ並んでいる！？ 〜神岡の町に残る豊かな山水と「共同水屋」〜\n\n* **疑問**  \n  神岡町の古い町家や民家の台所には、なぜ水道の蛇口が2本並んでいる家があるのでしょうか？\n* **理由**  \n  神岡町は大洞山や二十五山など急峻で深い山々に囲まれ、清らかで豊富な湧き水（山水）に恵まれています。市が管理する上水道が引かれる前から、町内では地域住民ごとに「水道組合」を組織し、山からパイプで直接湧水を引いて各家庭や地域の洗い場に引いていました。その名残で、今でも「市の上水道の蛇口」と「水道組合の山水の蛇口」の両方を引いている家庭が多く残っています。\n* **具体的な数字や比較**  \n  山水は地下を通ってくるため年間を通して水温の変化が少なく、**「夏は冷たく（約13〜15℃前後）、真冬でも凍らずに温かい」**という天然の温度特性を持っています。そのため、夏は野菜やスイカを冷やす天然の冷蔵庫となり、冬はかじかむ水仕事を助ける温水として使い分けられてきました。\n* **意外な点・歴史の裏話**  \n  町内を歩くと、今でも路地裏や辻に木造の屋根付き洗い場「共同水屋（みずや）」が点在しています。これは単なる洗い場ではなく、かつて大火が多かった神岡において真っ先に火を消す「防火用水」であり、朝夕に近所の人々が野菜を洗いながら世間話をするコミュニティの中心地でした。現在でも市ではなく地域の組合員たちの手で清掃され、大切に守られています。\n* **出典・根拠**  \n  * 飛騨市公式観光サイト「飛騨の旅」モデルコース（神岡の共同水屋）  \n  * 飛騨市神岡振興事務所 地域振興係資料\n\n---\n\n### ④ 冬になると川から魚が消える！？ 〜飛騨古川・瀬戸川の鯉が「お引っ越し」する理由〜\n\n* **疑問**  \n  白壁土蔵街を流れる瀬戸川では、春から秋にかけて泳いでいる約1,000匹もの色鮮やかな錦鯉が、冬になると一匹もいなくなります。鯉たちはどこへ消えてしまうのでしょうか？\n* **理由**  \n  冬の瀬戸川が、町中の屋根や道路から除雪した雪を流して処理する**「流雪溝（りゅうせつこう）」**として使われるためです。大量の雪が流し込まれると水温が急激に下がるだけでなく、流れる雪や氷の塊にぶつかって鯉が傷ついたり流されたりしてしまうため、冬が本格化する前に安全な越冬地へと避難させています。\n* **具体的な数字や比較**  \n  対象となるのは**約1,000匹（年によっては約1,200匹）**の鯉。毎年11月下旬頃、近くの増島城跡のお堀（天神池）へ移され、翌年4月上旬に再び瀬戸川へ戻されます。中には**体長80センチ、重さ10キロを超える大物**もおり、胴長を着た地元のボランティアや中学生の手で1匹ずつ網ですくい上げられ、軽トラックの水槽に乗せて運ばれます。\n* **意外な点・歴史の裏話**  \n  もともと瀬戸川に鯉が放されたのは、江戸時代の伝統などではなく、高度経済成長期の**約50年前（昭和40年代）**のことでした。生活排水やゴミの投棄で川が汚れ果ててしまった際、「美しい瀬戸川を取り戻そう」「魚が棲めるきれいな川ならゴミを捨てる人はいなくなるはずだ」と立ち上がった住民たちの環境美化運動がきっかけでした。地域を愛する住民の知恵と努力が、現在の世界的観光景観を生み出しました。\n* **出典・根拠**  \n  * 飛騨市公式ウェブサイト「瀬戸川の鯉の引っ越し」  \n  * 飛騨市プレスリリース「おかえり、1,000匹の鯉たち！」（PR TIMES、2026年3月配信）  \n  * 飛騨市公式観光サイト「ひだ暮らしの知恵袋（瀬戸川の歴史と鯉）」\n\n---\n\n## 地域ラジオ用 3択クイズコーナー案\n\n**【取り上げる話題】：① スーパーカミオカンデ**\n\n* **出題ナレーション案**  \n  「ノーベル物理学賞をもたらし、世界中の科学者が注目する神岡町の『カミオカンデ』。地下1,000メートルの硬い岩盤と綺麗な水に恵まれた神岡鉱山が選ばれましたが……実は、最初の建設計画で神岡鉱山は最有力候補ではありませんでした！  \n  では、神岡鉱山はもともと何番目の候補だったでしょうか？」\n\n  * **① 第2候補**\n  * **② 第3候補**\n  * **③ 第10候補**\n\n* **【正解】**  \n  **② 第3候補**\n\n* **解説ナレーション案**  \n  「正解は②の『第3候補』でした！  \n  建設に関わった研究者の記録によると、最初の最有力候補（第1候補）は岩手県の釜石鉱山、第2候補は中央道の恵那山トンネル調査坑でした。ところが上位の2か所は様々な理由で了解が得られず、第3候補だった神岡鉱山に打診したところ、当時の責任者の方が快くOKを出してくれたことで神岡に決定したそうです。神岡の度量の広さと決断がなければ、飛騨市からノーベル賞の歴史は生まれていなかったかもしれませんね」",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AB%E3%83%9F%E3%82%AA%E3%82%AB%E3%83%B3%E3%83%87+%E3%81%AA%E3%81%9C%E7%A5%9E%E5%B2%A1+%E9%89%B1%E5%B1%B1+%E5%9C%B0%E4%B8%8B+%E5%B2%A9%E7%9B%A4+%E5%AE%87%E5%AE%99%E7%B7%9A+%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6&client=app-vertex-grounding&safesearch=active\">スーパーカミオカンデ なぜ神岡 鉱山 地下 岩盤 宇宙線 東京大学</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%B1%9F%E9%A6%AC%E6%B0%8F%E9%A4%A8%E8%B7%A1+%E9%A3%9B%E9%A8%A8%E5%B8%82+%E7%A5%9E%E5%B2%A1+%E5%BA%AD%E5%9C%92+%E5%9B%BD%E6%8C%87%E5%AE%9A%E5%8F%B2%E8%B7%A1+%E7%89%B9%E5%BE%B4&client=app-vertex-grounding&safesearch=active\">江馬氏館跡 飛騨市 神岡 庭園 国指定史跡 特徴</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%83%AC%E3%83%BC%E3%83%AB%E3%83%9E%E3%82%A6%E3%83%B3%E3%83%86%E3%83%B3%E3%83%90%E3%82%A4%E3%82%AF+%E3%82%AC%E3%83%83%E3%82%BF%E3%83%B3%E3%82%B4%E3%83%BC+%E7%A5%9E%E5%B2%A1+%E8%AA%95%E7%94%9F+%E6%AD%B4%E5%8F%B2+%E5%88%A9%E7%94%A8%E8%80%85%E6%95%B0&client=app-vertex-grounding&safesearch=active\">レールマウンテンバイク ガッタンゴー 神岡 誕生 歴史 利用者数</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%A5%9E%E5%B2%A1%E8%BB%8C%E9%81%93+%E9%A6%AC%E8%BB%8A%E9%89%84%E9%81%93+%E8%BB%BD%E4%BE%BF%E9%89%84%E9%81%93+%E9%89%B1%E5%B1%B1+%E6%AD%B4%E5%8F%B2+%E9%A3%9B%E9%A8%A8%E5%B8%82&client=app-vertex-grounding&safesearch=active\">神岡軌道 馬車鉄道 軽便鉄道 鉱山 歴史 飛騨市</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%A3%9B%E9%A8%A8%E5%8F%A4%E5%B7%9D+%E7%80%AC%E6%88%B8%E5%B7%9D+%E9%AF%89+%E3%81%AA%E3%81%9C+%E8%B6%8A%E5%86%AC&client=app-vertex-grounding&safesearch=active\">飛騨古川 瀬戸川 鯉 なぜ 越冬</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%B1%9F%E9%A6%AC%E6%B0%8F%E5%9F%8E%E9%A4%A8%E8%B7%A1+%E7%A5%9E%E5%B2%A1+%E5%BA%AD%E5%9C%92+%E9%A3%9B%E9%A8%A8%E5%B8%82+%E7%99%BA%E6%8E%98&client=app-vertex-grounding&safesearch=active\">江馬氏城館跡 神岡 庭園 飛騨市 発掘</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AB%E3%83%9F%E3%82%AA%E3%82%AB%E3%83%B3%E3%83%87+%E3%81%AA%E3%81%9C%E7%A5%9E%E5%B2%A1+%E9%A3%9B%E9%A8%A8%E7%89%87%E9%BA%BB%E5%B2%A9+%E5%9C%B0%E4%B8%8B1000m+%E6%9D%B1%E4%BA%AC%E5%A4%A7%E5%AD%A6%E5%AE%87%E5%AE%99%E7%B7%9A%E7%A0%94%E7%A9%B6%E6%89%80&client=app-vertex-grounding&safesearch=active\">スーパーカミオカンデ なぜ神岡 飛騨片麻岩 地下1000m 東京大学宇宙線研究所</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%A5%9E%E5%B2%A1%E7%94%BA+%E7%A5%9E%E5%B2%A1%E9%89%B1%E5%B1%B1+%E6%9C%80%E7%9B%9B%E6%9C%9F+%E4%BA%BA%E5%8F%A3+%E6%98%A0%E7%94%BB%E9%A4%A8+%E9%A3%9B%E9%A8%A8%E5%B8%82&client=app-vertex-grounding&safesearch=active\">神岡町 神岡鉱山 最盛期 人口 映画館 飛騨市</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7fJ9GHmnovlyPnYDe6xpmXjU5ygc8qWAJuVJybaaXJT0EjXXnmjh26BxYTnklzXmonhQg0HAjUf7vJrNE61yCLp18YrTqKzvESiLXA4922vLz_Hkjjvhd2g==",
-          "title": "furusato-tax.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDLQsewy1oqn263eF5RLjRNdEyoB-tA0iG9rXYf_FLdBYpD3lzLVy5UambmVqL9qSE2vBE4qPVyvPndR21G9DH1zYKf9xMR9j8QATcGkZg0YYPwYk5emCO6A==",
-          "title": "rail-mtb.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLNp1NnPyb149jCRtgj078hRfqi9kNHgnlhf9irOkKq5q6lcaXUi0JjhQ1yjt5HJZCHOZMxAc7NhzfLelS2lUxXndGV-iCVNNtAd3CqweNVw91WgBvp9bGC-fAHfOGrVo4SQHTkXk154IbjtkdC1AGSSk=",
-          "title": "hatenablog.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkoGv20UFGJ1ApUwYi8MEy2xS588CyfrR9J1UsXJq8kRk0lql7itQ-odaMJzK-wgGU4PUgI21x0HfvQcbB-c5BdNWPFnjPnmen3r2GElxlHHodqsXnG6A6iQ==",
-          "title": "jcci.or.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFt0ij27apsv3g32siAQx62RaqZ_zzWXFvKeVs0Uwd7CQvoNhoIAIfXxSsDB32OOppXRpk6CksNqEGUkJ8cZeXtKoi16IdAawvsHLmQ5EZtoIEAS04RNAm3qd0K5F8wUtPxQgFOhnFBJaMYY4cnLQ==",
-          "title": "city.hida.gifu.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrmFFHJHlmkxd-Qe1_234HCnHn3Nzmmn3ugZ4-mDdfkwIgEIus8NQTD9tdoWe4pnRQpjob-ofwgzfNYrl2xY1xyzGy6mcnxr5XONLn8dt2k2sxXkTpWFXVfjEdp26eAtn5",
-          "title": "ismedia.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3uby0aSB9q3rNFrILcWv4Q4BDNQV-ODFhoZKM196Y6OsaFka_dda_T_UGnQBgdYxPbXGd0hhqzHKvhf_SVqE_BnmjgBE-09jT7eFXRxDm6B1uZGMyRyApxmM=",
-          "title": "1242.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmX65NR6dETCtrSdzhqijibdxYtD8NqOdo3vLsbznGHEAf8EGy88qTF6HjqQiH6CFBPwEzrRxp93scGB_T7kBsHq4nK3NEDrZ0X7wKJ2EdmCHOdZzlazLgHQ==",
-          "title": "hida-kankou.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwfbW5Xgjv42veT5qtmk5WKEN90Y1lMyi5PC2kI7Wkg3SYJ3HA_qQiJ-PutlYSm1anwFwkMz8TpAvWlOGxS0ILQK6aJfJFcSAp-UQQ3_JBY84WH556xhM2wv8k708Aloa0LY7pbclLPOuyXUhYBj8=",
-          "title": "city.hida.gifu.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF84s-ENraS04xUBcX728ydC0LXxU-ASaH5KZWmVnj7KjHCai9ZNHPuOdWZPO1ZHCLddruv11hzZBxDfhWNacxZuuyjiYGPZztGjyiyFYe3qvlYFVynChojF0tjTHG70UjhA2oE6Q4wmU4NRS26-A==",
-          "title": "city.hida.gifu.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOh1-I4GYghPQjTit5duYZoPm5oezVTpZTk9VW88x_zfbOZppAHvwLVV36jkQAr7vbVwoQTxfLGO4G_q_be7MmrjziluNHc_T-EsQsI19-v15OkupxaxywpcVeM9-JKHWniw==",
-          "title": "gifu.lg.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElisnCJQy3dbbEipaqXrKB8Wa5KydyrkCGxuL0zOZj420lQPfncJZE0M_bCS0CC87FlxL9gJExi0-b7CFrS0QdxuJgmoUeUY9sueAAneg=",
-          "title": "meien.gr.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGE3ac_UL8F18kIlW2Kv-ZRc-xs2S8AoOPPWAXTq1ifSR7M8yLTmcG5KI7v--edfAf9t-5w6ZMS7QqeJTvmBcKL7r1MWIFAhkyDiCvuOyfBR_WJJFOlw60lifT0my6kxG26HnBK3pVchOI=",
-          "title": "jalan.net"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELIfqwcvGipkTiqgLwDT7HZNLStTUMUPonRhfl4Ig9fmeBj8lAdDVvLEES2dU6i8wg4WL7rzboBT1ca2Zx8x-g64PNoXZypEIl4TtWntW7DZSzgCI1EIBcaWntSk7HY0Q64yrb6rM=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGIfGcc5NnhwFNdXxqvEGxBbp3l1P821Amy7nU-88Pk_NU256Rs4w8Lr6evpK2l3nhouGxVKRXZiwIYuh-WqrNqiKv5_lDjlquQCuu9SYZ2-fP2qs0jQKzbr9mtWomv17V-NEWoLM=",
           "title": "u-tokyo.ac.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2FSTTODnE42WpLu4DuaGWI3kDndzPML-mTXFq9MM0ArwgBaXPGKuEglWJUD-WVoesDZ3uT39KzqmKay6joGqp7dQLedr__pNIcfweGYJiJaHXE6h2j2Gz-Mcg6xG-inM5mZRCI5YoRz1-",
-          "title": "jcmanet.or.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFh0dz261Gy1-ojuLoxRxaXJbBnw18Z5nHrNJYVCVEFAzjzPmq83tPOxbazg2JlKaWEtIAlBk_J4-dMcFnHl4PAaUJweZnnjqnl0KGpl17lRhDl45EfWbnfHNRI1HY1ggdfEShnjhmEyikpHvknjEyl-gxPP6TEqQ==",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGI7y52wNpu8UtXG-f5-AjWY1j5kdv2HQR463b79TXzuZszJfCtO-EsiOWnL7nPFx9kab6_4k348hJE_hA_wApQ8eUCkUPFTKKfbGEd-9TO1eKZ-7gJIbp_85kZzcBmw40_laQ7syX6",
           "title": "u-tokyo.ac.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlY293Ae1PMWxBvkYgv8MI0zoJQGhmzXWK0lKT_cHkmkVG4gupUWL_vJly2k9-kkmmU5tcDgjqqNzU_t31dKkS-h6ivW12Ab-aUUVW_CAs9ZibOnsD7UvrshmqachCfS8enemZHYHr53H4kUJ98rRP_90haS8UXv8DVihGUA==",
-          "title": "geo-gifu.org"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtV6OjYf4_17pycGj3RPSgqk4tohAqnxoFeEW4_SdF8NYAx_WeCSYtdPEP08j4r2_2E3bqGVja-VbB0BVcWAbA5x8x5Cq6CHp-tkWdTv3G_yuub1M3nPJkjUuVEKPG5ks=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5LHku-_P98-6lIm35szle-ECpjuM9pwKjkDNEtmgc5TPecojUICUNR2MxNOBpuCrVt3Afbe1UAMzCEhGzV0VUFM37pXIYKXXlYQldqPE4NdwVCRLp5NaIhIvWMpPGmp4=",
           "title": "note.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbKNOnKAPuNydeUgtH07M1dbJ8A6pxw3xAC-usL1ItX6tEkf6uWzqL9LOKpbQT8dx67eI_8wsEsP6SggkA1DFKBQW4LizgUS-5APt4bPgrpPV3GHgxD0cEtOQPwDNE2s3wSbQ=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-jzLw88-d65aQP98zOZaFP35svcWfTx4er3uYH-212ugE77CWwlKSYPMbxnmsbwhHRvWPws8KJKozkPROeLTj7t7cuerzW129ZI1-D2hpc2xTaXNgPKEoKMbQ",
           "title": "mitsui-kinzoku.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9b1z0drORfoirM4E6Wbg_nh62u-HRx8FlqGBShT8cwMuf9hmcefD5LylZMZ6D3izPrDZrtB-U_djNbl8YKO-u-h06QQqyF8jnfB2L5R_sKB7uBSloY9ShQLrL7hyszEyK79QHeFMQ-FcSjZ1iYoZmyg7uZnvvF-A=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBRUWwbAbzEPaMOtXoNX9kmWpxcP92o9tTz-8jnRRLL2L6isl4rbkQSDGahtY51R26nY-SnACaUwf0r-oykARblmsUz_Sb7mOiiPt0bD2IggYLRkoPU_MKu_8frIJLYIOMELkGTxMSr9OUIv0rrVE7B5j4zLaSacB7xY8qPvT1RMeIs-3kwhgSkz4s6_HSCDP7TDQoxie1itFqYUaGuZesasLzdE5Xvskx0TQ2wFY=",
           "title": "wikipedia.org"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2bXy2On_cEr9xQifi1N-2xQr8DIvsqU9lWXJFum_vQR84oepGf7hYCnDE0SdsJfzkGc49XzXhW7GkI4prMahlrZK9jtADK-kRv8x_YN4sI2-BrbwrnzCcsmlm9n9ICdNPKPLSDQavM1NTDpmy",
-          "title": "la9.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoMSHvGsQw8riIOskYUwVQRpWHQiP6grHCMm7lu-b3HzpguS0Fwm6dJ4TGRwvwep7rAxECeAvjKU-blXTqp3hSXhrCI1w75MK5ahqKkNaAH1HD2ZgVyrX3DScD3Xd83CGnNQFspfc4FfUXC_vs7yM=",
+          "title": "city.hida.gifu.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQiyd8XCoTRxWs0go4i5Z2pl6Sf9rEhiwi6Pw16XaC9Uot_aqB_4xywQ-PXn_wPKkal1B-y_gFymCqy5CW_8J86TFhtJHg3dddc4dhE5O0xCfCpzugK0qbhRl9dWNQFnCvPzMNrGJbU_sUhzkao4fDug==",
-          "title": "hotetu.net"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRLl9_j-0EUnKZ6yPA4tADFIXjyceOHDv8-P2KqvFLMV8qqNPiFYNZu7jqC136m4hXHVp0k3HORv20iXSZGMsrt578k7QIEQNoAf62SZJ6-zC6JOPcgJeJMTBLFsT12VB58OuK7w==",
+          "title": "kankou-gifu.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq7cxuTMAlEL1YPw_zKhOAN7ZIY9CIQGRNWRcm75c_DalPuCfIKfwXsEuCuILRQMZHf2U21rLPNa3ga1wsKWrplyvftPRQXFNSNr30QWivHYKTpkarxBaCg1CBC9fuf9Wr2UiIdgBt0UVJDfJK4j6OQKtm4bb-wDg_oIAirSorU1ZsFv8uDyPSLKTg0wsWLfcIrF8FflYjxIrJur1m04oTDmtLB15aYpXbskbiU7zMM1Jkci0Gdw8zh2I60rxTo7pZXcy8Ds3XVUzaTjaSAQ==",
-          "title": "wordpress.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEW6C3iQBnGa_c_1ZBvEsCk2Y_p76qRn_kcYxjghXqs36ZPg619dN3gjXFq0A6LHiCIJCzMxeT_NWBQL6BJpm-4wHeAh-qNKk_MPTcDDmEgvpNASnCHdyh1yHIPgtHlFc_sR7Sa3fcO2YSzxLPgg4yhS3GXx3y3rd2jalxabFrufiJflcUhVzfSB2AJo8eBUaDIA9LnanlI",
+          "title": "hida-bunka.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNATC4HkQ5_ELv0QpwYOaoUIqQAtdx7LxNf3BGiVE4KCnDDnv245byzfCRuTrMP_W_2tTII-Ahm06MaUyINawzLOVb01wjatKiQMCI5fce8yLFtWvM9lJnI__f",
-          "title": "hida-furusato.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVGrOSghucd_tfE230rIEKpQ-Xj7LFEJt_FiAdERpRhgS-XTTTYiP99h1Sue2jBT_eMhhVr4ExWJi526kp-63dA31MvpQwtXqL1htFMUCyUhaE7flOMGGLPQ==",
+          "title": "hida-kankou.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMNg9YZbrH2Qb1kGbKSH8Qwm3d_88qUoo0FIgGCdjX1-fRigkgiMFRH-il9WIwhFP9uZ1aso2nwDxm7hRpYN_Hm2FMwrSGKbSrft71NWDHdTtIl67ZqEiwoJItRniTSOOpUUN6Bu6l",
-          "title": "u-tokyo.ac.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfpYkfxMoUS2Vch1sdP4CW-H8DhhrZVl9Mj8tdA0QlbnYNLepRCuPwU4kdC4j77aE8S4OObSw6B65iGkQaO4V-pifGB9TvUvygsQDEyM9K8bgkBU_JURYzBPr8mys82YW3PQ==",
+          "title": "gifu.lg.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNJJRmHzIpFNwmmqFjrSFGmaPvQ9dKm-GBfLpEIH_uWb_21DVuLRVqC07UmwIG_mSpv8ajBHdsG1NGGiEWc6mu2xhkxKlf7RxDQdF33k6bTgo-oSynfBZU5TL2zk11l38l",
+          "title": "youtube.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKBaWiMyoNlu9FaewBzqWh0Q4ioTv9WNtxlVNfH55PVabe5VE_qMb6hniHq4tQw1YSDnrnrG6R83Q7acc49hGs7_0Ti4ROKJhCPLvxgMPqJixZ7Xr1M3UWw4ZM",
+          "title": "hida-kankou.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHypj7U6Y6DAnI03xg78nEZpQYVKUJeo5nYAFNdXaThKQbHGfSeOPqFlLY6SfmLqDQy4Er3-oRHMEqtMBt3Vu4ZPQyIBgoy3mPDlQSXFL2rLVVooXE=",
+          "title": "nshk.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0ndDR43MAZmpichXwSCBb3n8tkLjOEcKbSR_hO1b1eUS0VMSNZ7OqwZSLAEqRpcinU-qvEBQajfMLJ9pKDNjpL_knOsPrXU6QPpkePM3GQswJixJ7rtIrFxdcsWiQqJ01cmD2ruAAVKo=",
+          "title": "city.hida.gifu.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLwYrN4qmHCLkoIspEAm8qeVlbr2Hz6mya6APJRKpE18kosYYAQAcU04xtQMIlgwi6qGoNCb0pR0NCVJYJQiJqqdugPkLS8HUl9X08Ppg2qWLZnM1aUZs-veweE6pZTGg8v5teZphnsUSapBXvJ0mu",
+          "title": "prtimes.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUoUAWaYyCX3QynYxkDapY_Tl-pddYZkHAwMX88mEhCvTbjfvhYWWdfuDej4EtttNca_ZSobrTpQgxGoy4OLlgN8qoBt4_ez2eJ1JZQlG80wBL5IvRdO6Z4Kxnmg==",
+          "title": "hida-kankou.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAvWK-0Pgb4RlK2SQcznvIbBEdXOuCo9nbOCdYrgRMGlzCYUB4KwdHzhBMxF8YEXh0yiLHzQ7y2j89ThmfLHcRZP_S3MWsGksXED9J-L5uedgQprybeR_dxYaqYozOTnjn",
+          "title": "youtube.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKmNISZzEU3MklY-uoBNeOQUKo6C3C0nucei4LaR486Roc2GIb1HA_eaPszmRIlOlV-p7UAA489E8unhZQ4v7sFJ2xgdBmtjj_wg992BR0CN1VdnqnaZ82_2i2C0P_jSY=",
+          "title": "youtube.com"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 664,
-          "endIndex": 1048,
-          "text": "2006（平成18）年に神岡鉄道が廃線となった際、「町のシンボルでありルーツでもある鉄路をなんとか残したい」と立ち上がった地元有志と、鉱山町ならではのモノづくり技術を持つ町内の鉄工所が協力し、鉄道車両に代わってレールの上を自走できる乗り物を生み出したのが始まりです"
+          "startIndex": 702,
+          "endIndex": 962,
+          "text": "宇宙から降り注ぐ宇宙線（ミューオンなど）のノイズを遮断し、目当ての素粒子「ニュートリノ」だけを正確に捉えるには、分厚い岩盤に覆われた「地下1,000メートル」という深さが必要でした"
         },
         "groundingChunkIndices": [
           0,
@@ -238,31 +202,122 @@
       },
       {
         "segment": {
-          "startIndex": 1093,
-          "endIndex": 1252,
-          "text": "神岡鉄道は全線（約19.9km）の**約64％がトンネルや橋梁**で占められ、かつては「奥飛騨の地下鉄」と呼ばれていました"
+          "startIndex": 965,
+          "endIndex": 1357,
+          "text": "さらに、神岡鉱山の山を形成する「飛騨片麻岩（ひだへんせいがん／へんまがん）」は日本最古級の極めて硬く頑丈な岩盤であり、崩落させずに直径約40メートルもの巨大空洞を掘削できる地質だったこと、実験に欠かせない清らかな湧水（雪解け水）が豊富だったことが決め手となりました"
         },
         "groundingChunkIndices": [
-          0,
-          2
+          2,
+          3
         ]
       },
       {
         "segment": {
-          "startIndex": 1255,
-          "endIndex": 1474,
-          "text": "2007年の実験走行からスタートしたレールマウンテンバイク「ガッタンゴー」は、今や年間利用者が4万人を超え、2023年には**累計乗車客数が50万人を突破**しました"
+          "startIndex": 1399,
+          "endIndex": 1447,
+          "text": "深さは山頂から**地下1,000メートル**"
         },
         "groundingChunkIndices": [
-          3,
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1450,
+          "endIndex": 1636,
+          "text": "スーパーカミオカンデの巨大タンクは**直径約39.3m、高さ約41.4m（10階建てビルに匹敵）**、中に蓄えられている純水は**5万トン**に及びます"
+        },
+        "groundingChunkIndices": [
+          0,
           4
         ]
       },
       {
         "segment": {
-          "startIndex": 1477,
-          "endIndex": 1576,
-          "text": "全国各地にある廃線跡利活用の先駆け・成功モデルとして知られています"
+          "startIndex": 1766,
+          "endIndex": 1891,
+          "text": "実は、初代カミオカンデの建設構想時、神岡鉱山は最有力候補ではなく**「第3候補」**でした"
+        },
+        "groundingChunkIndices": [
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1894,
+          "endIndex": 2112,
+          "text": "小柴昌俊氏とともに建設を主導した戸塚洋二氏の回想によると、第1候補は岩手県の「釜石鉱山」、第2候補は中央道の「恵那山トンネル調査坑」だったといいます"
+        },
+        "groundingChunkIndices": [
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2115,
+          "endIndex": 2191,
+          "text": "しかし上位2候補はいずれも権利者の許可が得られず難航"
+        },
+        "groundingChunkIndices": [
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2194,
+          "endIndex": 2417,
+          "text": "第3候補だった神岡鉱山（当時の神岡鉱業）の責任者に打診したところ、快く受け入れを承諾してくれたため、神岡の地に世界的研究拠点が誕生することになりました"
+        },
+        "groundingChunkIndices": [
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2420,
+          "endIndex": 2559,
+          "text": "神岡の寛大な受け入れが、のちの2つのノーベル物理学賞（小柴氏・梶田氏）の快挙へつながったのです"
+        },
+        "groundingChunkIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2591,
+          "endIndex": 2675,
+          "text": "ひだ宇宙科学館 カミオカラボ「なぜ 神岡鉱山なの」（2020年）"
+        },
+        "groundingChunkIndices": [
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2682,
+          "endIndex": 2798,
+          "text": "東京大学宇宙線研究所 神岡宇宙素粒子研究施設「5分でわかるスーパーカミオカンデ」"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2805,
+          "endIndex": 2874,
+          "text": "三井金属株式会社「宇宙誕生の謎に挑む神岡鉱山」"
+        },
+        "groundingChunkIndices": [
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3192,
+          "endIndex": 3369,
+          "text": "室町時代から戦国時代にかけて神岡一帯（高原郷）を治めていた領主・江馬（えま）氏の拠点「下館（しもやかた）」の跡地でした"
         },
         "groundingChunkIndices": [
           5,
@@ -271,71 +326,53 @@
       },
       {
         "segment": {
-          "startIndex": 1606,
-          "endIndex": 1811,
-          "text": "ただの自転車ではなく、地元鉄工所と試行錯誤して開発したオリジナルフレームで2台のマウンテンバイクを強固に固定しており、特許も取得しています"
+          "startIndex": 3372,
+          "endIndex": 3587,
+          "text": "近世以降は一面の水田になっていましたが、地元には代々**「田んぼにある5つの大石（五ヶ石）は、江馬のお殿様の庭石だ」**という言い伝えが残っていました"
+        },
+        "groundingChunkIndices": [
+          7,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3590,
+          "endIndex": 3797,
+          "text": "昭和51年（1976年）の土地改良工事に伴う発掘調査で、その言い伝え通り、池や石組みを持つ中世の武家庭園遺構が地中からほぼ原形のまま姿を現しました"
+        },
+        "groundingChunkIndices": [
+          7,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3839,
+          "endIndex": 4085,
+          "text": "約**500年前**（15世紀末〜16世紀初頭）の「庭園」と、それをおもてなしの場として眺めた「会所（かいしょ）建物」などをセットで現地復元した事例は**全国でここだけ（唯一）**です"
+        },
+        "groundingChunkIndices": [
+          9,
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4088,
+          "endIndex": 4327,
+          "text": "下館跡と町内7か所の山城跡が国の史跡に指定されているほか、庭園部分は平成29年（2017年）に国の「名勝」に指定され、**岐阜県内初となる史跡・名勝の二重指定**を受けました"
         },
         "groundingChunkIndices": [
           5,
-          0
+          7
         ]
       },
       {
         "segment": {
-          "startIndex": 1814,
-          "endIndex": 1997,
-          "text": "車輪がレールの継ぎ目を渡るたびに、本物の列車と同じ「ガタンゴトン」という心地よい衝撃と音が体にダイレクトに伝わる仕組みです"
-        },
-        "groundingChunkIndices": [
-          3,
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2186,
-          "endIndex": 2417,
-          "text": "当時、猛烈な豪雪により国鉄高山線も幹線道路も寸断され、神岡が陸の孤島と化す中、唯一トンネルの多い神岡線だけが運行を続け、食料や生活を守る生命線となりました"
-        },
-        "groundingChunkIndices": [
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2420,
-          "endIndex": 2582,
-          "text": "神岡鉄道は町民にとって単なる移動手段を超えた「命の恩人」だったからこそ、廃線後も撤去させまいと結束したのです"
-        },
-        "groundingChunkIndices": [
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2615,
-          "endIndex": 2725,
-          "text": "飛騨市公式ウェブサイト「『ガッタンゴー』の乗車客数が50万人を突破しました」"
-        },
-        "groundingChunkIndices": [
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2615,
-          "endIndex": 2816,
-          "text": "飛騨市公式ウェブサイト「『ガッタンゴー』の乗車客数が50万人を突破しました」／NPO法人神岡・町づくりネットワーク「ガッタンゴー 誕生の経緯」"
-        },
-        "groundingChunkIndices": [
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2999,
-          "endIndex": 3173,
-          "text": "神岡町殿（との）地区には、室町時代から戦国時代にかけて北飛騨を支配した武将・江馬（えま）氏の居館（下館）がありました"
+          "startIndex": 4372,
+          "endIndex": 4726,
+          "text": "何百年ものあいだ農地として耕作されていたにもかかわらず、なぜ庭石が重機で砕かれたり撤去されたりしなかったのかというと、地元住民が「殿様の庭石だから粗末にしてはいけない」と伝承を固く守り、農作業の邪魔になっても大切に残し続けてきたからです"
         },
         "groundingChunkIndices": [
           7,
@@ -344,222 +381,216 @@
       },
       {
         "segment": {
-          "startIndex": 3176,
-          "endIndex": 3409,
-          "text": "江戸時代以降は一面の水田になっていましたが、地元住民の間で代々**「田んぼの中にある5つの大きな石は、江馬の殿様の庭石だ」**という言い伝えが語り継がれていました"
+          "startIndex": 4729,
+          "endIndex": 4867,
+          "text": "地域の口伝が、半世紀に及ぶ発掘調査によって歴史的事実として証明されたドラマチックな発見でした"
         },
         "groundingChunkIndices": [
           7,
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3412,
-          "endIndex": 3582,
-          "text": "昭和51年からの発掘調査でその伝承が事実と判明し、土の中に埋もれていた中世の本格的な石組庭園と建物跡が姿を現しました"
-        },
-        "groundingChunkIndices": [
-          7,
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3627,
-          "endIndex": 3774,
-          "text": "昭和55年に国の史跡に指定され、平成29（2017）年には「江馬氏館跡庭園」として**国の名勝に指定**されました"
-        },
-        "groundingChunkIndices": [
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3777,
-          "endIndex": 3888,
-          "text": "名勝指定は飛騨地方初、史跡と名勝の「二重指定」は岐阜県内で初となる快挙です"
-        },
-        "groundingChunkIndices": [
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3891,
-          "endIndex": 4057,
-          "text": "中世（約500年前）の武家館において、**庭園とそれを鑑賞する建物（会所）をセットで復元した施設は全国で神岡だけ**です"
-        },
-        "groundingChunkIndices": [
-          7,
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4087,
-          "endIndex": 4318,
-          "text": "山深い飛騨の地にありながら、枯山水の石組や池に突き出た洲浜（すはま）、月見台など、当時の京都・室町幕府の最高峰の庭園文化がほぼそのまま持ち込まれていました"
-        },
-        "groundingChunkIndices": [
-          10,
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4321,
-          "endIndex": 4471,
-          "text": "当時の江馬氏が単なる山岳武士ではなく、京都の中央文化に通じた非常に高い教養と財力を持っていた証拠です"
-        },
-        "groundingChunkIndices": [
-          10,
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4522,
-          "endIndex": 4652,
-          "text": "江馬氏は本能寺の変（1582年）の直後、飛騨の覇権をめぐる戦いに敗れて歴史から姿を消しました"
-        },
-        "groundingChunkIndices": [
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4655,
-          "endIndex": 4907,
-          "text": "しかし、館が破壊された後に水田として埋め戻されたことで、皮肉にも後世の開発や改変から守られ、500年前の庭石の配置が奇跡のタイムカプセルのようにそのまま残ることになりました"
-        },
-        "groundingChunkIndices": [
-          7,
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4940,
-          "endIndex": 5007,
-          "text": "飛騨市公式ウェブサイト「史跡 江馬氏館跡公園」"
-        },
-        "groundingChunkIndices": [
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4940,
-          "endIndex": 5091,
-          "text": "飛騨市公式ウェブサイト「史跡 江馬氏館跡公園」／岐阜県公式ホームページ「江馬氏館跡庭園」（文化伝承課）"
-        },
-        "groundingChunkIndices": [
           10
         ]
       },
       {
         "segment": {
-          "startIndex": 5269,
-          "endIndex": 5443,
-          "text": "スーパーカミオカンデが神岡鉱山の地下1,000m（池の山直下）に作られたのは、宇宙から降り注ぐニュートリノを観測するためです"
+          "startIndex": 4899,
+          "endIndex": 5011,
+          "text": "飛騨市公式ウェブサイト『史跡江馬氏城館跡・名勝江馬氏館跡庭園 保存活用計画』"
         },
         "groundingChunkIndices": [
-          13,
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5018,
+          "endIndex": 5104,
+          "text": "飛騨市教育委員会『国史跡 江馬氏城館跡 下館跡』リーフレット"
+        },
+        "groundingChunkIndices": [
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5111,
+          "endIndex": 5192,
+          "text": "岐阜県公式ホームページ（文化伝承課）「江馬氏館跡庭園」"
+        },
+        "groundingChunkIndices": [
+          9
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5478,
+          "endIndex": 5622,
+          "text": "神岡町は大洞山や二十五山など急峻で深い山々に囲まれ、清らかで豊富な湧き水（山水）に恵まれています"
+        },
+        "groundingChunkIndices": [
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5625,
+          "endIndex": 5844,
+          "text": "市が管理する上水道が引かれる前から、町内では地域住民ごとに「水道組合」を組織し、山からパイプで直接湧水を引いて各家庭や地域の洗い場に引いていました"
+        },
+        "groundingChunkIndices": [
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5847,
+          "endIndex": 6003,
+          "text": "その名残で、今でも「市の上水道の蛇口」と「水道組合の山水の蛇口」の両方を引いている家庭が多く残っています"
+        },
+        "groundingChunkIndices": [
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6485,
+          "endIndex": 6620,
+          "text": "町内を歩くと、今でも路地裏や辻に木造の屋根付き洗い場「共同水屋（みずや）」が点在しています"
+        },
+        "groundingChunkIndices": [
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6623,
+          "endIndex": 6875,
+          "text": "これは単なる洗い場ではなく、かつて大火が多かった神岡において真っ先に火を消す「防火用水」であり、朝夕に近所の人々が野菜を洗いながら世間話をするコミュニティの中心地でした"
+        },
+        "groundingChunkIndices": [
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6878,
+          "endIndex": 6983,
+          "text": "現在でも市ではなく地域の組合員たちの手で清掃され、大切に守られています"
+        },
+        "groundingChunkIndices": [
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7015,
+          "endIndex": 7108,
+          "text": "飛騨市公式観光サイト「飛騨の旅」モデルコース（神岡の共同水屋）"
+        },
+        "groundingChunkIndices": [
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7115,
+          "endIndex": 7167,
+          "text": "飛騨市神岡振興事務所 地域振興係資料"
+        },
+        "groundingChunkIndices": [
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7573,
+          "endIndex": 7742,
+          "text": "冬の瀬戸川が、町中の屋根や道路から除雪した雪を流して処理する**「流雪溝（りゅうせつこう）」**として使われるためです"
+        },
+        "groundingChunkIndices": [
+          12,
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7745,
+          "endIndex": 8003,
+          "text": "大量の雪が流し込まれると水温が急激に下がるだけでなく、流れる雪や氷の塊にぶつかって鯉が傷ついたり流されたりしてしまうため、冬が本格化する前に安全な越冬地へと避難させています"
+        },
+        "groundingChunkIndices": [
+          12,
           14
         ]
       },
       {
         "segment": {
-          "startIndex": 5446,
-          "endIndex": 5596,
-          "text": "ニュートリノは地球すら通り抜けますが、地表では他の宇宙線（ミューオンなど）が多すぎてノイズになります"
+          "startIndex": 8045,
+          "endIndex": 8122,
+          "text": "対象となるのは**約1,000匹（年によっては約1,200匹）**の鯉"
         },
         "groundingChunkIndices": [
-          13,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5599,
-          "endIndex": 5764,
-          "text": "上部にある1,000mの岩盤を「天然の盾」にすることで、宇宙線ノイズを地上の約10万分の1に激減させることができるためです"
-        },
-        "groundingChunkIndices": [
-          13,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5809,
-          "endIndex": 5952,
-          "text": "地下1,000mに掘られた空洞は、直径約39m・深さ約41m（10階建てビルに匹敵）という世界最大級のスケールです"
-        },
-        "groundingChunkIndices": [
-          13,
+          15,
           16
         ]
       },
       {
         "segment": {
-          "startIndex": 5955,
-          "endIndex": 6163,
-          "text": "タンクには**5万トンもの超純水**が蓄えられ、壁面には月面の懐中電灯の明かりすら捉える世界最大口径（直径50cm）の光センサーが1万本以上並んでいます"
+          "startIndex": 8125,
+          "endIndex": 8260,
+          "text": "毎年11月下旬頃、近くの増島城跡のお堀（天神池）へ移され、翌年4月上旬に再び瀬戸川へ戻されます"
         },
         "groundingChunkIndices": [
-          13,
           14
         ]
       },
       {
         "segment": {
-          "startIndex": 6166,
-          "endIndex": 6325,
-          "text": "神岡の山は極めて硬い「飛騨片麻岩」で構成されていたため、これほど巨大な空洞を掘っても崩れずに維持できました"
+          "startIndex": 8263,
+          "endIndex": 8494,
+          "text": "中には**体長80センチ、重さ10キロを超える大物**もおり、胴長を着た地元のボランティアや中学生の手で1匹ずつ網ですくい上げられ、軽トラックの水槽に乗せて運ばれます"
+        },
+        "groundingChunkIndices": [
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8539,
+          "endIndex": 8709,
+          "text": "もともと瀬戸川に鯉が放されたのは、江戸時代の伝統などではなく、高度経済成長期の**約50年前（昭和40年代）**のことでした"
+        },
+        "groundingChunkIndices": [
+          15,
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8712,
+          "endIndex": 8994,
+          "text": "生活排水やゴミの投棄で川が汚れ果ててしまった際、「美しい瀬戸川を取り戻そう」「魚が棲めるきれいな川ならゴミを捨てる人はいなくなるはずだ」と立ち上がった住民たちの環境美化運動がきっかけでした"
         },
         "groundingChunkIndices": [
           17,
-          16
+          15,
+          14
         ]
       },
       {
         "segment": {
-          "startIndex": 6376,
-          "endIndex": 6480,
-          "text": "実はカミオカンデ計画当初、**神岡鉱山は「第1候補」ではありませんでした**"
+          "startIndex": 8997,
+          "endIndex": 9099,
+          "text": "地域を愛する住民の知恵と努力が、現在の世界的観光景観を生み出しました"
         },
         "groundingChunkIndices": [
-          17
+          14
         ]
       },
       {
         "segment": {
-          "startIndex": 6483,
-          "endIndex": 6683,
-          "text": "東大の研究チームが最も有力視していたのは岩手県の「釜石鉱山」で、第2候補が「恵那山トンネルの調査坑」、神岡鉱山は「第3候補」だったのです"
-        },
-        "groundingChunkIndices": [
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6686,
-          "endIndex": 6962,
-          "text": "しかし上位の候補地で諸条件の折り合いがつかない中、神岡鉱山（三井金属）の地元責任者が東大の申し入れに対して「ダメだ」と断らず、前向きに受け入れを決断したことで神岡での建設が実現しました"
-        },
-        "groundingChunkIndices": [
-          17,
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6995,
-          "endIndex": 7077,
-          "text": "東京大学宇宙線研究所「5分でわかるスーパーカミオカンデ」"
+          "startIndex": 9131,
+          "endIndex": 9200,
+          "text": "飛騨市公式ウェブサイト「瀬戸川の鯉の引っ越し」"
         },
         "groundingChunkIndices": [
           13
@@ -567,177 +598,60 @@
       },
       {
         "segment": {
-          "startIndex": 6995,
-          "endIndex": 7166,
-          "text": "東京大学宇宙線研究所「5分でわかるスーパーカミオカンデ」／ひだ宇宙科学館 カミオカラボ公式コラム「なぜ 神岡鉱山なの」"
+          "startIndex": 9284,
+          "endIndex": 9315,
+          "text": "PR TIMES、2026年3月配信）"
         },
         "groundingChunkIndices": [
-          17
+          14
         ]
       },
       {
         "segment": {
-          "startIndex": 7368,
-          "endIndex": 7554,
-          "text": "かつて神岡には、国鉄神岡線（後の神岡鉄道）が開通する前に、富山方面と神岡を結ぶ「神岡軌道」と呼ばれる軽便鉄道が走っていました"
+          "startIndex": 9322,
+          "endIndex": 9415,
+          "text": "飛騨市公式観光サイト「ひだ暮らしの知恵袋（瀬戸川の歴史と鯉）」"
         },
         "groundingChunkIndices": [
-          19,
-          20
+          15
         ]
       },
       {
         "segment": {
-          "startIndex": 7557,
-          "endIndex": 7776,
-          "text": "急峻な山岳地帯に敷設するため、そして神岡鉱山の坑道内を走るトロッコと直接規格を統一して鉱石を効率よく運ぶために、極端に幅の狭い線路が採用されました"
+          "startIndex": 10202,
+          "endIndex": 10390,
+          "text": "建設に関わった研究者の記録によると、最初の最有力候補（第1候補）は岩手県の釜石鉱山、第2候補は中央道の恵那山トンネル調査坑でした"
         },
         "groundingChunkIndices": [
-          21,
-          22
+          2
         ]
       },
       {
         "segment": {
-          "startIndex": 7821,
-          "endIndex": 8030,
-          "text": "JR高山本線などの一般的な在来線のレール幅（軌間）は1,067mm（新幹線は1,435mm）ですが、神岡軌道のレール幅は**わずか610mm（約61cm）**しかありませんでした"
+          "startIndex": 10393,
+          "endIndex": 10622,
+          "text": "ところが上位の2か所は様々な理由で了解が得られず、第3候補だった神岡鉱山に打診したところ、当時の責任者の方が快くOKを出してくれたことで神岡に決定したそうです"
         },
         "groundingChunkIndices": [
-          19,
-          20
+          2
         ]
       },
       {
         "segment": {
-          "startIndex": 8033,
-          "endIndex": 8211,
-          "text": "このミニサイズの線路でありながら、神通川には水面からの高さ57m・全長294mという長大かつスリリングな鉄橋が架けられていました"
+          "startIndex": 10625,
+          "endIndex": 10769,
+          "text": "神岡の度量の広さと決断がなければ、飛騨市からノーベル賞の歴史は生まれていなかったかもしれませんね"
         },
         "groundingChunkIndices": [
-          21
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8241,
-          "endIndex": 8335,
-          "text": "神岡軌道のルーツは、明治43（1910）年に誕生した**「馬車軌道」**です"
-        },
-        "groundingChunkIndices": [
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8338,
-          "endIndex": 8410,
-          "text": "初期はレールの上を本物の馬が貨車を引いていました"
-        },
-        "groundingChunkIndices": [
-          20,
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8413,
-          "endIndex": 8632,
-          "text": "昭和に入って小型ディーゼル機関車などに切り替わり、鉱石や資材だけでなく、昭和37（1962）年まで客車をつないで一般の町民や学生などの乗客も運んでいました"
-        },
-        "groundingChunkIndices": [
-          21,
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8683,
-          "endIndex": 9019,
-          "text": "昭和41（1966）年に国鉄神岡線が開通したことで神岡軌道はその役目を終えて廃止されましたが、険しい山を克服して物資を運ぶ「鉄道への情熱」は、国鉄神岡線、三セク神岡鉄道、そして現在のガッタンゴーへと、今も神岡の地に受け継がれています"
-        },
-        "groundingChunkIndices": [
-          5,
-          21
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9052,
-          "endIndex": 9109,
-          "text": "三井金属修史論叢「奥飛騨の交通発達史」"
-        },
-        "groundingChunkIndices": [
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9052,
-          "endIndex": 9172,
-          "text": "三井金属修史論叢「奥飛騨の交通発達史」／飛騨市公式「鉱都・神岡の歴史と文化」資料"
-        },
-        "groundingChunkIndices": [
-          23
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9052,
-          "endIndex": 9196,
-          "text": "三井金属修史論叢「奥飛騨の交通発達史」／飛騨市公式「鉱都・神岡の歴史と文化」資料／神岡町史通史編"
-        },
-        "groundingChunkIndices": [
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9944,
-          "endIndex": 10125,
-          "text": "当時、東大の研究グループが最初に計画していた最有力候補地は岩手県の釜石鉱山、第2候補は中央道・恵那山トンネルの調査坑でした"
-        },
-        "groundingChunkIndices": [
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10128,
-          "endIndex": 10361,
-          "text": "神岡鉱山は3番目の候補だったのですが、上位2つの候補地で受け入れの了解が得られず、神岡鉱山側が「ダメだ」と言わずに引き受けたことから神岡への建設が決まりました"
-        },
-        "groundingChunkIndices": [
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10364,
-          "endIndex": 10544,
-          "text": "もし最初の候補地ですんなり決まっていたら、「カミオカンデ」ではなく「カマイシカンデ」という名前になっていたかもしれません"
-        },
-        "groundingChunkIndices": [
-          17,
-          24
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10547,
-          "endIndex": 10646,
-          "text": "神岡鉱山関係者の英断が、ノーベル賞を生む歴史の転換点となったのです"
-        },
-        "groundingChunkIndices": [
-          17
+          2
         ]
       }
     ],
     "webSearchQueries": [
-      "スーパーカミオカンデ なぜ神岡 鉱山 地下 岩盤 宇宙線 東京大学",
-      "江馬氏館跡 飛騨市 神岡 庭園 国指定史跡 特徴",
-      "レールマウンテンバイク ガッタンゴー 神岡 誕生 歴史 利用者数",
-      "神岡軌道 馬車鉄道 軽便鉄道 鉱山 歴史 飛騨市"
+      "飛騨古川 瀬戸川 鯉 なぜ 越冬",
+      "江馬氏城館跡 神岡 庭園 飛騨市 発掘",
+      "スーパーカミオカンデ なぜ神岡 飛騨片麻岩 地下1000m 東京大学宇宙線研究所",
+      "神岡町 神岡鉱山 最盛期 人口 映画館 飛騨市"
     ]
   }
 }
