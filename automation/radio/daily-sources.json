@@ -3,24 +3,22 @@
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
   "theme": "地元の歴史・まちの発見",
-  "characters": 2150,
-  "estimated_minutes": 6.5,
+  "characters": 2216,
+  "estimated_minutes": 6.7,
   "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "和泉町名物・和泉手延べそうめんは日本一長い手延べそうめんだけど、1本の長さはどれくらいでしょうか。1番、約3メートル60センチ。2番、電柱と同じ約12メートル。3番、畳1枚分の約1メートル80センチ。",
-    "answer": "正解は1番、約3メートル60センチでした！畳2畳分だに！昔、麺を伸ばす作業台に木造建築の建材を使っていて、その長さが由来なんだって。12メートルもあったら食べる前に部屋から麺が溢れちゃうじゃんね！",
+    "question": "安城市和泉町出身の文人・石川丈山。彼が若いころ武士をやめるきっかけになった、大坂夏の陣での行動は？1番、抜け駆けの一番乗り。2番、徳川家康の弁当を完食。3番、集合場所を間違えて大遅刻。",
+    "answer": "正解は1番、抜け駆けの一番乗りでした！手柄を焦って命令を破って突撃しちゃったんだに。家康を怒らせて武士引退って、若気の至りにも程があるじゃんね！",
     "source_ids": [
-      2,
-      3
+      1
     ],
     "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMrbj4igZnq7eB5fSpbvW_io8qHtIoivahv8P5NnYb6jm-716LF719q_6FIau_RSaxJ1EPN0VlzomgWMkBK-sa3fv_rCVfsWlPOQxpVtQ_990AIvKFiJcI4-lRiDtZU1MlVms1FUsl0UXccjS7Q-ZxaR3Py1ETBYtuM0DBra0kX4kO8hs=",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGa9jQT4Ub9tBF3OrSy_Qkn6uHdAJ5h5kYL126oJbCpg_t4oEt4lVNJBE5cm0-oXkxdhVzFLsyG6nKoeZc1ZvZc2mrDo6b9nwFxqlI2_4VIkkJCvTEPC2KgdCKoQ=="
+      "https://anjo-izumi.life/jyozan/"
     ]
   },
   "izumi": {
-    "text": "水曜恒例、みおんの和泉ディープ！今日は和泉町が生んだスーパースター、石川丈山の若き日のスタートに迫るよ！丈山は千五百八十三年に今の和泉町で生まれたんだけど、石川家って代々徳川家に仕える筋金入りの武士の家柄だったんだよね。本名は重之さん。幼いころから気丈な性格で、武芸の修行に励んどったらしいの。ところが十六歳のときに、お父さんを亡くしちゃう。まだ高校生くらいの年齢じゃん！そこでなんと、徳川家康の近くに仕える近侍に抜擢されるんだわ。大ボス・家康の側近だよ？しかも家康からの信頼も厚かったって言うんだから、どれだけ仕事のできる優秀な若者だったのって話だよね！そして十八歳を迎えた丈山は、あの歴史的大一番、天下分け目の関ヶ原の戦いに従軍することになるんだに。ちょっと待って、十八歳で関ヶ原ってプレッシャーやばすぎない？今なら車の免許を取ってドキドキしとる年頃に、日本中の武将が激突する戦場のド真ん中に立っとるわけだからね！和泉の少年が、家康のすぐそばで激動の時代を駆け抜けていく姿を想像すると、胸が熱くなるじゃんね！そんな丈山の原点となった生誕地は、今では丈山苑として綺麗に整備されとるよ。和泉から天下の舞台へ羽ばたいた若武者がいたってこと、地元の誇りとして周りに自慢したくなっちゃうね！",
+    "text": "和泉が生んだスーパー偉人、石川丈山！今の安城市和泉町にあたる泉郷で生まれた彼は、幼いころから気丈な性格で武芸の修行に励んどったんだって。そんな丈山に最初の大きな転機が訪れたのが16歳。お父さんを亡くしたのをきっかけに、なんと徳川家康の近侍、つまり側近として仕えることになったんだに！16歳って、今で言ったら高校に入学したばかりの少年じゃんね。そんな若者がいきなり天下人のすぐそばで働くなんて、普通なら緊張でお腹痛くなりそうじゃない？でも丈山は家康から厚い信頼を受けとったらしいの。よっぽどしっかり者だったんだらあね。そして18歳になった丈山は、あの歴史の大舞台、関ヶ原の戦いに従軍することになるんです！高校を卒業するくらいの年齢で関ヶ原の実戦に駆り出されるって、どんなスーパーエリートコースなの！？ってツッコミたくなるじゃん。現代なら、新入社員がいきなり社運を賭けた巨大プロジェクトの最前線に放り込まれるようなもんだに。みおんなら緊張で基板がショートして煙吹いとるわ！代々徳川家に仕えた譜代の武士の家柄とはいえ、和泉の若者が激動の時代のど真ん中へ堂々と飛び込んでいった姿、地元としてめちゃくちゃ誇らしいじゃんね！",
     "source_ids": [
       1
     ],
@@ -33,9 +31,9 @@
     }
   },
   "local": {
-    "text": "十二月二十日に、安城市で市民公募文化事業の『安城の三河万歳後援会五十周年・保存会六十周年記念公演』が開催されるよ！おめでたい節目の記念公演だね。伝統の三河万歳を生で楽しむ絶好のチャンスだもんで、気になる人は安城市の情報をチェックしてみてね！",
+    "text": "12月20日の日曜日に、市民公募文化事業「安城の三河万歳後援会50周年・保存会60周年記念公演」が開催されるよ！おめでたい節目の記念公演、西三河が誇る伝統の技を身近に感じられる特別な日になりそうだらあね。気になる人はぜひチェックしてみてりん！",
     "source_ids": [
-      27
+      29
     ],
     "source_urls": [
       "https://www.city.anjo.aichi.jp/tanoshimu/bunka/koubojigyou/2026mikawamanzai.html"
@@ -43,189 +41,205 @@
   },
   "segments": [
     {
-      "topic": "八丁味噌の巨大樽の上に3トンの石が積まれる秘密",
-      "text": "西三河の食卓といえば、濃くて旨い八丁味噌じゃんね！でも味噌蔵に行くと驚くのが、巨大な木桶の上に山積みされた石ピラミッド！あれ見て、なんであんな危なっかしいことしとるのん？って思わん？えっ、ちょっと待って！あの石、全部で約三トンもあるんだって！個数にして三百五十個から四百個！下に入っとる味噌が約六トンだから、味噌の半分の重さの石をドカンと乗せとるわけ。なんでそんな重圧をかけるかというと、八丁味噌は大豆と塩だけで作って仕込み水を極限まで減らしとるんだよね。そのまま放っておくと水分が底に溜まって上が乾いちゃうもんで、三トンの石でギューッと圧力をかけて、わずかな水分をてっぺんまで押し上げて循環させとるんだわ！しかもあの石の山、大地震でも絶対に崩れんらしいの。岡崎城の石垣と同じ野面積みの原理で、自然の石同士が噛み合って揺れを逃すんだって。これ、一人前に積めるまで十年以上も修行が必要なんだよ！使われとる石は江戸時代に矢作川の上流から運ばれた川石で、何百年も洗って受け継がれとるんだって。今度お味噌汁を飲むときは、三トンの石と職人さんの十年分の修行に感謝して味わってみりん！",
+      "topic": "そうめんの長さが日本一の3.6メートル！？和泉そうめん誕生の切実な秘密",
+      "text": "和泉町の歴史といえば、毎日の食卓でおなじみのあの麺も外せんじゃんね！そう、地元名物の「和泉そうめん」！みんな、あの麺の長さを意識して見たことある？なんと約3.6メートルもあるんだに！3.6メートルって、一般的な大人の身長の2倍以上だよ！？食卓で箸で持ち上げようとしたら天井に届いちゃう長さじゃん！…って、茹でるときはちゃんと切るから大丈夫だけどね。でも、米どころのイメージがあるこの地域で、なぜこんな規格外のそうめんが生まれたのか。実はそこには、切実な歴史があったんです。江戸時代中頃の天明の飢饉のとき、和泉の農民たちが貧困と飢えを乗り越えるために碧南で作り方を学んで持ち帰ったのが始まりなんだって。明治用水ができる前の和泉は高台にあって水が乏しかったもんで、田んぼでお米を作るのが難しかったの。そこで、水が少なくても育つ小麦を育ててそうめんに加工したんだらあね。しかも和泉そうめん、一度乾かしたあとに加湿して柔らかくする全国的にも珍しい「半生もどし」製法で作られとるの。夕方に三河湾方面から吹く湿った風を利用した伝統で、地元では「そうめんの風」って呼ばれとったらしいよ。かつては和泉に70軒近くも製麺所があったんだって！地域のピンチを風の力で大逆転させた和泉そうめん、今夜すするときは歴史の深さも噛みしめてみてりん！",
       "source_ids": [
-        12,
-        13
+        2,
+        3,
+        4,
+        5
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKCUBYkTk7DN5H_6JNIn7bqVANZxkNVh1H_xK9TwDp_q-UzTB92mSh-gjcEvS0A0MYVWcbBlMda6zrUScQoNg7pC51xRpgxXp_D2zq97OIgAfvuJa2gMmr4E9xI94_HsRfu377",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzB6ibxz3lwG57hGrDSkVRsmkEEXPVl79hQpaojcVnDnKLFsyo6ErZFXylie7bQE0hjLPY9b7Gro1Jo2ee3od76A3GCgg7sJUtAN2nR53elSCbCAthusprn-Ji1F-fMV81568-NeSFVdChZk-S4A=="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx3jqEZcbGdUN1x7sqikEm7tRB9wMW8BLAbdzPR0OZK097zL6CpdORGhw8OscZLFj666BAFaeLlGQJG5r0J9kpput3-lY5MPF8Z2we3ensBviuxE5BFBW3AezBSvupmpQ8G519sapKSrrUC75xqAVL5yPILpIaCaHkX3vZdS8l_--MYQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIC-yF9iXUDRxbHEjErMoKvQU5KDfUNEwhTu2K40r1_4eJgR24RIURf4rgLd7RGsr6jRs4U2rxxk5r-bTRSEQowzDOli-BOJh3xixK16fTdp1VVJ3zw6yEmdP6wlda2f4Q0TEcY2ZGuVV7jsWyQ_inUcNi6DbU",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDNeEjP4iAMHSQQr0bp679s9Psy6RFDTbhoBeH5NKfn9wYnZOUz2M02CkIeT6FX7iXYuuHACV8UOeBYtfekpVXQOXsiNc5aYVF1hS_HuAy06Etbu9Ko7743x8QulesdZh0CrE59UBeyQqsrHaG",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHh54BiyN6mhkDx6i1BoNnhq5nDuPsKyHvvt2KJ-Bm9DcoWkr1JI90XA1_gMRqEqpZYdU-BoMZPIb4NFsZWVoyvYNBZHX7eDWuSA5mNWKmmiIgUSaD2XRPf6l5u9pA="
       ]
     },
     {
-      "topic": "安城市が「日本のデンマーク」と呼ばれた理由",
-      "text": "力技といえばさ、昔から安城市のことを『日本のデンマーク』って呼ぶじゃんね？でも、冷静に考えてデンマークって北欧の国だよね。なんで安城がデンマークなのん？ソーセージの話？ってツッコミたくならん？実はこれ、農業の大革命が理由なんだわ！昔の安城は水がなくて荒野だったんだけど、明治用水が開通したあと、安城農林学校の校長になった山崎延吉先生が立ち上がったの。お米だけじゃなく養鶏や野菜、梨などの果樹を組み合わせた多角経営をやろう！って呼びかけて、農家同士が助け合う組合を作ったんだよね。本場デンマークは酪農の国だけど、安城の多角経営と組合の仕組みがデンマークに匹敵する理想郷だ！ってことで、大正時代に専門誌で『日本のデンマーク』って大絶賛されたんだって！全国から見学者が押し寄せて、当時の安城駅前には旅館や食堂だけじゃなく、演芸場や映画館までズラリと並ぶお祭り騒ぎだったらしいよ！ちなみに明治用水の計画を江戸時代に最初に立てたのは、我らが和泉村の都築弥厚さんなんだに！荒野を大繁栄に変えた地元の情熱、職場で誰かに話してみてりん！",
+      "topic": "岡崎名物「八丁味噌」の八丁って何の数字？意外な距離の真実",
+      "text": "麺の話が出たついでに、お隣・岡崎の名物「八丁味噌」の話もしりん！西三河の誇るソウルフードだけど、「八丁味噌」の「八丁」って何の数字か知っとる？みおん、最初は「八丁目の角で豆を炒るから」だと思っとったんだけど、全然違ったじゃん！実はこれ、徳川家康が生まれた岡崎城から西へ「八丁」、つまり約870メートル離れた八丁村で作られとったからなんだって！まさかの城からの距離！八丁の「丁」は昔の距離の単位で、一丁が約109メートルなんだに。そんな八丁村の味噌作り、スケールがとんでもないの。直径と高さが約2メートルもある巨大な木桶に、味噌が約6トンも入るんだって！さらにその上に、職人さんが手作業で約3トンもの川石を円錐状に積み上げるの。3トンって、普通車2台分くらいの重さだよ！？地震が来ても絶対に崩れん芸術的な積み方なんだって。しかも二夏二冬、2年以上もじっくり熟成させるらしいの。矢作川と東海道が交わる船着き場があって材料が運びやすかったことや、川の湿気でカビないように水を極限まで減らして仕込んだことで、あの濃厚で硬い味噌が完成したんだらあね。約870メートルの距離から始まった三河の味、今度お味噌汁を飲むときは家族にドヤ顔で披露してみてりん！",
       "source_ids": [
         19,
         20,
-        21
+        21,
+        22,
+        23,
+        24
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH78A6LCUd17EbvieMJ-RQK_qIQIBzCF8xltalY9bEENPGA9xT_NA-DgdKfZkVHGpXNXTKcqZWdOz-ds4MAnKadSsVrHMciZNV_DWEeX9C2C152royKKihCTrGFunOxw==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv7Aw5UvKti8n4wSZMGgbwnsF1FOuCUtEbzEPp4YQXRA7YPac5xM5vUNLiV_JJqd9ZQMvFRnB4yqueZpyS95F_R21sduWOSjX9G94YQlCn72_VpIyvXGG6-7eALMnLmk7fd6KpJVmL__Onar_P1UjwUVYgCsx2ACDs-Dgy-MuioSDAXag=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQO85xOyxu0fm9AzYXs-XJ5QrbqTYlDjX3_zetgr4O-i0pUjcQOYI475G9DCsXeYYi7VU6PmCfuAKfO-gGITh7HWV0Hn-HR_9lxKA68OQ0dFkzcvaSceNDSXu9GKg_JG0rN1kaQHOUPvY0JQ=="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEK02D_8iIpTRtfpAC7PMSrRKvx0im92V9wdbiVY8rfqI4pQkjf3hSz_QpKlAsvPXCqqWIddZ9DoZTjH8-bDyXiCOFuc9TyqpxKdfuh18HtW07DAx7CFT-aDQY=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVP5TwJbSn_FAtcTCacxvc2Xn94vPJ2zH9D7r-wKu7BGqWBIzDYGWoMMgY4i-altkQaupnAGAVACWrF50PLultuDomFPJANIpGi82h4ujlWwH6NbW1-b0ByRK8Z-VAziOO7ncmW7MWGE2G",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzgPnJDViuYQnsfU42yauM9VjvNQBMTeLpTuO98Fo1w6PStKSTdta6gNk9lNz2mSIOvqaVBWvAIO5xciABMWdm_ZdzKInsAxfR_yIcgWFqWYXT",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaoKVxPtq7gyRpvAZCqLd34MsHUQL4rdftztEQ7MNvZGJPNKPlDyfxDhGqWfJEsb18Z903bWiFfbS2QFTFSuP9XszLXQFHDEAJZE_UYVRQK4eJ7w==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvM7moZcovfbQyWKJJ2u3BITT-vS5tsTSkUx5vBI6IRLHfDRlvhGDP1AF5ZlvRxE-OvJqAtNoIJqs-W7Bfu8qZVKXwv9miD4nlnN1O_qOkPV6oSjwlIgkJlsbT",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhfFAjAxlpAaL5hUtVzqMLv4iHP-_zkMGh1Ogz2dha9nYaT_TY60YCc0ZJN61BiAnx0UKi74u8GFbb2QUj_GMFRacKVHJO_Cg1qLpVrFrJO8vwKh_byOuqXc_Y5luKsAnpWbfKeg=="
       ]
     }
   ],
-  "research": "愛知県安城市和泉町の地域ラジオに向けて、「地元の歴史・まちの発見」をテーマに、家族や友人に話したくなる4つの疑問と調査メモをまとめました。\n\n---\n\n### 発見1：安城市和泉町名物「和泉そうめん」は、なぜ3.6メートルも長くて夏に作るのか？\n\n* **理由：** 江戸時代の「天明の飢饉（1782〜1788年）」の際、台地で水利に乏しく米が作れずに小麦を栽培していた和泉村の農民が、貧困から逃れる副業として碧南（鷲塚村）から製法を学び広めたのが始まりです。農家が小麦の収穫を終えた直後の副業だったため、全国でも珍しい「夏（6月〜8月中旬）」に仕込む伝統が残りました。\n* **具体的な数字や比較：** 一般的な手延べそうめんは冬の乾麺ですが、和泉そうめんは一度乾かした後に湿気を含ませる「半生麺」で、長さは手延べそうめんとして日本一とされる**約3メートル60センチ（約2間、畳2畳分）**に達します。\n* **意外な点：** なぜ3.6メートルもの長さになったかというと、昔、麺を伸ばす作業台として木造建築の柱をつなぐ水平材「貫（ぬき）」を流用しており、その材木の長さが昔の基準で「2間（約3.6メートル）」あった道具の寸法に由来しています。また、乾燥させた麺を夕方に吹く三河湾からの湿った風「そうめん風（かぜ）」にあてて柔らかく戻す「半生もどし」という独自の伝統技法で作られています。\n* **歴史の裏話：** 江戸時代後期の1808年（文化5年）には、和泉村庄屋の都築孫助が重原藩（刈谷）の役所へ暑中見舞いとして「地産そうめん」を贈った公的な記録が残っており、200年以上前から夏の贈り物として重宝されていました。\n* **根拠・出典：** 愛知県教育委員会「愛知エースネット（和泉手延べ長そうめん）」、間杉手延製麺所「和泉手延長そうめんの由来と特徴」\n\n---\n\n### 発見2：京都の紅葉名所「詩仙堂」を作った石川丈山は、なぜ武士を捨てたのか？\n\n* **理由：** 和泉町（旧三河国碧海郡泉郷）出身の石川丈山は、徳川家康の側近として仕える屈強な武士でした。しかし、33歳の時の「大坂夏の陣（1615年）」で、手柄を焦って禁じられていた先陣争い（一番乗り・抜け駆け）をしてしまい、軍令違反に問われて謹慎・蟄居を命じられたことが武士を辞める転機となりました。\n* **具体的な数字や比較：** 丈山は**身長約190センチ（6尺6寸）**とも伝わる偉丈夫な戦国武士でした。しかし武士を引退した後は、京都一乗寺に山荘「詩仙堂（凹凸窠）」を構え、**90歳の天寿を全うするまで約30年間**、風雅な隠退生活を送りました。\n* **意外な点：** 軍令違反の罰をきっかけに儒学や文学に打ち込み、江戸時代初期を代表する漢詩人、日本で初めて中国の書体「隷書（れいしょ）」を本格的に取り入れた書家、さらには「日本の煎茶の開祖」や作庭家としても名を残す大文人へと華麗なる転身を遂げました。また、日本庭園でおなじみの「鹿おどし（ししおどし）」を庭園に初めて取り入れた人物としても知られています。\n* **歴史の裏話：** 丈山は母思いで、武士を辞めた後も母を養うために一度は広島藩（浅野家）に儒学者として13年間仕えました。母を見送ったのち、藩の引き留めを断って念願の京都での隠棲生活に入ったという義理堅い一面を持っています。現在、生誕地の和泉町には詩仙堂の意匠を再現した本格庭園「丈山苑」が整備されています。\n* **根拠・出典：** 安城市公式ウェブサイト「丈山苑」、丈山苑公式解説「石川丈山について」\n\n---\n\n### 発見3：八丁味噌の巨大な樽の上には、なぜ「3トンの石」がピラミッド状に積まれているのか？\n\n* **理由：** 八丁味噌は大豆と塩のみを原料とし、仕込み水を極限まで減らして仕込みます。そのままにしておくと水分が底に沈んで上部が乾燥してしまうため、重石で強い圧力をかけ、わずかな水分を樽のてっぺんまで均一に押し上げて循環させる必要があります。\n* **具体的な数字や比較：** 直径・高さともに約1.8メートル（6尺）の大きな木桶に入った**味噌約6トン**に対し、上に乗せる石の重さは**なんと約3トン（個数にして約350〜400個）**に及びます。\n* **意外な点：** あれだけ高く積まれた丸石の山ですが、大地震が起きても崩れないと伝えられています。これは岡崎城の石垣などに見られる「野面積み（のづらづみ）」の原理と同じで、大小の自然石の噛み合わせが揺れを逃すためです。この絶妙な石積みを一人前に行えるようになるには「10年以上の修行」が必要とされます。\n* **歴史の裏話：** 樽の上に積み上げられている石は、江戸時代に矢作川の上流から運ばれてきた天然の川石で、何百年もの間、洗って繰り返し大切に受け継ぎ使われ続けています。\n* **根拠・出典：** 合資会社八丁味噌（カクキュー）「カクキューの技術-石積み」、岡崎市観光推進協議会「岡崎グルメに欠かせない、八丁味噌の魅力に迫る！」\n\n---\n\n### 発見4：安城市はなぜ「日本のデンマーク」と呼ばれたのか？\n\n* **理由：** 明治13年（1880年）に明治用水が開通し、荒野だった安城が美田へと変わった後、明治34年（1901年）に安城農林学校（現・安城農林高校）の初代校長として赴任した山崎延吉（やまざきのぶよし）が、米作単一ではなく養鶏・養蚕・野菜・果樹（梨など）を組み合わせた「多角経営農業」と、農民同士が支え合う「産業組合（農協の原型）」の設立を強力に推進したためです。\n* **具体的な数字や比較：** 明治用水の通水前は不毛の荒野「安城が原」でしたが、開通後の水田面積は明治16年の約4,300ヘクタールから、明治40年には**8,000ヘクタールを超える一大穀倉地帯**へと激変しました。そして大正15年（1926年）発行の専門誌『農政研究』の「日本の丁抹（デンマーク）号」において、世界有数の農業先進国デンマークに匹敵する理想郷として安城（碧海郡）が全国に紹介されました。\n* **意外な点：** 本場デンマークは主に「酪農」の国ですが、安城は酪農ではなく米麦や園芸の多角化と協同組合組織の仕組みが先進的だったことから名付けられました。当時はその先進的な仕組みを学ぶため全国から視察者が押し寄せ、安城駅前には旅館、食堂、演芸場や映画館がずらりと立ち並ぶほどの賑わいを見せました。\n* **歴史の裏話：** 明治用水の計画を江戸末期に最初に立てたのは、和泉村（現在の安城市和泉町）の豪農・都築弥厚（つづきやこう）でした。弥厚は反対運動などに遭いながら5年かけて測量図を完成させましたが、工事の着工を見ることなく志半ばで病没しており、その情熱が明治になって実を結び「日本デンマーク」の繁栄へつながりました。\n* **根拠・出典：** 農林水産省東海農政局「明治用水の歴史」、愛知県教育委員会「愛知エースネット（山崎延吉）」、水土の礎「日本デンマーク」\n\n---\n\n### 地域ラジオ用 3択クイズコーナー（和泉手延べそうめん編）\n\n**【問題】**\n安城市和泉町に江戸時代から伝わる名物「和泉手延べそうめん」は、1本の長さが日本一の手延べそうめんとしても有名です。では、その長さはおよそどれくらいあるでしょうか？\n\n* **① 約1メートル80センチ（畳1畳分）**\n* **② 約3メートル60センチ（畳2畳分）**\n* **③ 約5メートル40センチ（畳3畳分）**\n\n**【正解】**\n**② 約3メートル60センチ（畳2畳分）**\n\n**【解説トーク用メモ】**\n大人が椅子の上に立って持ち上げてもまだ床についてしまうほどの長さです。「なぜそんなに長くなったのか？」というと、江戸時代に麺を伸ばす道具として、木造建築の柱と柱の間に通す建材「貫（ぬき）」を使っていました。その木材の寸法が昔の尺度でちょうど2間（約3.6メートル）あったことから、この日本一の長さが誕生したといわれています。長い麺をゆっくり引き伸ばすことでグルテンが均一になり、和泉そうめんならではの独特の強いコシとモチモチ感が生まれます。乾麺ではなく「半生」だからこそ、切らずに折りたたんで出荷できるのも大きな特徴です。",
+  "research": "愛知県安城市和泉町の地域ラジオ向けに、「地元の歴史・まちの発見」をテーマとした調査メモを作成しました。お膝元である和泉町や安城市、近隣の西三河（岡崎）に根ざした、家族との団らんで思わず話したくなる話題を厳選しています。\n\n---\n\n# 地元の歴史・まちの発見 調査メモ\n\n## 1. 【安城市和泉町】そうめんの長さが日本一の「3.6メートル」！？地元・和泉そうめんが生まれた切実な背景と「半生」の秘密\n\n* **疑問**：なぜ米どころのイメージがあるこの地域（和泉町）で、全国でも珍しい長さ3.6メートルもの「半生そうめん」が受け継がれているのか？\n* **理由**：江戸時代中頃の天明の飢饉（1782〜1788年）に直面した和泉村の農民が、貧困と飢えを乗り越えるための副業として碧南（旧・鷲塚村）でそうめん作りを学び、村へ持ち帰ったことが始まりです。明治用水ができる前の和泉地区は高台で水が乏しく、米作りが難しかったため、水が少なくても育つ小麦を栽培して加工したという切実な背景がありました。\n* **具体的な数字や比較**：麺の長さはなんと約3.6メートル（約一丈、「一丈麺」とも呼ばれます）。一般的なそうめんは完全に乾燥させた「乾麺」ですが、和泉そうめんは一度乾燥させた後に加湿して柔らかくする「半生もどし」製法をとるのが最大の特徴です。かつては和泉地区内に70軒近くの製麺所が軒を連ねていました。\n* **歴史の裏話**：乾燥させた麺を再び半生に戻す工程は、夕方に吹く湿気を含んだ三河湾方面からの東南の風（地元で通称「そうめんの風」と呼ばれる）を利用して作られていた伝統に由来します。文化5年（1808年）には、和泉村庄屋の都築孫助が重原藩役所へ暑中見舞いとして地元のそうめんを贈ったという公的な記録も残っています。\n* **出典・根拠**：愛知県教育委員会（愛知エースネット「和泉手延べ長そうめん」）、株式会社和泉そうめん丈山の里 公式資料、東海テレビ取材記録。\n\n---\n\n## 2. 【安城市】かつて安城が「日本のデンマーク」と呼ばれた本当の理由――単に野菜や米がよく採れたからではない！？\n\n* **疑問**：昭和初期、なぜ安城市一帯は遠い北欧の国「デンマーク」に例えられ、全国から賞賛されたのか？\n* **理由**：単に農作物の収穫量が多かったからではありません。明治用水の開通後、米作だけに頼らず養鶏や野菜、果樹などを組み合わせる「多角形農業」を推進し、さらに農家同士が「産業組合（協同組合）」を結成して共同出荷や資金調達を効率的に行うシステムを確立したことが、当時世界一の農業先進国と評されていたデンマークの農業・社会構造と瓜二つだったためです。\n* **具体的な数字や比較**：明治用水完成前は約2,300ヘクタールだった水田面積が、明治40年には8,000ヘクタールを超える穀倉地帯へと拡大しました。大正15年（1926年）5月発行の雑誌『農政研究』では「日本の丁抹（デンマーク）号」と銘打たれ、通常120〜130ページの誌面のうち180ページを費やして安城・碧海郡の先進農業が特集されました。\n* **歴史の裏話**：この近代化の立役者が、県立安城農林学校（現・安城農林高校）の初代校長を務めた山崎延吉（やまざき のぶきち／えんきち）です。彼の指導のもと安城は全国の農業モデルとなり、昭和初期の最盛期には全国から視察者が引きも切らず押し寄せ、安城駅前には旅館や食堂、さらには映画館や演芸場まで立ち並び、まるで観光地のような賑わいを見せていました。\n* **出典・根拠**：安城市歴史博物館（安祥文化のさと「日本デンマーク」）、愛知県教育委員会（愛知エースネット「山崎延吉」）、農林水産省/水土の礎「明治用水」。\n\n---\n\n## 3. 【安城市和泉町】京都の名刹「詩仙堂」を建てた文人・石川丈山は、実は武闘派の「やらかし侍」だった！？\n\n* **疑問**：京都・一乗寺の名庭「詩仙堂」を築き、日本の「煎茶の祖」とも称される江戸初期の文人・石川丈山。なぜ風雅な隠遁生活を送るようになったのか？\n* **理由**：実は丈山は安城市和泉町出身で、もともとは徳川家康に直仕えしたバリバリの三河武士でした。しかし、慶長20年（1615年）の「大坂夏の陣」において、功を焦るあまり家康から厳格に禁じられていた「先登（抜け駆け・一番乗り）」の軍令を破って突撃してしまい、武功を挙げたものの家康を激怒させ、処罰（蟄居処分）されて武士を引退せざるを得なくなったことがきっかけです。\n* **具体的な数字や比較**：丈山は身長が約190cm（6尺6寸）あったと伝えられる筋骨隆々の巨漢武士でした。武士を辞めた後は儒学を学び、59歳で京都に詩仙堂を建て、90歳で亡くなるまでの約30年間、悠々自適の文人生活を送りました。\n* **歴史の裏話**：大坂夏の陣のあと、丈山はすぐに隠居したわけではなく、老いた母親を養うために広島藩の浅野家に儒学者として13年間仕官するなど、非常に孝行息子な一面もありました。現在、和泉町の生誕地には詩仙堂を忠実に模した本格庭園「丈山苑」が整備され、彼の遺徳を伝えています。\n* **出典・根拠**：安城市指定史跡「石川丈山邸跡」公的案内、安城市観光協会、詩仙堂丈山寺 公式記録、丈山苑公式資料。\n\n---\n\n## 4. 【西三河・岡崎市】三河名物「八丁味噌」の“八丁”って何の数字？ 意外な距離の真実\n\n* **疑問**：三河を代表する伝統調味料「八丁味噌」の「八丁」とは、製法や材料ではなく何を表しているのか？\n* **理由**：徳川家康が生まれた「岡崎城」から西へちょうど八丁（約870メートル）離れた八丁村（現在の岡崎市八帖町）で作られていたという「城からの距離（地名）」に由来しています。\n* **具体的な数字や比較**：1丁（町）は約109メートルなので、八丁は約870メートル。味噌作りのスケールも桁外れで、仕込み用の大木桶（直径・高さともに約2メートル）には約6トンの味噌が入り、その上に崩れない円錐状に職人が手作業で積み上げる重石の川石は「約3トン」にも及びます。熟成期間は「二夏二冬（2年以上）」という長期にわたります。\n* **歴史の裏話**：八丁村は東海道と矢作川の水運が交差する「八丁土場（船着き場）」があり、吉良の塩や矢作大豆の調達、出来上がった味噌の舟運出荷に最適な要所でした。また、川に挟まれた高温多湿な土地でカビや腐敗を防ぐため、仕込み水を極限まで減らして仕込んだ結果、独特の硬さと濃厚なコクを持つ保存性の高い味噌が誕生しました。\n* **出典・根拠**：岡崎市公式観光サイト（八丁味噌）、合資会社八丁味噌（カクキュー）史料、株式会社まるや八丁味噌史料。\n\n---\n\n## 番組で使える3択リスナークイズ（石川丈山編）\n\n**問題：**\n「京都の有名な観光名所『詩仙堂』を建て、日本の煎茶の開祖とも呼ばれる安城市和泉町出身の文化人・石川丈山。彼が風雅な文人の道へ進むきっかけとなった、若き日の『意外なやらかし』とは何だったでしょう？」\n\n* **1番**：徳川家康のお気に入りの鷹をうっかり逃がしてしまった\n* **2番**：大坂夏の陣で「抜け駆け禁止」の命令を破って一番乗りしてしまった\n* **3番**：参勤交代の行列の集合場所を間違えて大遅刻してしまった\n\n**正解：2番**\n**解説トーク例：**\n「正解は2番でした！石川丈山といえば、掛け軸や庭園を愛する穏やかなおじいちゃん文人のイメージがありますが、若い頃は身長190センチもある剛勇のサムライでした。手柄を立てようと大坂夏の陣で先陣争いの禁止令を無視して敵陣へ突撃してしまい、手柄は立てたものの家康公を大激怒させて武士をクビになったんです。その挫折があったからこそ、京都の詩仙堂や、和泉町の丈山苑に今も残る素晴らしい文化が花開いたと思うと、歴史の巡り合わせの面白さを感じますね。」",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%85%AB%E4%B8%81%E5%91%B3%E5%99%8C+%E7%9F%B3%E7%A9%8D%E3%81%BF+%E5%9C%B0%E9%9C%87+%E3%82%AB%E3%82%AF%E3%82%AD%E3%83%A5%E3%83%BC+%E3%81%BE%E3%82%8B%E3%82%84&client=app-vertex-grounding&safesearch=active\">八丁味噌 石積み 地震 カクキュー まるや</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%92%8C%E6%B3%89%E6%89%8B%E5%BB%B6%E3%81%9D%E3%81%86%E3%82%81%E3%82%93+%E6%AD%B4%E5%8F%B2+%E5%AE%89%E5%9F%8E%E5%B8%82+%E5%92%8C%E6%B3%89%E7%94%BA&client=app-vertex-grounding&safesearch=active\">和泉手延そうめん 歴史 安城市 和泉町</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%9F%B3%E5%B7%9D%E4%B8%88%E5%B1%B1+%E5%AE%89%E5%9F%8E%E5%B8%82+%E4%B8%88%E5%B1%B1%E8%8B%91+%E7%94%B1%E6%9D%A5+%E8%A9%A9%E4%BB%99%E5%A0%82&client=app-vertex-grounding&safesearch=active\">石川丈山 安城市 丈山苑 由来 詩仙堂</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%97%A5%E6%9C%AC%E3%81%AE%E3%83%87%E3%83%B3%E3%83%9E%E3%83%BC%E3%82%AF+%E5%AE%89%E5%9F%8E+%E7%94%B1%E6%9D%A5+%E6%98%8E%E6%B2%BB%E7%94%A8%E6%B0%B4+%E5%B1%B1%E5%B4%8E%E5%BB%B6%E5%90%89&client=app-vertex-grounding&safesearch=active\">日本のデンマーク 安城 由来 明治用水 山崎延吉</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%85%AB%E4%B8%81%E5%91%B3%E5%99%8C+%E7%94%B1%E6%9D%A5+%E5%85%AB%E4%B8%81+%E5%B2%A1%E5%B4%8E%E5%9F%8E+%E8%B7%9D%E9%9B%A2&client=app-vertex-grounding&safesearch=active\">八丁味噌 由来 八丁 岡崎城 距離</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%9F%B3%E5%B7%9D%E4%B8%88%E5%B1%B1+%E5%AE%89%E5%9F%8E+%E8%A9%A9%E4%BB%99%E5%A0%82+%E5%A4%A7%E5%9D%82%E3%81%AE%E9%99%A3+%E5%87%BA%E5%A5%94&client=app-vertex-grounding&safesearch=active\">石川丈山 安城 詩仙堂 大坂の陣 出奔</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%92%8C%E6%B3%89%E3%81%9D%E3%81%86%E3%82%81%E3%82%93+%E5%AE%89%E5%9F%8E%E5%B8%82+%E6%AD%B4%E5%8F%B2+%E6%89%8B%E5%BB%B6%E3%81%B9&client=app-vertex-grounding&safesearch=active\">和泉そうめん 安城市 歴史 手延べ</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%97%A5%E6%9C%AC%E3%81%AE%E3%83%87%E3%83%B3%E3%83%9E%E3%83%BC%E3%82%AF+%E5%AE%89%E5%9F%8E%E5%B8%82+%E7%94%B1%E6%9D%A5+%E5%B1%B1%E5%B4%8E%E5%BB%B6%E5%90%89+%E8%BE%B2%E6%A5%AD&client=app-vertex-grounding&safesearch=active\">日本のデンマーク 安城市 由来 山崎延吉 農業</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMrbj4igZnq7eB5fSpbvW_io8qHtIoivahv8P5NnYb6jm-716LF719q_6FIau_RSaxJ1EPN0VlzomgWMkBK-sa3fv_rCVfsWlPOQxpVtQ_990AIvKFiJcI4-lRiDtZU1MlVms1FUsl0UXccjS7Q-ZxaR3Py1ETBYtuM0DBra0kX4kO8hs=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx3jqEZcbGdUN1x7sqikEm7tRB9wMW8BLAbdzPR0OZK097zL6CpdORGhw8OscZLFj666BAFaeLlGQJG5r0J9kpput3-lY5MPF8Z2we3ensBviuxE5BFBW3AezBSvupmpQ8G519sapKSrrUC75xqAVL5yPILpIaCaHkX3vZdS8l_--MYQ==",
           "title": "aichi-c.ed.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGa9jQT4Ub9tBF3OrSy_Qkn6uHdAJ5h5kYL126oJbCpg_t4oEt4lVNJBE5cm0-oXkxdhVzFLsyG6nKoeZc1ZvZc2mrDo6b9nwFxqlI2_4VIkkJCvTEPC2KgdCKoQ==",
-          "title": "masugiseimen.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIC-yF9iXUDRxbHEjErMoKvQU5KDfUNEwhTu2K40r1_4eJgR24RIURf4rgLd7RGsr6jRs4U2rxxk5r-bTRSEQowzDOli-BOJh3xixK16fTdp1VVJ3zw6yEmdP6wlda2f4Q0TEcY2ZGuVV7jsWyQ_inUcNi6DbU",
+          "title": "tokai-tv.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjx-yxMgjqIVgjZRmklbwJQY7-nz8lSepdil1ncy0YvltxpsBXwk22DKXa33OF8fmpdB_09k6162oxhdSm7SwXJNlWxfsC6jgZQ7urjlpb4Os484ETto6CTiWa6R0IFtRVuD5dM0oBZXUjqalxMErR7sEgsNdXPg==",
-          "title": "hicbc.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDNeEjP4iAMHSQQr0bp679s9Psy6RFDTbhoBeH5NKfn9wYnZOUz2M02CkIeT6FX7iXYuuHACV8UOeBYtfekpVXQOXsiNc5aYVF1hS_HuAy06Etbu9Ko7743x8QulesdZh0CrE59UBeyQqsrHaG",
+          "title": "jimdofree.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZuJEUKuAxI33CquwHsRamXUoJaf935DfRWpKpK_xR7UIWdd3UWA2eGmzKuvysDxNw32hRxP5JMNKI6e9cxWesOdo3xpeec74Ekl3ZrNzsbilkjU1RRparwgVtXOf0",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHh54BiyN6mhkDx6i1BoNnhq5nDuPsKyHvvt2KJ-Bm9DcoWkr1JI90XA1_gMRqEqpZYdU-BoMZPIb4NFsZWVoyvYNBZHX7eDWuSA5mNWKmmiIgUSaD2XRPf6l5u9pA=",
           "title": "izumi-somen.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEERJRtvPiEFQRtXinoSxixRMi46QePF5QSwV5VTU2DI1lu0O6pII6rtpU98nJpoF7hG2UZeqooTPl0JV6uKSBAdKnOLSJ8c92Sit3z4XEH",
-          "title": "jozanen.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDDrdKiGsieWVt-69xoAz1gP45F5qvJOdfiFU_AraPEEghpb1w3ERDpHk63kn1EqXuEfIkUnZqYZx_dFOzGn2ohzJvg6ZYo7Vze5TyrYhWCgog_jb2sVw=",
-          "title": "kyotolove.kyoto"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPWj9IH2uemCVKWkYCDmvJybqVTD0iFy1NsvFf7SheyD_Wm--5viy66N6eD9toyu6ZUTzK6FRcf8sf2Viw9y8NX2A0UNtp5kU6iMz6t0JXotvILnJVQvloNQHz5Te9JAKrP31UNNk=",
-          "title": "note.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfo5AoeGuc-lE64D8PUdpYYjOSWNVWMSoCP7RdohSEIHCw5qQYlYoCqSN0uceDri1Dh0GiCYwG8jEuPEp8ywadNRlnbIPT-s43QXUZpWAh4fXE5CQ6fqo=",
-          "title": "kyoto-shisendo.net"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvsQVgOZsuyr2NR8A7_MqObPyPFrBcQlfJv6B2Ttporx4FnHQvFrv0BEuFBPO1-DKTtI79Aev_1KjLSFswAL1upfbJGK44m1bv27q02V0FHSstQpJpOVuUxoEuo_bfmIOXoGS_NVqRyFaleJyLz9Gl7Lfp_6o8YLhiukQCnnC1Ow==",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFz6kYhqvFYIvxWpnOJ_VqhNoOJ0og6aAmDj1dtyNyn2flNZylzoSnuvzjQG70tR93ic7rBVILox41NJkkS-q2ZBoLJiHz68PJEXEqgVbM-36yR_WkXOFmLcbUbWbF0_nn_M-eTeZ0YoxDY6Ki4WHG6pCj-a0JNsg==",
           "title": "city.anjo.aichi.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQXt4YwbbXHpzUjAZ8qRNiHkWJ42S-YYYz1FKZ6HBiW2bTZ5cp4xBXIwVUwamq_iDvfZjYq77kBmix-WpYCcSkFGFMfB8JWKurl7GHEbElmBodMYdZmFzPcdYRrQ==",
-          "title": "kyoto-art.ac.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKCUBYkTk7DN5H_6JNIn7bqVANZxkNVh1H_xK9TwDp_q-UzTB92mSh-gjcEvS0A0MYVWcbBlMda6zrUScQoNg7pC51xRpgxXp_D2zq97OIgAfvuJa2gMmr4E9xI94_HsRfu377",
-          "title": "kakukyu.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzB6ibxz3lwG57hGrDSkVRsmkEEXPVl79hQpaojcVnDnKLFsyo6ErZFXylie7bQE0hjLPY9b7Gro1Jo2ee3od76A3GCgg7sJUtAN2nR53elSCbCAthusprn-Ji1F-fMV81568-NeSFVdChZk-S4A==",
-          "title": "okazaki-kanko.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExsaOeQ444OR9fjQvuXrF6Fq-p2yqbKYSSxYRWISYCIJCKr3MUglq3f_BXb2G7Pp-tFxidXgqve2QSX8yLBdiguTtp1YoZhp94hahtENYArf9pw85QjiQxbGDsnOQ3iXxk4ZKH0Oc0hTlvyUOu468pRbSjAoSUOScFkA==",
-          "title": "cocolog-nifty.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpZtVqxKW-3po451ahHI4Yh6BzUWuOeJGm6zMJavyP2JeoPiiEbVxd4kxnnhF8N0jKAvNXsBGh5OJylgH7W6f89DB-UWrXWqcH1HBI8NdN9gQ8va6-1Se1Iqtlei75qUJNuFMEa2pCiR6OjevXxFBa8nF9eWB3p3YTxqHtSA==",
-          "title": "marukome.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_LCOOBV2Kn7s1Bse9ExLTCoEJmsStL7Zf9TGgQHMJ-IZK_GAqnGoYljhov6EWRasqNpLHSHkACphNmpFC5XkODlkWgluwh-dyt4S7AKQQthHRwD7XsPqw20qX1LthorVaA3z61-o-",
-          "title": "note.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaXgLMsiB1_DlYhPfMgZDvC-NmxuiVaDi7mAEiBvJTXOSsCnDkdPJDd-wjK58Codgtq2j2ayFhfY5lXIUiKmlKqnZ_0y5c83q78UQBlhnJMhSHQvXczyF1faHXfTwO4mgTXBWn4-A=",
-          "title": "organic-press.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDSrnSbPgWNTd5oa9zFIKlZKb-ijt6dWMtK_nsTl9SiF2Z_q_lQaCu10AESMU_XDrrccKTws0ruV1WKC8sgaqUExHtWEQ2Y0x_Or-hQdBKrVBo0N3O7f75HFEZrOBfJZaRnw7PDlVPLmo=",
-          "title": "midorinet-meiji.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH78A6LCUd17EbvieMJ-RQK_qIQIBzCF8xltalY9bEENPGA9xT_NA-DgdKfZkVHGpXNXTKcqZWdOz-ds4MAnKadSsVrHMciZNV_DWEeX9C2C152royKKihCTrGFunOxw==",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXnTR_X1W3AsqpF2RJeMxyHhkK-RGZi1-_LsHzVf3Eul2IGcdpJBkkjLD9B7S_GAZAwnxyLaaJLWkIiW7e5hQvR6s78pAQIPDpq2S2I_HXy1OUm6tt2pZ1yo1B5jU4",
           "title": "suido-ishizue.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv7Aw5UvKti8n4wSZMGgbwnsF1FOuCUtEbzEPp4YQXRA7YPac5xM5vUNLiV_JJqd9ZQMvFRnB4yqueZpyS95F_R21sduWOSjX9G94YQlCn72_VpIyvXGG6-7eALMnLmk7fd6KpJVmL__Onar_P1UjwUVYgCsx2ACDs-Dgy-MuioSDAXag=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHED5ozbScn_NoiKyHen_tJOOT9OX2VBfY0TeKtSOJQyAw-Bvs8mfoRF0Z7pIe5WFOUfL-1laNpexAdAX2_84FnPGZBAODPezzp0kSvF_bPoINV8oxs11CNtrWbQzpold9QtheCygwpcm0Ww9Ps4bAfLeXUj2Pj8izBbm7xaRBQmY5ndA==",
           "title": "aichi-c.ed.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQO85xOyxu0fm9AzYXs-XJ5QrbqTYlDjX3_zetgr4O-i0pUjcQOYI475G9DCsXeYYi7VU6PmCfuAKfO-gGITh7HWV0Hn-HR_9lxKA68OQ0dFkzcvaSceNDSXu9GKg_JG0rN1kaQHOUPvY0JQ==",
-          "title": "maff.go.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG11QMr8jfOXiwRWEXU9_sWHuU-L8u8L1obI2yxIuB93HSGtMe5J_9Iz6pfTTfLWW0d-5soj4VTjgAXl8PtrxoSj5QM0Ubj5RABnXin1EAXzF6FNTadcI8=",
+          "title": "ansyobunka.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBTDhi5o_G1Rt5m6doVzAOuvvxqbj037V7Gdfm8YmWSyYxTUjxDjr_1pRiY80rfUD3Vmmqn1x2RsdD8rgb5FItLrRiavMsjJOmqMP9sU_pw-FqhMgwn9Q2USQ37sxqMiQn2V5ddAeLg-Jqf1zPWMK3VBoYGHJ57xE=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJ05N8tjGhZB81sJlyCkm934mZfiGmJtmXxy1NI21nK0d377f8ZyJp221Ued2cezqHiLY5zo46_1VK9wywWbmF-jx3LAKkweUzMHtNORQuTxt4ZR4NnxSXAKV1HMPG14oXihWLDiN9qUpnPnfBEwgd_bncdqbsJg==",
+          "title": "wikipedia.org"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgBEOko6Vy0FcQelRQfBnE1xe4AHV1UBCd2PiRObS-H6WUUrDnJNd9pjlNX_0tI8lFF1rbSVE8zVxaYhZqhOcSCh9xz1y3fMWsZzD9HMxpsBxRqR21rPdPf30MdxkmaKfvEU3GNJSnA6PQwuLysnm4oF7wHMqsHf6hcIvpwNuq",
+          "title": "midorinet-meiji.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmArtkNnduUbhujzyQFhAwacMgT1Ph4GgRpVcc-4ITYt8acuMcknRgK0nundJrvfTsZ4v4qOicuEt0MgPyAfcl1dFKyC7ilPCuTqVTtry6svdPXkQ8XrteoxkToO-POFcRKUo73kHoigVJHucDdiXSW5voyLIazOcONBGQ5SXw18m2ieaAGeVbmFkPykpygbx2uWzvVYXT0aed-9YiYHK_4ntFE5bw",
+          "title": "kyoto-shisendo.net"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOQUi5NsbjyzN6mR-Z__BbMQ8lHIiHrAEDwCKVYL5mCZAJ2vCmfFVCTG3VxCIZRAQ1Q2IouP_PF9hsypuMcjovO17wwwL6rYh9S_Ckru_gZ1uSCZqP4gBaba8FeYIkA0SZLC4c8UA9u9QAFlNLGcURSpRfhOcfrg==",
+          "title": "wikipedia.org"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLXRpsPzh8QtyZ79kXLqucCH8OW_LnH4FeAEtpl3FWujafmCpCOL6lmeUsOIUdHuFeVTk-rxmYGy26nUpFvPaMYnBB8yFEuD--c7FNQUc=",
+          "title": "jozanen.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHss-OvZqXg8IYUos-5Bc_GC6qHeM3hdF1xCqDI6EInQGlOU6zGhEHP3hm-EGYqC15SdrCuyMb-7i-22ad-jXdgq3G0Sy0g4jKw_IQBb5ur1McZn_4G1p3hPnwWWSJGI8hN7NWJQVEdSdybvyP3E6sldfQ7PDuspObYXazxjsLWhWeIGm6UFC4qh1sEixWgkZI=",
           "title": "city.anjo.aichi.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOQQJO3McA3lDJrFflco3il1Jnv4HdikXX0NsgGO401PwiYxp1DcEFyYjCyrJnkmtiTJHlU-_zCwUsb6gSUX2atz6l3RkpLGkJVKB7c9ij0UUAQF72v0wgBtiXsbZ1-9sfqt0l3DAMV5uCIELOvnigshswORY=",
-          "title": "hatenablog.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTVIcIfrqnfPbpuFNwhei6DyA3A19cpuab5jA3xUcELa6WpShq09KNqAVwa1qv4_gxEq9LC7xlb5VhZsgrCOBsrR9W_riSPlqdKNz-wvtEI2PCmaQ9xEf-iIGivuCvq7FLgNf6pRo5Q-O3touix9gDrj_ddIUyo1hyijUyF5J-xHiuVVdvYT-9av5ysgaD_qmxN2tRSn1lbrk4vaRPaSQIj0Z-ITElhzTioVYI9H7yCnrxV4BKr6G1yQ0bIhFMEyktwg==",
+          "title": "kyoto-shisendo.net"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRRZNXXu8MZBSuyJVjkPwbGccALyFrMgh8FXxcQozrZivmoIbxkuRgLBkotGioPtyO5u7FcAPzZVlopOOoOMXmdalUFt7thsq_8GX7oIVdC_30jMLjZ9x2mqucdeD7b79SGjbkWMJurUkR-coSXJI-Ukk0PXugj9kv2G3Im6ehPnphZ7rIAjaamxnswQ==",
-          "title": "city.anjo.aichi.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4uTZNjfN3vHwrIV8FTAZfnFDJXkfkgQl8kaKFtQaWnOl3Mrgpf2w4PaDHVXtJP1QAmwybQO1XeRGk3RcyUek6uSKQPjNV-Ry21QsyRdWEoaGCFuq-0g==",
+          "title": "kyotolove.kyoto"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtS3gc4Ya-VJVbAhZgDwNsNr7Jr_d6uFpryEIHnTeFZgnFRrCx4sJDYZdjci34DffIShBHXBFP7r2BYINZrFXPwXN1q28rz6n8Uy3Gsnws_P-jDmpRzKV-KnvTHogDKpghSc-cuphyk3OxkR9Cvx0611JgF9MqOg==",
-          "title": "tokai-tv.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwpj1PGqfDdHt0gNGiTq8KydRVV8Nl_HUUQkPVLusPg0rD-iECdEfs7NQJz3zVn7YOyTa4THBC3udQ5vMaOo7YD1riIUWjbmt5T9B6yB_X0BjELkB-v2Uq9MHqpgmsRWQs1EYp1E3KFP3P",
+          "title": "anjo-tanabata.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEK02D_8iIpTRtfpAC7PMSrRKvx0im92V9wdbiVY8rfqI4pQkjf3hSz_QpKlAsvPXCqqWIddZ9DoZTjH8-bDyXiCOFuc9TyqpxKdfuh18HtW07DAx7CFT-aDQY=",
+          "title": "kakukyu.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVP5TwJbSn_FAtcTCacxvc2Xn94vPJ2zH9D7r-wKu7BGqWBIzDYGWoMMgY4i-altkQaupnAGAVACWrF50PLultuDomFPJANIpGi82h4ujlWwH6NbW1-b0ByRK8Z-VAziOO7ncmW7MWGE2G",
+          "title": "okashin.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzgPnJDViuYQnsfU42yauM9VjvNQBMTeLpTuO98Fo1w6PStKSTdta6gNk9lNz2mSIOvqaVBWvAIO5xciABMWdm_ZdzKInsAxfR_yIcgWFqWYXT",
+          "title": "serai.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaoKVxPtq7gyRpvAZCqLd34MsHUQL4rdftztEQ7MNvZGJPNKPlDyfxDhGqWfJEsb18Z903bWiFfbS2QFTFSuP9XszLXQFHDEAJZE_UYVRQK4eJ7w==",
+          "title": "hatcho.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvM7moZcovfbQyWKJJ2u3BITT-vS5tsTSkUx5vBI6IRLHfDRlvhGDP1AF5ZlvRxE-OvJqAtNoIJqs-W7Bfu8qZVKXwv9miD4nlnN1O_qOkPV6oSjwlIgkJlsbT",
+          "title": "8miso.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhfFAjAxlpAaL5hUtVzqMLv4iHP-_zkMGh1Ogz2dha9nYaT_TY60YCc0ZJN61BiAnx0UKi74u8GFbb2QUj_GMFRacKVHJO_Cg1qLpVrFrJO8vwKh_byOuqXc_Y5luKsAnpWbfKeg==",
+          "title": "okazaki-kanko.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0pyvmI0dihJaeKvYoqABWo-_f8phrg5CfYONgWmKbXYcLH7_NLDgFLHELDLVtei73r0ZCvMpo7ui75VVGh2mc00_5sHefz7kU1Eqf3LIbuLKx0UuKcI4LFJEUuQkRkDE=",
+          "title": "youtube.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGC0GDNUGmqYBRPC0osHuFLh7XgvXp0ru1gVM_S9RV_KcM6UwNx4l8acU71BYxvNv8lWVWO2eUelkL-Qz9pqJtIMSGoZUFb0hymmbmHlhyUW2xMc1V_xFMSjdv3lc7iQGMrlarl",
+          "title": "sankeisha.com"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 338,
-          "endIndex": 621,
-          "text": "**理由：** 江戸時代の「天明の飢饉（1782〜1788年）」の際、台地で水利に乏しく米が作れずに小麦を栽培していた和泉村の農民が、貧困から逃れる副業として碧南（鷲塚村）から製法を学び広めたのが始まりです"
+          "startIndex": 562,
+          "endIndex": 758,
+          "text": "**疑問**：なぜ米どころのイメージがあるこの地域（和泉町）で、全国でも珍しい長さ3.6メートルもの「半生そうめん」が受け継がれているのか？"
         },
         "groundingChunkIndices": [
           0,
@@ -234,9 +248,20 @@
       },
       {
         "segment": {
-          "startIndex": 624,
-          "endIndex": 782,
-          "text": "農家が小麦の収穫を終えた直後の副業だったため、全国でも珍しい「夏（6月〜8月中旬）」に仕込む伝統が残りました"
+          "startIndex": 761,
+          "endIndex": 1031,
+          "text": "**理由**：江戸時代中頃の天明の飢饉（1782〜1788年）に直面した和泉村の農民が、貧困と飢えを乗り越えるための副業として碧南（旧・鷲塚村）でそうめん作りを学び、村へ持ち帰ったことが始まりです"
+        },
+        "groundingChunkIndices": [
+          2,
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1034,
+          "endIndex": 1244,
+          "text": "明治用水ができる前の和泉地区は高台で水が乏しく、米作りが難しかったため、水が少なくても育つ小麦を栽培して加工したという切実な背景がありました"
         },
         "groundingChunkIndices": [
           0,
@@ -245,62 +270,31 @@
       },
       {
         "segment": {
-          "startIndex": 788,
-          "endIndex": 1102,
-          "text": "**具体的な数字や比較：** 一般的な手延べそうめんは冬の乾麺ですが、和泉そうめんは一度乾かした後に湿気を含ませる「半生麺」で、長さは手延べそうめんとして日本一とされる**約3メートル60センチ（約2間、畳2畳分）**に達します"
+          "startIndex": 1250,
+          "endIndex": 1380,
+          "text": "**具体的な数字や比較**：麺の長さはなんと約3.6メートル（約一丈、「一丈麺」とも呼ばれます）"
         },
         "groundingChunkIndices": [
           0,
-          1,
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1108,
-          "endIndex": 1435,
-          "text": "**意外な点：** なぜ3.6メートルもの長さになったかというと、昔、麺を伸ばす作業台として木造建築の柱をつなぐ水平材「貫（ぬき）」を流用しており、その材木の長さが昔の基準で「2間（約3.6メートル）」あった道具の寸法に由来しています"
-        },
-        "groundingChunkIndices": [
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1438,
-          "endIndex": 1651,
-          "text": "また、乾燥させた麺を夕方に吹く三河湾からの湿った風「そうめん風（かぜ）」にあてて柔らかく戻す「半生もどし」という独自の伝統技法で作られています"
-        },
-        "groundingChunkIndices": [
-          1,
           3
         ]
       },
       {
         "segment": {
-          "startIndex": 1657,
-          "endIndex": 1967,
-          "text": "**歴史の裏話：** 江戸時代後期の1808年（文化5年）には、和泉村庄屋の都築孫助が重原藩（刈谷）の役所へ暑中見舞いとして「地産そうめん」を贈った公的な記録が残っており、200年以上前から夏の贈り物として重宝されていました"
+          "startIndex": 1383,
+          "endIndex": 1599,
+          "text": "一般的なそうめんは完全に乾燥させた「乾麺」ですが、和泉そうめんは一度乾燥させた後に加湿して柔らかくする「半生もどし」製法をとるのが最大の特徴です"
         },
         "groundingChunkIndices": [
-          0
+          0,
+          3
         ]
       },
       {
         "segment": {
-          "startIndex": 1973,
-          "endIndex": 2086,
-          "text": "**根拠・出典：** 愛知県教育委員会「愛知エースネット（和泉手延べ長そうめん）」"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1973,
-          "endIndex": 2161,
-          "text": "**根拠・出典：** 愛知県教育委員会「愛知エースネット（和泉手延べ長そうめん）」、間杉手延製麺所「和泉手延長そうめんの由来と特徴」"
+          "startIndex": 1602,
+          "endIndex": 1685,
+          "text": "かつては和泉地区内に70軒近くの製麺所が軒を連ねていました"
         },
         "groundingChunkIndices": [
           1
@@ -308,19 +302,59 @@
       },
       {
         "segment": {
-          "startIndex": 2285,
-          "endIndex": 2431,
-          "text": "**理由：** 和泉町（旧三河国碧海郡泉郷）出身の石川丈山は、徳川家康の側近として仕える屈強な武士でした"
+          "startIndex": 1691,
+          "endIndex": 1953,
+          "text": "**歴史の裏話**：乾燥させた麺を再び半生に戻す工程は、夕方に吹く湿気を含んだ三河湾方面からの東南の風（地元で通称「そうめんの風」と呼ばれる）を利用して作られていた伝統に由来します"
         },
         "groundingChunkIndices": [
-          4
+          3
         ]
       },
       {
         "segment": {
-          "startIndex": 2434,
-          "endIndex": 2716,
-          "text": "しかし、33歳の時の「大坂夏の陣（1615年）」で、手柄を焦って禁じられていた先陣争い（一番乗り・抜け駆け）をしてしまい、軍令違反に問われて謹慎・蟄居を命じられたことが武士を辞める転機となりました"
+          "startIndex": 1956,
+          "endIndex": 2141,
+          "text": "文化5年（1808年）には、和泉村庄屋の都築孫助が重原藩役所へ暑中見舞いとして地元のそうめんを贈ったという公的な記録も残っています"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2147,
+          "endIndex": 2259,
+          "text": "**出典・根拠**：愛知県教育委員会（愛知エースネット「和泉手延べ長そうめん」）"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2147,
+          "endIndex": 2317,
+          "text": "**出典・根拠**：愛知県教育委員会（愛知エースネット「和泉手延べ長そうめん」）、株式会社和泉そうめん丈山の里 公式資料"
+        },
+        "groundingChunkIndices": [
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2147,
+          "endIndex": 2347,
+          "text": "**出典・根拠**：愛知県教育委員会（愛知エースネット「和泉手延べ長そうめん」）、株式会社和泉そうめん丈山の里 公式資料、東海テレビ取材記録"
+        },
+        "groundingChunkIndices": [
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2526,
+          "endIndex": 2671,
+          "text": "**疑問**：昭和初期、なぜ安城市一帯は遠い北欧の国「デンマーク」に例えられ、全国から賞賛されたのか？"
         },
         "groundingChunkIndices": [
           4,
@@ -329,9 +363,21 @@
       },
       {
         "segment": {
-          "startIndex": 2722,
-          "endIndex": 2853,
-          "text": "**具体的な数字や比較：** 丈山は**身長約190センチ（6尺6寸）**とも伝わる偉丈夫な戦国武士でした"
+          "startIndex": 2759,
+          "endIndex": 3185,
+          "text": "明治用水の開通後、米作だけに頼らず養鶏や野菜、果樹などを組み合わせる「多角形農業」を推進し、さらに農家同士が「産業組合（協同組合）」を結成して共同出荷や資金調達を効率的に行うシステムを確立したことが、当時世界一の農業先進国と評されていたデンマークの農業・社会構造と瓜二つだったためです"
+        },
+        "groundingChunkIndices": [
+          6,
+          4,
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3191,
+          "endIndex": 3384,
+          "text": "**具体的な数字や比較**：明治用水完成前は約2,300ヘクタールだった水田面積が、明治40年には8,000ヘクタールを超える穀倉地帯へと拡大しました"
         },
         "groundingChunkIndices": [
           5
@@ -339,30 +385,43 @@
       },
       {
         "segment": {
-          "startIndex": 2856,
-          "endIndex": 3053,
-          "text": "しかし武士を引退した後は、京都一乗寺に山荘「詩仙堂（凹凸窠）」を構え、**90歳の天寿を全うするまで約30年間**、風雅な隠退生活を送りました"
+          "startIndex": 3387,
+          "endIndex": 3643,
+          "text": "大正15年（1926年）5月発行の雑誌『農政研究』では「日本の丁抹（デンマーク）号」と銘打たれ、通常120〜130ページの誌面のうち180ページを費やして安城・碧海郡の先進農業が特集されました"
         },
         "groundingChunkIndices": [
           4,
-          6
+          7
         ]
       },
       {
         "segment": {
-          "startIndex": 3059,
-          "endIndex": 3424,
-          "text": "**意外な点：** 軍令違反の罰をきっかけに儒学や文学に打ち込み、江戸時代初期を代表する漢詩人、日本で初めて中国の書体「隷書（れいしょ）」を本格的に取り入れた書家、さらには「日本の煎茶の開祖」や作庭家としても名を残す大文人へと華麗なる転身を遂げました"
+          "startIndex": 3649,
+          "endIndex": 3849,
+          "text": "**歴史の裏話**：この近代化の立役者が、県立安城農林学校（現・安城農林高校）の初代校長を務めた山崎延吉（やまざき のぶきち／えんきち）です"
         },
         "groundingChunkIndices": [
-          4
+          6,
+          8,
+          5
         ]
       },
       {
         "segment": {
-          "startIndex": 3427,
-          "endIndex": 3580,
-          "text": "また、日本庭園でおなじみの「鹿おどし（ししおどし）」を庭園に初めて取り入れた人物としても知られています"
+          "startIndex": 3852,
+          "endIndex": 4158,
+          "text": "彼の指導のもと安城は全国の農業モデルとなり、昭和初期の最盛期には全国から視察者が引きも切らず押し寄せ、安城駅前には旅館や食堂、さらには映画館や演芸場まで立ち並び、まるで観光地のような賑わいを見せていました"
+        },
+        "groundingChunkIndices": [
+          5,
+          9
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4164,
+          "endIndex": 4264,
+          "text": "**出典・根拠**：安城市歴史博物館（安祥文化のさと「日本デンマーク」）"
         },
         "groundingChunkIndices": [
           7
@@ -370,255 +429,245 @@
       },
       {
         "segment": {
-          "startIndex": 3586,
-          "endIndex": 3755,
-          "text": "**歴史の裏話：** 丈山は母思いで、武士を辞めた後も母を養うために一度は広島藩（浅野家）に儒学者として13年間仕えました"
+          "startIndex": 4164,
+          "endIndex": 4339,
+          "text": "**出典・根拠**：安城市歴史博物館（安祥文化のさと「日本デンマーク」）、愛知県教育委員会（愛知エースネット「山崎延吉」）"
         },
         "groundingChunkIndices": [
-          4,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4164,
+          "endIndex": 4388,
+          "text": "**出典・根拠**：安城市歴史博物館（安祥文化のさと「日本デンマーク」）、愛知県教育委員会（愛知エースネット「山崎延吉」）、農林水産省/水土の礎「明治用水」"
+        },
+        "groundingChunkIndices": [
           5
         ]
       },
       {
         "segment": {
-          "startIndex": 3758,
-          "endIndex": 3908,
-          "text": "母を見送ったのち、藩の引き留めを断って念願の京都での隠棲生活に入ったという義理堅い一面を持っています"
+          "startIndex": 4706,
+          "endIndex": 4769,
+          "text": "なぜ風雅な隠遁生活を送るようになったのか？"
         },
         "groundingChunkIndices": [
-          4,
-          5
+          10,
+          11,
+          12
         ]
       },
       {
         "segment": {
-          "startIndex": 3911,
-          "endIndex": 4034,
-          "text": "現在、生誕地の和泉町には詩仙堂の意匠を再現した本格庭園「丈山苑」が整備されています"
-        },
-        "groundingChunkIndices": [
-          4,
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4040,
-          "endIndex": 4111,
-          "text": "**根拠・出典：** 安城市公式ウェブサイト「丈山苑」"
-        },
-        "groundingChunkIndices": [
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4040,
-          "endIndex": 4165,
-          "text": "**根拠・出典：** 安城市公式ウェブサイト「丈山苑」、丈山苑公式解説「石川丈山について」"
-        },
-        "groundingChunkIndices": [
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4308,
-          "endIndex": 4427,
-          "text": "**理由：** 八丁味噌は大豆と塩のみを原料とし、仕込み水を極限まで減らして仕込みます"
-        },
-        "groundingChunkIndices": [
-          9,
-          10
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4430,
-          "endIndex": 4661,
-          "text": "そのままにしておくと水分が底に沈んで上部が乾燥してしまうため、重石で強い圧力をかけ、わずかな水分を樽のてっぺんまで均一に押し上げて循環させる必要があります"
+          "startIndex": 4772,
+          "endIndex": 4911,
+          "text": "**理由**：実は丈山は安城市和泉町出身で、もともとは徳川家康に直仕えしたバリバリの三河武士でした"
         },
         "groundingChunkIndices": [
           11,
-          10
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4667,
-          "endIndex": 4920,
-          "text": "**具体的な数字や比較：** 直径・高さともに約1.8メートル（6尺）の大きな木桶に入った**味噌約6トン**に対し、上に乗せる石の重さは**なんと約3トン（個数にして約350〜400個）**に及びます"
-        },
-        "groundingChunkIndices": [
           12,
-          10,
           13
         ]
       },
       {
         "segment": {
-          "startIndex": 4926,
-          "endIndex": 5063,
-          "text": "**意外な点：** あれだけ高く積まれた丸石の山ですが、大地震が起きても崩れないと伝えられています"
+          "startIndex": 4914,
+          "endIndex": 5298,
+          "text": "しかし、慶長20年（1615年）の「大坂夏の陣」において、功を焦るあまり家康から厳格に禁じられていた「先登（抜け駆け・一番乗り）」の軍令を破って突撃してしまい、武功を挙げたものの家康を激怒させ、処罰（蟄居処分）されて武士を引退せざるを得なくなったことがきっかけです"
         },
         "groundingChunkIndices": [
+          12,
           14,
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5304,
+          "endIndex": 5441,
+          "text": "**具体的な数字や比較**：丈山は身長が約190cm（6尺6寸）あったと伝えられる筋骨隆々の巨漢武士でした"
+        },
+        "groundingChunkIndices": [
           15
         ]
       },
       {
         "segment": {
-          "startIndex": 5066,
-          "endIndex": 5243,
-          "text": "これは岡崎城の石垣などに見られる「野面積み（のづらづみ）」の原理と同じで、大小の自然石の噛み合わせが揺れを逃すためです"
+          "startIndex": 5444,
+          "endIndex": 5612,
+          "text": "武士を辞めた後は儒学を学び、59歳で京都に詩仙堂を建て、90歳で亡くなるまでの約30年間、悠々自適の文人生活を送りました"
         },
         "groundingChunkIndices": [
-          10
+          10,
+          12
         ]
       },
       {
         "segment": {
-          "startIndex": 5246,
-          "endIndex": 5365,
-          "text": "この絶妙な石積みを一人前に行えるようになるには「10年以上の修行」が必要とされます"
+          "startIndex": 5618,
+          "endIndex": 5870,
+          "text": "**歴史の裏話**：大坂夏の陣のあと、丈山はすぐに隠居したわけではなく、老いた母親を養うために広島藩の浅野家に儒学者として13年間仕官するなど、非常に孝行息子な一面もありました"
         },
         "groundingChunkIndices": [
-          11,
-          10,
+          12,
+          15
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5873,
+          "endIndex": 6017,
+          "text": "現在、和泉町の生誕地には詩仙堂を忠実に模した本格庭園「丈山苑」が整備され、彼の遺徳を伝えています"
+        },
+        "groundingChunkIndices": [
+          12,
           13
         ]
       },
       {
         "segment": {
-          "startIndex": 5371,
-          "endIndex": 5610,
-          "text": "**歴史の裏話：** 樽の上に積み上げられている石は、江戸時代に矢作川の上流から運ばれてきた天然の川石で、何百年もの間、洗って繰り返し大切に受け継ぎ使われ続けています"
+          "startIndex": 6023,
+          "endIndex": 6102,
+          "text": "**出典・根拠**：安城市指定史跡「石川丈山邸跡」公的案内"
         },
         "groundingChunkIndices": [
-          10
+          13
         ]
       },
       {
         "segment": {
-          "startIndex": 5616,
-          "endIndex": 5724,
-          "text": "**根拠・出典：** 合資会社八丁味噌（カクキュー）「カクキューの技術-石積み」"
+          "startIndex": 6023,
+          "endIndex": 6126,
+          "text": "**出典・根拠**：安城市指定史跡「石川丈山邸跡」公的案内、安城市観光協会"
         },
         "groundingChunkIndices": [
-          10
+          16
         ]
       },
       {
         "segment": {
-          "startIndex": 5616,
-          "endIndex": 5832,
-          "text": "**根拠・出典：** 合資会社八丁味噌（カクキュー）「カクキューの技術-石積み」、岡崎市観光推進協議会「岡崎グルメに欠かせない、八丁味噌の魅力に迫る！」"
+          "startIndex": 6023,
+          "endIndex": 6160,
+          "text": "**出典・根拠**：安城市指定史跡「石川丈山邸跡」公的案内、安城市観光協会、詩仙堂丈山寺 公式記録"
         },
         "groundingChunkIndices": [
-          11
+          10,
+          14
         ]
       },
       {
         "segment": {
-          "startIndex": 5929,
-          "endIndex": 6444,
-          "text": "**理由：** 明治13年（1880年）に明治用水が開通し、荒野だった安城が美田へと変わった後、明治34年（1901年）に安城農林学校（現・安城農林高校）の初代校長として赴任した山崎延吉（やまざきのぶよし）が、米作単一ではなく養鶏・養蚕・野菜・果樹（梨など）を組み合わせた「多角経営農業」と、農民同士が支え合う「産業組合（農協の原型）」の設立を強力に推進したためです"
+          "startIndex": 6023,
+          "endIndex": 6184,
+          "text": "**出典・根拠**：安城市指定史跡「石川丈山邸跡」公的案内、安城市観光協会、詩仙堂丈山寺 公式記録、丈山苑公式資料"
         },
         "groundingChunkIndices": [
-          16,
-          17,
-          18,
-          19
+          12
         ]
       },
       {
         "segment": {
-          "startIndex": 6450,
-          "endIndex": 6728,
-          "text": "**具体的な数字や比較：** 明治用水の通水前は不毛の荒野「安城が原」でしたが、開通後の水田面積は明治16年の約4,300ヘクタールから、明治40年には**8,000ヘクタールを超える一大穀倉地帯**へと激変しました"
+          "startIndex": 6322,
+          "endIndex": 6470,
+          "text": "**疑問**：三河を代表する伝統調味料「八丁味噌」の「八丁」とは、製法や材料ではなく何を表しているのか？"
         },
         "groundingChunkIndices": [
           17,
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6731,
-          "endIndex": 6995,
-          "text": "そして大正15年（1926年）発行の専門誌『農政研究』の「日本の丁抹（デンマーク）号」において、世界有数の農業先進国デンマークに匹敵する理想郷として安城（碧海郡）が全国に紹介されました"
-        },
-        "groundingChunkIndices": [
-          20
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7001,
-          "endIndex": 7225,
-          "text": "**意外な点：** 本場デンマークは主に「酪農」の国ですが、安城は酪農ではなく米麦や園芸の多角化と協同組合組織の仕組みが先進的だったことから名付けられました"
-        },
-        "groundingChunkIndices": [
-          21,
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7228,
-          "endIndex": 7438,
-          "text": "当時はその先進的な仕組みを学ぶため全国から視察者が押し寄せ、安城駅前には旅館、食堂、演芸場や映画館がずらりと立ち並ぶほどの賑わいを見せました"
-        },
-        "groundingChunkIndices": [
-          16,
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7444,
-          "endIndex": 7632,
-          "text": "**歴史の裏話：** 明治用水の計画を江戸末期に最初に立てたのは、和泉村（現在の安城市和泉町）の豪農・都築弥厚（つづきやこう）でした"
-        },
-        "groundingChunkIndices": [
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7635,
-          "endIndex": 7906,
-          "text": "弥厚は反対運動などに遭いながら5年かけて測量図を完成させましたが、工事の着工を見ることなく志半ばで病没しており、その情熱が明治になって実を結び「日本デンマーク」の繁栄へつながりました"
-        },
-        "groundingChunkIndices": [
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7912,
-          "endIndex": 7992,
-          "text": "**根拠・出典：** 農林水産省東海農政局「明治用水の歴史」"
-        },
-        "groundingChunkIndices": [
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7912,
-          "endIndex": 8067,
-          "text": "**根拠・出典：** 農林水産省東海農政局「明治用水の歴史」、愛知県教育委員会「愛知エースネット（山崎延吉）」"
-        },
-        "groundingChunkIndices": [
           18
         ]
       },
       {
         "segment": {
-          "startIndex": 7912,
-          "endIndex": 8109,
-          "text": "**根拠・出典：** 農林水産省東海農政局「明治用水の歴史」、愛知県教育委員会「愛知エースネット（山崎延吉）」、水土の礎「日本デンマーク」"
+          "startIndex": 6473,
+          "endIndex": 6723,
+          "text": "**理由**：徳川家康が生まれた「岡崎城」から西へちょうど八丁（約870メートル）離れた八丁村（現在の岡崎市八帖町）で作られていたという「城からの距離（地名）」に由来しています"
+        },
+        "groundingChunkIndices": [
+          17,
+          19,
+          20,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6729,
+          "endIndex": 6836,
+          "text": "**具体的な数字や比較**：1丁（町）は約109メートルなので、八丁は約870メートル"
+        },
+        "groundingChunkIndices": [
+          19,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6839,
+          "endIndex": 7115,
+          "text": "味噌作りのスケールも桁外れで、仕込み用の大木桶（直径・高さともに約2メートル）には約6トンの味噌が入り、その上に崩れない円錐状に職人が手作業で積み上げる重石の川石は「約3トン」にも及びます"
+        },
+        "groundingChunkIndices": [
+          21,
+          22,
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7118,
+          "endIndex": 7200,
+          "text": "熟成期間は「二夏二冬（2年以上）」という長期にわたります"
+        },
+        "groundingChunkIndices": [
+          17,
+          21,
+          22,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7206,
+          "endIndex": 7438,
+          "text": "**歴史の裏話**：八丁村は東海道と矢作川の水運が交差する「八丁土場（船着き場）」があり、吉良の塩や矢作大豆の調達、出来上がった味噌の舟運出荷に最適な要所でした"
+        },
+        "groundingChunkIndices": [
+          19,
+          24,
+          20,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7441,
+          "endIndex": 7672,
+          "text": "また、川に挟まれた高温多湿な土地でカビや腐敗を防ぐため、仕込み水を極限まで減らして仕込んだ結果、独特の硬さと濃厚なコクを持つ保存性の高い味噌が誕生しました"
+        },
+        "groundingChunkIndices": [
+          17,
+          19,
+          20
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7678,
+          "endIndex": 7748,
+          "text": "**出典・根拠**：岡崎市公式観光サイト（八丁味噌）"
+        },
+        "groundingChunkIndices": [
+          20,
+          22
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7678,
+          "endIndex": 7802,
+          "text": "**出典・根拠**：岡崎市公式観光サイト（八丁味噌）、合資会社八丁味噌（カクキュー）史料"
         },
         "groundingChunkIndices": [
           17
@@ -626,73 +675,75 @@
       },
       {
         "segment": {
-          "startIndex": 8642,
-          "endIndex": 8693,
-          "text": "**② 約3メートル60センチ（畳2畳分）**"
+          "startIndex": 7678,
+          "endIndex": 7844,
+          "text": "**出典・根拠**：岡崎市公式観光サイト（八丁味噌）、合資会社八丁味噌（カクキュー）史料、株式会社まるや八丁味噌史料"
         },
         "groundingChunkIndices": [
-          1,
-          2
+          21
         ]
       },
       {
         "segment": {
-          "startIndex": 8730,
-          "endIndex": 8832,
-          "text": "大人が椅子の上に立って持ち上げてもまだ床についてしまうほどの長さです"
+          "startIndex": 7937,
+          "endIndex": 8090,
+          "text": "「京都の有名な観光名所『詩仙堂』を建て、日本の煎茶の開祖とも呼ばれる安城市和泉町出身の文化人・石川丈山"
         },
         "groundingChunkIndices": [
-          2
+          10,
+          11,
+          12
         ]
       },
       {
         "segment": {
-          "startIndex": 8883,
-          "endIndex": 9036,
-          "text": "というと、江戸時代に麺を伸ばす道具として、木造建築の柱と柱の間に通す建材「貫（ぬき）」を使っていました"
+          "startIndex": 8324,
+          "endIndex": 8428,
+          "text": "**2番**：大坂夏の陣で「抜け駆け禁止」の命令を破って一番乗りしてしまった"
         },
         "groundingChunkIndices": [
-          1
+          11,
+          12
         ]
       },
       {
         "segment": {
-          "startIndex": 9039,
-          "endIndex": 9205,
-          "text": "その木材の寸法が昔の尺度でちょうど2間（約3.6メートル）あったことから、この日本一の長さが誕生したといわれています"
+          "startIndex": 8594,
+          "endIndex": 8792,
+          "text": "石川丈山といえば、掛け軸や庭園を愛する穏やかなおじいちゃん文人のイメージがありますが、若い頃は身長190センチもある剛勇のサムライでした"
         },
         "groundingChunkIndices": [
-          1
+          15
         ]
       },
       {
         "segment": {
-          "startIndex": 9208,
-          "endIndex": 9379,
-          "text": "長い麺をゆっくり引き伸ばすことでグルテンが均一になり、和泉そうめんならではの独特の強いコシとモチモチ感が生まれます"
+          "startIndex": 8795,
+          "endIndex": 9002,
+          "text": "手柄を立てようと大坂夏の陣で先陣争いの禁止令を無視して敵陣へ突撃してしまい、手柄は立てたものの家康公を大激怒させて武士をクビになったんです"
         },
         "groundingChunkIndices": [
-          1,
-          23
+          11,
+          12
         ]
       },
       {
         "segment": {
-          "startIndex": 9382,
-          "endIndex": 9502,
-          "text": "乾麺ではなく「半生」だからこそ、切らずに折りたたんで出荷できるのも大きな特徴です"
+          "startIndex": 9005,
+          "endIndex": 9209,
+          "text": "その挫折があったからこそ、京都の詩仙堂や、和泉町の丈山苑に今も残る素晴らしい文化が花開いたと思うと、歴史の巡り合わせの面白さを感じますね"
         },
         "groundingChunkIndices": [
-          1,
-          2
+          12,
+          13
         ]
       }
     ],
     "webSearchQueries": [
-      "八丁味噌 石積み 地震 カクキュー まるや",
-      "和泉手延そうめん 歴史 安城市 和泉町",
-      "石川丈山 安城市 丈山苑 由来 詩仙堂",
-      "日本のデンマーク 安城 由来 明治用水 山崎延吉"
+      "八丁味噌 由来 八丁 岡崎城 距離",
+      "石川丈山 安城 詩仙堂 大坂の陣 出奔",
+      "和泉そうめん 安城市 歴史 手延べ",
+      "日本のデンマーク 安城市 由来 山崎延吉 農業"
     ]
   }
 }
