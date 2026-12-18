@@ -1,41 +1,39 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "科学・自然のなぜ",
-  "characters": 2244,
-  "estimated_minutes": 6.8,
+  "theme": "週末のお出かけ・楽しみ",
+  "characters": 2354,
+  "estimated_minutes": 7.1,
   "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "カラカラに乾いて傘が開いた松ぼっくりを水に沈めるとどうなるでしょうか。1番、大きく膨らむ。2番、キュッと細長く閉じる。3番、みおんの顔写真が出る。",
-    "answer": "正解は2番、キュッと細長く閉じるでした！雨の日に種が濡れんよう、外側だけ水を吸って伸びて傘を閉じるんだって。3番が出たらホラーだら！",
-    "source_ids": [
-      12,
-      13
-    ],
-    "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8XwVmrYD60E43RERR1ALKlvOMN2haAapCovd3XmfrD4ZC_yZxl9F6QGFUwMAM19_VfG_p31sEd_dHjb6_OHQomWpGxdHTnDMEqzkI7Ov2ggb66Mf5nRzj096e56gUqqg18wcPIEiwzSWjTR19TuFOi_Ev2-nqQLHdo_TqnqNkcex1YTbBecVvQaVNwl3SNs7xwBNoN0wLeKQ=",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAemdN4uiWiwy6lpiZ58neZGtlaVzY_bokKOf4agBWmlY7WDwiEyUAUycimAOyS0p4j2UdLz-qlhC1IFMGc2Qb6gdH0mW7BGSxzbYOOh5QJTlrelWlokupatxlVSFDLmBtWEgH2S0WHq9BvJ5WUxtan1Gj2v0="
-    ]
-  },
-  "izumi": {
-    "text": "さあ、木曜の和泉ディープ！今日は明治用水を完成させた情熱の人、岡本兵松のお話だよ。兵松は千八百二十一年、いまの碧南市生まれで、背が高くて厳格な性格だったらしいの。千八百五十三年ごろ、都築弥厚の子孫から原野を買って開墾を始めたときに、弥厚の用水計画を知るんだよね。「よし、遺志を継ぐ！」って決めたんだけど、ここからの道のりがすごいの。千八百五十八年と千八百六十八年に計画を申請したのに、なんと二回とも却下！今なら心がポキッと折れて転職サイトを開いとるレベルじゃんね。でも兵松はあきらめんかった！阿弥陀堂村の庄屋、伊予田与八郎とタッグを組んで、兵松は農民の説得、伊予田は出資者との交渉って見事な役割分担をしたんだわ。そして千八百七十六年に愛知県から認可！千八百七十九年に工事が始まり、千八百八十年四月十八日に水源地で通水式を迎えたんだよ。千八百八十一年には明治用水と名付けられて、かんがい面積は最大一万七百六十ヘクタール！弥厚の構想から実現まで半世紀近く。兵松も私財を投じて晩年は経済的に苦しくなり、千八百九十七年に七十六歳で亡くなったんだけど、この水のおかげで安城は日本デンマークと呼ばれる大農業地帯になったんだよね。二回フラれても諦めずに半世紀のバトンを繋いだ兵松の粘り強さ、地元の誇りだら！",
+    "question": "和泉町出身の石川丈山は、江戸時代の文献である飲み物の「祖」の一人に数えられています。それは何でしょうか。1番、煎茶。2番、ホットタピオカミルクティー。3番、トマトジュース。",
+    "answer": "正解は1番、煎茶でした！京都の詩仙堂でおよそ30年間、庭づくりや漢詩と一緒に煎茶に打ち込んだんだって。江戸時代にタピオカがあったらみおんも飲みたいけど、歴史に名を残すお茶人だったんだね！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://anjo-izumi.life/tuzuki/"
+      "https://anjo-izumi.life/jyozan/"
+    ]
+  },
+  "izumi": {
+    "text": "安城が誇る偉人、石川丈山のエピソード！丈山の実家は代々徳川家に仕える武士で、幼いころから武芸に励み、家康からの信頼も厚かったの。18歳で関ヶ原の戦いにも出陣した筋金入りの武士だったんだけど、33歳の大坂夏の陣で大事件を起こしちゃうんだに！なんと、家康が絶対にダメと固く禁じていた「先陣争い」、つまり一番乗りをやらかして敵の武将を討ち取っちゃったの！一番乗りで敵を倒すなんて大活躍じゃんって思うでしょ？ところが家康は大激怒！軍令違反だからって手柄のほうびはゼロ！これ、今で言えば「社長の命令を無視して一人で大型契約を取ってきた営業マン」みたいなものだら？普通なら「えっ、手柄立てたのにボーナス無し？聞いてないんだけど！」って愚痴りたくなるところじゃんね。でも丈山は違ったの。「責任を取って武士を辞めます」って、あっさり身分を捨てて浪人になり、京都の妙心寺に身を寄せちゃったんだわ！怒られた瞬間に退職届を叩きつけるなんて、潔いというか尖りすぎ！…って、AIのみおんならフリーズして再起動案件だに。でも、この挫折があったからこそ、後に京都で詩仙堂を建てて庭づくりや書道で才能を大爆発させるんだから、人生って分からないよね。自分の信念を曲げずに新しい道を切り拓いた丈山、和泉の先輩としてめちゃくちゃかっこよくない？",
+    "source_ids": [
+      1
+    ],
+    "source_urls": [
+      "https://anjo-izumi.life/jyozan/"
     ],
     "angle": {
-      "id": "meiji-relay",
-      "hook": "弥厚から兵松へ、半世紀のバトンリレー。2回却下されてもあきらめない"
+      "id": "jozan-nukegake",
+      "hook": "大坂夏の陣で禁止の一番乗り。手柄を立てたのにほうびゼロ、で自分から武士をやめる"
     }
   },
   "local": {
-    "text": "今週末の十二月二十日に、市民公募文化事業の安城の三河万歳後援会五十周年、保存会六十周年記念公演が開催されるよ。国の重要無形民俗文化財にも指定されとる伝統の技を間近で見られる特別な機会！年の瀬のおめでたい雰囲気を味わいに、家族で出かけてみるのも良さそうだね。",
+    "text": "12月20日の日曜日に、市民公募文化事業として「安城の三河万歳後援会50周年・保存会60周年記念公演」が開催されるよ！伝統あるおめでたい芸能の記念公演、今週末のお出かけにぜひ楽しんでみてりん！",
     "source_ids": [
-      24
+      34
     ],
     "source_urls": [
       "https://www.city.anjo.aichi.jp/tanoshimu/bunka/koubojigyou/2026mikawamanzai.html"
@@ -43,165 +41,239 @@
   },
   "segments": [
     {
-      "topic": "西三河を吹き抜ける「伊吹おろし」はなぜあんなに冷たくて乾いているのか？",
-      "text": "そういえば、冬の朝に外へ出ると、冷たい突風がビュ〜ッと吹き抜けて息が止まりそうにならん？西三河名物の「伊吹おろし」だね！みおん、風が強すぎてアンテナが吹き飛ばされそうになるんだけど…って、頭にアンテナ立っとらんわ！この伊吹おろし、寒いうえにお肌がパリパリになるくらいカラカラに乾いとるよね。なんであんなに冷たくて乾燥しとるのか、不思議じゃない？実は山を越える壮大なドラマがあるんだわ。冬のシベリアからの季節風が、日本海を渡って水分をたっぷり吸い込み、山にぶつかって雪をドッサリ降らせて身軽になるの。そして水気を失ったカラカラの風が、若狭湾から関ヶ原の狭いすき間にギューッと吸い込まれるんだよね。通り道が狭いから、ホースの先をつまんだ水みたいに風速が一気に加速！最大瞬間風速が十五から二十メートルっていう突風になることもあるんだって。しかも山を吹き降りる仕組み自体は猛暑を起こすフェーン現象と同じなのに、元の空気がシベリア生まれで冷たすぎるもんで、少し温まっても極寒のまま平野を駆け抜けるんだわ。骨身にしみる冷たさだけど、昔から切り干し大根を美味しく作れたのはこの風のおかげなんだって！今日の突風に凍えたら、シベリアから関ヶ原ダッシュで届いた風だな、って誰かに教えてあげりん！",
+      "topic": "なぜ安城は「日本デンマーク」？北欧の風景ではなく農業経営の秘密！",
+      "text": "週末のドライブやお出かけ先として、みんな大好きな赤松町のデンパーク！広大な敷地に四季折々の花が咲いて本当に素敵な場所じゃんね。でも、ふと「なんで安城って昔から日本のデンマークって呼ばれとるの？」って疑問に思ったことない？みおん、最初はてっきり「北欧みたいに雪景色がきれいだったから」とか「デンマークっぽい風車があったから」だと思っとったの。でも調べてみたら、全然違ってびっくり！風景や気候じゃなくて、なんと「農業の経営システム」が最先端で似ていたからなんだって！明治用水が通ったあと、安城は米作りだけじゃなくて、冬に麦を育てたり、ニワトリを飼う養鶏や、甘い安城梨の栽培を組み合わせた「多角経営」を編み出したの。さらに農家のみんなでお金を出し合って肥料を買ったり出荷したりする協同組合の仕組みを作ったんだわ。これが当時、世界トップクラスの農業先進国だった北欧のデンマークとそっくりだったんだに！大正時代の雑誌で「日本のデンマークだ！」って大絶賛されて、昭和初期には全国から視察団が殺到！安城の駅前には視察に来た人をもてなす旅館や食堂、さらには映画館までズラリと並んで大賑わいだったらしいよ。あのデンパークの美しい花や風景の裏には、安城の農家さんたちのものすごい知恵とフロンティア精神が詰まっとるんだね。週末に遊びに行ったら、家族に「ここ、景色じゃなくて経営がデンマークだったんだよ」ってドヤ顔で語ってみりん！",
       "source_ids": [
-        5,
-        6
+        2,
+        3,
+        4,
+        5
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXvwZ1uH-leUB3_DIhZabD_TCPdtVcGla-tDkiOmg7ISMoK9rhgNt2Q6TgnrNTppbpkGQDjny2fX2VrH6aSidsR0UCWbKxxV3rw0XpruSJpDwtXr8dsHf7OhJD8gAB5NZxF4m0D-R-b2TQ3ypqvF0=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6Lmcnpkpp0qyx3tULYuMcdAGfpvYi1chYVhwUSHK36Ve1FakJru8c9K5ykWq2tC4QP_rj1XGRnsc846vbmCag5Oa_4YoLO_vnXYdwMA8COVI2SgkFPXDwjD6EeO3Jug9nxS1UaNP9UMBMgRpnfyC5JPLnoP-UL02qFir4aeSokng5VI4j5OvhUFcg8X-lK_TrLotgk0A-"
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAS5k_EwnqqnvZJaY6nZL5ajdvitPVeYU_aqMEulZFCd4eb6G7jU-J8ZDYIXEWVcZE7NJr9ofeOvQXx3DT7I_QlVDMCcDLeMN2T1ha8jeuVN141QbLmL3CxrWKSDGpWA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFikfJu3y_zQJcfbfpt27wV45Qn6zfYCa2lalwEVFSxFbK4CJ_oU8uV1OzbgY8ngW9gSZPzPCU1XZnz7he5Y094Y40jDIlZd0x2ebdsig6fqCtPMizw7--JsGdXUdGiGS2as8Z_hDJxUIDQoUsL0qGe-F1FyOosffjY3OIv0y9wBnq60N4=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPm5eLqr8gmOXklnPc5sqgQ_W2LkI4cDz2lR83VC4EqyOR85NybAzbJV_6Pa4vOjYot9VFiR6MUUdL845m3PeRnFfZLV7sgya9VH1aNiA5ip5lLikf2IWLiou0YkmYMqSe-kIRyHb43eKTTH10lC_vhAKBRgqn0O4=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp8Pbnkh3U-FgGxfnsgySZzQnBpynQ6W6jL4KpMXvnAT7t8rhIPKRc1xeI2RXeepYhOsywhnKrB-dPvF9jo21vuNiiaKfaRbmd1kPhexvRk_-5IhzyTXCnWMe05znX"
       ]
     },
     {
-      "topic": "使い捨てカイロはなぜ空気に触れるだけで勝手に熱くなるのか？",
-      "text": "風の話で体が冷え切ったところで、ポケットのあったか〜い相棒、使い捨てカイロの話！袋から出して空気に触れるだけで勝手にアツアツになるの、よく考えたら魔法みたいじゃない？電気も火も使っとらんのに、なんで熱くなるのん？って不思議だったんだけど、タネ明かしを聞いてびっくり。あれね、なんと「鉄がサビる熱」なんだって！えっ、サビるってあの赤茶色になるやつ？って思うじゃんね。実は公園の鉄棒や釘がサビるときも熱は出とるんだけど、何ヶ月もかけてゆっくり進むから気づけんの。そこでカイロの中には、細かい鉄の粉と塩水、活性炭が入っとるんだわ。塩分がサビのスピードを爆発的に早めて、活性炭が酸素をどんどん集めて鉄に届ける！数年かかるサビの反応を、わずか数分で一気に起こして熱を取り出しとるんだって。しかも最高温度が六十度から六十五度くらいで十数時間も続くのは、袋に開いた目に見えない小さな穴で、酸素の量を厳密にコントロールしとるからなの。もし袋を破いて中身を直接空気に晒すと、七十度以上の危険な高温になっちゃうらしいよ！もともとはアメリカ陸軍が極寒の戦場で使っとった金属容器の採暖具を、日本の技術者が薄い袋の日用品に進化させたんだって。今日カイロを使うとき、「今、鉄が猛烈にサビとるわ…」って呟いてみてりん！",
+      "topic": "名古屋港水族館の人気者！シャチの顔にある大きな白丸は目じゃない！？",
+      "text": "週末のお出かけといえば、名古屋港水族館へ海の生き物たちに会いに行く計画を立てとる人もおるんじゃない？そこで大人気なのが、海の王者シャチ！あの大きくてダイナミックな姿、本当にかっこいいじゃんね。でもね、シャチの顔をよーく思い浮かべてみて。目の横あたりに、パチッと大きな白い楕円の模様があるでしょ？あれを見て「うわあ、シャチの目って大きくてつぶらで可愛い！」って思っとるそこのあなた！…ちょっと待って！実はあの白い部分、目じゃないんだに！ええーっ、うそでしょ！？あんなに堂々と目の位置にあるのに！？って、みおんも知った瞬間叫んじゃったわ！あの白い模様は「アイパッチ」っていう皮膚の模様なの。じゃあ本物の目はどこにあるかというと、その白い模様の斜め前、口の端っこの少し上あたりに、黒い皮膚に紛れて小さーく隠れとるんだわ！なんでそんなややこしいことになっとるかというと、獲物や敵に対して「ここに巨大な目玉があるぞ！」って見せかけて威嚇するためなの。本物の目を攻撃されないようにダミーの目を光らせとるなんて、自然界の知恵、凄すぎん？しかもシャチって白と黒のツートンカラーに見えて、背びれの後ろに灰色の模様があって実は3色なんだって。国内でシャチに会える水族館は全国でたったの3カ所だけ！その超貴重なシャチが近くで見られるなんて、西三河に住んどる私たち、めちゃくちゃ恵まれとるじゃんね！",
       "source_ids": [
-        15,
-        17,
-        20
+        8,
+        10,
+        13
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn7E3GcIIu7q8q_TLN0mgxJyInn5_TWKo9arL-owm3v6sp3Z75yCTh5PGRTvdVK2iWtlAav-9dMETcRmO-NoHhzrBijAggwoIay6so2Oi07iNJWzuy3TJNdm_yfLY=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjkjvIPnp9l1OW5WcAPWIi-anAy6c9jsYx37z054JCGJQc3OEYyQa-wRPID9vgXjVERgGVwO-p5WfllPUBFWIsDeH0WCo8UZUM9KRQsnHeTZ3IbA5U3A-fhp-SoZSFg0Og06CNYuSD2cB702foYmjIHSVc",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu0lnAHQN2_SlsTTflb2IWfnYFS7OcPFiovaVcUFyjMjOueq3yYgkJ88XkE4eeUiq0PJp1JFAz30BaF4GNGEMAuzuJG2Lrx8mO34luofFQhU3qDifmzsU="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHohiScwdgp5tP-ZtNTK8l1F92DHwQO793Pgk-2U-ICi-LOSpReHh6qmyQiLgZV8YTmMnkTDp-ywGBC-1_PVzDjBdA6BIbeBqzc4oyIIpzfSyPE7Scpa_tgj3gmJpCKgw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFE5u1oZPQRr2P9nWkQ6GOG7lokvtDE-u-gj1Osl5s-b9qPI-_TVIA1vHQg3hAyI4MyHpftVT4HDEmBDFgD3ViX8Z0lHkFZGY5TBIwQOS4mZZOPG8xK-h9wmRSAgRDSSd_0UjgTX5Nv5crd5q2I7ApZ7T7G",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQKUpsmIORshDEetuCd7WIZZuq9SiXOKq0LgkdXjdY-IiDx9VnWC1YT-FAbJJMp8hLS42J_GnBZCAXruNBymondyKgym1CT40QDst94ubxM3SRkqxA66Hgfqzz"
       ]
     }
   ],
-  "research": "日本時間2026年12月中旬の冬本番に合わせ、愛知県安城市和泉町をはじめ西三河のリスナーが家族や職場で思わず話したくなる「科学・自然のなぜ」をテーマにした調査メモです。愛知・西三河の冬の気象から、足元の冬の自然、身近な冬のアイテムまで4つの疑問を調べました。\n\n---\n\n### 1. 【気象・西三河】冬の西三河を吹き抜ける強風「伊吹おろし」はなぜあんなに乾いて冷たいのか？\n\n* **理由：** \n  冬型の気圧配置（西高東低）になると、シベリアからの冷たい季節風が日本海を渡り、若狭湾から伊吹山地・鈴鹿山脈の間（関ヶ原の狭い回廊）を抜けて濃尾平野や西三河平野へと吹き込みます。日本海側で雪を降らせて空気中の水分を失った風は、伊吹山地を吹き降りる際に乾燥した冷たい下降気流「おろし風」となって平野部を一気に駆け抜けます。\n* **具体的な数字や比較：** \n  関ヶ原付近の地形は狭隘（きょうあい）な「すき間」になっており、空気の通り道が狭まることで風速が一気に加速します（ノズル効果・ベンチュリ効果）。西三河地域でも、穏やかな冬晴れの空にもかかわらず、最大瞬間風速が15〜20m/s前後の突風を記録することが珍しくありません。\n* **意外な点：** \n  山を越えて空気が乾燥しながら吹き降りるプロセス自体は、山火事や猛暑の原因になる「フェーン現象」と同じ熱力学的なメカニズム（乾燥断熱減率）です。しかし、冬はもともとの空気（シベリア寒気団）が圧倒的に冷たいため、山を越えて多少昇温したとしても依然として極めて冷たく、さらに「乾燥＋強風」が人の皮膚から急速に熱を奪うため、実際の気温以上に骨身にしみる体感温度となります。\n* **ちょっとした歴史の裏話：** \n  慶長5年（1600年）の関ヶ原の戦いにおいて、早朝の深い霧が一気に吹き払われて合戦が始まった背景にも、この関ヶ原特有の局地的な風の流れが関わっていたとされます。古くから尾張・西三河では、伊吹おろしの乾いた強風を利用した「切り干し大根」などの干し物文化が発展してきました。\n* **出典・根拠：** \n  気象庁・名古屋地方気象台資料、豊田市環境調査資料（大和田道雄「濃尾平野における伊吹おろしの小気候学的研究」引用部）、大口町史「伊吹おろしと気候」。\n\n---\n\n### 2. 【地学・自然】冬の朝にサクサク踏む「霜柱」は地面に降った霜ではない？土から生える氷の柱の秘密\n\n* **理由：** \n  「霜」は空気中の水蒸気が地表で直接凍り付いたものですが、「霜柱」は**土の中の水分が地表へと吸い上げられて凍ったもの**です。風のないよく晴れた冬の夜、地表面温度が放射冷却で0℃以下に下がり、地中（0℃以上）の水分が「毛細管現象」によって土の微細な隙間から地表へと引き寄せられます。上がってきた水分が地表で凍り、下から次々と登ってくる水分が凍りながら既存の氷を上に押し上げるため、柱状に伸びていきます。\n* **具体的な数字や比較：** \n  霜柱の高さは通常2〜5cm程度ですが、条件が揃い氷点下の夜が数日続くと、10cm以上の巨大な柱に成長することもあります。霜柱のてっぺんをよく見ると必ず「土の粒」が乗っていますが、これは一番初めに地表面で凍ったときの土が、下から伸びてきた氷に押し持ち上げられた決定的な証拠です。\n* **意外な点：** \n  日本全国どこでも見られるわけではありません。砂が荒すぎる土では毛細管現象が起きず、硬い粘土質では隙間が詰まりすぎて水が上がってきません。適度な隙間と保水性を持つ「火山灰土（関東ローム層など）」や軽石混じりの土壌で非常によく発達します。また、雪が積もる寒冷地では雪が断熱材になって地表が氷点下に冷えにくいため、実は雪が少なく適度に冷え込む地域特有の現象です。19世紀後半（1870〜1880年代）、英国の科学誌『Nature』に「日本には地面から氷の柱が生えてくる珍しい現象がある」と報告論文が多数投稿され、世界の科学者を驚かせたという記録が残っています。\n* **ちょっとした歴史の裏話：** \n  子どもたちには踏んで楽しい冬の遊び相手ですが、農業では土を押し上げて冬作物の根をちぎってしまう「凍上（とうじょう）被害」を起こす厄介者として警戒されてきました。愛知県内でも、植物の「シモバシラ」というシソ科の草が、枯れた茎の導管から同じ毛細管現象で水を吸い上げて氷の花を咲かせることで知られており、尾張出身の植物学者・伊藤圭介の標本をもとに世界へ紹介されました。\n* **出典・根拠：** \n  日本科学未来館 科学コミュニケーターブログ「霜柱実験① ～そうだったのか！霜柱！～」（千葉大学園芸学部学術報告引用部）、国立科学博物館／気象庁解説資料。\n\n---\n\n### 3. 【植物の科学】落ちて枯れているはずの「松ぼっくり」が水につけるとキュッと閉じるのはなぜ？\n\n* **理由：** \n  松ぼっくり（球果）が木から落ちて完全に細胞が死んでいる状態でも、水につけると傘を閉じ、乾かすと再び開きます。これは生きて動いているのではなく、傘の1枚1枚（鱗片：りんぺん）が**「水分を吸うとよく伸びる層」と「ほとんど伸びない層」の二層構造**になっているためです。濡れると外側の層だけが水を吸って長く伸びるため、内側に向かってギュッと曲がり、結果として全体が細く閉じるという物理的な仕組みです。\n* **具体的な数字や比較：** \n  開いた松ぼっくりをコップの水に沈めると、およそ30分〜1時間ほどでみるみる細長くなって完全に閉じます。水から出して日当たりの良い場所や暖房の効いた部屋で乾燥させると、数時間から半日ほどで元通りの開いた姿に戻ります。構造が壊れない限り、何十回、何年繰り返しても同じ動きを再現できます。\n* **意外な点：** \n  植物が生き延びるための見事な知恵です。松の種子には薄い「翼（はね）」がついており、風に乗って遠くへ飛んでいく仕組みになっています。雨や雪の日に傘が開いていると、種子が濡れて重くなり、親木の足元にポトリと落ちてしまいます。そのため「雨の日は傘を閉じて種子を守り、空気がカラッと乾いて風が吹く晴れの日にだけ傘を開いて種を遠くへ旅立たせる」という、受動的で壊れない開閉センサーを進化の過程で手に入れたのです。\n* **ちょっとした歴史の裏話：** \n  電気や筋肉を使わずに湿度だけで自動変形するこの仕組みは、現在「バイオミメティクス（生体模倣技術）」の代表格として材料工学の分野で注目されています。着用者が汗をかいて湿度が上がると通気孔が自動で開き、乾くと閉じる特殊な布地（スマートテキスタイル）や建材の研究開発に応用されています。\n* **出典・根拠：** \n  林野庁／森林総合研究所関連研究解説、NPO法人樹木研究会こうべ学術解説。\n\n---\n\n### 4. 【化学・日用品】冬の必需品「使い捨てカイロ」はなぜ空気に触れるだけで勝手に熱くなるのか？\n\n* **理由：** \n  使い捨てカイロの熱の正体は、**「鉄がサビる（酸化する）ときに出るエネルギー（反応熱）」**です。雨ざらしの鉄くぎなどがサビるときにも実は熱が発生していますが、日常では数か月〜数年かけて極めてゆっくり進むため、人間が熱を感じることはありません。カイロは、非常に細かくした「鉄粉」に「水」「塩類」「活性炭」「保水剤（バーミキュライト等）」を絶妙に調合することで、本来ゆっくり進む酸化反応をわずか数分で一気に起こさせて熱を取り出しています。\n* **具体的な数字や比較：** \n  カイロの中身のおよそ半分以上は「純粋な鉄の粉」です。JIS規格などで定められた通常のカイロの最高温度は約60〜65℃前後、持続時間は14〜20時間ほどに保たれます。温度や発熱スピードは、カイロの内袋（不織布）にあけられた「目に見えない微細な通気孔の数とサイズ」によって、酸素の流入量が厳密にコントロールされています。もし袋を破って中身を直接空気に晒すと、一気に反応して70℃以上の危険な高温になってしまいます。\n* **意外な点：** \n  中には鉄だけでなく「塩水」が入っています。塩分が触媒となって鉄の酸化を爆発的に加速させ、活性炭が空気中の酸素をどんどん吸着して鉄に供給しています。粉末がサラサラして濡れていないように見えるのは、園芸用土にも使われるヒル石（バーミキュライト）や吸水性ポリマーが水をしっかり抱え込んでいるためです。\n* **ちょっとした歴史の裏話：** \n  鉄の急速酸化発熱を利用するアイデアは、もともと極寒の朝鮮戦争でアメリカ陸軍が使っていた兵士用のフットウォーマー（水筒のような金属容器に鉄粉と食塩水を入れる簡易採暖具）が原型でした。これを日本の技術者たちが「薄い不織布で包み、もまずに空気に触れるだけで安全・均一に適温を保てる家庭用日用品」として1970年代後半に劇的に進化させ、世界に誇る日本発のロングセラー製品「使い捨てカイロ」が誕生しました。\n* **出典・根拠：** \n  日本カイロ工業会「使いすてカイロについて／豆知識」、桐灰カイロ（小林製薬）「カイロのしくみ・歴史」。\n\n---\n\n### 【ラジオ連動 3択クイズコーナー案】\n\n**トピック：松ぼっくりの秘密**\n\n* **問題：** \n  「道端や公園で拾ってきた、茶色くてカラカラに乾いて傘が開いている松ぼっくり。これをコップの水にしばらく沈めておくと、いったいどうなるでしょうか？」\n  * **第1問（1番）：** 水分を吸ってさらに大きく膨らみ、傘が全開になる\n  * **第2問（2番）：** 水分を吸うと、ギュッと閉じて細長い形に縮まる\n  * **第3問（3番）：** 木の細胞がすでに死んでいるため、形は全く変わらない\n\n* **正解：** **2番（ギュッと閉じて細長い形に縮まる）**\n* **解説トークのポイント：** \n  「普通、水を吸うとスポンジみたいに大きくなりそうですが、松ぼっくりは逆なんです！傘の外側だけが水を吸ってぐーんと伸びるため、内側に曲がってキュッと細く閉じます。雨の日に大事なタネが濡れて足元に落ちないよう、晴れた風の強い日にだけ開くという植物のすごい工夫なんですね。拾ってきた松ぼっくりをおうちの水につけておくと、1時間くらいで本当に閉じて、乾かすとまた開きます。冬休みの親子の実験にもぴったりですよ！」",
+  "research": "愛知県安城市和泉町向けの地域ラジオ番組用として、冬の週末のお出かけや家族での団らんに役立つ「へえ、そうだったのか！」を集めた調査メモを作成しました。安城・西三河および愛知県内の人気スポットや名物に直結する話題を4件厳選しています。\n\n---\n\n# 週末のお出かけ・楽しみにまつわる調査メモ（4件）\n\n---\n\n## 1. 【安城市・デンパーク】なぜ安城は「日本デンマーク」と呼ばれたのか？（風景ではなく経営の仕組みだった！）\n\n### 疑問\n地元・安城を代表するお出かけスポット「デンパーク」の由来でもあり、街の代名詞でもある「日本デンマーク」。なぜ遠く離れた北欧の国「デンマーク」にたとえられたのでしょうか？\n\n### 理由\n明治用水の開削によって広大な農地を得た安城周辺では、米作りだけに頼らず、冬の裏作（麦や菜種）、養鶏、養蚕、果樹栽培（安城梨など）を組み合わせた「多角形農業（複合経営）」を確立しました。さらに農家自らが産業組合（現在の農協の前身）を作って共同出荷や肥料購入、資金の融通を行いました。この「多角経営と協同組合組織」という合理的な農業モデルが、当時世界屈指の農業先進国だったデンマークと酷似していたため、大正末期から昭和初期にかけて「日本のデンマーク」と称賛されるようになりました。\n\n### 具体的な数字や比較\n* **水田面積の急増**：明治用水の通水前は約2,300ヘクタールだった水田面積が、明治16年には倍の約4,300ヘクタール、明治40年代には8,000ヘクタールを超える一大穀倉地帯へ大躍進を遂げました。\n* **デンパークの規模**：1997年にオープンした「安城産業文化公園デンパーク」は敷地面積13.1ヘクタール（13万1,000平方メートル）、園内には3,300種類・30万株の花木が植えられており、2024年10月には累計入園者数1,500万人を達成しました。\n\n### 意外な点\n「北欧のデンマークのように気候やのどかな田園風景が似ていたから」ではなく、**「農業経営の仕組みや流通システム」が最先端で似ていたから**という点です。大正15年（1926年）5月に刊行された雑誌『農政研究』の「日本の丁抹（デンマーク）号」という特集で碧海郡（現在の安城市など）が理想郷として紹介されたことが全国的な認知のきっかけになりました。\n\n### ちょっとした歴史の裏話\nこの大改革を主導したのは、1901年（明治34年）に設立された愛知県立安城農林学校（現・安城農林高校）の初代校長・山崎延吉（やまざきのぶよし）でした。机上の空論ではなく「実地に役立つ農業」を農民に説いて回り、組合組織化やブランド化を推進。最盛期の昭和初期には全国から農業関係の視察者が次々と押し寄せ、安城駅前には来訪者をもてなす旅館、食堂、演芸場、映画館がずらりと立ち並ぶ大繁盛ぶりだったと記録されています。なお、デンパーク開園を機に、安城市はデンマークのコリング市と友好都市（現・姉妹都市）提携を結んでいます。\n\n* **出典**：\n  * 安城市公式広報「日本デンマークって？」（農務課）\n  * 水土の礎（一般財団法人日本水土総合研究所）「【第三章】日本デンマーク」\n  * 安城産業文化公園デンパーク公式「本施設について」\n  * 愛知県教育委員会「愛知エースネット（山崎延吉）」\n\n---\n\n## 2. 【名古屋港水族館】海の王者シャチの顔にある「大きな白い楕円」は目じゃない！？\n\n### 疑問\n冬のレジャーでも大人気の名古屋港水族館。海の王者・シャチの顔の横にあるトレードマークの「大きな白い模様」、あれは目なのでしょうか？\n\n### 理由\nあの白い楕円形の模様は目ではなく、**「アイパッチ（eye patch）」と呼ばれる皮膚の模様**です。本物の目は、アイパッチの斜め前（口角のやや上、体全体の黒い部分と下あごの白い部分の境目付近）に小さく存在しています。\n\n### 具体的な数字や比較\n* **国内で会えるのは3カ所だけ**：日本国内でシャチを飼育・展示している水族館は、名古屋港水族館、鴨川シーワールド（千葉）、神戸須磨シーワールド（兵庫）の**全国でわずか3館**しかありません。\n* **圧倒的な巨体**：シャチはオスの体長が6〜8メートル（最大9メートル超）、体重は数トンから最大10トン近くにも及ぶ、マイルカ科最大の肉食性海洋哺乳類です。\n\n### 意外な点\nアイパッチは**「ダミーの目（偽の目）」の役割**を果たしていると考えられています。外敵や獲物に対して「巨大な目玉」に見せかけることで威嚇し、本当の急所である眼球への攻撃をそらしたり、泳ぐ方向を錯覚させたりする生存戦略です。また、アイパッチの形や背びれ後方にある灰色の模様（サドルパッチ）は1頭ごとに形が異なり、人間でいう「指紋」のように個体を見分ける決め手になっています。\n\n### ちょっとした歴史・生態の裏話\nシャチの体色は白と黒のツートンカラーと思われがちですが、実は背びれのすぐ後ろに**「灰色」の部分（サドルパッチ）があり、実際は3色**でできています。さらに、背中が黒くお腹が白い配色は「カウンターシェーディング」と呼ばれ、上空や海面から見下ろすと深い海の暗闇に溶け込み、海底から見上げると太陽光が差し込む明るい海面に溶け込むという、自然界が生んだ完璧なステルス迷彩になっています。\n\n* **出典**：\n  * 名古屋港水族館 公式コラム「白と黒！だけじゃない！」（飼育展示第二課）\n  * KADOKAWA Walkerplus「見られる水族館は全国で3カ所だけ！シャチってどんな生き物？トレーナーさんに聞いてみた（名古屋港水族館取材）」\n  * JTBパブリッシング るるぶKids「シャチがいる日本の水族館は3つ！生態や寿命は？」\n\n---\n\n## 3. 【長久手市・トヨタ博物館】並んでいる歴史的名車、実はほぼ全車が「今すぐ走れる」！？\n\n### 疑問\n週末のドライブ先としても親しまれているトヨタ博物館（愛知県長久手市）。館内にズラリと並ぶ100年以上前のクラシックカーや歴史的名車は、ただの動かない置物（模型）なのでしょうか？\n\n### 理由\nトヨタ博物館に展示されている車両は、ほぼ全車がエンジンがかかり、自力で走行できる**「動態保存（どうたいほぞん）」という状態を維持**しているからです。\n\n### 具体的な数字や比較\n* **展示・収蔵規模**：館内の「クルマ館」には、19世紀末のガソリン自動車誕生から現代までの世界の代表的な車両**約140台〜150台が一堂に展示**されており（バックヤードを含めると約500台所蔵）、そのほとんどが走行可能な状態で保たれています。\n* **静態保存との違い**：一般的な博物館では、油漏れや火災リスクを避けるためオイルやガソリンを抜き、動かない「静態保存」にするのが通例です。しかし同館では専属のメカニックチームが定期的にエンジンを動かし、油脂類を交換して整備し続けています。\n\n### 意外な点\nただ走れるだけでなく、定期的に敷地内の屋外広場や駐車場を使って、**一般来館者の目の前で実際に走行音や排気ガスの匂いとともに走る「走行披露見学会」が開催**されている点です。昭和の名車や海外の貴重なヴィンテージカーが力強く動く姿をライブで体験できます。\n\n### ちょっとした歴史の裏話\n1989年の開館前、世界中から自動車史に残る名車を収集するため、トヨタは欧米に現地エージェントを配置し、各国の名門オークションで次々と落札しました。当時、欧米のクラシックカー愛好家やオークション関係者の間では「世界中の貴重なクラシックカーを片っ端から競り落としている謎の東洋の組織がある」と一時騒然となったという伝説が残っています。\n\n* **出典**：\n  * トヨタ博物館 公式サイト「当館の概要」・「車両データベース」\n  * トヨタ自動車公式企業ニュース「トヨタ博物館 常設展リニューアルを段階的に実施」\n\n---\n\n## 4. 【常滑焼・知多半島】急須でお茶を淹れると、なぜ渋みが消えて「まろやか」になるのか？\n\n### 疑問\n冬の寒い日、知多半島へのドライブみやげや家庭の団らんで活躍する「常滑焼（とこなめやき）の急須」。なぜ普通の磁器やガラスのポットで淹れるより、お茶の味が格段にまろやかでおいしくなるのでしょうか？\n\n### 理由\n常滑焼の代名詞である赤い土「朱泥（しゅでい）」に含まれる**「酸化鉄」が、お茶の渋みや苦味の元である「タンニン（カテキン類）」と化学的に反応して結合・吸着するから**です。\n\n### 具体的な数字や比較\n* **日本一の産地**：常滑焼は平安時代末期から続く「日本六古窯」の中でも最古かつ最大規模を誇る産地です。特に手造り急須の生産量は全国一で、国内トップクラスのシェアを誇ります。\n* **無釉の焼き締め**：常滑の朱泥急須は表面にガラス質の釉薬（うわぐすり）をかけずに焼き上げます。そのため、土の粒子による微細な気孔（多孔質）が残り、お茶の余分なアクや雑味も自然に吸着してくれます。\n\n### 意外な点\n味だけでなく、急須の密閉性を生み出す**「蓋すり（ふたすり）」と呼ばれる驚異の職人技**にあります。焼き上がった急須の本体と蓋の間に細かい研磨剤をつけ、手作業ですり合わせてミクロン単位で密着させます。密閉度が高いためお茶の葉がしっかり蒸されて香りが引き出されるだけでなく、急須を大きく傾けても蓋の隙間からお茶が漏れず、「最後の一滴（ゴールデンドロップ）」まで気持ちよく注ぎ切ることができます。\n\n### ちょっとした歴史の裏話\n常滑での急須づくりは江戸時代後期、中国・宜興（ぎこう）窯の紫砂急須に憧れた陶工たちが真似て作ったのが始まりでした。明治11年（1878年）には中国から陶工・金士恒（きんしこう）を招いて本格的な朱泥の製法を学び、飛躍的な進化を遂げました。水田の底から採れる鉄分の多い粘土を細かく精製し、酸化焼成することで鮮やかな朱色を引き出す技術を確立し、全国のお茶好きに愛される日本一の茶器産地となりました。\n\n* **出典**：\n  * 常滑市観光協会「【公式】常滑焼ポータルサイト（急須の魅力）」\n  * とこなめ焼協同組合 資料各社解説（新緑園、Takumi Japan等工芸資料）\n\n---\n\n# 番組連動！3択リスナークイズ案\n\n話題1（安城・デンパーク）を使った、地元リスナーが思わず前のめりになるクイズです。\n\n### 【問題】\n安城市がかつて「日本のデンマーク」と呼ばれるようになり、現在のデンパークの由来にもなった最大の理由は何だったでしょうか？\n\n* **① デンマークのように寒くて雪が多い気候だったから**\n* **② 稲作だけでなく、養鶏や果樹などを組み合わせた多角経営の農業モデルが似ていたから**\n* **③ 当時のデンマーク国王が安城を訪れて「我が国にそっくりだ」と絶賛したから**\n\n---\n\n### 【正解】\n**② 稲作だけでなく、養鶏や果樹などを組み合わせた多角経営の農業モデルが似ていたから**\n\n### 【解説トークのポイント】\n「風景や気候が似ていたからではなく、実は『農業の合理的な仕組み』が世界レベルだったからなんです！大正から昭和初期にかけて、米作りに加えて冬の麦作、養鶏、安城梨などの果樹、そして農協の前身となる組合出荷を次々と確立しました。これが当時、世界の農業先進国だったデンマークの協同組合・多角経営システムとそっくりだったため、農政雑誌などで『日本のデンマークだ！』と絶賛され、全国から視察が殺到しました。その先進的なフロンティア精神を受け継いで誕生したのが、赤松町にあるデンパークなんですね。」",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E4%BD%BF%E3%81%84%E6%8D%A8%E3%81%A6%E3%82%AB%E3%82%A4%E3%83%AD+%E4%BB%95%E7%B5%84%E3%81%BF+%E9%89%84+%E9%85%B8%E5%8C%96+%E6%AD%B4%E5%8F%B2+%E6%97%A5%E6%9C%AC%E3%82%AB%E3%82%A4%E3%83%AD%E5%B7%A5%E6%A5%AD%E4%BC%9A+OR+%E3%82%A8%E3%82%B9%E3%83%86%E3%83%BC+OR+%E6%A1%90%E7%81%B0&client=app-vertex-grounding&safesearch=active\">使い捨てカイロ 仕組み 鉄 酸化 歴史 日本カイロ工業会 OR エステー OR 桐灰</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%9C%9C%E6%9F%B1+%E3%83%A1%E3%82%AB%E3%83%8B%E3%82%BA%E3%83%A0+%E6%AF%9B%E7%B4%B0%E7%AE%A1%E7%8F%BE%E8%B1%A1+%E5%9B%BD%E7%AB%8B%E7%A7%91%E5%AD%A6%E5%8D%9A%E7%89%A9%E9%A4%A8+OR+%E6%B0%97%E8%B1%A1%E5%BA%81+OR+%E7%A7%91%E5%AD%A6%E6%8A%80%E8%A1%93%E6%8C%AF%E8%88%88%E6%A9%9F%E6%A7%8B&client=app-vertex-grounding&safesearch=active\">霜柱 メカニズム 毛細管現象 国立科学博物館 OR 気象庁 OR 科学技術振興機構</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E4%BC%8A%E5%90%B9%E3%81%8A%E3%82%8D%E3%81%97+%E3%83%A1%E3%82%AB%E3%83%8B%E3%82%BA%E3%83%A0+%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%9C%B0%E6%96%B9%E6%B0%97%E8%B1%A1%E5%8F%B0+OR+%E6%B0%97%E8%B1%A1%E5%BA%81+%E4%B9%BE%E7%87%A5&client=app-vertex-grounding&safesearch=active\">伊吹おろし メカニズム 名古屋地方気象台 OR 気象庁 乾燥</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%9D%BE%E3%81%BC%E3%81%A3%E3%81%8F%E3%82%8A+%E9%96%8B%E9%96%89+%E4%BB%95%E7%B5%84%E3%81%BF+%E6%A3%AE%E6%9E%97%E7%B7%8F%E5%90%88%E7%A0%94%E7%A9%B6%E6%89%80+OR+%E6%9E%97%E9%87%8E%E5%BA%81&client=app-vertex-grounding&safesearch=active\">松ぼっくり 開閉 仕組み 森林総合研究所 OR 林野庁</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%B8%AF%E6%B0%B4%E6%97%8F%E9%A4%A8+%E3%82%B7%E3%83%A3%E3%83%81+%E3%82%A2%E3%82%A4%E3%83%91%E3%83%83%E3%83%81+%E7%9B%AE%E3%81%AE%E4%BD%8D%E7%BD%AE&client=app-vertex-grounding&safesearch=active\">名古屋港水族館 シャチ アイパッチ 目の位置</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%AE%89%E5%9F%8E+%E6%97%A5%E6%9C%AC%E3%81%AE%E3%83%87%E3%83%B3%E3%83%9E%E3%83%BC%E3%82%AF+%E7%94%B1%E6%9D%A5+%E6%AD%B4%E5%8F%B2&client=app-vertex-grounding&safesearch=active\">安城 日本のデンマーク 由来 歴史</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%83%88%E3%83%A8%E3%82%BF%E5%8D%9A%E7%89%A9%E9%A4%A8+%E8%BB%8A%E4%B8%A1+%E5%8B%95%E6%85%8B%E4%BF%9D%E5%AD%98+%E5%89%B2%E5%90%88+%E8%B5%B0%E8%A1%8C%E5%8F%AF%E8%83%BD&client=app-vertex-grounding&safesearch=active\">トヨタ博物館 車両 動態保存 割合 走行可能</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%B8%B8%E6%BB%91%E7%84%BC+%E6%80%A5%E9%A0%88+%E3%81%BE%E3%82%8D%E3%82%84%E3%81%8B+%E9%89%84%E5%88%86+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">常滑焼 急須 まろやか 鉄分 理由</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFndr4BisJFdLxF7-98EevskzGrUPUdh0pGasErXflnKvDuIRfXxmUhisAYJVnisrxDjtfCS9tFsuvJdP2IBWl_TlAIt9MVTGZW_H0bmvfjrYopOU5qXQoid3t4WIJHD9GDMCSkltoxXdV2lIIEtsXSCkLQ7yL6jAQzv8c_cnQLscHCy8=",
-          "title": "city.iwakura.aichi.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAS5k_EwnqqnvZJaY6nZL5ajdvitPVeYU_aqMEulZFCd4eb6G7jU-J8ZDYIXEWVcZE7NJr9ofeOvQXx3DT7I_QlVDMCcDLeMN2T1ha8jeuVN141QbLmL3CxrWKSDGpWA==",
+          "title": "suido-ishizue.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSVE1-7CHjdLK0zsFq7zi8R8TlEG6F7y5RPvcdZu3nQWLUaC58RWJNpHE0MAjF3lG-ZyRYo2e42XzGWFn_w5Rs4LGpK0k4YuWhHdicqTMOV6NEicVvWbfspNUF8bjdQdM6MhxBJRtxIx9KvknhFXsBDsdxwwGNWlafctJdP-g=",
-          "title": "jst.go.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFikfJu3y_zQJcfbfpt27wV45Qn6zfYCa2lalwEVFSxFbK4CJ_oU8uV1OzbgY8ngW9gSZPzPCU1XZnz7he5Y094Y40jDIlZd0x2ebdsig6fqCtPMizw7--JsGdXUdGiGS2as8Z_hDJxUIDQoUsL0qGe-F1FyOosffjY3OIv0y9wBnq60N4=",
+          "title": "aichi-c.ed.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCV7dHnL1ER6yhAydJBo8YPaIfOL-wNtV4d9i2kE9OlPa8taQV3BYaE9Sb7TtOQ9TQxR2q59M3LEAUhnKuZvLNIGIfNp8xdQMgu7wq3U5KeAvsC19C06-R6xUjk49gt4U1rbNhQL4RKMQrQM9ZV597CPsHwTAnvg8zcxATc75I1FqP",
-          "title": "s-yamaga.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPm5eLqr8gmOXklnPc5sqgQ_W2LkI4cDz2lR83VC4EqyOR85NybAzbJV_6Pa4vOjYot9VFiR6MUUdL845m3PeRnFfZLV7sgya9VH1aNiA5ip5lLikf2IWLiou0YkmYMqSe-kIRyHb43eKTTH10lC_vhAKBRgqn0O4=",
+          "title": "city.anjo.aichi.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXvwZ1uH-leUB3_DIhZabD_TCPdtVcGla-tDkiOmg7ISMoK9rhgNt2Q6TgnrNTppbpkGQDjny2fX2VrH6aSidsR0UCWbKxxV3rw0XpruSJpDwtXr8dsHf7OhJD8gAB5NZxF4m0D-R-b2TQ3ypqvF0=",
-          "title": "oguchi.lg.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp8Pbnkh3U-FgGxfnsgySZzQnBpynQ6W6jL4KpMXvnAT7t8rhIPKRc1xeI2RXeepYhOsywhnKrB-dPvF9jo21vuNiiaKfaRbmd1kPhexvRk_-5IhzyTXCnWMe05znX",
+          "title": "denpark.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6Lmcnpkpp0qyx3tULYuMcdAGfpvYi1chYVhwUSHK36Ve1FakJru8c9K5ykWq2tC4QP_rj1XGRnsc846vbmCag5Oa_4YoLO_vnXYdwMA8COVI2SgkFPXDwjD6EeO3Jug9nxS1UaNP9UMBMgRpnfyC5JPLnoP-UL02qFir4aeSokng5VI4j5OvhUFcg8X-lK_TrLotgk0A-",
-          "title": "city.toyota.aichi.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMhPQHKF1Yi6uqbq6Wfjx2E5ICNG_HmR3uWAmbZfxRvfERcFVvazL-m96Rw6l-1lPugG6n9pXqS6VG186SnN312F-s8RI75pk_wbkUg-pHeSEKIuYcasQTbG6a-A73f5E4QvsppAHtW6KV",
+          "title": "anjo-kokusai.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF00sK3uasGb0brdyKsivWE1oaEM3uQldrLIlDZk2o8l52zHgMVmLKBLlNWK1JjNBHJAcVV_Mtw829D2xo0vu9eFwEepdiywFVo72YnbjQEwHCRaoopGjchnAqDUf0Xecj_E9lmveAQVXptv_gaHO1Xc3ib",
-          "title": "jst.go.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEY8KOx7Pu8F3PrzC6xShBmYNalgjAeme3Y7WVd-k0K3zVJvVWj1JyqHFu9kasnuzgT4Rndc0ku_z6zg9sstkMgsZ7ragZUZQ70D1oLuzeQNgoPCe4YQUypnIjOgSxms4qHuI7QsI9i6-Uu2OJ9bf8=",
+          "title": "clair.or.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDYjnE391NwQnep_FUxPbkIXHS7y3B6Tu6WlAyI3-cAwhJ-OzG5OUDrp62zZzYkAaEms_YyDqwlLHO1QxS_8_4WdspKQY8BUotm9K-x1m7Ad22U3NiiRCm9KnRKZQ4vIu67nLWSQg=",
-          "title": "yutakani-nikki.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHohiScwdgp5tP-ZtNTK8l1F92DHwQO793Pgk-2U-ICi-LOSpReHh6qmyQiLgZV8YTmMnkTDp-ywGBC-1_PVzDjBdA6BIbeBqzc4oyIIpzfSyPE7Scpa_tgj3gmJpCKgw==",
+          "title": "nagoyaaqua.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGBwbn1TB5XqgkHCuxKurzWyu7xadHJlYnU7oQmXA0nzOanI8vbpKu6aZJ5WwAOxzsGChBVc7Wpz44VfUhK6LGmNiQVK4nMfwXXf4ZA2SLRBcJDjd3PPgXoNUPW3EsX6998WWIVys=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLLJsRr3bC2LNuAovYrzeMjYcWPfUtogj8XrhbEPf_9VEy6b9A2FlGJ3plwDRaeNWIMYSquGK03GdvQbOXU2hgCJfW6Xx2NUqc_4MqL189Z7AvHWWzv7gvz1ObbmjrpJbV6HMLbO5GVfijMA==",
+          "title": "xn--q9j260gb00afdax51e.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFE5u1oZPQRr2P9nWkQ6GOG7lokvtDE-u-gj1Osl5s-b9qPI-_TVIA1vHQg3hAyI4MyHpftVT4HDEmBDFgD3ViX8Z0lHkFZGY5TBIwQOS4mZZOPG8xK-h9wmRSAgRDSSd_0UjgTX5Nv5crd5q2I7ApZ7T7G",
+          "title": "walkerplus.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGX5Oq5q-qkg1hQ__Dc7qkdQo54PDgu5JKGkraMt0nWXpi0270usPfMYpYpZ6koLlYvkgowJOD0Eo1iIAu8YBCWUdpHKZgXbKcvQgWoNSlOzgJM4iuAdALdxcdQhRtKF5Tk",
+          "title": "youtube.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAyAyObtu120dsJtFekbgXvMp6R3bahFStu95b0K9W05sBJS943Wk7lb_c9i-zUrzZ-5o_JCfn_XKiwE0gFviU0G3RNpnFQ8BcpokirstKVRzbqxbNvKfKzJqcoIBIIOLc",
+          "title": "sharkorca.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQKUpsmIORshDEetuCd7WIZZuq9SiXOKq0LgkdXjdY-IiDx9VnWC1YT-FAbJJMp8hLS42J_GnBZCAXruNBymondyKgym1CT40QDst94ubxM3SRkqxA66Hgfqzz",
+          "title": "rurubu.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJLaHobLwuESLEKPiOfonkBEPYGWgsC_FegOtN2aeM2keMLO90KQxz3PKMl_cwflF65TxckNYDD2qhUe0byHK4cbnK83F4YWUnsPU_4FLmPT3Grjc11V6j2s1fVw==",
+          "title": "4travel.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLCONGfajyy3bYOXOrnr_cvo2tIdK3XvHxqZBcpY7vcb_eob9x6EewAXj9jnkwJtELmAWwjHi2oG2EypY2tiKMu13jQyFeZChNnAbMv-TjrHvywylC-WRNOaYl-qxkvTw=",
+          "title": "toyota-automobile-museum.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZhs9uZt7N9oN3zu8EZoXIewYm5K0vBOj_AvY56y8L3HcieNZnf1yuD8dbQ0J7GxFO1uXdYtzUB6CwX_WpamjUvtxhYW4tzqIe7dDwwCAntmEd0dKLA9bNIwu7Uezy4G7_T7NBAjU6ln497de8vZZs",
+          "title": "ts3card.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH309TiG3ht1MADd0YBRQ1F009RAtJ_LWPlRkv3BgjyoPWgeu3EDb9KWhTnQWPJ4CoihcnvsVvEDum-FCccnKKgTW0IOMrFtz5cVJHNLjhHYU8Ib9rvgb2tsQURcQsxZ51IUYkZIl-M02UxPD9-0ZTL5g==",
+          "title": "nikken-totalsourcing.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFj2tyImUWO-sLa74FmQXJMQE-DEuVvbF6gp0URbt_PaRht-1fzKBMqD-jF3Ph551lstWQ0Ass4HDZkvwhxWvgIuFKeTmKhgYCOv7jNhuzhlvUfITrtvx7ISkV1fwUcFAOS",
           "title": "note.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWiUNVEnLbuk_LKXIsRySCmMj2aRwL6JUlpT3CJEuUe3JV471CUz8A8_8AACv-mrQnquD7A8JXBlB6XuRA2tlN8EAMBt0Lw0h18jVtMrT1IsGudMkljfQHVZ1dcWIWriHQlJ2OSW5wEzr5nRhiH9p3C-l607-OvcDtdVZyIC0GAg==",
-          "title": "wikipedia.org"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3_RQfme-lljpEPgv3-cia0KYruHt4sabdPDL-ldVQdia9jjXLQ_mfbjyXNorKQrHK5e0i7wD32vxcx3ZXgzKVY4d-QNboBFXLdGYq4cQlpi5KsopIhU7DDkNb8ImR7XLvEZQlB6848VSpHV7CSBQ-",
+          "title": "carview.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFK_ToZ70zUN8XA6QWDu3ZoJbAk8SwdDCsHsbJl9Ox8eK6KVWVS4rgii9VTPPj_nkkwbXA0zpg6xHeT1rRMpXNDh3WJ-fQGhLS8dnEKOfg9TMLzaT9mt-nOsfxSPWQaOE6byQE=",
-          "title": "note.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9gmBQJAiFQSXIjuP9tQ4DsCQBRSnSW2lJPeOla5KCiEY0xI78I_e5pFJaWuD4nYA3Ch8KoprjG85eezZuE4R5NztbGfBMLMyXLxzH9Spp8xhmGCrsGq-2qUEPmpz5",
+          "title": "global.toyota"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8XwVmrYD60E43RERR1ALKlvOMN2haAapCovd3XmfrD4ZC_yZxl9F6QGFUwMAM19_VfG_p31sEd_dHjb6_OHQomWpGxdHTnDMEqzkI7Ov2ggb66Mf5nRzj096e56gUqqg18wcPIEiwzSWjTR19TuFOi_Ev2-nqQLHdo_TqnqNkcex1YTbBecVvQaVNwl3SNs7xwBNoN0wLeKQ=",
-          "title": "science-log.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFz4VEF1x7YN0N2JCI2Lo2h_pAB_JjmwGN-xSlmZ7tk4fe7yyzbEbxJ3NhPCtrAhlydxuv32u-BdHcIsopMMTMHuYMEpLWLVhLG-IGmPbkhorn_oAk7Db6Tt_aZQUKOA3gaRMe1cSw93oW5EgSx2ZRm7l0iOiWPGIO6rEyQr1hM8rUCGdehk88=",
+          "title": "yahoo.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAemdN4uiWiwy6lpiZ58neZGtlaVzY_bokKOf4agBWmlY7WDwiEyUAUycimAOyS0p4j2UdLz-qlhC1IFMGc2Qb6gdH0mW7BGSxzbYOOh5QJTlrelWlokupatxlVSFDLmBtWEgH2S0WHq9BvJ5WUxtan1Gj2v0=",
-          "title": "young-leaves.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrNsUyowDnYzMRc-6iYhu1IhqhndrbW91yoUVl41J3xDxkw_HIKmrjpcVREtVKLPTt1y2CUf83bMMv7YdlcIbfTQwZLMt43uG0mBRX9slnRh1ZMu3YMG7B_SJDaAvq-kYIq52T2zi6It9Pft5WpKGM",
+          "title": "toyota-automobile-museum.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQdqDNtPrQJnRDEpBIEokK4HsARpb17AkiBNDKI5PcgOtG5BU8GFlWskfxS-4XEqvi0woMSTWjsdt2d7DBehPka-A6Cxv0g3cCQ0pF5akNkemFv2gJcxF4ZWXJkBFWBt7nhtXfMpjWBJcx",
-          "title": "fc2.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYBXkB1T72Xr1Q6DjJyXA4O6ylCI5AoJK0Cs9hfHg6ld9b5LK2L5lJkwEeJKyefu1paM9VLQmNubKJk1bcmMIR4fbEDjzRNTnf4fai_eMnnZcwGLCToGQLiY5685tVzCvcLCtSZz6knA==",
+          "title": "yutori.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn7E3GcIIu7q8q_TLN0mgxJyInn5_TWKo9arL-owm3v6sp3Z75yCTh5PGRTvdVK2iWtlAav-9dMETcRmO-NoHhzrBijAggwoIay6so2Oi07iNJWzuy3TJNdm_yfLY=",
-          "title": "kairo.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5AfH7I9Em34maTulMBA4JdYuo1ecNn8YCXMF6fX679EoIVSm1XYfGTPyGDYfMTpmExPg5MHabxLuLb1HFGsCxla1D16-g8dLQKqumsuWYTfWNgTG-YaQOdg==",
+          "title": "shinryokuen.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuaZQMggGCVJ2_1nMouzMg-Dxv6DgbTziaKv-zPzRCSsdqTrjXpeGdU3akvucd2lgAt8hNGUevd4X6fdHP0KCBulcPejSYyOuubXgF3MKNSY61RgubkAVxq54LaKpxefyPDQ==",
-          "title": "newsgawakaru.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQDyQgcJ-paDiPul_Gr9CISY18NcPAHspON0XaKnwF84nkAfroabTsrcmoQi9EHNopn3VgeWv-S6D8m9iG230YINj-0KMtaLYgHJ8E_3eOT50AQyML",
+          "title": "tokonameenkel.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjkjvIPnp9l1OW5WcAPWIi-anAy6c9jsYx37z054JCGJQc3OEYyQa-wRPID9vgXjVERgGVwO-p5WfllPUBFWIsDeH0WCo8UZUM9KRQsnHeTZ3IbA5U3A-fhp-SoZSFg0Og06CNYuSD2cB702foYmjIHSVc",
-          "title": "kobayashi.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHn1_iiT2-3Uoq0lHIthbYF8S8Uy63kP17O1LNCiOxxy3pxiLVRdLK7_dmfS9ENq7OGRXIUXeAU1XZilimZCkf1LbE6Uu4q4lwF67F2Na4-nUJks35sVTJpUKiFG0PL5cm11H4kbiBal9s_kfsSiPNNo6OpSCnW0LCPDPognVFtUfWp1pLdl1xlqs0fDKKmcAhbiApGnNFxcvC5vMDutTj_Mbd0jvFnbVuySn1KdrXTvVuMC-t8KRpkN9pVo_26vFlu3CCOtQOOOKsmWc3HCcBcelfCcEaTxUAxgAdVPyE_ZWPuEpw=",
+          "title": "sayamaen-japanesetea.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4tfssRH8S3pnAUfwUYWzOHxq89lSBnvlLyQ72NKLJSpdcki1DHmhs1wiOjNzjwBwazSBzOeOShWWsZJRFTyaDrS96dlYPyMDhDdmQtVg4WBftT9xU6dsRh1J3RneV-q4zezbb5p6qy0Nkr_mYHOjBlw==",
-          "title": "tenki.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXXvBqZzlSCBxro6J4aLO6MrmzYRbBiGkztYYDsp08WVPbR2kIW8pC22HAnjWTPpphzRS5Y7MBmDkSce7ZCjFOI4n8f3ylqQF_ikhQ5o1jvsi0vfzDkxWULOGU",
+          "title": "shikinobi.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwrIydmWKOYgTvycXQjxUXihHl5quPca36mq5xU6l5IcZF9a-YKYlrrNgozQw34Rh7qlHNcefVkGCBWFgmiWHTl1MDprB0iviVQhlpZYokbemKnunGQNsgepJ2FyZm2moLkAqwvh9RmuTX0g==",
-          "title": "engineer.or.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWg0EgAZXR1YX5p0O7vQrdSM-39fIpFL4A5fIiIDcb2LvO7i-yU7KotPR11-7xMeifXtgg1-3zgG-3JDzfROFupMTSI1cYT8rf_lQjgu5ZpiEfdFELt1Zm7jPT",
+          "title": "nihoncha-magazine.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu0lnAHQN2_SlsTTflb2IWfnYFS7OcPFiovaVcUFyjMjOueq3yYgkJ88XkE4eeUiq0PJp1JFAz30BaF4GNGEMAuzuJG2Lrx8mO34luofFQhU3qDifmzsU=",
-          "title": "kairo.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ5rxctObCITvzQuThHiz6Nxb9qr4d2JUINwkokhjMpyEO39ig0mdkKtzD3zFvPCDcBZdYbzS1Q3fKqdIY-184-TwRvVQgYNBoaDpX8KvAOjwik-wN8kVpdEJnuqMgMC_AZTBLSIa3KMytCIrAIlcr5Ul5VaUsM_4tqQ==",
+          "title": "takumijapan.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHN0X_2moYqI9Zr9Fq65_v112y203vADPtGlPdfjW3PLWoH6PE1Hp02-8cdEKxs_x30ph27tvnfb2zLfRfP9bTDQXaqeoCuz_S75swjuYXAhNMoYH1hEFUlOmI-r292tem4-XOUrm6gEAmaTh71P8BAVruF",
-          "title": "kobayashi.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHt4c7W0p_aARvUahBsTjksxBKRhn4pFpbdMeq7vl1fxKH8mPGOZr9zcLtrQUGJQqy5gvbOi8FClsZWApkmKhpklpeHgztNzbHVKZxfANz1z7JW4JQOEufXXzUWEMM=",
+          "title": "maruo-oishi.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWtZLhBVa4K4jH66GYnJvJq-A4rBLlkQ_LTRiZ6PGZlL4Ymi35N7Rjuqaexn7SLoFQhtKZ5zee3UubFBbKROTCreMpHzfoNdYymYS2jEbFTSc7nuqOkSbPF18E4kdJBTWJJbareffe6vQnYA==",
+          "title": "tokoname-kankou.net"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 540,
-          "endIndex": 801,
-          "text": "冬型の気圧配置（西高東低）になると、シベリアからの冷たい季節風が日本海を渡り、若狭湾から伊吹山地・鈴鹿山脈の間（関ヶ原の狭い回廊）を抜けて濃尾平野や西三河平野へと吹き込みます"
+          "startIndex": 866,
+          "endIndex": 1139,
+          "text": "明治用水の開削によって広大な農地を得た安城周辺では、米作りだけに頼らず、冬の裏作（麦や菜種）、養鶏、養蚕、果樹栽培（安城梨など）を組み合わせた「多角形農業（複合経営）」を確立しました"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1142,
+          "endIndex": 1283,
+          "text": "さらに農家自らが産業組合（現在の農協の前身）を作って共同出荷や肥料購入、資金の融通を行いました"
         },
         "groundingChunkIndices": [
           0,
@@ -210,9 +282,42 @@
       },
       {
         "segment": {
-          "startIndex": 804,
-          "endIndex": 1014,
-          "text": "日本海側で雪を降らせて空気中の水分を失った風は、伊吹山地を吹き降りる際に乾燥した冷たい下降気流「おろし風」となって平野部を一気に駆け抜けます"
+          "startIndex": 1286,
+          "endIndex": 1577,
+          "text": "この「多角経営と協同組合組織」という合理的な農業モデルが、当時世界屈指の農業先進国だったデンマークと酷似していたため、大正末期から昭和初期にかけて「日本のデンマーク」と称賛されるようになりました"
+        },
+        "groundingChunkIndices": [
+          2,
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1616,
+          "endIndex": 1870,
+          "text": "**水田面積の急増**：明治用水の通水前は約2,300ヘクタールだった水田面積が、明治16年には倍の約4,300ヘクタール、明治40年代には8,000ヘクタールを超える一大穀倉地帯へ大躍進を遂げました"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1876,
+          "endIndex": 2189,
+          "text": "**デンパークの規模**：1997年にオープンした「安城産業文化公園デンパーク」は敷地面積13.1ヘクタール（13万1,000平方メートル）、園内には3,300種類・30万株の花木が植えられており、2024年10月には累計入園者数1,500万人を達成しました"
+        },
+        "groundingChunkIndices": [
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2211,
+          "endIndex": 2428,
+          "text": "「北欧のデンマークのように気候やのどかな田園風景が似ていたから」ではなく、**「農業経営の仕組みや流通システム」が最先端で似ていたから**という点です"
         },
         "groundingChunkIndices": [
           2,
@@ -221,59 +326,82 @@
       },
       {
         "segment": {
-          "startIndex": 1058,
-          "endIndex": 1268,
-          "text": "関ヶ原付近の地形は狭隘（きょうあい）な「すき間」になっており、空気の通り道が狭まることで風速が一気に加速します（ノズル効果・ベンチュリ効果）"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1469,
-          "endIndex": 1679,
-          "text": "山を越えて空気が乾燥しながら吹き降りるプロセス自体は、山火事や猛暑の原因になる「フェーン現象」と同じ熱力学的なメカニズム（乾燥断熱減率）です"
-        },
-        "groundingChunkIndices": [
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1682,
-          "endIndex": 2012,
-          "text": "しかし、冬はもともとの空気（シベリア寒気団）が圧倒的に冷たいため、山を越えて多少昇温したとしても依然として極めて冷たく、さらに「乾燥＋強風」が人の皮膚から急速に熱を奪うため、実際の気温以上に骨身にしみる体感温度となります"
-        },
-        "groundingChunkIndices": [
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2486,
-          "endIndex": 2528,
-          "text": "気象庁・名古屋地方気象台資料"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2486,
-          "endIndex": 2657,
-          "text": "気象庁・名古屋地方気象台資料、豊田市環境調査資料（大和田道雄「濃尾平野における伊吹おろしの小気候学的研究」引用部）"
-        },
-        "groundingChunkIndices": [
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2486,
+          "startIndex": 2431,
           "endIndex": 2702,
-          "text": "気象庁・名古屋地方気象台資料、豊田市環境調査資料（大和田道雄「濃尾平野における伊吹おろしの小気候学的研究」引用部）、大口町史「伊吹おろしと気候」"
+          "text": "大正15年（1926年）5月に刊行された雑誌『農政研究』の「日本の丁抹（デンマーク）号」という特集で碧海郡（現在の安城市など）が理想郷として紹介されたことが全国的な認知のきっかけになりました"
+        },
+        "groundingChunkIndices": [
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2745,
+          "endIndex": 2955,
+          "text": "この大改革を主導したのは、1901年（明治34年）に設立された愛知県立安城農林学校（現・安城農林高校）の初代校長・山崎延吉（やまざきのぶよし）でした"
+        },
+        "groundingChunkIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2958,
+          "endIndex": 3087,
+          "text": "机上の空論ではなく「実地に役立つ農業」を農民に説いて回り、組合組織化やブランド化を推進"
+        },
+        "groundingChunkIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3090,
+          "endIndex": 3342,
+          "text": "最盛期の昭和初期には全国から農業関係の視察者が次々と押し寄せ、安城駅前には来訪者をもてなす旅館、食堂、演芸場、映画館がずらりと立ち並ぶ大繁盛ぶりだったと記録されています"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3345,
+          "endIndex": 3498,
+          "text": "なお、デンパーク開園を機に、安城市はデンマークのコリング市と友好都市（現・姉妹都市）提携を結んでいます"
+        },
+        "groundingChunkIndices": [
+          4,
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3583,
+          "endIndex": 3595,
+          "text": "農務課）"
+        },
+        "groundingChunkIndices": [
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3600,
+          "endIndex": 3705,
+          "text": "水土の礎（一般財団法人日本水土総合研究所）「【第三章】日本デンマーク」"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3710,
+          "endIndex": 3782,
+          "text": "安城産業文化公園デンパーク公式「本施設について」"
         },
         "groundingChunkIndices": [
           3
@@ -281,43 +409,100 @@
       },
       {
         "segment": {
-          "startIndex": 2878,
-          "endIndex": 3056,
-          "text": "「霜」は空気中の水蒸気が地表で直接凍り付いたものですが、「霜柱」は**土の中の水分が地表へと吸い上げられて凍ったもの**です"
+          "startIndex": 3787,
+          "endIndex": 3859,
+          "text": "愛知県教育委員会「愛知エースネット（山崎延吉）」"
         },
         "groundingChunkIndices": [
-          5,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4207,
+          "endIndex": 4334,
+          "text": "あの白い楕円形の模様は目ではなく、**「アイパッチ（eye patch）」と呼ばれる皮膚の模様**です"
+        },
+        "groundingChunkIndices": [
           6,
+          7,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4337,
+          "endIndex": 4508,
+          "text": "本物の目は、アイパッチの斜め前（口角のやや上、体全体の黒い部分と下あごの白い部分の境目付近）に小さく存在しています"
+        },
+        "groundingChunkIndices": [
+          9,
+          10,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4547,
+          "endIndex": 4815,
+          "text": "**国内で会えるのは3カ所だけ**：日本国内でシャチを飼育・展示している水族館は、名古屋港水族館、鴨川シーワールド（千葉）、神戸須磨シーワールド（兵庫）の**全国でわずか3館**しかありません"
+        },
+        "groundingChunkIndices": [
+          7,
+          11,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4821,
+          "endIndex": 5037,
+          "text": "**圧倒的な巨体**：シャチはオスの体長が6〜8メートル（最大9メートル超）、体重は数トンから最大10トン近くにも及ぶ、マイルカ科最大の肉食性海洋哺乳類です"
+        },
+        "groundingChunkIndices": [
+          11,
+          12,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5059,
+          "endIndex": 5174,
+          "text": "アイパッチは**「ダミーの目（偽の目）」の役割**を果たしていると考えられています"
+        },
+        "groundingChunkIndices": [
           7
         ]
       },
       {
         "segment": {
-          "startIndex": 3059,
-          "endIndex": 3286,
-          "text": "風のないよく晴れた冬の夜、地表面温度が放射冷却で0℃以下に下がり、地中（0℃以上）の水分が「毛細管現象」によって土の微細な隙間から地表へと引き寄せられます"
+          "startIndex": 5177,
+          "endIndex": 5384,
+          "text": "外敵や獲物に対して「巨大な目玉」に見せかけることで威嚇し、本当の急所である眼球への攻撃をそらしたり、泳ぐ方向を錯覚させたりする生存戦略です"
         },
         "groundingChunkIndices": [
-          5,
-          6
+          7,
+          12
         ]
       },
       {
         "segment": {
-          "startIndex": 3289,
-          "endIndex": 3466,
-          "text": "上がってきた水分が地表で凍り、下から次々と登ってくる水分が凍りながら既存の氷を上に押し上げるため、柱状に伸びていきます"
+          "startIndex": 5387,
+          "endIndex": 5607,
+          "text": "また、アイパッチの形や背びれ後方にある灰色の模様（サドルパッチ）は1頭ごとに形が異なり、人間でいう「指紋」のように個体を見分ける決め手になっています"
         },
         "groundingChunkIndices": [
           6,
-          7
+          7,
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 3510,
-          "endIndex": 3671,
-          "text": "霜柱の高さは通常2〜5cm程度ですが、条件が揃い氷点下の夜が数日続くと、10cm以上の巨大な柱に成長することもあります"
+          "startIndex": 5659,
+          "endIndex": 5871,
+          "text": "シャチの体色は白と黒のツートンカラーと思われがちですが、実は背びれのすぐ後ろに**「灰色」の部分（サドルパッチ）があり、実際は3色**でできています"
         },
         "groundingChunkIndices": [
           6
@@ -325,69 +510,9 @@
       },
       {
         "segment": {
-          "startIndex": 3674,
-          "endIndex": 3905,
-          "text": "霜柱のてっぺんをよく見ると必ず「土の粒」が乗っていますが、これは一番初めに地表面で凍ったときの土が、下から伸びてきた氷に押し持ち上げられた決定的な証拠です"
-        },
-        "groundingChunkIndices": [
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4000,
-          "endIndex": 4135,
-          "text": "砂が荒すぎる土では毛細管現象が起きず、硬い粘土質では隙間が詰まりすぎて水が上がってきません"
-        },
-        "groundingChunkIndices": [
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4138,
-          "endIndex": 4282,
-          "text": "適度な隙間と保水性を持つ「火山灰土（関東ローム層など）」や軽石混じりの土壌で非常によく発達します"
-        },
-        "groundingChunkIndices": [
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4285,
-          "endIndex": 4465,
-          "text": "また、雪が積もる寒冷地では雪が断熱材になって地表が氷点下に冷えにくいため、実は雪が少なく適度に冷え込む地域特有の現象です"
-        },
-        "groundingChunkIndices": [
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4468,
-          "endIndex": 4730,
-          "text": "19世紀後半（1870〜1880年代）、英国の科学誌『Nature』に「日本には地面から氷の柱が生えてくる珍しい現象がある」と報告論文が多数投稿され、世界の科学者を驚かせたという記録が残っています"
-        },
-        "groundingChunkIndices": [
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4780,
-          "endIndex": 5017,
-          "text": "子どもたちには踏んで楽しい冬の遊び相手ですが、農業では土を押し上げて冬作物の根をちぎってしまう「凍上（とうじょう）被害」を起こす厄介者として警戒されてきました"
-        },
-        "groundingChunkIndices": [
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5020,
-          "endIndex": 5320,
-          "text": "愛知県内でも、植物の「シモバシラ」というシソ科の草が、枯れた茎の導管から同じ毛細管現象で水を吸い上げて氷の花を咲かせることで知られており、尾張出身の植物学者・伊藤圭介の標本をもとに世界へ紹介されました"
+          "startIndex": 5874,
+          "endIndex": 6216,
+          "text": "さらに、背中が黒くお腹が白い配色は「カウンターシェーディング」と呼ばれ、上空や海面から見下ろすと深い海の暗闇に溶け込み、海底から見上げると太陽光が差し込む明るい海面に溶け込むという、自然界が生んだ完璧なステルス迷彩になっています"
         },
         "groundingChunkIndices": [
           8
@@ -395,124 +520,29 @@
       },
       {
         "segment": {
-          "startIndex": 5468,
-          "endIndex": 5525,
-          "text": "～」（千葉大学園芸学部学術報告引用部）"
+          "startIndex": 6320,
+          "endIndex": 6344,
+          "text": "飼育展示第二課）"
         },
         "groundingChunkIndices": [
-          5
+          6
         ]
       },
       {
         "segment": {
-          "startIndex": 5468,
-          "endIndex": 5573,
-          "text": "～」（千葉大学園芸学部学術報告引用部）、国立科学博物館／気象庁解説資料"
+          "startIndex": 6456,
+          "endIndex": 6531,
+          "text": "トレーナーさんに聞いてみた（名古屋港水族館取材）」"
         },
         "groundingChunkIndices": [
-          7
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 5743,
-          "endIndex": 5902,
-          "text": "松ぼっくり（球果）が木から落ちて完全に細胞が死んでいる状態でも、水につけると傘を閉じ、乾かすと再び開きます"
-        },
-        "groundingChunkIndices": [
-          9,
-          10
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5905,
-          "endIndex": 6127,
-          "text": "これは生きて動いているのではなく、傘の1枚1枚（鱗片：りんぺん）が**「水分を吸うとよく伸びる層」と「ほとんど伸びない層」の二層構造**になっているためです"
-        },
-        "groundingChunkIndices": [
-          11,
-          9,
-          10
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6130,
-          "endIndex": 6322,
-          "text": "濡れると外側の層だけが水を吸って長く伸びるため、内側に向かってギュッと曲がり、結果として全体が細く閉じるという物理的な仕組みです"
-        },
-        "groundingChunkIndices": [
-          9,
-          10
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6681,
-          "endIndex": 6780,
-          "text": "構造が壊れない限り、何十回、何年繰り返しても同じ動きを再現できます"
-        },
-        "groundingChunkIndices": [
-          10
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6866,
-          "endIndex": 7001,
-          "text": "松の種子には薄い「翼（はね）」がついており、風に乗って遠くへ飛んでいく仕組みになっています"
-        },
-        "groundingChunkIndices": [
-          10
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7004,
-          "endIndex": 7136,
-          "text": "雨や雪の日に傘が開いていると、種子が濡れて重くなり、親木の足元にポトリと落ちてしまいます"
-        },
-        "groundingChunkIndices": [
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7139,
-          "endIndex": 7409,
-          "text": "そのため「雨の日は傘を閉じて種子を守り、空気がカラッと乾いて風が吹く晴れの日にだけ傘を開いて種を遠くへ旅立たせる」という、受動的で壊れない開閉センサーを進化の過程で手に入れたのです"
-        },
-        "groundingChunkIndices": [
-          10,
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7459,
-          "endIndex": 7675,
-          "text": "電気や筋肉を使わずに湿度だけで自動変形するこの仕組みは、現在「バイオミメティクス（生体模倣技術）」の代表格として材料工学の分野で注目されています"
-        },
-        "groundingChunkIndices": [
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7678,
-          "endIndex": 7876,
-          "text": "着用者が汗をかいて湿度が上がると通気孔が自動で開き、乾くと閉じる特殊な布地（スマートテキスタイル）や建材の研究開発に応用されています"
-        },
-        "groundingChunkIndices": [
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7908,
-          "endIndex": 7959,
-          "text": "林野庁／森林総合研究所関連研究解説"
+          "startIndex": 6623,
+          "endIndex": 6647,
+          "text": "生態や寿命は？」"
         },
         "groundingChunkIndices": [
           11
@@ -520,19 +550,9 @@
       },
       {
         "segment": {
-          "startIndex": 7908,
-          "endIndex": 8007,
-          "text": "林野庁／森林総合研究所関連研究解説、NPO法人樹木研究会こうべ学術解説"
-        },
-        "groundingChunkIndices": [
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8177,
-          "endIndex": 8313,
-          "text": "使い捨てカイロの熱の正体は、**「鉄がサビる（酸化する）ときに出るエネルギー（反応熱）」**です"
+          "startIndex": 7067,
+          "endIndex": 7284,
+          "text": "トヨタ博物館に展示されている車両は、ほぼ全車がエンジンがかかり、自力で走行できる**「動態保存（どうたいほぞん）」という状態を維持**しているからです"
         },
         "groundingChunkIndices": [
           13,
@@ -541,154 +561,290 @@
       },
       {
         "segment": {
-          "startIndex": 8316,
-          "endIndex": 8532,
-          "text": "雨ざらしの鉄くぎなどがサビるときにも実は熱が発生していますが、日常では数か月〜数年かけて極めてゆっくり進むため、人間が熱を感じることはありません"
+          "startIndex": 7323,
+          "endIndex": 7585,
+          "text": "**展示・収蔵規模**：館内の「クルマ館」には、19世紀末のガソリン自動車誕生から現代までの世界の代表的な車両**約140台〜150台が一堂に展示**されており（バックヤードを含めると約500台所蔵）"
         },
         "groundingChunkIndices": [
+          13,
           15,
-          14,
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7323,
+          "endIndex": 7654,
+          "text": "**展示・収蔵規模**：館内の「クルマ館」には、19世紀末のガソリン自動車誕生から現代までの世界の代表的な車両**約140台〜150台が一堂に展示**されており（バックヤードを含めると約500台所蔵）、そのほとんどが走行可能な状態で保たれています"
+        },
+        "groundingChunkIndices": [
+          13,
+          15,
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7660,
+          "endIndex": 7859,
+          "text": "**静態保存との違い**：一般的な博物館では、油漏れや火災リスクを避けるためオイルやガソリンを抜き、動かない「静態保存」にするのが通例です"
+        },
+        "groundingChunkIndices": [
           16
         ]
       },
       {
         "segment": {
-          "startIndex": 8535,
-          "endIndex": 8820,
-          "text": "カイロは、非常に細かくした「鉄粉」に「水」「塩類」「活性炭」「保水剤（バーミキュライト等）」を絶妙に調合することで、本来ゆっくり進む酸化反応をわずか数分で一気に起こさせて熱を取り出しています"
+          "startIndex": 7862,
+          "endIndex": 8009,
+          "text": "しかし同館では専属のメカニックチームが定期的にエンジンを動かし、油脂類を交換して整備し続けています"
         },
         "groundingChunkIndices": [
-          13,
-          15,
-          14
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8864,
-          "endIndex": 8939,
-          "text": "カイロの中身のおよそ半分以上は「純粋な鉄の粉」です"
-        },
-        "groundingChunkIndices": [
+          17,
           15
         ]
       },
       {
         "segment": {
-          "startIndex": 8942,
-          "endIndex": 9085,
-          "text": "JIS規格などで定められた通常のカイロの最高温度は約60〜65℃前後、持続時間は14〜20時間ほどに保たれます"
+          "startIndex": 8031,
+          "endIndex": 8281,
+          "text": "ただ走れるだけでなく、定期的に敷地内の屋外広場や駐車場を使って、**一般来館者の目の前で実際に走行音や排気ガスの匂いとともに走る「走行披露見学会」が開催**されている点です"
         },
         "groundingChunkIndices": [
-          13,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9088,
-          "endIndex": 9313,
-          "text": "温度や発熱スピードは、カイロの内袋（不織布）にあけられた「目に見えない微細な通気孔の数とサイズ」によって、酸素の流入量が厳密にコントロールされています"
-        },
-        "groundingChunkIndices": [
-          13,
-          15,
-          14
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9316,
-          "endIndex": 9450,
-          "text": "もし袋を破って中身を直接空気に晒すと、一気に反応して70℃以上の危険な高温になってしまいます"
-        },
-        "groundingChunkIndices": [
-          14
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9479,
-          "endIndex": 9539,
-          "text": "中には鉄だけでなく「塩水」が入っています"
-        },
-        "groundingChunkIndices": [
-          13,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9542,
-          "endIndex": 9695,
-          "text": "塩分が触媒となって鉄の酸化を爆発的に加速させ、活性炭が空気中の酸素をどんどん吸着して鉄に供給しています"
-        },
-        "groundingChunkIndices": [
-          13,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9698,
-          "endIndex": 9917,
-          "text": "粉末がサラサラして濡れていないように見えるのは、園芸用土にも使われるヒル石（バーミキュライト）や吸水性ポリマーが水をしっかり抱え込んでいるためです"
-        },
-        "groundingChunkIndices": [
-          15,
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9967,
-          "endIndex": 10234,
-          "text": "鉄の急速酸化発熱を利用するアイデアは、もともと極寒の朝鮮戦争でアメリカ陸軍が使っていた兵士用のフットウォーマー（水筒のような金属容器に鉄粉と食塩水を入れる簡易採暖具）が原型でした"
-        },
-        "groundingChunkIndices": [
+          17,
           18,
-          16
+          19
         ]
       },
       {
         "segment": {
-          "startIndex": 10237,
-          "endIndex": 10550,
-          "text": "これを日本の技術者たちが「薄い不織布で包み、もまずに空気に触れるだけで安全・均一に適温を保てる家庭用日用品」として1970年代後半に劇的に進化させ、世界に誇る日本発のロングセラー製品「使い捨てカイロ」が誕生しました"
+          "startIndex": 8284,
+          "endIndex": 8398,
+          "text": "昭和の名車や海外の貴重なヴィンテージカーが力強く動く姿をライブで体験できます"
         },
         "groundingChunkIndices": [
-          14,
-          16
+          17,
+          19
         ]
       },
       {
         "segment": {
-          "startIndex": 10582,
-          "endIndex": 10657,
-          "text": "日本カイロ工業会「使いすてカイロについて／豆知識」"
+          "startIndex": 8441,
+          "endIndex": 8652,
+          "text": "1989年の開館前、世界中から自動車史に残る名車を収集するため、トヨタは欧米に現地エージェントを配置し、各国の名門オークションで次々と落札しました"
+        },
+        "groundingChunkIndices": [
+          15
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8655,
+          "endIndex": 8928,
+          "text": "当時、欧米のクラシックカー愛好家やオークション関係者の間では「世界中の貴重なクラシックカーを片っ端から競り落としている謎の東洋の組織がある」と一時騒然となったという伝説が残っています"
+        },
+        "groundingChunkIndices": [
+          15
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8953,
+          "endIndex": 9041,
+          "text": "トヨタ博物館 公式サイト「当館の概要」・「車両データベース」"
         },
         "groundingChunkIndices": [
           13,
+          20
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9046,
+          "endIndex": 9161,
+          "text": "トヨタ自動車公式企業ニュース「トヨタ博物館 常設展リニューアルを段階的に実施」"
+        },
+        "groundingChunkIndices": [
           18
         ]
       },
       {
         "segment": {
-          "startIndex": 10582,
-          "endIndex": 10729,
-          "text": "日本カイロ工業会「使いすてカイロについて／豆知識」、桐灰カイロ（小林製薬）「カイロのしくみ・歴史」"
+          "startIndex": 9611,
+          "endIndex": 9858,
+          "text": "常滑焼の代名詞である赤い土「朱泥（しゅでい）」に含まれる**「酸化鉄」が、お茶の渋みや苦味の元である「タンニン（カテキン類）」と化学的に反応して結合・吸着するから**です"
         },
         "groundingChunkIndices": [
-          15,
-          19
+          21,
+          22,
+          23,
+          24
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9897,
+          "endIndex": 10042,
+          "text": "**日本一の産地**：常滑焼は平安時代末期から続く「日本六古窯」の中でも最古かつ最大規模を誇る産地です"
+        },
+        "groundingChunkIndices": [
+          22,
+          25
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10045,
+          "endIndex": 10147,
+          "text": "特に手造り急須の生産量は全国一で、国内トップクラスのシェアを誇ります"
+        },
+        "groundingChunkIndices": [
+          26,
+          25
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10153,
+          "endIndex": 10289,
+          "text": "**無釉の焼き締め**：常滑の朱泥急須は表面にガラス質の釉薬（うわぐすり）をかけずに焼き上げます"
+        },
+        "groundingChunkIndices": [
+          27,
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10292,
+          "endIndex": 10439,
+          "text": "そのため、土の粒子による微細な気孔（多孔質）が残り、お茶の余分なアクや雑味も自然に吸着してくれます"
+        },
+        "groundingChunkIndices": [
+          28,
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10461,
+          "endIndex": 10600,
+          "text": "味だけでなく、急須の密閉性を生み出す**「蓋すり（ふたすり）」と呼ばれる驚異の職人技**にあります"
+        },
+        "groundingChunkIndices": [
+          23,
+          24,
+          26
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10603,
+          "endIndex": 10750,
+          "text": "焼き上がった急須の本体と蓋の間に細かい研磨剤をつけ、手作業ですり合わせてミクロン単位で密着させます"
+        },
+        "groundingChunkIndices": [
+          23,
+          24
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10753,
+          "endIndex": 11038,
+          "text": "密閉度が高いためお茶の葉がしっかり蒸されて香りが引き出されるだけでなく、急須を大きく傾けても蓋の隙間からお茶が漏れず、「最後の一滴（ゴールデンドロップ）」まで気持ちよく注ぎ切ることができます"
+        },
+        "groundingChunkIndices": [
+          21,
+          23,
+          24
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11081,
+          "endIndex": 11249,
+          "text": "常滑での急須づくりは江戸時代後期、中国・宜興（ぎこう）窯の紫砂急須に憧れた陶工たちが真似て作ったのが始まりでした"
+        },
+        "groundingChunkIndices": [
+          29,
+          28
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11252,
+          "endIndex": 11420,
+          "text": "明治11年（1878年）には中国から陶工・金士恒（きんしこう）を招いて本格的な朱泥の製法を学び、飛躍的な進化を遂げました"
+        },
+        "groundingChunkIndices": [
+          28
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11423,
+          "endIndex": 11654,
+          "text": "水田の底から採れる鉄分の多い粘土を細かく精製し、酸化焼成することで鮮やかな朱色を引き出す技術を確立し、全国のお茶好きに愛される日本一の茶器産地となりました"
+        },
+        "groundingChunkIndices": [
+          29,
+          22,
+          26
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11679,
+          "endIndex": 11769,
+          "text": "常滑市観光協会「【公式】常滑焼ポータルサイト（急須の魅力）」"
+        },
+        "groundingChunkIndices": [
+          29
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11774,
+          "endIndex": 11865,
+          "text": "とこなめ焼協同組合 資料各社解説（新緑園、Takumi Japan等工芸資料）"
+        },
+        "groundingChunkIndices": [
+          27,
+          22
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 12588,
+          "endIndex": 12713,
+          "text": "**② 稲作だけでなく、養鶏や果樹などを組み合わせた多角経営の農業モデルが似ていたから**"
+        },
+        "groundingChunkIndices": [
+          2,
+          0,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 13347,
+          "endIndex": 13482,
+          "text": "その先進的なフロンティア精神を受け継いで誕生したのが、赤松町にあるデンパークなんですね。」"
+        },
+        "groundingChunkIndices": [
+          2,
+          0,
+          1,
+          3
         ]
       }
     ],
     "webSearchQueries": [
-      "使い捨てカイロ 仕組み 鉄 酸化 歴史 日本カイロ工業会 OR エステー OR 桐灰",
-      "霜柱 メカニズム 毛細管現象 国立科学博物館 OR 気象庁 OR 科学技術振興機構",
-      "伊吹おろし メカニズム 名古屋地方気象台 OR 気象庁 乾燥",
-      "松ぼっくり 開閉 仕組み 森林総合研究所 OR 林野庁"
+      "名古屋港水族館 シャチ アイパッチ 目の位置",
+      "安城 日本のデンマーク 由来 歴史",
+      "トヨタ博物館 車両 動態保存 割合 走行可能",
+      "常滑焼 急須 まろやか 鉄分 理由"
     ]
   }
 }
