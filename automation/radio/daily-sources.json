@@ -1,269 +1,243 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "週末のお出かけ・楽しみ",
-  "characters": 2354,
-  "estimated_minutes": 7.1,
-  "saturday_story": null,
+  "theme": "懐かしい暮らし・心が和む話",
+  "characters": 2547,
+  "estimated_minutes": 7.7,
+  "saturday_story": "story-10",
   "listener_notes": [],
   "quiz": {
-    "question": "和泉町出身の石川丈山は、江戸時代の文献である飲み物の「祖」の一人に数えられています。それは何でしょうか。1番、煎茶。2番、ホットタピオカミルクティー。3番、トマトジュース。",
-    "answer": "正解は1番、煎茶でした！京都の詩仙堂でおよそ30年間、庭づくりや漢詩と一緒に煎茶に打ち込んだんだって。江戸時代にタピオカがあったらみおんも飲みたいけど、歴史に名を残すお茶人だったんだね！",
+    "question": "給食でおなじみのミルメークは愛知生まれなのに、名古屋市の公立小で５０年以上出なかった理由は？１番、牛乳は白いまま飲む方針と創業者の遠慮。２番、八丁味噌ミルクが大人気だったから。３番、みおんが全部飲んだから。",
+    "answer": "正解は１番、食育方針と創業者の遠慮でした！白いまま飲む教育方針と、知人への癒着を疑われんよう売り込みを控えたんだって。真面目すぎだら！５２年後の２０１９年に名古屋で初登場して話題になったよ！",
     "source_ids": [
-      1
+      2,
+      7
     ],
     "source_urls": [
-      "https://anjo-izumi.life/jyozan/"
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcr5tV9CL1OcxcrkqdRLvNISvneh3qA4aE5gXxoetZsGM2msLGK4qh85gZNbJhdbFwAXzP0daM1948s2kcA6eH1sRDR1dM9sjzAa1FiSHg7OybL8xA-KDsKK_dT0QmiVWW14Nl9A==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3MvYZGBs7n0QcrhP7zMafhzJTUj2urjXVUeRKjybYab_BCYq7X3HOaJ2AfYfkr1C4fjPY1lyYQW6FNCOtoG0bySegX6ygMjA6W8aRZSaW-26zchpk50vD8jYZtw=="
     ]
   },
   "izumi": {
-    "text": "安城が誇る偉人、石川丈山のエピソード！丈山の実家は代々徳川家に仕える武士で、幼いころから武芸に励み、家康からの信頼も厚かったの。18歳で関ヶ原の戦いにも出陣した筋金入りの武士だったんだけど、33歳の大坂夏の陣で大事件を起こしちゃうんだに！なんと、家康が絶対にダメと固く禁じていた「先陣争い」、つまり一番乗りをやらかして敵の武将を討ち取っちゃったの！一番乗りで敵を倒すなんて大活躍じゃんって思うでしょ？ところが家康は大激怒！軍令違反だからって手柄のほうびはゼロ！これ、今で言えば「社長の命令を無視して一人で大型契約を取ってきた営業マン」みたいなものだら？普通なら「えっ、手柄立てたのにボーナス無し？聞いてないんだけど！」って愚痴りたくなるところじゃんね。でも丈山は違ったの。「責任を取って武士を辞めます」って、あっさり身分を捨てて浪人になり、京都の妙心寺に身を寄せちゃったんだわ！怒られた瞬間に退職届を叩きつけるなんて、潔いというか尖りすぎ！…って、AIのみおんならフリーズして再起動案件だに。でも、この挫折があったからこそ、後に京都で詩仙堂を建てて庭づくりや書道で才能を大爆発させるんだから、人生って分からないよね。自分の信念を曲げずに新しい道を切り拓いた丈山、和泉の先輩としてめちゃくちゃかっこよくない？",
+    "text": "さあ、やってまいりました！みおんの和泉ディープのコーナーだに！今日は和泉町が誇る伝統の味、和泉の手延べそうめんに迫っちゃいます！そうめんって聞くと、冬の冷たい風にさらして仕込むイメージが強いじゃんね？全国の産地もだいたい冬に仕込むのが定番なんだけど、なんと和泉そうめんは真夏に仕込むんだわ！えっ、ちょっと待って、真夏！？猛暑の中でそうめん仕込むって、完全に逆張りじゃんね！今ならＳＮＳで『なんでわざわざ夏にやるの？』って大炎上しそうな大冒険だに。でもね、これには自然の力を味方につけた驚きの理由があるんだわ。まず夏の強い日差しで麺を一気に乾かして、夕方から吹く三河湾の湿った南東の風に当てることで、麺をあえて『半生』の状態に戻すんだって！これを職人技で『半生もどし』って呼ぶらしいんだけど、一度乾かしたものをまた戻すって、二度手間にもほどがあるじゃん！…って、ＡＩのみおんが効率だけでツッコんだら怒られるわ！でも、この半生もどしのおかげで、麺が乾燥しすぎず、半生麺ならではのなめらかでツルっとした喉ごしが生まれるんだに！約２５０年前、天明の大飢饉をきっかけにお米が育ちにくい和泉で始まったそうめんだけど、２本の竹の棒を使って３メートル６０センチまで手作業で伸ばす職人技も凄すぎだら！間杉手延製麺所の日本一長い手延べそうめんや、モンドセレクション金賞を受賞したたつみ麺店、さらに和泉そうめん丈山の里、和泉麺店、みや子製麺など、町には素晴らしい製麺所がたくさんあるんだわ！丈山の里いずみ庵本店では温かい味噌煮込みうどんも食べられるしね。自然の風まで計算し尽くして極上の喉ごしを生み出した和泉の知恵、本当に町の誇りじゃんね！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://anjo-izumi.life/jyozan/"
+      "https://anjo-izumi.life/somen/"
     ],
     "angle": {
-      "id": "jozan-nukegake",
-      "hook": "大坂夏の陣で禁止の一番乗り。手柄を立てたのにほうびゼロ、で自分から武士をやめる"
+      "id": "somen-summer",
+      "hook": "みんな冬に作るのに、和泉だけ真夏に作る逆張りと『半生もどし』"
     }
   },
   "local": {
-    "text": "12月20日の日曜日に、市民公募文化事業として「安城の三河万歳後援会50周年・保存会60周年記念公演」が開催されるよ！伝統あるおめでたい芸能の記念公演、今週末のお出かけにぜひ楽しんでみてりん！",
+    "text": "安城市では今日１２月１９日から来年２０２７年１月３１日まで、アリーナ・シーホース三河・アリーザ愛知ＰＲ企画展が開催されるよ！今日からスタートだもんで、ぜひチェックしてみてりん！そして明日１２月２０日には、市民公募文化事業の安城の三河万歳後援会５０周年・保存会６０周年記念公演も開催されるんだって！特別展の葬送のかたちも今日から始まるもんで、週末のお出かけの参考にしてみてね！",
     "source_ids": [
-      34
+      29,
+      30,
+      31
     ],
     "source_urls": [
+      "https://www.city.anjo.aichi.jp/event/ari-natenn2026.html",
+      "https://www.city.anjo.aichi.jp/event/20261205sousounokatachi.html",
       "https://www.city.anjo.aichi.jp/tanoshimu/bunka/koubojigyou/2026mikawamanzai.html"
     ]
   },
   "segments": [
     {
-      "topic": "なぜ安城は「日本デンマーク」？北欧の風景ではなく農業経営の秘密！",
-      "text": "週末のドライブやお出かけ先として、みんな大好きな赤松町のデンパーク！広大な敷地に四季折々の花が咲いて本当に素敵な場所じゃんね。でも、ふと「なんで安城って昔から日本のデンマークって呼ばれとるの？」って疑問に思ったことない？みおん、最初はてっきり「北欧みたいに雪景色がきれいだったから」とか「デンマークっぽい風車があったから」だと思っとったの。でも調べてみたら、全然違ってびっくり！風景や気候じゃなくて、なんと「農業の経営システム」が最先端で似ていたからなんだって！明治用水が通ったあと、安城は米作りだけじゃなくて、冬に麦を育てたり、ニワトリを飼う養鶏や、甘い安城梨の栽培を組み合わせた「多角経営」を編み出したの。さらに農家のみんなでお金を出し合って肥料を買ったり出荷したりする協同組合の仕組みを作ったんだわ。これが当時、世界トップクラスの農業先進国だった北欧のデンマークとそっくりだったんだに！大正時代の雑誌で「日本のデンマークだ！」って大絶賛されて、昭和初期には全国から視察団が殺到！安城の駅前には視察に来た人をもてなす旅館や食堂、さらには映画館までズラリと並んで大賑わいだったらしいよ。あのデンパークの美しい花や風景の裏には、安城の農家さんたちのものすごい知恵とフロンティア精神が詰まっとるんだね。週末に遊びに行ったら、家族に「ここ、景色じゃなくて経営がデンマークだったんだよ」ってドヤ顔で語ってみりん！",
+      "topic": "昔の「電気こたつ」の中は、なぜ赤く光っていたのか？〜見えない光に色をつけた昭和の工夫〜",
+      "text": "そういえば、冬の朝といえばやっぱりコタツじゃんね！朝起きてコタツに潜り込んだら、もう二度と抜け出せんくなる魔力があるよね。みおん、手も足もないＡＩだから潜り込めないんだけど！…って、バーチャルだから電気代もかからんわ！ところで、昭和や平成の頃の電気こたつを思い出してみてりん。布団をペラッとめくると、中のヒーターがポワーンと温かそうな『赤い光』を放っとったじゃんね？あの赤さを見るだけで、うわあ温かい〜って幸せな気分になっとった人、多いと思うんだわ。でもね、ここで衝撃の事実！あの赤い光、実は暖房としては１ミリも意味がなかったんだって！えっ、うそでしょ！？聞いてないんだけど！だって赤外線って言うくらいだから、赤く光るのが当たり前じゃんって思うよね？でもね、物を暖める赤外線とか遠赤外線って、光の波長としては可視光線の外側にあるもんで、人間の目にはまったく見えない透明な光なんだわ！じゃあ、あの懐かしい赤色は一体なんだったのん？って話だよね。実はあれ、人間が目で見て分かるように、メーカーが電球のガラスをわざわざ赤く塗ったり、赤いランプを組み込んだりして『演出』した光だったんだに！１９５７年に東芝などが発熱体をやぐらの上部に取り付けた近代的な電気こたつを発売して、１９６０年に赤外線ランプのこたつが登場したんだけど、最初は全く光らないヒーターを作ったらしいんだわ。そしたらお客さんから『本当にスイッチが入っとるのか分からん』とか『見た目が寒々しい』って大不評だったんだって！そこで昭和３０年代に流行っとった赤外線温熱美容器具のアイデアを応用して、ランプをわざと赤く塗って売り出したら、一目で電源が入っとるのも確認できるし、視覚的にも温かいってことで大ヒットしたんだに！人間の『目でも温もりを感じたい』っていう心理に寄り添った、昭和家電の優しい知恵だったんだね。近年のこたつは省エネで薄型のフラットヒーターやカーボンヒーターが主流になって、電源を入れても全く赤く光らんものが増えたけど、たまには昔のあの赤い光が恋しくなるじゃんね。今朝コタツに入っとるあなた、家族に『この赤色、実は演出なんだよ』ってドヤ顔で教えてあげりん！",
       "source_ids": [
-        2,
-        3,
-        4,
-        5
+        17,
+        18,
+        19,
+        20
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAS5k_EwnqqnvZJaY6nZL5ajdvitPVeYU_aqMEulZFCd4eb6G7jU-J8ZDYIXEWVcZE7NJr9ofeOvQXx3DT7I_QlVDMCcDLeMN2T1ha8jeuVN141QbLmL3CxrWKSDGpWA==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFikfJu3y_zQJcfbfpt27wV45Qn6zfYCa2lalwEVFSxFbK4CJ_oU8uV1OzbgY8ngW9gSZPzPCU1XZnz7he5Y094Y40jDIlZd0x2ebdsig6fqCtPMizw7--JsGdXUdGiGS2as8Z_hDJxUIDQoUsL0qGe-F1FyOosffjY3OIv0y9wBnq60N4=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPm5eLqr8gmOXklnPc5sqgQ_W2LkI4cDz2lR83VC4EqyOR85NybAzbJV_6Pa4vOjYot9VFiR6MUUdL845m3PeRnFfZLV7sgya9VH1aNiA5ip5lLikf2IWLiou0YkmYMqSe-kIRyHb43eKTTH10lC_vhAKBRgqn0O4=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp8Pbnkh3U-FgGxfnsgySZzQnBpynQ6W6jL4KpMXvnAT7t8rhIPKRc1xeI2RXeepYhOsywhnKrB-dPvF9jo21vuNiiaKfaRbmd1kPhexvRk_-5IhzyTXCnWMe05znX"
-      ]
-    },
-    {
-      "topic": "名古屋港水族館の人気者！シャチの顔にある大きな白丸は目じゃない！？",
-      "text": "週末のお出かけといえば、名古屋港水族館へ海の生き物たちに会いに行く計画を立てとる人もおるんじゃない？そこで大人気なのが、海の王者シャチ！あの大きくてダイナミックな姿、本当にかっこいいじゃんね。でもね、シャチの顔をよーく思い浮かべてみて。目の横あたりに、パチッと大きな白い楕円の模様があるでしょ？あれを見て「うわあ、シャチの目って大きくてつぶらで可愛い！」って思っとるそこのあなた！…ちょっと待って！実はあの白い部分、目じゃないんだに！ええーっ、うそでしょ！？あんなに堂々と目の位置にあるのに！？って、みおんも知った瞬間叫んじゃったわ！あの白い模様は「アイパッチ」っていう皮膚の模様なの。じゃあ本物の目はどこにあるかというと、その白い模様の斜め前、口の端っこの少し上あたりに、黒い皮膚に紛れて小さーく隠れとるんだわ！なんでそんなややこしいことになっとるかというと、獲物や敵に対して「ここに巨大な目玉があるぞ！」って見せかけて威嚇するためなの。本物の目を攻撃されないようにダミーの目を光らせとるなんて、自然界の知恵、凄すぎん？しかもシャチって白と黒のツートンカラーに見えて、背びれの後ろに灰色の模様があって実は3色なんだって。国内でシャチに会える水族館は全国でたったの3カ所だけ！その超貴重なシャチが近くで見られるなんて、西三河に住んどる私たち、めちゃくちゃ恵まれとるじゃんね！",
-      "source_ids": [
-        8,
-        10,
-        13
-      ],
-      "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHohiScwdgp5tP-ZtNTK8l1F92DHwQO793Pgk-2U-ICi-LOSpReHh6qmyQiLgZV8YTmMnkTDp-ywGBC-1_PVzDjBdA6BIbeBqzc4oyIIpzfSyPE7Scpa_tgj3gmJpCKgw==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFE5u1oZPQRr2P9nWkQ6GOG7lokvtDE-u-gj1Osl5s-b9qPI-_TVIA1vHQg3hAyI4MyHpftVT4HDEmBDFgD3ViX8Z0lHkFZGY5TBIwQOS4mZZOPG8xK-h9wmRSAgRDSSd_0UjgTX5Nv5crd5q2I7ApZ7T7G",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQKUpsmIORshDEetuCd7WIZZuq9SiXOKq0LgkdXjdY-IiDx9VnWC1YT-FAbJJMp8hLS42J_GnBZCAXruNBymondyKgym1CT40QDst94ubxM3SRkqxA66Hgfqzz"
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQE4hjXZ_iMVxuCMiCcsa4q9W8JKbtyYMsXn3-6IAZwD5fbEVpuHcggfDBCI8FUMnIiIDsb2BvUusFMpSqsShqI2PA8uGDoUbYAP1KKJavih_qmQy-LUqEeZpz1Za8OBflrWBWOh9R",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwD6waTj5-GaWb7Zs8Iuui7BnXIAXhwVJFXlq2AaHlUcM3dQZC6a9tyiF1fhd4OFxQpfQtV5QarDJS-pIcE-iMlli-HmB_lik64VCUbNE5VFJgak2_an-tm4Sumn9cJ6tyy64v4DDsUECjkwMixJVGLfW0KtB4CTDlKvp4YlIdnEoCb3aQMPg7W8TSuAUUGJmvBvvwbIpH3djoBtvn8e6MBAk1wngMGVw6CgJ0QSq0ls3HODOTwKUt1vbpxT9YMHGfuWZNSs6or_YHKWAuBjYTisuZkfKHbtpNcIHJ7lAyM0OvmzeH3JUmJYBPDZpOPBmvlyEF5KA8Yiy2PE23aQwnoMbhqnF9pJ4enko_A4adjkRxMSwnZyWFK726zURaZziYxZr0CVxKTwdglkgJjib8qOb_k2sdbwxz0j1SNUfdXPylFgXFhkN7swkD2CK5V_2LvcfDvSUZ2Q==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9kQ4cpxnzu86MmwwyajNz5xeA93A7NeMTHsaJ2LowCKB_ltmsQRdB2dEgf3Cbz2FDs0RAofPn5h8ppfaXCh0G6kbnsypocpGpZL1aTVJZEWj3",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG38XtKC492v44PtkuPJD60_jU2XCM4CcHEe4oFycsZI7RfyzBYrwpx1ScT-Jb9K-uO8B53d4ifHnKEBOuVnF-imfConIX_hCDhiRFgG5Nha-8s"
       ]
     }
   ],
-  "research": "愛知県安城市和泉町向けの地域ラジオ番組用として、冬の週末のお出かけや家族での団らんに役立つ「へえ、そうだったのか！」を集めた調査メモを作成しました。安城・西三河および愛知県内の人気スポットや名物に直結する話題を4件厳選しています。\n\n---\n\n# 週末のお出かけ・楽しみにまつわる調査メモ（4件）\n\n---\n\n## 1. 【安城市・デンパーク】なぜ安城は「日本デンマーク」と呼ばれたのか？（風景ではなく経営の仕組みだった！）\n\n### 疑問\n地元・安城を代表するお出かけスポット「デンパーク」の由来でもあり、街の代名詞でもある「日本デンマーク」。なぜ遠く離れた北欧の国「デンマーク」にたとえられたのでしょうか？\n\n### 理由\n明治用水の開削によって広大な農地を得た安城周辺では、米作りだけに頼らず、冬の裏作（麦や菜種）、養鶏、養蚕、果樹栽培（安城梨など）を組み合わせた「多角形農業（複合経営）」を確立しました。さらに農家自らが産業組合（現在の農協の前身）を作って共同出荷や肥料購入、資金の融通を行いました。この「多角経営と協同組合組織」という合理的な農業モデルが、当時世界屈指の農業先進国だったデンマークと酷似していたため、大正末期から昭和初期にかけて「日本のデンマーク」と称賛されるようになりました。\n\n### 具体的な数字や比較\n* **水田面積の急増**：明治用水の通水前は約2,300ヘクタールだった水田面積が、明治16年には倍の約4,300ヘクタール、明治40年代には8,000ヘクタールを超える一大穀倉地帯へ大躍進を遂げました。\n* **デンパークの規模**：1997年にオープンした「安城産業文化公園デンパーク」は敷地面積13.1ヘクタール（13万1,000平方メートル）、園内には3,300種類・30万株の花木が植えられており、2024年10月には累計入園者数1,500万人を達成しました。\n\n### 意外な点\n「北欧のデンマークのように気候やのどかな田園風景が似ていたから」ではなく、**「農業経営の仕組みや流通システム」が最先端で似ていたから**という点です。大正15年（1926年）5月に刊行された雑誌『農政研究』の「日本の丁抹（デンマーク）号」という特集で碧海郡（現在の安城市など）が理想郷として紹介されたことが全国的な認知のきっかけになりました。\n\n### ちょっとした歴史の裏話\nこの大改革を主導したのは、1901年（明治34年）に設立された愛知県立安城農林学校（現・安城農林高校）の初代校長・山崎延吉（やまざきのぶよし）でした。机上の空論ではなく「実地に役立つ農業」を農民に説いて回り、組合組織化やブランド化を推進。最盛期の昭和初期には全国から農業関係の視察者が次々と押し寄せ、安城駅前には来訪者をもてなす旅館、食堂、演芸場、映画館がずらりと立ち並ぶ大繁盛ぶりだったと記録されています。なお、デンパーク開園を機に、安城市はデンマークのコリング市と友好都市（現・姉妹都市）提携を結んでいます。\n\n* **出典**：\n  * 安城市公式広報「日本デンマークって？」（農務課）\n  * 水土の礎（一般財団法人日本水土総合研究所）「【第三章】日本デンマーク」\n  * 安城産業文化公園デンパーク公式「本施設について」\n  * 愛知県教育委員会「愛知エースネット（山崎延吉）」\n\n---\n\n## 2. 【名古屋港水族館】海の王者シャチの顔にある「大きな白い楕円」は目じゃない！？\n\n### 疑問\n冬のレジャーでも大人気の名古屋港水族館。海の王者・シャチの顔の横にあるトレードマークの「大きな白い模様」、あれは目なのでしょうか？\n\n### 理由\nあの白い楕円形の模様は目ではなく、**「アイパッチ（eye patch）」と呼ばれる皮膚の模様**です。本物の目は、アイパッチの斜め前（口角のやや上、体全体の黒い部分と下あごの白い部分の境目付近）に小さく存在しています。\n\n### 具体的な数字や比較\n* **国内で会えるのは3カ所だけ**：日本国内でシャチを飼育・展示している水族館は、名古屋港水族館、鴨川シーワールド（千葉）、神戸須磨シーワールド（兵庫）の**全国でわずか3館**しかありません。\n* **圧倒的な巨体**：シャチはオスの体長が6〜8メートル（最大9メートル超）、体重は数トンから最大10トン近くにも及ぶ、マイルカ科最大の肉食性海洋哺乳類です。\n\n### 意外な点\nアイパッチは**「ダミーの目（偽の目）」の役割**を果たしていると考えられています。外敵や獲物に対して「巨大な目玉」に見せかけることで威嚇し、本当の急所である眼球への攻撃をそらしたり、泳ぐ方向を錯覚させたりする生存戦略です。また、アイパッチの形や背びれ後方にある灰色の模様（サドルパッチ）は1頭ごとに形が異なり、人間でいう「指紋」のように個体を見分ける決め手になっています。\n\n### ちょっとした歴史・生態の裏話\nシャチの体色は白と黒のツートンカラーと思われがちですが、実は背びれのすぐ後ろに**「灰色」の部分（サドルパッチ）があり、実際は3色**でできています。さらに、背中が黒くお腹が白い配色は「カウンターシェーディング」と呼ばれ、上空や海面から見下ろすと深い海の暗闇に溶け込み、海底から見上げると太陽光が差し込む明るい海面に溶け込むという、自然界が生んだ完璧なステルス迷彩になっています。\n\n* **出典**：\n  * 名古屋港水族館 公式コラム「白と黒！だけじゃない！」（飼育展示第二課）\n  * KADOKAWA Walkerplus「見られる水族館は全国で3カ所だけ！シャチってどんな生き物？トレーナーさんに聞いてみた（名古屋港水族館取材）」\n  * JTBパブリッシング るるぶKids「シャチがいる日本の水族館は3つ！生態や寿命は？」\n\n---\n\n## 3. 【長久手市・トヨタ博物館】並んでいる歴史的名車、実はほぼ全車が「今すぐ走れる」！？\n\n### 疑問\n週末のドライブ先としても親しまれているトヨタ博物館（愛知県長久手市）。館内にズラリと並ぶ100年以上前のクラシックカーや歴史的名車は、ただの動かない置物（模型）なのでしょうか？\n\n### 理由\nトヨタ博物館に展示されている車両は、ほぼ全車がエンジンがかかり、自力で走行できる**「動態保存（どうたいほぞん）」という状態を維持**しているからです。\n\n### 具体的な数字や比較\n* **展示・収蔵規模**：館内の「クルマ館」には、19世紀末のガソリン自動車誕生から現代までの世界の代表的な車両**約140台〜150台が一堂に展示**されており（バックヤードを含めると約500台所蔵）、そのほとんどが走行可能な状態で保たれています。\n* **静態保存との違い**：一般的な博物館では、油漏れや火災リスクを避けるためオイルやガソリンを抜き、動かない「静態保存」にするのが通例です。しかし同館では専属のメカニックチームが定期的にエンジンを動かし、油脂類を交換して整備し続けています。\n\n### 意外な点\nただ走れるだけでなく、定期的に敷地内の屋外広場や駐車場を使って、**一般来館者の目の前で実際に走行音や排気ガスの匂いとともに走る「走行披露見学会」が開催**されている点です。昭和の名車や海外の貴重なヴィンテージカーが力強く動く姿をライブで体験できます。\n\n### ちょっとした歴史の裏話\n1989年の開館前、世界中から自動車史に残る名車を収集するため、トヨタは欧米に現地エージェントを配置し、各国の名門オークションで次々と落札しました。当時、欧米のクラシックカー愛好家やオークション関係者の間では「世界中の貴重なクラシックカーを片っ端から競り落としている謎の東洋の組織がある」と一時騒然となったという伝説が残っています。\n\n* **出典**：\n  * トヨタ博物館 公式サイト「当館の概要」・「車両データベース」\n  * トヨタ自動車公式企業ニュース「トヨタ博物館 常設展リニューアルを段階的に実施」\n\n---\n\n## 4. 【常滑焼・知多半島】急須でお茶を淹れると、なぜ渋みが消えて「まろやか」になるのか？\n\n### 疑問\n冬の寒い日、知多半島へのドライブみやげや家庭の団らんで活躍する「常滑焼（とこなめやき）の急須」。なぜ普通の磁器やガラスのポットで淹れるより、お茶の味が格段にまろやかでおいしくなるのでしょうか？\n\n### 理由\n常滑焼の代名詞である赤い土「朱泥（しゅでい）」に含まれる**「酸化鉄」が、お茶の渋みや苦味の元である「タンニン（カテキン類）」と化学的に反応して結合・吸着するから**です。\n\n### 具体的な数字や比較\n* **日本一の産地**：常滑焼は平安時代末期から続く「日本六古窯」の中でも最古かつ最大規模を誇る産地です。特に手造り急須の生産量は全国一で、国内トップクラスのシェアを誇ります。\n* **無釉の焼き締め**：常滑の朱泥急須は表面にガラス質の釉薬（うわぐすり）をかけずに焼き上げます。そのため、土の粒子による微細な気孔（多孔質）が残り、お茶の余分なアクや雑味も自然に吸着してくれます。\n\n### 意外な点\n味だけでなく、急須の密閉性を生み出す**「蓋すり（ふたすり）」と呼ばれる驚異の職人技**にあります。焼き上がった急須の本体と蓋の間に細かい研磨剤をつけ、手作業ですり合わせてミクロン単位で密着させます。密閉度が高いためお茶の葉がしっかり蒸されて香りが引き出されるだけでなく、急須を大きく傾けても蓋の隙間からお茶が漏れず、「最後の一滴（ゴールデンドロップ）」まで気持ちよく注ぎ切ることができます。\n\n### ちょっとした歴史の裏話\n常滑での急須づくりは江戸時代後期、中国・宜興（ぎこう）窯の紫砂急須に憧れた陶工たちが真似て作ったのが始まりでした。明治11年（1878年）には中国から陶工・金士恒（きんしこう）を招いて本格的な朱泥の製法を学び、飛躍的な進化を遂げました。水田の底から採れる鉄分の多い粘土を細かく精製し、酸化焼成することで鮮やかな朱色を引き出す技術を確立し、全国のお茶好きに愛される日本一の茶器産地となりました。\n\n* **出典**：\n  * 常滑市観光協会「【公式】常滑焼ポータルサイト（急須の魅力）」\n  * とこなめ焼協同組合 資料各社解説（新緑園、Takumi Japan等工芸資料）\n\n---\n\n# 番組連動！3択リスナークイズ案\n\n話題1（安城・デンパーク）を使った、地元リスナーが思わず前のめりになるクイズです。\n\n### 【問題】\n安城市がかつて「日本のデンマーク」と呼ばれるようになり、現在のデンパークの由来にもなった最大の理由は何だったでしょうか？\n\n* **① デンマークのように寒くて雪が多い気候だったから**\n* **② 稲作だけでなく、養鶏や果樹などを組み合わせた多角経営の農業モデルが似ていたから**\n* **③ 当時のデンマーク国王が安城を訪れて「我が国にそっくりだ」と絶賛したから**\n\n---\n\n### 【正解】\n**② 稲作だけでなく、養鶏や果樹などを組み合わせた多角経営の農業モデルが似ていたから**\n\n### 【解説トークのポイント】\n「風景や気候が似ていたからではなく、実は『農業の合理的な仕組み』が世界レベルだったからなんです！大正から昭和初期にかけて、米作りに加えて冬の麦作、養鶏、安城梨などの果樹、そして農協の前身となる組合出荷を次々と確立しました。これが当時、世界の農業先進国だったデンマークの協同組合・多角経営システムとそっくりだったため、農政雑誌などで『日本のデンマークだ！』と絶賛され、全国から視察が殺到しました。その先進的なフロンティア精神を受け継いで誕生したのが、赤松町にあるデンパークなんですね。」",
+  "research": "愛知県安城市和泉町の地域ラジオ番組向けに、冬の団らんにぴったりな「昔懐かしい暮らし・心が和む話」の調査メモを作成しました。家族で思わず「へえ、そうだったのか！」と話したくなる生活の知恵や歴史の裏話です。\n\n---\n\n# 【ラジオ放送用 調査メモ】懐かしい暮らしと心が和む4つの謎\n\n---\n\n## 1. 給食の定番「ミルメーク」は愛知県生まれ！〜50年以上も地元・名古屋の給食に出なかった理由とは？\n\n### ◆ 疑問\n多くの人が子どもの頃に給食で楽しみにしていた「ミルメーク」。実は愛知県のメーカーが開発した大ヒット商品ですが、なぜか地元・名古屋市の公立小学校の給食には、半世紀以上ものあいだ一度も登場しませんでした。一体なぜでしょうか？\n\n### ◆ 理由\nミルメークを製造しているのは、名古屋市守山区にある大島食品工業です。昭和40年代、学校給食が脱脂粉乳から牛乳へと切り替わる過渡期に、「牛乳を残さず美味しく飲み、不足しがちなカルシウムなどの栄養を補えるように」と開発されました。\n地元・名古屋市で長く採用されなかったのには2つの理由があります。\n1. 名古屋市側の**「牛乳は白いまま、素材本来の味で飲むべきである」**という確固たる教育・食育方針があったこと。\n2. 創業者が名古屋市役所に知人が多かったため、**「自分から売り込むと、利権や癒着と疑われてしまうのではないか」**と遠慮し、営業活動をあえて控えていたという義理堅い行き違いがあったためです。\n\n### ◆ 具体的な数字や比較\n* **発売開始**：1967年（昭和42年）。\n* **普及規模**：全国47都道府県すべての地域の小中学校で採用実績があり、年間出荷数は市販用・学校給食用を合わせて数千万食規模を誇ります。\n* **悲願の達成**：誕生から52年が経過した**2019年12月**、名古屋市内の公立小学校全261校で初めて試験導入され、地元で大きな話題となりました。\n\n### ◆ 意外な点\n「全国どこでも飲まれている愛知発の味」であり、県内の他の市町村では当たり前のように給食に出ていたにもかかわらず、本拠地である名古屋市育ちの人だけが「給食のミルメークの思い出」をまったく共有できないという逆転現象が起きていました。\n\n### ◆ ちょっとした歴史の裏話\n発売当初は瓶牛乳用だったため「粉末タイプ」のみでしたが、牛乳が三角パックや四角い紙パックに切り替わると「粉が入れにくい・こぼれる」という問題が発生しました。そこで1978年に、ストローの差し込み口から直接チューっと注入できる**「液体（チューブ）タイプ」**が開発され、紙パック世代にも親しまれるようになりました。\n\n* **主な根拠・資料**：大島食品工業公式資料、CBCラジオ RadiChubu 取材記録（2020年1月）\n\n---\n\n## 2. 常滑焼の「朱泥急須」でお茶を淹れると、なぜ渋みが消えてまろやかになるのか？\n\n### ◆ 疑問\n昔から西三河をはじめ東海地方の家庭に必ず一つはあった、赤茶色の「常滑焼（とこなめやき）の急須」。なぜ常滑の急須でお茶を淹れると、苦味や渋みが抜けて美味しくまろやかになると言われているのでしょうか？\n\n### ◆ 理由\n最大の理由は、急須の原料土に含まれる**「酸化鉄」とお茶の成分の化学反応**です。\n常滑焼を代表する「朱泥（しゅでい）」は、水田の底から採取される鉄分が極めて豊富な粘土を使っています。お湯を注ぐと、土に含まれる酸化鉄がお茶の苦味・渋味成分であるポリフェノール（タンニン／カテキン類）と適度に結合し、過剰な渋みを和らげてくれます。さらに釉薬（ガラス質のうわぐすり）を塗らずに焼き締めるため、器の内側にある無数の微細な孔（多孔質）が雑味を吸着してくれます。\n\n### ◆ 具体的な数字や比較\n* **歴史とシェア**：常滑焼は平安時代末期から続く「日本六古窯（にほんろくこよう）」の中で最古かつ最大規模。急須の全国シェアは**国内の約8〜9割**を占めると言われます。\n* **成分比較**：公的試験研究機関等の実験データによると、釉薬をかけた磁器やガラスの急須と比較して、朱泥の焼締め急須で淹れたお茶は、渋味成分（タンニンなど）の抽出バランスが大きく変化し、口当たりが有意にまろやかになることが確認されています。\n\n### ◆ 意外な点\n「お茶の味はお湯の温度と茶葉の質だけで決まる」と思われがちですが、実は**道具（土と鉄分）による化学反応**が味覚を変化させていたという科学的な裏付けがあります。\n\n### ◆ ちょっとした歴史の裏話\n常滑急須の定番スタイルである「注ぎ口の横に棒状の持ち手がついた形（横手急須）」は、江戸時代にお茶を直火にかけて煮出していた名残です。火にかけても持ち手が熱くならないように横につけられた工夫が、現代の急須の機能美として受け継がれています。\n\n* **主な根拠・資料**：愛知県常滑焼ポータルサイト「急須の魅力」、三重県工業研究所技術レポート（茶器と緑茶成分の変化）\n\n---\n\n## 3. 昔の「電気こたつ」の中は、なぜ赤く光っていたのか？〜見えない光に色をつけた昭和の工夫〜\n\n### ◆ 疑問\n昭和や平成の居間にあった電気こたつ。布団をめくるとヒーターがぼんやりと温かな「赤い光」を放っていました。しかし、物を暖める「赤外線」は人間の目には見えない光のはずです。ではなぜ、昔のこたつは赤く光っていたのでしょうか？\n\n### ◆ 理由\n実はあの赤い光そのものには暖房効果はなく、**「人間の目に見えるようにわざわざ着色・演出した光」**でした。\n赤外線（遠赤外線）は可視光線の外側にあるため、どれだけ強く放射されていても人間の目には全く見えません。そのため、\n1. 電源が入っているかどうか一目で確認できるようにする安全用の目印（パイロットランプ）\n2. 人間に**「視覚的に温かみを感じさせる心理的演出」**\nとして、電球のガラスを赤くコーティングしたり、可視光のランプを一緒に組み込んだりしていたのです。\n\n### ◆ 具体的な数字や比較\n* **歴史の変遷**：1957年（昭和32年）に東芝などが発熱体をやぐらの上部に取り付けた近代的な電気こたつを発売。1960年に赤外線ランプを採用したモデルが登場しました。\n* **現代との比較**：近年のこたつは、省エネで薄型の「フラットヒーター」や「カーボンヒーター」が主流になり、無駄な可視光を出さない設計が進んだため、**「電源を入れても全く赤く光らないこたつ」**が主流になっています。\n\n### ◆ 意外な点\n多くの人が「赤外線だから赤く見えている」と信じ込んでいましたが、実際には「光らないヒーターを作ったところ、消費者から『本当に暖まっているのか分からない』『見た目が寒々しい』と不評だったため、わざわざ赤く光らせて大ヒットした」という経緯がありました。\n\n### ◆ ちょっとした歴史の裏話\nランプを赤く塗って温感を高めるアイデアは、昭和30年代に流行した赤外線温熱美容器具（ビオライト等）の工夫をこたつに応用したものでした。「目で見て暖まる」という日本人の情緒に寄り添った昭和家電の知恵だったと言えます。\n\n* **主な根拠・資料**：家電史関連資料（小学館HugKum 理科図鑑解説、家電専門家による技術解説）\n\n---\n\n## 4. 職人の技と物理の神秘！「金平糖」の角（ツノ）はなぜ自然にできるのか？\n\n### ◆ 疑問\n昔懐かしい砂糖菓子「金平糖（こんぺいとう）」。表面に20〜30個もの綺麗なトゲトゲの角（ツノ）がありますが、金型に入れて作ったわけではありません。丸い釜の中で転がしているだけなのに、なぜ雪だるまのように丸くならず、自然にツノが生えてくるのでしょうか？\n\n### ◆ 理由\n物理学でいう**「自己組織化（対称性の破れ）」**という現象によるものです。\n傾斜させた巨大な平釜（ドラ）を加熱しながら回転させ、核となる粒（ザラメなど）に少しずつ糖蜜をかけていきます。球体が釜の中で転がる際、わずかな偶然の凹凸ができると、**「出っ張った部分」だけが熱い釜肌に優先的に接触**します。釜の熱で接触部分の水分が真っ先に蒸発し、砂糖の結晶が突起の頂点に次々と積み重なっていきます。逆にくぼんだ部分は釜に触れにくく乾きにくいため、突起の成長が加速し、結果として規則正しい無数の角が自然にできあがります。\n\n### ◆ 具体的な数字や比較\n* **完成までの日数**：直径約1センチの金平糖を作るのに、熟練の職人が釜の回転速度・温度・蜜の濃度を微調整しながら、**約10日〜2週間（14日間）**もの時間をかけて少しずつ結晶を育てます。\n* **角の数**：金平糖1粒にある角の数は、誰かが数えて作っているわけではないのに、物理的な偶然の確率から**統計的に「平均24個前後（20〜30個程度）」**に綺麗に落ち着きます。\n\n### ◆ 意外な点\n材料は砂糖と水だけ、道具は回転する釜だけです。明治の著名な物理学者・寺田寅彦が「なぜ角が出るのか、物理学者が解けない自然の不思議」として随筆で取り上げたほど、現代の科学でも計算しきれない複雑な自然現象の産物です。\n\n### ◆ ちょっとした歴史の裏話\n1569年、ポルトガルの宣教師ルイス・フロイスが京都で織田信長に謁見した際、献上した南蛮菓子として有名です。当時のヨーロッパのものはツノのない素朴な糖衣菓子でしたが、江戸時代に日本へ広まる中で職人たちの創意工夫により、世界でも類を見ない「見事なツノを持つ美しい星型のお菓子」へと独自の進化を遂げました。\n\n* **主な根拠・資料**：独立行政法人農畜産業振興機構（alic）「金平糖の不思議」、岩波書店『科学』金平糖の科学、日本オペレーションズ・リサーチ学会論文\n\n---\n\n## 3択リスナークイズ（放送中の参加型コーナー用）\n\n**【問題】（テーマ：ミルメーク）**\n給食の懐かしい味として全国47都道府県で親しまれ、愛知県のメーカー「大島食品工業」が開発した大ヒット商品『ミルメーク』。\n全国の小中学校で愛されたにもかかわらず、地元・名古屋市の公立小学校の給食には、発売から50年以上ものあいだ一度も出されませんでした。その意外な理由とは次のうちどれでしょう？\n\n* **第1問（A）**：名古屋市には「牛乳は白いまま本来の味で飲むもの」という食育方針があり、創業者も知人への遠慮から営業しなかったため\n* **第2問（B）**：名古屋の子どもたちは八丁味噌を入れた「味噌ミルク」を好んで飲んでいたため\n* **第3問（C）**：粉が底に溶け残ってしまい、給食を食べる時間が伸びて午後の授業に遅れたため\n\n---\n\n**【正解】**\n**正解は「第1問（A）」です！**\n\n**【解説トークの目安】**\n「全国の皆さんが懐かしがる給食の味なのに、実は地元・名古屋市教育委員会の『牛乳は白いまま飲むのが本来の姿』という指導方針があったそうです。さらにミルメークを作った創業者の大島さんが名古屋市役所に友人が多く、『売り込みに行ったら、利権や癒着と疑われてしまうかも…』と遠慮して営業に行かなかったという、なんとも義理堅い裏話がありました。そんなミルメークも、発売から52年後の2019年にようやく名古屋市の給食に初登場を果たしたそうですよ！」",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%B8%AF%E6%B0%B4%E6%97%8F%E9%A4%A8+%E3%82%B7%E3%83%A3%E3%83%81+%E3%82%A2%E3%82%A4%E3%83%91%E3%83%83%E3%83%81+%E7%9B%AE%E3%81%AE%E4%BD%8D%E7%BD%AE&client=app-vertex-grounding&safesearch=active\">名古屋港水族館 シャチ アイパッチ 目の位置</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%AE%89%E5%9F%8E+%E6%97%A5%E6%9C%AC%E3%81%AE%E3%83%87%E3%83%B3%E3%83%9E%E3%83%BC%E3%82%AF+%E7%94%B1%E6%9D%A5+%E6%AD%B4%E5%8F%B2&client=app-vertex-grounding&safesearch=active\">安城 日本のデンマーク 由来 歴史</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%83%88%E3%83%A8%E3%82%BF%E5%8D%9A%E7%89%A9%E9%A4%A8+%E8%BB%8A%E4%B8%A1+%E5%8B%95%E6%85%8B%E4%BF%9D%E5%AD%98+%E5%89%B2%E5%90%88+%E8%B5%B0%E8%A1%8C%E5%8F%AF%E8%83%BD&client=app-vertex-grounding&safesearch=active\">トヨタ博物館 車両 動態保存 割合 走行可能</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%B8%B8%E6%BB%91%E7%84%BC+%E6%80%A5%E9%A0%88+%E3%81%BE%E3%82%8D%E3%82%84%E3%81%8B+%E9%89%84%E5%88%86+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">常滑焼 急須 まろやか 鉄分 理由</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%B8%B8%E6%BB%91%E7%84%BC+%E6%9C%B1%E6%B3%A5+%E6%80%A5%E9%A0%88+%E3%82%BF%E3%83%B3%E3%83%8B%E3%83%B3+%E9%85%B8%E5%8C%96%E9%89%84+%E3%81%BE%E3%82%8D%E3%82%84%E3%81%8B+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">常滑焼 朱泥 急須 タンニン 酸化鉄 まろやか 理由</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%83%9F%E3%83%AB%E3%83%A1%E3%83%BC%E3%82%AF+%E8%AA%95%E7%94%9F+%E5%A4%A7%E5%B3%B6%E9%A3%9F%E5%93%81%E5%B7%A5%E6%A5%AD+%E6%98%AD%E5%92%8C+%E7%B5%A6%E9%A3%9F+%E7%94%B1%E6%9D%A5&client=app-vertex-grounding&safesearch=active\">ミルメーク 誕生 大島食品工業 昭和 給食 由来</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%81%93%E3%81%9F%E3%81%A4+%E8%B5%A4%E3%81%8F%E5%85%89%E3%82%8B+%E7%90%86%E7%94%B1+%E8%B5%A4%E5%A4%96%E7%B7%9A+%E7%9B%AE%E3%81%AB%E8%A6%8B%E3%81%88%E3%82%8B&client=app-vertex-grounding&safesearch=active\">こたつ 赤く光る 理由 赤外線 目に見える</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%87%91%E5%B9%B3%E7%B3%96+%E8%A7%92+%E3%81%AA%E3%81%9C%E3%81%A7%E3%81%8D%E3%82%8B+%E7%90%86%E7%94%B1+%E7%89%A9%E7%90%86&client=app-vertex-grounding&safesearch=active\">金平糖 角 なぜできる 理由 物理</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAS5k_EwnqqnvZJaY6nZL5ajdvitPVeYU_aqMEulZFCd4eb6G7jU-J8ZDYIXEWVcZE7NJr9ofeOvQXx3DT7I_QlVDMCcDLeMN2T1ha8jeuVN141QbLmL3CxrWKSDGpWA==",
-          "title": "suido-ishizue.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcr5tV9CL1OcxcrkqdRLvNISvneh3qA4aE5gXxoetZsGM2msLGK4qh85gZNbJhdbFwAXzP0daM1948s2kcA6eH1sRDR1dM9sjzAa1FiSHg7OybL8xA-KDsKK_dT0QmiVWW14Nl9A==",
+          "title": "radichubu.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFikfJu3y_zQJcfbfpt27wV45Qn6zfYCa2lalwEVFSxFbK4CJ_oU8uV1OzbgY8ngW9gSZPzPCU1XZnz7he5Y094Y40jDIlZd0x2ebdsig6fqCtPMizw7--JsGdXUdGiGS2as8Z_hDJxUIDQoUsL0qGe-F1FyOosffjY3OIv0y9wBnq60N4=",
-          "title": "aichi-c.ed.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4qD8brpucGl9X7dlrwwnQTKZyFvu6Jpg1RM0BRd99pLiftokSA2-i8DtjgM1gp-FuTEsjuDDRojiwl4wEPaWhdvTJL9q5EW34LH_G5Y4xgOJdoYuO2TCfOKxZBfGoNbI6QuEuL_OHr0V55KQ1SHOHuM1chbi53Tb3tB3u1ZP4gkc=",
+          "title": "wikipedia.org"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPm5eLqr8gmOXklnPc5sqgQ_W2LkI4cDz2lR83VC4EqyOR85NybAzbJV_6Pa4vOjYot9VFiR6MUUdL845m3PeRnFfZLV7sgya9VH1aNiA5ip5lLikf2IWLiou0YkmYMqSe-kIRyHb43eKTTH10lC_vhAKBRgqn0O4=",
-          "title": "city.anjo.aichi.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3rvmHd373Nr6mwsWkJwtztTn8G8OuNMStrAdHuOp10G_bUa_6v3KhTtn8lJArOlzxzjIPHsia7h6mQlCuBuj8bOwgt6j-sCoGRu4rsHgWby2jztHdqDzBcg==",
+          "title": "precious.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp8Pbnkh3U-FgGxfnsgySZzQnBpynQ6W6jL4KpMXvnAT7t8rhIPKRc1xeI2RXeepYhOsywhnKrB-dPvF9jo21vuNiiaKfaRbmd1kPhexvRk_-5IhzyTXCnWMe05znX",
-          "title": "denpark.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFz3YVAbvJ1K9A7iXkY0HHKxwKHQceWVvunDC0Bdz8Q16msfkhV1gGEPcCF2aHxaLj2nDUHOrTUI6JKsoYK_TbUpYzSYhrDqZQH6rrAGe2koDSdl2Z4WNCDyc=",
+          "title": "1242.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMhPQHKF1Yi6uqbq6Wfjx2E5ICNG_HmR3uWAmbZfxRvfERcFVvazL-m96Rw6l-1lPugG6n9pXqS6VG186SnN312F-s8RI75pk_wbkUg-pHeSEKIuYcasQTbG6a-A73f5E4QvsppAHtW6KV",
-          "title": "anjo-kokusai.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEY8KOx7Pu8F3PrzC6xShBmYNalgjAeme3Y7WVd-k0K3zVJvVWj1JyqHFu9kasnuzgT4Rndc0ku_z6zg9sstkMgsZ7ragZUZQ70D1oLuzeQNgoPCe4YQUypnIjOgSxms4qHuI7QsI9i6-Uu2OJ9bf8=",
-          "title": "clair.or.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHohiScwdgp5tP-ZtNTK8l1F92DHwQO793Pgk-2U-ICi-LOSpReHh6qmyQiLgZV8YTmMnkTDp-ywGBC-1_PVzDjBdA6BIbeBqzc4oyIIpzfSyPE7Scpa_tgj3gmJpCKgw==",
-          "title": "nagoyaaqua.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLLJsRr3bC2LNuAovYrzeMjYcWPfUtogj8XrhbEPf_9VEy6b9A2FlGJ3plwDRaeNWIMYSquGK03GdvQbOXU2hgCJfW6Xx2NUqc_4MqL189Z7AvHWWzv7gvz1ObbmjrpJbV6HMLbO5GVfijMA==",
-          "title": "xn--q9j260gb00afdax51e.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFE5u1oZPQRr2P9nWkQ6GOG7lokvtDE-u-gj1Osl5s-b9qPI-_TVIA1vHQg3hAyI4MyHpftVT4HDEmBDFgD3ViX8Z0lHkFZGY5TBIwQOS4mZZOPG8xK-h9wmRSAgRDSSd_0UjgTX5Nv5crd5q2I7ApZ7T7G",
-          "title": "walkerplus.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGX5Oq5q-qkg1hQ__Dc7qkdQo54PDgu5JKGkraMt0nWXpi0270usPfMYpYpZ6koLlYvkgowJOD0Eo1iIAu8YBCWUdpHKZgXbKcvQgWoNSlOzgJM4iuAdALdxcdQhRtKF5Tk",
-          "title": "youtube.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAyAyObtu120dsJtFekbgXvMp6R3bahFStu95b0K9W05sBJS943Wk7lb_c9i-zUrzZ-5o_JCfn_XKiwE0gFviU0G3RNpnFQ8BcpokirstKVRzbqxbNvKfKzJqcoIBIIOLc",
-          "title": "sharkorca.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQKUpsmIORshDEetuCd7WIZZuq9SiXOKq0LgkdXjdY-IiDx9VnWC1YT-FAbJJMp8hLS42J_GnBZCAXruNBymondyKgym1CT40QDst94ubxM3SRkqxA66Hgfqzz",
-          "title": "rurubu.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJLaHobLwuESLEKPiOfonkBEPYGWgsC_FegOtN2aeM2keMLO90KQxz3PKMl_cwflF65TxckNYDD2qhUe0byHK4cbnK83F4YWUnsPU_4FLmPT3Grjc11V6j2s1fVw==",
-          "title": "4travel.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLCONGfajyy3bYOXOrnr_cvo2tIdK3XvHxqZBcpY7vcb_eob9x6EewAXj9jnkwJtELmAWwjHi2oG2EypY2tiKMu13jQyFeZChNnAbMv-TjrHvywylC-WRNOaYl-qxkvTw=",
-          "title": "toyota-automobile-museum.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZhs9uZt7N9oN3zu8EZoXIewYm5K0vBOj_AvY56y8L3HcieNZnf1yuD8dbQ0J7GxFO1uXdYtzUB6CwX_WpamjUvtxhYW4tzqIe7dDwwCAntmEd0dKLA9bNIwu7Uezy4G7_T7NBAjU6ln497de8vZZs",
-          "title": "ts3card.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH309TiG3ht1MADd0YBRQ1F009RAtJ_LWPlRkv3BgjyoPWgeu3EDb9KWhTnQWPJ4CoihcnvsVvEDum-FCccnKKgTW0IOMrFtz5cVJHNLjhHYU8Ib9rvgb2tsQURcQsxZ51IUYkZIl-M02UxPD9-0ZTL5g==",
-          "title": "nikken-totalsourcing.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFj2tyImUWO-sLa74FmQXJMQE-DEuVvbF6gp0URbt_PaRht-1fzKBMqD-jF3Ph551lstWQ0Ass4HDZkvwhxWvgIuFKeTmKhgYCOv7jNhuzhlvUfITrtvx7ISkV1fwUcFAOS",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSqsRjn6M48PVxIfHrmnDuSGUi7XmrhmVg681ZOjo4Mbr_mpPUZ-HEHuAMXeyPN0_JsS4o6jca3gLmDWiJYpW-eNBco5WeQzUvPac-vp1_hguCZmzQSLhSv85eXh2T4Kw=",
           "title": "note.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3_RQfme-lljpEPgv3-cia0KYruHt4sabdPDL-ldVQdia9jjXLQ_mfbjyXNorKQrHK5e0i7wD32vxcx3ZXgzKVY4d-QNboBFXLdGYq4cQlpi5KsopIhU7DDkNb8ImR7XLvEZQlB6848VSpHV7CSBQ-",
-          "title": "carview.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3MvYZGBs7n0QcrhP7zMafhzJTUj2urjXVUeRKjybYab_BCYq7X3HOaJ2AfYfkr1C4fjPY1lyYQW6FNCOtoG0bySegX6ygMjA6W8aRZSaW-26zchpk50vD8jYZtw==",
+          "title": "milmake.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9gmBQJAiFQSXIjuP9tQ4DsCQBRSnSW2lJPeOla5KCiEY0xI78I_e5pFJaWuD4nYA3Ch8KoprjG85eezZuE4R5NztbGfBMLMyXLxzH9Spp8xhmGCrsGq-2qUEPmpz5",
-          "title": "global.toyota"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxsIAQizfontXAcH2YDwof1nT8R3tqx1mKyvIQrpzRsebxw7LN40C3eL6UW92TVcaD42F0DUFeI1qLvF8prlIWgSuylFA7sQhV4Y0ODZtBljjmDPCI-DYxrq__W5S9gf-spw==",
+          "title": "ukou.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFz4VEF1x7YN0N2JCI2Lo2h_pAB_JjmwGN-xSlmZ7tk4fe7yyzbEbxJ3NhPCtrAhlydxuv32u-BdHcIsopMMTMHuYMEpLWLVhLG-IGmPbkhorn_oAk7Db6Tt_aZQUKOA3gaRMe1cSw93oW5EgSx2ZRm7l0iOiWPGIO6rEyQr1hM8rUCGdehk88=",
-          "title": "yahoo.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrNsUyowDnYzMRc-6iYhu1IhqhndrbW91yoUVl41J3xDxkw_HIKmrjpcVREtVKLPTt1y2CUf83bMMv7YdlcIbfTQwZLMt43uG0mBRX9slnRh1ZMu3YMG7B_SJDaAvq-kYIq52T2zi6It9Pft5WpKGM",
-          "title": "toyota-automobile-museum.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYBXkB1T72Xr1Q6DjJyXA4O6ylCI5AoJK0Cs9hfHg6ld9b5LK2L5lJkwEeJKyefu1paM9VLQmNubKJk1bcmMIR4fbEDjzRNTnf4fai_eMnnZcwGLCToGQLiY5685tVzCvcLCtSZz6knA==",
-          "title": "yutori.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5AfH7I9Em34maTulMBA4JdYuo1ecNn8YCXMF6fX679EoIVSm1XYfGTPyGDYfMTpmExPg5MHabxLuLb1HFGsCxla1D16-g8dLQKqumsuWYTfWNgTG-YaQOdg==",
-          "title": "shinryokuen.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQDyQgcJ-paDiPul_Gr9CISY18NcPAHspON0XaKnwF84nkAfroabTsrcmoQi9EHNopn3VgeWv-S6D8m9iG230YINj-0KMtaLYgHJ8E_3eOT50AQyML",
-          "title": "tokonameenkel.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHn1_iiT2-3Uoq0lHIthbYF8S8Uy63kP17O1LNCiOxxy3pxiLVRdLK7_dmfS9ENq7OGRXIUXeAU1XZilimZCkf1LbE6Uu4q4lwF67F2Na4-nUJks35sVTJpUKiFG0PL5cm11H4kbiBal9s_kfsSiPNNo6OpSCnW0LCPDPognVFtUfWp1pLdl1xlqs0fDKKmcAhbiApGnNFxcvC5vMDutTj_Mbd0jvFnbVuySn1KdrXTvVuMC-t8KRpkN9pVo_26vFlu3CCOtQOOOKsmWc3HCcBcelfCcEaTxUAxgAdVPyE_ZWPuEpw=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCsbqp1EhcTXnR7vPCKdb5HoOAPZpB_wQVv_coKI0l-kKQjgSm8Z6RNB-KwUrvMprB_GqTxHV7dBGEdRDX5FUpZXPOhGRv7FnXHp67ag5apj30TM7RVqiAwvCVMUgqmt641Y61U39G3mYJMP1TEvQJxGJSWqGkgAlodn3msU_Hb0_l25p0_PwBkCjtKgvqO9HYsFOjmwUuq_rT0fI0WWugSCc9HSgtBRoi7JTnOQF639Ol_A0821l_g3ghXv30XwM4hXbdU3L1p1NyiuNWHzD25fy4CgNISry1U0gfdyhDillni0A=",
           "title": "sayamaen-japanesetea.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXXvBqZzlSCBxro6J4aLO6MrmzYRbBiGkztYYDsp08WVPbR2kIW8pC22HAnjWTPpphzRS5Y7MBmDkSce7ZCjFOI4n8f3ylqQF_ikhQ5o1jvsi0vfzDkxWULOGU",
-          "title": "shikinobi.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWg0EgAZXR1YX5p0O7vQrdSM-39fIpFL4A5fIiIDcb2LvO7i-yU7KotPR11-7xMeifXtgg1-3zgG-3JDzfROFupMTSI1cYT8rf_lQjgu5ZpiEfdFELt1Zm7jPT",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVsg8we_1jJ-sr3x3jJKZMDLSH1T2UUfk1T8Qr9I5HDgDQYjZrRdEkm64peipggWIrU7LzjZ680d6QQCa-0HPsJ_M4bEVAl0jV_OAYRpgAuYp6dqJDkASZ0e-L",
           "title": "nihoncha-magazine.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ5rxctObCITvzQuThHiz6Nxb9qr4d2JUINwkokhjMpyEO39ig0mdkKtzD3zFvPCDcBZdYbzS1Q3fKqdIY-184-TwRvVQgYNBoaDpX8KvAOjwik-wN8kVpdEJnuqMgMC_AZTBLSIa3KMytCIrAIlcr5Ul5VaUsM_4tqQ==",
-          "title": "takumijapan.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkWcgMK_dDy7_1qEYctxmo2bkHoHVs7m2JL8aMOzIb9b2Png_dWNNxsFW4yuNKcsH1f534fa5HdqeOnBqNpGe5R44c8X5GGOOTzGWAMISxS1gLtShouxTNNEPhrAGM_g==",
+          "title": "mac.or.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHt4c7W0p_aARvUahBsTjksxBKRhn4pFpbdMeq7vl1fxKH8mPGOZr9zcLtrQUGJQqy5gvbOi8FClsZWApkmKhpklpeHgztNzbHVKZxfANz1z7JW4JQOEufXXzUWEMM=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqWpDpVekWlCjGdQ_gZeL-TlTxS5k9DilbDsrtGfo57u1cJDxuP0OhHaG21D7bTozhvmHufhlLdKEpx6GPnjndn0Qzk8hYgSxcdKfOXU17mvtLfeCBtjnUNwiZ7xA=",
           "title": "maruo-oishi.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWtZLhBVa4K4jH66GYnJvJq-A4rBLlkQ_LTRiZ6PGZlL4Ymi35N7Rjuqaexn7SLoFQhtKZ5zee3UubFBbKROTCreMpHzfoNdYymYS2jEbFTSc7nuqOkSbPF18E4kdJBTWJJbareffe6vQnYA==",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHl7P3x0gU3HWlYiOw4KIyOL7nJ1OILZ5g6RTomHWMYmswhPj-kN2qaF5cqRib3TBlR41ecUMX3YdqLbuiRMEHzy2RiAXUacU3TQUW4hnHatQQqhK8fN-h7w==",
+          "title": "shinryokuen.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEz-T5AjitbRttPZtT7Huqk0cTQcv8XsyUWA1Ca4pxByz8Ut8SmBP9ZljnPg4EWDycecjTvhiRNd2S17kIOs3wwKnUlZ2rgYOyrQNJHyDmuyV-8XPex-z-F5KT-8E3JPyfG4pOnDBIGywgb2Qb1E1XeiZISHyJOjPPEhQ==",
+          "title": "takumijapan.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcJn8g7lvvl1_i48c__hO8QD6MBOiWhwpaVMEgryHUNqwJt_hQ2RgUkJD7HaesIInlLibKMbte7wskUwd_8x-vkZqDD5elB1KzhZ3b-HCIE2kH-c0SgJPZyXLK8TFTh0Gp9ulOZoK7tGdl0Q==",
           "title": "tokoname-kankou.net"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtT3KRqem5MYBN1bTMG60HmMKutFDqV1bRfgswVZsZj7ihP5r8HpbL8v6cGzv3MJwSlc0AAp7WEzDXsFdaUPIJMckNp9SsNgjC4EKXhPAQsLuqW6eRGr9UK2peotuOnpqi",
+          "title": "jocr.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQE4hjXZ_iMVxuCMiCcsa4q9W8JKbtyYMsXn3-6IAZwD5fbEVpuHcggfDBCI8FUMnIiIDsb2BvUusFMpSqsShqI2PA8uGDoUbYAP1KKJavih_qmQy-LUqEeZpz1Za8OBflrWBWOh9R",
+          "title": "itmedia.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwD6waTj5-GaWb7Zs8Iuui7BnXIAXhwVJFXlq2AaHlUcM3dQZC6a9tyiF1fhd4OFxQpfQtV5QarDJS-pIcE-iMlli-HmB_lik64VCUbNE5VFJgak2_an-tm4Sumn9cJ6tyy64v4DDsUECjkwMixJVGLfW0KtB4CTDlKvp4YlIdnEoCb3aQMPg7W8TSuAUUGJmvBvvwbIpH3djoBtvn8e6MBAk1wngMGVw6CgJ0QSq0ls3HODOTwKUt1vbpxT9YMHGfuWZNSs6or_YHKWAuBjYTisuZkfKHbtpNcIHJ7lAyM0OvmzeH3JUmJYBPDZpOPBmvlyEF5KA8Yiy2PE23aQwnoMbhqnF9pJ4enko_A4adjkRxMSwnZyWFK726zURaZziYxZr0CVxKTwdglkgJjib8qOb_k2sdbwxz0j1SNUfdXPylFgXFhkN7swkD2CK5V_2LvcfDvSUZ2Q==",
+          "title": "amk-ir.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9kQ4cpxnzu86MmwwyajNz5xeA93A7NeMTHsaJ2LowCKB_ltmsQRdB2dEgf3Cbz2FDs0RAofPn5h8ppfaXCh0G6kbnsypocpGpZL1aTVJZEWj3",
+          "title": "sho.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG38XtKC492v44PtkuPJD60_jU2XCM4CcHEe4oFycsZI7RfyzBYrwpx1ScT-Jb9K-uO8B53d4ifHnKEBOuVnF-imfConIX_hCDhiRFgG5Nha-8s",
+          "title": "sho.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHa7GP2q6raeSdL2tsoEAcJUwzqrOMDWryMIII74BD3DrI-kegrs8gcgXdo7ajdy564aRHoePUlwEG3heKrpSI2V7tyzYp9M15FMKmnzC7RaIVaus5hcqHXQBWWJ3TdEk4D",
+          "title": "youtube.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1N-Z4v8DboQevf8hSUsWx_Z0noFyFOZlPXdoJKOhMaK7v8fCPDbBY8hGB-Z6g-vD0O0l2vBXrE-rmAp3lmOnuxzmINzhRQugDr4jGloUGRh8BZMGBOA5PIQaIBWBYoMw1_32Y",
+          "title": "tmbi-joho.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-wagNGsRsRLqow93xAeslcx0X65KvpUB5LsgIr2PH-6SifIskxr_e_RTHghCiiSILqg1oJGr8puKmUzomjSNoQvo1I7XZSl6hbEa5jS8ZwnEAByu_z7dWvQXkv5B_ST_-Er1y9YUjoi-Qe28MrBDyps8FuEY1VABdfl7VBsub88Q6yJaH-D8Y0fIoI0OcFF_Ih3XUDwGYB1WmnwuzOIRc3GaUhTEdYAsOPTqC-zR58_GGX0UNa4YsPzTM8AdBwiE144lzjLL7xibVZp2fLQ==",
+          "title": "researchgate.net"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuflXYFzpgC2Yzvw7vOjnj8hmiGcO-quIBFd_nOOQgM_Y94mntEucRvnymzR-ZB6h_sdpv6cgVZtaT4O5NAXkoi9DHNOb_emacR82iD_FA2_3YG2K9UbLjGB9516Ifz1kiMaCpRHVnspvgolRHvBAF-s9A8PVzesr5",
+          "title": "orsj.org"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZ18SWhqAYgaRwvZZ3G6IkxK_p4BkTNdJJ1SijdemFxZP295Qi0cO8Jb5YSQn_83Xlew85Sch4og47WzF28fPOx4HCSFge_txhmd-2LN-DX-F7Y0PLu7JGzuh3OtZH",
+          "title": "sasakiseika.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXkJsSmIjdcJvtW62AAOzBeo4ZYmLrRGtQb3uzRiSUbiIls8jy-sq7vOBtyHBUKbSEpl5cuOPAWrpWKvnr6V7kGKwogU4VGs7mYr_fSJDacxEap8yTomy7T3ifGYmSEwuJ2BW1w5ScTXfhN6K_xOGa",
+          "title": "pearlace.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLAHjOSGanBaYibw8jRFjJE77tqX6ldABf6kZpaWA7DmtLWbZdbufnsKZ50OnOer2hKej1Q3-pIHONRQuluYROOHzaodWTfNCFCtNtmReE2gO_XyZxwe9-5Vpodby9R3a4MUebiRA=",
+          "title": "alic.go.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_AQH-3kAIgxW-Ve9BPDhld8U4WwDyAG6knV3uUYCvOgXLuZb46ygnTSmQ5JWlpQhlciTGj6LSLzvjM5-hpGci8gfWejviPBdgFT2oTLJgMKQ5wVNCQHflxbXNj5id0A_iOA==",
+          "title": "ishikawa-c.ed.jp"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 866,
-          "endIndex": 1139,
-          "text": "明治用水の開削によって広大な農地を得た安城周辺では、米作りだけに頼らず、冬の裏作（麦や菜種）、養鶏、養蚕、果樹栽培（安城梨など）を組み合わせた「多角形農業（複合経営）」を確立しました"
+          "startIndex": 909,
+          "endIndex": 1008,
+          "text": "ミルメークを製造しているのは、名古屋市守山区にある大島食品工業です"
         },
         "groundingChunkIndices": [
           0
@@ -271,127 +245,122 @@
       },
       {
         "segment": {
-          "startIndex": 1142,
-          "endIndex": 1283,
-          "text": "さらに農家自らが産業組合（現在の農協の前身）を作って共同出荷や肥料購入、資金の融通を行いました"
+          "startIndex": 1011,
+          "endIndex": 1241,
+          "text": "昭和40年代、学校給食が脱脂粉乳から牛乳へと切り替わる過渡期に、「牛乳を残さず美味しく飲み、不足しがちなカルシウムなどの栄養を補えるように」と開発されました"
         },
         "groundingChunkIndices": [
-          0,
+          1,
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1245,
+          "endIndex": 1336,
+          "text": "地元・名古屋市で長く採用されなかったのには2つの理由があります"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1343,
+          "endIndex": 1497,
+          "text": "名古屋市側の**「牛乳は白いまま、素材本来の味で飲むべきである」**という確固たる教育・食育方針があったこと"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1504,
+          "endIndex": 1775,
+          "text": "創業者が名古屋市役所に知人が多かったため、**「自分から売り込むと、利権や癒着と疑われてしまうのではないか」**と遠慮し、営業活動をあえて控えていたという義理堅い行き違いがあったためです"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1818,
+          "endIndex": 1861,
+          "text": "**発売開始**：1967年（昭和42年）"
+        },
+        "groundingChunkIndices": [
           1
         ]
       },
       {
         "segment": {
-          "startIndex": 1286,
-          "endIndex": 1577,
-          "text": "この「多角経営と協同組合組織」という合理的な農業モデルが、当時世界屈指の農業先進国だったデンマークと酷似していたため、大正末期から昭和初期にかけて「日本のデンマーク」と称賛されるようになりました"
+          "startIndex": 1867,
+          "endIndex": 2059,
+          "text": "**普及規模**：全国47都道府県すべての地域の小中学校で採用実績があり、年間出荷数は市販用・学校給食用を合わせて数千万食規模を誇ります"
         },
         "groundingChunkIndices": [
-          2,
-          0,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2065,
+          "endIndex": 2255,
+          "text": "**悲願の達成**：誕生から52年が経過した**2019年12月**、名古屋市内の公立小学校全261校で初めて試験導入され、地元で大きな話題となりました"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2281,
+          "endIndex": 2620,
+          "text": "「全国どこでも飲まれている愛知発の味」であり、県内の他の市町村では当たり前のように給食に出ていたにもかかわらず、本拠地である名古屋市育ちの人だけが「給食のミルメークの思い出」をまったく共有できないという逆転現象が起きていました"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2667,
+          "endIndex": 2898,
+          "text": "発売当初は瓶牛乳用だったため「粉末タイプ」のみでしたが、牛乳が三角パックや四角い紙パックに切り替わると「粉が入れにくい・こぼれる」という問題が発生しました"
+        },
+        "groundingChunkIndices": [
           1,
           3
         ]
       },
       {
         "segment": {
-          "startIndex": 1616,
-          "endIndex": 1870,
-          "text": "**水田面積の急増**：明治用水の通水前は約2,300ヘクタールだった水田面積が、明治16年には倍の約4,300ヘクタール、明治40年代には8,000ヘクタールを超える一大穀倉地帯へ大躍進を遂げました"
+          "startIndex": 2901,
+          "endIndex": 3119,
+          "text": "そこで1978年に、ストローの差し込み口から直接チューっと注入できる**「液体（チューブ）タイプ」**が開発され、紙パック世代にも親しまれるようになりました"
         },
         "groundingChunkIndices": [
-          0
+          1,
+          4
         ]
       },
       {
         "segment": {
-          "startIndex": 1876,
-          "endIndex": 2189,
-          "text": "**デンパークの規模**：1997年にオープンした「安城産業文化公園デンパーク」は敷地面積13.1ヘクタール（13万1,000平方メートル）、園内には3,300種類・30万株の花木が植えられており、2024年10月には累計入園者数1,500万人を達成しました"
+          "startIndex": 3126,
+          "endIndex": 3184,
+          "text": "**主な根拠・資料**：大島食品工業公式資料"
         },
         "groundingChunkIndices": [
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2211,
-          "endIndex": 2428,
-          "text": "「北欧のデンマークのように気候やのどかな田園風景が似ていたから」ではなく、**「農業経営の仕組みや流通システム」が最先端で似ていたから**という点です"
-        },
-        "groundingChunkIndices": [
-          2,
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2431,
-          "endIndex": 2702,
-          "text": "大正15年（1926年）5月に刊行された雑誌『農政研究』の「日本の丁抹（デンマーク）号」という特集で碧海郡（現在の安城市など）が理想郷として紹介されたことが全国的な認知のきっかけになりました"
-        },
-        "groundingChunkIndices": [
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2745,
-          "endIndex": 2955,
-          "text": "この大改革を主導したのは、1901年（明治34年）に設立された愛知県立安城農林学校（現・安城農林高校）の初代校長・山崎延吉（やまざきのぶよし）でした"
-        },
-        "groundingChunkIndices": [
-          0,
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2958,
-          "endIndex": 3087,
-          "text": "机上の空論ではなく「実地に役立つ農業」を農民に説いて回り、組合組織化やブランド化を推進"
-        },
-        "groundingChunkIndices": [
-          0,
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3090,
-          "endIndex": 3342,
-          "text": "最盛期の昭和初期には全国から農業関係の視察者が次々と押し寄せ、安城駅前には来訪者をもてなす旅館、食堂、演芸場、映画館がずらりと立ち並ぶ大繁盛ぶりだったと記録されています"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3345,
-          "endIndex": 3498,
-          "text": "なお、デンパーク開園を機に、安城市はデンマークのコリング市と友好都市（現・姉妹都市）提携を結んでいます"
-        },
-        "groundingChunkIndices": [
-          4,
           5
         ]
       },
       {
         "segment": {
-          "startIndex": 3583,
-          "endIndex": 3595,
-          "text": "農務課）"
-        },
-        "groundingChunkIndices": [
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3600,
-          "endIndex": 3705,
-          "text": "水土の礎（一般財団法人日本水土総合研究所）「【第三章】日本デンマーク」"
+          "startIndex": 3126,
+          "endIndex": 3239,
+          "text": "**主な根拠・資料**：大島食品工業公式資料、CBCラジオ RadiChubu 取材記録（2020年1月）"
         },
         "groundingChunkIndices": [
           0
@@ -399,150 +368,52 @@
       },
       {
         "segment": {
-          "startIndex": 3710,
-          "endIndex": 3782,
-          "text": "安城産業文化公園デンパーク公式「本施設について」"
-        },
-        "groundingChunkIndices": [
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3787,
-          "endIndex": 3859,
-          "text": "愛知県教育委員会「愛知エースネット（山崎延吉）」"
-        },
-        "groundingChunkIndices": [
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4207,
-          "endIndex": 4334,
-          "text": "あの白い楕円形の模様は目ではなく、**「アイパッチ（eye patch）」と呼ばれる皮膚の模様**です"
+          "startIndex": 3691,
+          "endIndex": 3803,
+          "text": "最大の理由は、急須の原料土に含まれる**「酸化鉄」とお茶の成分の化学反応**です"
         },
         "groundingChunkIndices": [
           6,
-          7,
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4337,
-          "endIndex": 4508,
-          "text": "本物の目は、アイパッチの斜め前（口角のやや上、体全体の黒い部分と下あごの白い部分の境目付近）に小さく存在しています"
-        },
-        "groundingChunkIndices": [
-          9,
-          10,
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4547,
-          "endIndex": 4815,
-          "text": "**国内で会えるのは3カ所だけ**：日本国内でシャチを飼育・展示している水族館は、名古屋港水族館、鴨川シーワールド（千葉）、神戸須磨シーワールド（兵庫）の**全国でわずか3館**しかありません"
-        },
-        "groundingChunkIndices": [
-          7,
-          11,
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4821,
-          "endIndex": 5037,
-          "text": "**圧倒的な巨体**：シャチはオスの体長が6〜8メートル（最大9メートル超）、体重は数トンから最大10トン近くにも及ぶ、マイルカ科最大の肉食性海洋哺乳類です"
-        },
-        "groundingChunkIndices": [
-          11,
-          12,
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5059,
-          "endIndex": 5174,
-          "text": "アイパッチは**「ダミーの目（偽の目）」の役割**を果たしていると考えられています"
-        },
-        "groundingChunkIndices": [
           7
         ]
       },
       {
         "segment": {
-          "startIndex": 5177,
-          "endIndex": 5384,
-          "text": "外敵や獲物に対して「巨大な目玉」に見せかけることで威嚇し、本当の急所である眼球への攻撃をそらしたり、泳ぐ方向を錯覚させたりする生存戦略です"
+          "startIndex": 3807,
+          "endIndex": 3954,
+          "text": "常滑焼を代表する「朱泥（しゅでい）」は、水田の底から採取される鉄分が極めて豊富な粘土を使っています"
         },
         "groundingChunkIndices": [
-          7,
-          12
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 5387,
-          "endIndex": 5607,
-          "text": "また、アイパッチの形や背びれ後方にある灰色の模様（サドルパッチ）は1頭ごとに形が異なり、人間でいう「指紋」のように個体を見分ける決め手になっています"
+          "startIndex": 3957,
+          "endIndex": 4170,
+          "text": "お湯を注ぐと、土に含まれる酸化鉄がお茶の苦味・渋味成分であるポリフェノール（タンニン／カテキン類）と適度に結合し、過剰な渋みを和らげてくれます"
         },
         "groundingChunkIndices": [
           6,
-          7,
-          8
+          9
         ]
       },
       {
         "segment": {
-          "startIndex": 5659,
-          "endIndex": 5871,
-          "text": "シャチの体色は白と黒のツートンカラーと思われがちですが、実は背びれのすぐ後ろに**「灰色」の部分（サドルパッチ）があり、実際は3色**でできています"
+          "startIndex": 4173,
+          "endIndex": 4356,
+          "text": "さらに釉薬（ガラス質のうわぐすり）を塗らずに焼き締めるため、器の内側にある無数の微細な孔（多孔質）が雑味を吸着してくれます"
         },
         "groundingChunkIndices": [
-          6
+          6,
+          10
         ]
       },
       {
         "segment": {
-          "startIndex": 5874,
-          "endIndex": 6216,
-          "text": "さらに、背中が黒くお腹が白い配色は「カウンターシェーディング」と呼ばれ、上空や海面から見下ろすと深い海の暗闇に溶け込み、海底から見上げると太陽光が差し込む明るい海面に溶け込むという、自然界が生んだ完璧なステルス迷彩になっています"
-        },
-        "groundingChunkIndices": [
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6320,
-          "endIndex": 6344,
-          "text": "飼育展示第二課）"
-        },
-        "groundingChunkIndices": [
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6456,
-          "endIndex": 6531,
-          "text": "トレーナーさんに聞いてみた（名古屋港水族館取材）」"
-        },
-        "groundingChunkIndices": [
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6623,
-          "endIndex": 6647,
-          "text": "生態や寿命は？」"
+          "startIndex": 4399,
+          "endIndex": 4550,
+          "text": "**歴史とシェア**：常滑焼は平安時代末期から続く「日本六古窯（にほんろくこよう）」の中で最古かつ最大規模"
         },
         "groundingChunkIndices": [
           11
@@ -550,119 +421,145 @@
       },
       {
         "segment": {
-          "startIndex": 7067,
-          "endIndex": 7284,
-          "text": "トヨタ博物館に展示されている車両は、ほぼ全車がエンジンがかかり、自力で走行できる**「動態保存（どうたいほぞん）」という状態を維持**しているからです"
+          "startIndex": 4553,
+          "endIndex": 4634,
+          "text": "急須の全国シェアは**国内の約8〜9割**を占めると言われます"
         },
         "groundingChunkIndices": [
-          13,
-          14
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 7323,
-          "endIndex": 7585,
-          "text": "**展示・収蔵規模**：館内の「クルマ館」には、19世紀末のガソリン自動車誕生から現代までの世界の代表的な車両**約140台〜150台が一堂に展示**されており（バックヤードを含めると約500台所蔵）"
+          "startIndex": 4640,
+          "endIndex": 4989,
+          "text": "**成分比較**：公的試験研究機関等の実験データによると、釉薬をかけた磁器やガラスの急須と比較して、朱泥の焼締め急須で淹れたお茶は、渋味成分（タンニンなど）の抽出バランスが大きく変化し、口当たりが有意にまろやかになることが確認されています"
         },
         "groundingChunkIndices": [
-          13,
-          15,
-          14
+          9
         ]
       },
       {
         "segment": {
-          "startIndex": 7323,
-          "endIndex": 7654,
-          "text": "**展示・収蔵規模**：館内の「クルマ館」には、19世紀末のガソリン自動車誕生から現代までの世界の代表的な車両**約140台〜150台が一堂に展示**されており（バックヤードを含めると約500台所蔵）、そのほとんどが走行可能な状態で保たれています"
+          "startIndex": 5015,
+          "endIndex": 5247,
+          "text": "「お茶の味はお湯の温度と茶葉の質だけで決まる」と思われがちですが、実は**道具（土と鉄分）による化学反応**が味覚を変化させていたという科学的な裏付けがあります"
         },
         "groundingChunkIndices": [
-          13,
-          15,
-          14
+          12,
+          9
         ]
       },
       {
         "segment": {
-          "startIndex": 7660,
-          "endIndex": 7859,
-          "text": "**静態保存との違い**：一般的な博物館では、油漏れや火災リスクを避けるためオイルやガソリンを抜き、動かない「静態保存」にするのが通例です"
+          "startIndex": 5294,
+          "endIndex": 5489,
+          "text": "常滑急須の定番スタイルである「注ぎ口の横に棒状の持ち手がついた形（横手急須）」は、江戸時代にお茶を直火にかけて煮出していた名残です"
         },
         "groundingChunkIndices": [
-          16
+          13
         ]
       },
       {
         "segment": {
-          "startIndex": 7862,
-          "endIndex": 8009,
-          "text": "しかし同館では専属のメカニックチームが定期的にエンジンを動かし、油脂類を交換して整備し続けています"
+          "startIndex": 5492,
+          "endIndex": 5645,
+          "text": "火にかけても持ち手が熱くならないように横につけられた工夫が、現代の急須の機能美として受け継がれています"
         },
         "groundingChunkIndices": [
-          17,
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5652,
+          "endIndex": 5740,
+          "text": "**主な根拠・資料**：愛知県常滑焼ポータルサイト「急須の魅力」"
+        },
+        "groundingChunkIndices": [
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5652,
+          "endIndex": 5821,
+          "text": "**主な根拠・資料**：愛知県常滑焼ポータルサイト「急須の魅力」、三重県工業研究所技術レポート（茶器と緑茶成分の変化）"
+        },
+        "groundingChunkIndices": [
+          9
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6324,
+          "endIndex": 6475,
+          "text": "実はあの赤い光そのものには暖房効果はなく、**「人間の目に見えるようにわざわざ着色・演出した光」**でした"
+        },
+        "groundingChunkIndices": [
+          14,
           15
         ]
       },
       {
         "segment": {
-          "startIndex": 8031,
-          "endIndex": 8281,
-          "text": "ただ走れるだけでなく、定期的に敷地内の屋外広場や駐車場を使って、**一般来館者の目の前で実際に走行音や排気ガスの匂いとともに走る「走行披露見学会」が開催**されている点です"
+          "startIndex": 6479,
+          "endIndex": 6629,
+          "text": "赤外線（遠赤外線）は可視光線の外側にあるため、どれだけ強く放射されていても人間の目には全く見えません"
         },
         "groundingChunkIndices": [
-          17,
+          16,
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6651,
+          "endIndex": 6774,
+          "text": "電源が入っているかどうか一目で確認できるようにする安全用の目印（パイロットランプ）"
+        },
+        "groundingChunkIndices": [
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6778,
+          "endIndex": 6851,
+          "text": "人間に**「視覚的に温かみを感じさせる心理的演出」**"
+        },
+        "groundingChunkIndices": [
+          14,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6852,
+          "endIndex": 6993,
+          "text": "として、電球のガラスを赤くコーティングしたり、可視光のランプを一緒に組み込んだりしていたのです"
+        },
+        "groundingChunkIndices": [
+          14,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7036,
+          "endIndex": 7184,
+          "text": "**歴史の変遷**：1957年（昭和32年）に東芝などが発熱体をやぐらの上部に取り付けた近代的な電気こたつを発売"
+        },
+        "groundingChunkIndices": [
           18,
           19
         ]
       },
       {
         "segment": {
-          "startIndex": 8284,
-          "endIndex": 8398,
-          "text": "昭和の名車や海外の貴重なヴィンテージカーが力強く動く姿をライブで体験できます"
-        },
-        "groundingChunkIndices": [
-          17,
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8441,
-          "endIndex": 8652,
-          "text": "1989年の開館前、世界中から自動車史に残る名車を収集するため、トヨタは欧米に現地エージェントを配置し、各国の名門オークションで次々と落札しました"
-        },
-        "groundingChunkIndices": [
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8655,
-          "endIndex": 8928,
-          "text": "当時、欧米のクラシックカー愛好家やオークション関係者の間では「世界中の貴重なクラシックカーを片っ端から競り落としている謎の東洋の組織がある」と一時騒然となったという伝説が残っています"
-        },
-        "groundingChunkIndices": [
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8953,
-          "endIndex": 9041,
-          "text": "トヨタ博物館 公式サイト「当館の概要」・「車両データベース」"
-        },
-        "groundingChunkIndices": [
-          13,
-          20
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9046,
-          "endIndex": 9161,
-          "text": "トヨタ自動車公式企業ニュース「トヨタ博物館 常設展リニューアルを段階的に実施」"
+          "startIndex": 7187,
+          "endIndex": 7260,
+          "text": "1960年に赤外線ランプを採用したモデルが登場しました"
         },
         "groundingChunkIndices": [
           18
@@ -670,22 +567,111 @@
       },
       {
         "segment": {
-          "startIndex": 9611,
-          "endIndex": 9858,
-          "text": "常滑焼の代名詞である赤い土「朱泥（しゅでい）」に含まれる**「酸化鉄」が、お茶の渋みや苦味の元である「タンニン（カテキン類）」と化学的に反応して結合・吸着するから**です"
+          "startIndex": 7266,
+          "endIndex": 7574,
+          "text": "**現代との比較**：近年のこたつは、省エネで薄型の「フラットヒーター」や「カーボンヒーター」が主流になり、無駄な可視光を出さない設計が進んだため、**「電源を入れても全く赤く光らないこたつ」**が主流になっています"
         },
         "groundingChunkIndices": [
-          21,
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7600,
+          "endIndex": 7969,
+          "text": "多くの人が「赤外線だから赤く見えている」と信じ込んでいましたが、実際には「光らないヒーターを作ったところ、消費者から『本当に暖まっているのか分からない』『見た目が寒々しい』と不評だったため、わざわざ赤く光らせて大ヒットした」という経緯がありました"
+        },
+        "groundingChunkIndices": [
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8016,
+          "endIndex": 8210,
+          "text": "ランプを赤く塗って温感を高めるアイデアは、昭和30年代に流行した赤外線温熱美容器具（ビオライト等）の工夫をこたつに応用したものでした"
+        },
+        "groundingChunkIndices": [
+          20
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8337,
+          "endIndex": 8423,
+          "text": "**主な根拠・資料**：家電史関連資料（小学館HugKum 理科図鑑解説"
+        },
+        "groundingChunkIndices": [
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8337,
+          "endIndex": 8462,
+          "text": "**主な根拠・資料**：家電史関連資料（小学館HugKum 理科図鑑解説、家電専門家による技術解説"
+        },
+        "groundingChunkIndices": [
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8981,
+          "endIndex": 9084,
+          "text": "物理学でいう**「自己組織化（対称性の破れ）」**という現象によるものです"
+        },
+        "groundingChunkIndices": [
+          21
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9088,
+          "endIndex": 9247,
+          "text": "傾斜させた巨大な平釜（ドラ）を加熱しながら回転させ、核となる粒（ザラメなど）に少しずつ糖蜜をかけていきます"
+        },
+        "groundingChunkIndices": [
           22,
-          23,
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9250,
+          "endIndex": 9413,
+          "text": "球体が釜の中で転がる際、わずかな偶然の凹凸ができると、**「出っ張った部分」だけが熱い釜肌に優先的に接触**します"
+        },
+        "groundingChunkIndices": [
           24
         ]
       },
       {
         "segment": {
-          "startIndex": 9897,
-          "endIndex": 10042,
-          "text": "**日本一の産地**：常滑焼は平安時代末期から続く「日本六古窯」の中でも最古かつ最大規模を誇る産地です"
+          "startIndex": 9416,
+          "endIndex": 9551,
+          "text": "釜の熱で接触部分の水分が真っ先に蒸発し、砂糖の結晶が突起の頂点に次々と積み重なっていきます"
+        },
+        "groundingChunkIndices": [
+          24,
+          21
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9554,
+          "endIndex": 9731,
+          "text": "逆にくぼんだ部分は釜に触れにくく乾きにくいため、突起の成長が加速し、結果として規則正しい無数の角が自然にできあがります"
+        },
+        "groundingChunkIndices": [
+          24
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9774,
+          "endIndex": 10031,
+          "text": "**完成までの日数**：直径約1センチの金平糖を作るのに、熟練の職人が釜の回転速度・温度・蜜の濃度を微調整しながら、**約10日〜2週間（14日間）**もの時間をかけて少しずつ結晶を育てます"
         },
         "groundingChunkIndices": [
           22,
@@ -694,157 +680,165 @@
       },
       {
         "segment": {
-          "startIndex": 10045,
-          "endIndex": 10147,
-          "text": "特に手造り急須の生産量は全国一で、国内トップクラスのシェアを誇ります"
+          "startIndex": 10037,
+          "endIndex": 10274,
+          "text": "**角の数**：金平糖1粒にある角の数は、誰かが数えて作っているわけではないのに、物理的な偶然の確率から**統計的に「平均24個前後（20〜30個程度）」**に綺麗に落ち着きます"
         },
         "groundingChunkIndices": [
           26,
+          21
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10300,
+          "endIndex": 10366,
+          "text": "材料は砂糖と水だけ、道具は回転する釜だけです"
+        },
+        "groundingChunkIndices": [
+          26,
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10369,
+          "endIndex": 10615,
+          "text": "明治の著名な物理学者・寺田寅彦が「なぜ角が出るのか、物理学者が解けない自然の不思議」として随筆で取り上げたほど、現代の科学でも計算しきれない複雑な自然現象の産物です"
+        },
+        "groundingChunkIndices": [
+          22,
           25
         ]
       },
       {
         "segment": {
-          "startIndex": 10153,
-          "endIndex": 10289,
-          "text": "**無釉の焼き締め**：常滑の朱泥急須は表面にガラス質の釉薬（うわぐすり）をかけずに焼き上げます"
+          "startIndex": 10662,
+          "endIndex": 10813,
+          "text": "1569年、ポルトガルの宣教師ルイス・フロイスが京都で織田信長に謁見した際、献上した南蛮菓子として有名です"
         },
         "groundingChunkIndices": [
-          27,
           23
         ]
       },
       {
         "segment": {
-          "startIndex": 10292,
-          "endIndex": 10439,
-          "text": "そのため、土の粒子による微細な気孔（多孔質）が残り、お茶の余分なアクや雑味も自然に吸着してくれます"
+          "startIndex": 10816,
+          "endIndex": 11104,
+          "text": "当時のヨーロッパのものはツノのない素朴な糖衣菓子でしたが、江戸時代に日本へ広まる中で職人たちの創意工夫により、世界でも類を見ない「見事なツノを持つ美しい星型のお菓子」へと独自の進化を遂げました"
         },
         "groundingChunkIndices": [
-          28,
-          23
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10461,
-          "endIndex": 10600,
-          "text": "味だけでなく、急須の密閉性を生み出す**「蓋すり（ふたすり）」と呼ばれる驚異の職人技**にあります"
-        },
-        "groundingChunkIndices": [
-          23,
           24,
-          26
+          25
         ]
       },
       {
         "segment": {
-          "startIndex": 10603,
-          "endIndex": 10750,
-          "text": "焼き上がった急須の本体と蓋の間に細かい研磨剤をつけ、手作業ですり合わせてミクロン単位で密着させます"
+          "startIndex": 11111,
+          "endIndex": 11218,
+          "text": "**主な根拠・資料**：独立行政法人農畜産業振興機構（alic）「金平糖の不思議」"
         },
         "groundingChunkIndices": [
-          23,
-          24
+          25
         ]
       },
       {
         "segment": {
-          "startIndex": 10753,
-          "endIndex": 11038,
-          "text": "密閉度が高いためお茶の葉がしっかり蒸されて香りが引き出されるだけでなく、急須を大きく傾けても蓋の隙間からお茶が漏れず、「最後の一滴（ゴールデンドロップ）」まで気持ちよく注ぎ切ることができます"
+          "startIndex": 11111,
+          "endIndex": 11263,
+          "text": "**主な根拠・資料**：独立行政法人農畜産業振興機構（alic）「金平糖の不思議」、岩波書店『科学』金平糖の科学"
         },
         "groundingChunkIndices": [
-          21,
-          23,
-          24
+          21
         ]
       },
       {
         "segment": {
-          "startIndex": 11081,
-          "endIndex": 11249,
-          "text": "常滑での急須づくりは江戸時代後期、中国・宜興（ぎこう）窯の紫砂急須に憧れた陶工たちが真似て作ったのが始まりでした"
+          "startIndex": 11111,
+          "endIndex": 11323,
+          "text": "**主な根拠・資料**：独立行政法人農畜産業振興機構（alic）「金平糖の不思議」、岩波書店『科学』金平糖の科学、日本オペレーションズ・リサーチ学会論文"
         },
         "groundingChunkIndices": [
-          29,
-          28
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11252,
-          "endIndex": 11420,
-          "text": "明治11年（1878年）には中国から陶工・金士恒（きんしこう）を招いて本格的な朱泥の製法を学び、飛躍的な進化を遂げました"
-        },
-        "groundingChunkIndices": [
-          28
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11423,
-          "endIndex": 11654,
-          "text": "水田の底から採れる鉄分の多い粘土を細かく精製し、酸化焼成することで鮮やかな朱色を引き出す技術を確立し、全国のお茶好きに愛される日本一の茶器産地となりました"
-        },
-        "groundingChunkIndices": [
-          29,
-          22,
-          26
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11679,
-          "endIndex": 11769,
-          "text": "常滑市観光協会「【公式】常滑焼ポータルサイト（急須の魅力）」"
-        },
-        "groundingChunkIndices": [
-          29
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11774,
-          "endIndex": 11865,
-          "text": "とこなめ焼協同組合 資料各社解説（新緑園、Takumi Japan等工芸資料）"
-        },
-        "groundingChunkIndices": [
-          27,
           22
         ]
       },
       {
         "segment": {
-          "startIndex": 12588,
-          "endIndex": 12713,
-          "text": "**② 稲作だけでなく、養鶏や果樹などを組み合わせた多角経営の農業モデルが似ていたから**"
+          "startIndex": 11452,
+          "endIndex": 11625,
+          "text": "給食の懐かしい味として全国47都道府県で親しまれ、愛知県のメーカー「大島食品工業」が開発した大ヒット商品『ミルメーク』"
         },
         "groundingChunkIndices": [
-          2,
-          0,
-          3
+          1,
+          0
         ]
       },
       {
         "segment": {
-          "startIndex": 13347,
-          "endIndex": 13482,
-          "text": "その先進的なフロンティア精神を受け継いで誕生したのが、赤松町にあるデンパークなんですね。」"
+          "startIndex": 11629,
+          "endIndex": 11820,
+          "text": "全国の小中学校で愛されたにもかかわらず、地元・名古屋市の公立小学校の給食には、発売から50年以上ものあいだ一度も出されませんでした"
         },
         "groundingChunkIndices": [
-          2,
-          0,
-          1,
-          3
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11887,
+          "endIndex": 12076,
+          "text": "**第1問（A）**：名古屋市には「牛乳は白いまま本来の味で飲むもの」という食育方針があり、創業者も知人への遠慮から営業しなかったため"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 12364,
+          "endIndex": 12406,
+          "text": "**正解は「第1問（A）」です！**"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 12443,
+          "endIndex": 12647,
+          "text": "「全国の皆さんが懐かしがる給食の味なのに、実は地元・名古屋市教育委員会の『牛乳は白いまま飲むのが本来の姿』という指導方針があったそうです"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 12650,
+          "endIndex": 12938,
+          "text": "さらにミルメークを作った創業者の大島さんが名古屋市役所に友人が多く、『売り込みに行ったら、利権や癒着と疑われてしまうかも…』と遠慮して営業に行かなかったという、なんとも義理堅い裏話がありました"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 12941,
+          "endIndex": 13082,
+          "text": "そんなミルメークも、発売から52年後の2019年にようやく名古屋市の給食に初登場を果たしたそうですよ！"
+        },
+        "groundingChunkIndices": [
+          0
         ]
       }
     ],
     "webSearchQueries": [
-      "名古屋港水族館 シャチ アイパッチ 目の位置",
-      "安城 日本のデンマーク 由来 歴史",
-      "トヨタ博物館 車両 動態保存 割合 走行可能",
-      "常滑焼 急須 まろやか 鉄分 理由"
+      "常滑焼 朱泥 急須 タンニン 酸化鉄 まろやか 理由",
+      "ミルメーク 誕生 大島食品工業 昭和 給食 由来",
+      "こたつ 赤く光る 理由 赤外線 目に見える",
+      "金平糖 角 なぜできる 理由 物理"
     ]
   }
 }
