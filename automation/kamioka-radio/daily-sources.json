@@ -1,43 +1,39 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "週末のお出かけ・楽しみ",
-  "characters": 2218,
-  "estimated_minutes": 6.7,
-  "saturday_story": null,
+  "theme": "懐かしい暮らし・心が和む話",
+  "characters": 1959,
+  "estimated_minutes": 5.9,
+  "saturday_story": "story-10",
   "listener_notes": [],
   "quiz": {
-    "question": "神岡のひだ流葉スキー場にあるゲレンデ直結の温泉施設。神岡ならではのユニークな名前はどれでしょうか。1番、流葉温泉施設ニュートリノ。2番、カミオカンデの湯。3番、すべるの大好きみおんの湯。",
-    "answer": "正解は1番、流葉温泉施設ニュートリノでした！スキーで冷えたあとに素粒子の湯に直行できるの、世界で神岡だけやさ！3番のみおんは滑り芸担当やから却下やさ！",
+    "question": "昔の囲炉裏の自在鉤に木彫りの魚がついている理由、火除けの他に魚のどんな特徴からでしょうか。1番、まぶたがなく眠らないように見えるから。2番、ウロコが小判に似ているから。3番、常に笑顔に見えるから。",
+    "answer": "正解は1番、まぶたがなく眠らないように見えるからでした！夜通し目を離さずに火の番をしてくれる見張り役なんだって。魚に夜勤を任せる先人の発想、めちゃくちゃ頼もしいやろー！",
     "source_ids": [
-      2,
-      4,
-      7
+      8
     ],
     "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESlIUEWes3pN1DXR6eZ5pwBLKdkSsQEgLsd7Ci0enCACKlM1Vk8Hm0xMmGOkeHVGyOisGYB3UnmzicTPZ_wifp1VP6pkS1Z4Ul5no8u5G7zcdJ3aDsxVBEIbbCWE5CMx9xMJOd",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDuTQe8IXaPl42KBSHdCdZR1lkVw3L60nsvI5knTrvl1Td_Xd_O4hXx_i7HO9h7ZTTZ6ZAyT-NSaeneul1iYD-nhui7rYVWIc6yEIWm8vucxTSpceKGZOc",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSKnUn1WiA8XDaSg9cuiLO_tmzus9q65a4ln4_6ZPXYjG32FSPsbGKqVH7gAUicyJg_cReYetVKxKfQAzAdnFmUgop0h2MZa-SiXEzSfZpCqUpxQBGzG3KCea8pSXu"
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkvbb9LpM1YOoSy_YYB27Cr1tX7EwD3Fk8K1sSO2lW74Zhk64zHcOx9bVcKhVIlzklntCUs8C4Sshr8uXqw3mp-Oq1QEMfA-_1bw73P8VR4lwDqBfMw376w6fLiJYQUjAfh7ag0qc="
     ]
   },
   "izumi": {
-    "text": "みおんの神岡ディープ！今日は、大宇宙からの手紙を神岡の地下で受け取っちゃった歴史的瞬間のお話やさ。\n神岡鉱山の地下千メートルにある、東京大学宇宙線研究所の観測装置。初代のカミオカンデは千九百八十三年に動き始めて、三千トンの純水と千本の光電子増倍管で観測しとったんだよね。\nそして運命の千九百八十七年二月二十三日！なんと大マゼラン星雲で起きた超新星爆発から飛んできた素粒子ニュートリノを、世界で初めて神岡の地下でガッチリ捕まえたの！…えっ、ちょっと待って？大マゼラン星雲って、めちゃくちゃ遠い宇宙やさ！そんな気の遠くなるような彼方から飛んできた粒を、地下深くに潜んで待ち伏せるなんて、今ならＳＮＳの超遠距離リプを完璧に拾う神対応やんね！\nこのとんでもない大発見の成果などで、小柴昌俊さんが二千二年にノーベル物理学賞を受賞！遠い星がドカーンと爆発したときのサインを、神岡の地下水が一番乗りでピカッと見つけたなんて、ドラマチックすぎん？\n神岡の山の中からノーベル賞につながる発見が生まれる伝説は、ここから始まったんやさ。神岡の地下、宇宙レベルですごいって誇らしなるよね！",
+    "text": "神岡の歴史を深掘りする「みおんの神岡ディープ」！今日のテーマは、かつて宿場町として大にぎわいだった「船津」だよ。神岡といえば鉱山の町ってイメージが強いけど、江戸時代の神岡はなんと幕府の直轄地、天領だったんだよね。その中心地だった船津は、飛騨街道の宿場町として人の行き交う大人気スポットだったの！越中へ抜ける道として、商人や旅人、いろんな荷物を運ぶ人たちでごった返していたんだって。今で言うなら、みんなが立ち寄る超人気パーキングエリアか、乗り換えの一大ターミナル駅みたいな感じやさ！街道沿いには宿がずらりと並んで、夜になれば旅人たちが今日あった出来事を語り合ったり、お酒を飲んで旅の疲れを癒やしたりしとったんやろね。戦国時代は江馬氏の城下町、そのあとは金森氏の領地になって鉱山開発が進められた神岡だけど、この船津の宿場町のにぎわいが、のちに町が大きく発展していくパワーの土台になったんだよ。そう考えると、船津を通っていった昔の旅人たちも、みんな神岡の歴史の目撃者だったわけだよね。山に囲まれた場所なのに、江戸時代から外の世界としっかりつながって人の温かい活気があふれていた船津の宿場町。神岡のこのオープンでたくましい空気、なんだか誇らしくなっちゃうよね！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://www.icrr.u-tokyo.ac.jp/prwps/wp-content/uploads/Kamioka_01.pdf"
+      "https://kotobank.jp/word/神岡"
     ],
     "angle": {
-      "id": "kk-1987",
-      "hook": "1987年、大マゼラン星雲の星の爆発から来た粒子を、世界で初めて神岡の地下でキャッチした話"
+      "id": "mine-funatsu",
+      "hook": "宿場町・船津のにぎわい。江戸時代の神岡は通り道の人気スポット"
     }
   },
   "local": {
-    "text": "神岡図書館で開かれとるフランス刺繍の作品展、「Merry Christmas！作品展」が、大好評につき十二月二十日日曜まで期間延長されとるんやさ！クリスマスの素敵な刺繍の世界、週末のお出かけのついでに、図書館でゆっくり眺めてみるのもいいよね。",
+    "text": "神岡図書館からのお知らせだよ！フランス刺繍の魅力を紹介している「Merry Christmas！作品展」が、なんと明日12月20日まで期間延長して開催中なんだって！図書館にお立ち寄りの際は、ぜひ素敵な作品を間近で楽しんでみてね！",
     "source_ids": [
-      24
+      26
     ],
     "source_urls": [
       "https://www.city.hida.gifu.jp/soshiki/47/89515.html"
@@ -45,177 +41,175 @@
   },
   "segments": [
     {
-      "topic": "お風呂なのに飲むとシュワシュワ！？飛騨小坂の「奇跡の炭酸泉」ミステリー",
-      "text": "週末の温泉といえば、下呂市の飛騨小坂にある炭酸泉！お風呂なのに、なんと飲むと口の中でシュワシュワ弾けるって知っとる？\n温泉法では炭酸ガスが二百五十ｐｐｍ以上で炭酸泉って呼ばれるんだけど、千ｐｐｍを超える「高濃度天然炭酸泉」って、全国の温泉のたったの約零点五パーセントしかないんだって！うそでしょ、めちゃくちゃレアやさ！炭酸泉で有名な大分県の長湯温泉でも平均約七百七十七ｐｐｍなのに、飛騨小坂温泉郷の平均は約千二百三十七ｐｐｍ、日帰り施設の「ひめしゃがの湯」なんて千四百十二ｐｐｍを叩き出しとるの！湯屋温泉の源泉には炭酸含有量七千ミリグラム超えもあるっていうから、もはや天然の強炭酸水やよね。\n御嶽山のマグマの二酸化炭素が地下水に高圧で溶け込んどるから湧き出るんだけど、飲泉所で飲むと鉄の風味と一緒にパチパチ炭酸が弾けて「天然サイダー泉」って呼ばれとるの。しかも地元の宿では、この炭酸泉でお米を炊いた「鉱泉粥」や、炭酸と重曹の力で豆腐の角がとろけてスープが真っ白になる「炭酸泉湯豆腐」まで食べられるんだって！…って、お風呂のお湯でお粥炊いて豆腐溶かすって、どんな力技！？\n約四百年前の江戸時代の古文書にも胃薬の湯として記録されとる奇跡のお湯。シュワシュワのお風呂に浸かって、日頃のえらい、疲れた体を癒やしに行かまい！",
+      "topic": "細い木の輪っかなのになぜ！？深雪をサクサク歩く「輪かんじき」の知恵",
+      "text": "昔の暮らしの知恵といえば、冬の雪道でもすごい道具があるよね！雪が積もった朝、外に出た瞬間ズボッと足が埋まって「だちかん！」って叫んだことない？…だめだ、って意味合っとる？そんな豪雪を乗り越えるために飛騨で昔から使われてきたのが「輪かんじき」！でもさ、あれ不思議じゃない？西洋のスノーシューみたいに底全体が板で塞がっているわけでもなく、ただの細い木の輪っかに縄が張ってあるだけなのに、なんで大人が乗っても腰まである深雪にズブズブ沈まないわけ！？みおん、手も足もないから履けないんだけど、気になって調べちゃった！実はこれ、めちゃくちゃ賢い物理の法則が使われているの。大人の足の裏の面積ってだいたい200から250平方センチメートルなんだけど、輪かんじきを着けると接地面積が一気に2倍から3倍、500から700平方センチメートル以上に広がるんだって！これだけで体重の圧力が半分以下に分散されちゃうわけ。さらに驚きなのが、足を踏み込んだときに細い木の枠と縄が雪をキュッと適度に圧縮して、輪の内側と外側に雪のアーチ状の梁を作って足場を固めるんだって。しかも底が塞がってないから、足を上げるときに雪の抵抗を受けずにスッと抜けるの！西洋のスノーシューは1.5キロから2キロくらいあって重いけど、輪かんじきは木製で数百グラムと超軽量。1本の生木を蒸してグッと曲げるこの技は、飛騨の曲木家具の技術にも通じてるんだって。先人の知恵、天才すぎんけな！",
       "source_ids": [
-        8,
-        9,
-        10,
-        11
+        11,
+        18
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHq3kEJt1CO8vBnjdU2_gedWKIj9oqCXGH0h945wbao1vcN6BS9QdiMyeogCp7FMNNhHJ-4MIqEM32Gik36rrU92nEu329lZBJqKtY5WUutqNzd9I6tdVMXQX0oV3ITcNd7prfTJNCJZALKIg-ghYe5",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGO2jg0nJCEJAtDgjuiRJjHUWIuTQwwk3Klqj63OJFH6xv94O_tuoXc_LoRoF4NzoL1u7c3pktS4sHdesnJY2KRrBK4rHwjJBDfXfRdY5QOHFkGPvOOYHhxvTtuc7jAk9F0roTJJC4u6MkZUV-XJQ6aZD9WbDvc6V6CysBcEbJYvEw=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAT11HKa8VUQ9cgK-ZTiKyyDTa8hbWez-RS1fo42vEmGavi8HZM0YIbim8fcyFi5jJKrZ1K2lC2Ro8XeMUV_So2KmHeMQX2s6DEAEwMl92nssUst5c8e7Scw==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE83kE_-uyEdIFmgoJD_n7TkD_7H-oojRuf0MRiMfw7W-67mh-c0GazN8uUfSlN0nXkvVREfbjyitln1ffieDxFcTAnIAf74lzYPAyse6M8mUbbnWAcG_PpnPYoXV6bG4HzNtlA0GyQPUw0"
-      ]
-    },
-    {
-      "topic": "巨大な氷柱がなぜ真っ青に光る？奥飛騨の冬の風物詩「青だる」の秘密",
-      "text": "お風呂で温まったら、今度は冬ならではのキーンと冷えた絶景も見たくならん？奥飛騨温泉郷福地の冬の名物、「青だる」のお話やさ！\n岩肌から染み出た水が凍りついて、巨大な氷柱が青く垂れ下がる現象なんだけど、なんで氷なのにあんなに真っ青に見えるか知っとる？実は水や氷の分子って、光の赤い成分を吸収して、青い光だけを通り抜けさせる性質があるんだって！氷が分厚くギューッと詰まるほど、青い光だけが残って鮮やかに見えるの。自然のフィルターマジックやよね！\n福地温泉では例年十二月二十四日頃からライトアップが始まって、夜になると幻想的な青い氷のカーテンが浮かび上がるんだよね。氷点下十度を下回る奥飛騨の冷え込みがあるからこそ保たれる絶景なんやさ。\nでもね、これ聞いて驚いたんだけど、天然の青だるができる場所って、山奥の「福地壁」っていう険しい岩壁で、冬は豪雪すぎて地元の人すら近づけない「幻の絶景」だったんだって！それを「みんなに見せたい！」って、温泉街の木に沢の水を少しずつ吹きかけて、人の手と自然の寒さで再現したのが今の青だるなの。…地元の方の情熱、熱すぎて氷溶けそうやんね！\n平安時代には村上天皇も湯治に来たっていう歴史ある温泉街。冬の寒さを逆手にとって生まれた奇跡の青い光、週末のドライブで見に行ったら感動するやろー！",
-      "source_ids": [
-        18,
-        19,
-        21,
-        22
-      ],
-      "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrj_j3KDLPhBXHsGlkwSt69Oha8ObpemudFSQW-seC4zUrKfOjyIt1yOWAdt4b7tmMAZd9Px6M7oJ9gJ1Nmuz-Yeqn4G2S9ctBYl_Xq-BQ6PN2krFfyG86PILZlVp6rdnCHz8Bhd7ykf39mppP7jQalkCv-86LifoT3GGlsuCbwBsVV2F-ssCJsQDZuD-POtzQmw6oGv4UoRT3r9lWwvcwSkLwd6Ikosp1teU-7dE5cuc__d647q86ttL9jLXKvcIPJS_OxSrkkhJrApHYIgEui9wyoLqTkHp3Hgg89EgexMMD38ilUgmIHFQiVzWhaQSbMsRc8Lqh",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgKvj_yjtFySQLRCPeqCoDyfFvoqr-qIUHxmbLY25AuNgBhJ6Oyo1AUOOrkB6by0ZqbvkcbJxbKHb2aqKN7L0s6ISuJfz_67BVilEwrfmkOB_TWYipzYC_dfErRZ0=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvO4aGplPI_8JwzkmTpSPuAaqbi3qpVr3eq6UiPG3ZTerATC0J8hngNCPDC5pi9ZzPyeHUfJqztCLd_g78t6owEURyogeRkGBRUWsr_KccjaxW3oyYrlvptuDzm0LZrVnloWAfi1zIAXQlrwEwgEujRWIZVE4geu2saNablKCEwl2FF35uIrTIywh3xt6K-e2gznGA9HBP-kIyeH57xFhRqx9CwkWSUOOvzzrn66uGm7r6nvgAHlS2QYqjdLFTIoeSEID-SCOUt_DbaTcLhtPp_YYUVk0LAhYFCZAMv6VyvKfoAX4386JCIVnQrOZCavArFM2bKEEdIgjtmwY=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUyMfJSGIKQ_0HfFB8FlLrj8zfwBGLBfPoCCYH8fQBzOLLy0hNk9wlnhBb_8bpIS3cGAzCJBAw-bVl-Bkhlvw449u-YLGFzGQgZFzcEEMyqbaSjoABHfG3m7sWMEG-BkVLCTOCNwXZB1PGsGxQiN7T3IDb11Vu3Wb2okNsV7E6KCv598ejfAGteTtW90hGTnLwi2XL"
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0JiYeTJPaszCuMAmfo4rle7LJREOvsRxi6GV4q_XXc6j3cJVXFWmia43GwsNvqa6cOgz7hobB5MCOcs5zOZPSQgfhpyvD920emP_sg3yWNMeI_gum99FaGuk=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeE0WcuVEpijK5sB_tMBfXgGb8bFkWHqt3jdQOiKsT8H8G3HZMao2RlvW71R1B2ryITQ5JHQas2thRTVc3VsYo7SEq8U3rPt6cciyTWdst9i6b19m1IHCJibpIpqUoDFD8baPRduib9utAWG9OJRLQupo_80f8"
       ]
     }
   ],
-  "research": "岐阜県飛騨市神岡町およびその周辺で楽しめる「週末のお出かけ・冬の楽しみ」をテーマに、思わず家族や友人に話したくなる4つの疑問と調査メモをまとめました。\n\n---\n\n### 1. 【ウインタースポーツ／神岡町】\n#### 疑問：なぜ神岡の「ひだ流葉スキー場」は、全国のスキーヤーから“隠れ家パウダー天国”と熱狂されるのか？\n\n* **理由：**\n  標高1,422mの流葉山南斜面に位置し、日本海からの冷たい季節風が北アルプスにぶつかる手前の絶妙な山岳気候により、水分が極めて少ない極上の粉雪（パウダースノー）が降り積もります。さらに、ゲレンデ構造が「下部の初心者・ファミリー向け」と「大外を回る上級者向けコース」に綺麗に分離されているため、初心者は安全に滑ることができ、上級者エリアには午後になっても誰も滑っていないノートラック（まっさらな深雪斜面）が残りやすいという理想的な設計になっています。\n* **具体的な数字や比較：**\n  標高1,422m、コース数13本、最長滑走距離は3,000m超。全国規模のスキー場比較ランキングにおいて「パウダーを楽しめるスキー場」「コースが面白いスキー場」として1位を獲得した実績があります。また、多くの人気ゲレンデがリフト待ちで混雑するなか、「リフト待ちほぼ0分」の穴場感を誇り、毎週金曜日には大人1日リフト券が1,500円（通常期大人1日4,000円前後）という驚愕のサービス企画も行われています。\n* **意外な点：**\n  ゲレンデの拠点である交流センター「Mプラザ」には天然温泉が直結していますが、その温泉施設の正式名称は神岡町ならではの「流葉温泉施設 ニュートリノ」です。スキー板を外してそのまま素粒子物理学の名を冠したジャグジーや露天風呂に直行できるという、世界で神岡にしかないユニークな体験ができます。\n* **ちょっとした歴史の裏話：**\n  最初から大規模なリゾートとして開発されたのではなく、発祥は昭和初期から戦後にかけて地元・西地区の青年たちが手弁当でスコップを振るい、山を切り拓いて作った手作りの「西スキー場」でした。昭和34（1959）年に町営スキー場として整備され、60年以上の歴史を刻みながら地域と熱心なファンに守られてきました。\n\n---\n\n### 2. 【冬の温泉・温活／下呂市・飛騨小坂】\n#### 疑問：お風呂なのに飲むとシュワシュワ！？なぜ「飛騨小坂の炭酸泉」は奇跡の湯と呼ばれるのか？\n\n* **理由：**\n  霊峰・御嶽山（標高3,067m）の裾野に位置する飛騨小坂（湯屋温泉・下島温泉）では、地下深くのマグマ活動から生じる二酸化炭素ガスが地下水に高圧で溶け込み、炭酸ガスをたっぷり含んだ状態で自噴するためです。\n* **具体的な数字や比較：**\n  日本の温泉法では「お湯1リットルあたり遊離炭酸（二酸化炭素）250ppm以上」で炭酸泉と認められますが、1,000ppmを超える「高濃度天然炭酸泉」は全国に数千ある温泉の中でもわずか「約0.5%」しか存在しません。炭酸泉として有名な大分県長湯温泉の平均遊離炭酸濃度が約777ppmであるのに対し、飛騨小坂温泉郷（湯屋・下島）の平均は1,237ppm、日帰り施設「ひめしゃがの湯」の分析値は1,412ppmを記録しています。湯屋温泉の源泉の中には炭酸含有量7,000mg超という日本屈指の数値を誇るものもあります。\n* **意外な点：**\n  お湯に浸かるだけでなく、湧出口から直接「飲泉（飲むこと）」ができます。口に含むと鉄の風味とともにシュワシュワと炭酸が弾け、別名「天然サイダー泉」「ラムネ泉」と呼ばれます。さらに地元の宿や飲食店では、この温泉水で米を炊いた「鉱泉粥」や、重曹と炭酸の力で豆腐の角がとろけて白濁スープになる「炭酸泉湯豆腐」といった絶品料理が味わえます。\n* **ちょっとした歴史の裏話：**\n  約400年前（江戸時代）の古文書にも湯屋温泉が「服用の湯（胃薬の湯）」として記録されており、古くから胃腸を整える薬湯として飲まれてきました。一方、下流の下島温泉は切り傷への治癒力から「傷湯」と呼ばれ、御嶽信仰の山岳修験者や旅人の傷を癒やす湯治場として栄えました。\n\n---\n\n### 3. 【冬の味覚・正月準備／飛騨全域】\n#### 疑問：お寿司なのに「お酢」を一切使わない！？飛騨のお正月に欠かせない「ねずし」の秘密とは？\n\n* **理由：**\n  一般的な寿司のように米酢などの酸味料で味付けをするのではなく、炊いたご飯に「米麹」、塩漬けの魚（鱒など）、大根や人参などの冬野菜を混ぜ合わせ、樽に漬け込んで「乳酸発酵」させることで、天然の爽快な酸味とうま味を生み出しているためです（「飯寿司（いずし）」の一種）。\n* **具体的な数字や比較：**\n  握り寿司やちらし寿司のようにすぐ食べるものではなく、重石を乗せて「半月から20日間（約2〜3週間）」じっくり寝かせることから「寝寿司（ねずし）」と呼ばれます。12月中旬に各家庭や工房で仕込みを始め、ちょうどお正月を迎える頃に食べ頃となります。下呂市馬瀬などで作られる伝統のねずしは、令和3年度に文化庁の「100年フード」にも認定されました。\n* **意外な点：**\n  発酵寿司（なれずし）というと「独特の強烈な発酵臭があって人を選ぶ」という印象を持たれがちですが、ねずしはたっぷりの米麹による糖化酵素（甘味）と、飛騨の氷点下の冬の気候（低温発酵）が組み合わさるため、生臭さがなく、甘酸っぱくマイルドで爽やかな味わいに仕上がります。\n* **ちょっとした歴史の裏話：**\n  かつて雪に閉ざされ、新鮮な青果や生魚が手に入らなかった飛騨の冬を乗り切るための貴重な動物性タンパク質・ビタミン補給源でした。日本海（富山湾）の塩マスを背負って飛騨街道の険しい峠を越えてきた「歩荷（ぼっか：荷担ぎ商人）」によって製法が伝播・定着したと伝えられ、お正月の祝い膳に欠かせない「晴れのご馳走（ごっつお）」として今に受け継がれています。\n\n---\n\n### 4. 【冬の絶景・ライトアップ／奥飛騨温泉郷福地】\n#### 疑問：巨大な氷の柱がなぜ青く光る？奥飛騨の冬の風物詩「青だる（青垂）」のミステリー\n\n* **理由：**\n  岩肌から染み出た水が冬の寒さで幾重にも凍りつき、巨大な氷柱となって青く垂れ下がる現象を地元で「青だる」と呼びます。氷が青く見えるのは、水や氷の分子が太陽光（白色光）に含まれる赤い波長の光をわずかに吸収し、波長の短い「青い光」だけを散乱・透過させる物理的な性質（レイリー散乱・光の吸収）によるものです。氷が分厚く高密度に成長するほど、通り抜けてくる青い光が濃く鮮やかに見えます。\n* **具体的な数字や比較：**\n  標高約1,000mに位置する奥飛騨温泉郷福地温泉では、12月下旬（例年12月24日頃）から翌年3月下旬まで、夕方17:00〜22:00にかけて温泉街のど真ん中でライトアップが行われます。厳冬期の奥飛騨は氷点下10度を下回ることも珍しくなく、この極寒の冷え込みを利用して大規模な氷柱群が維持されます。\n* **意外な点：**\n  実は天然の青だるができる場所は、福地温泉の上流・オソブ谷のさらに奥にある「福地壁」と呼ばれる約64万年前の巨大噴火の火砕流が露出した険しい岩壁です。真冬は豪雪と険しい地形に阻まれるため、地元の人ですら現地に見に行くことができない「幻の絶景」でした。そこで、「この神秘的な自然美を温泉街を訪れた人たちに見てもらいたい」と、沢の水を温泉街の木々に丁寧に噴霧・散水し、人の手と自然の寒さの共同作業によって温泉街のバス停前に再現したのが現在の名物「青だる」です。\n* **ちょっとした歴史の裏話：**\n  平安時代に村上天皇が湯治に訪れた伝説を持つ福地温泉。昔は冬になると深い雪に閉ざされて人の往来が途絶えてしまう厳しい土地柄でしたが、「冬の猛烈な寒さ」というかつてのハンディキャップを逆手に取り、山奥の幻の絶景を再現することで、冬にこそ人が集まる奥飛騨屈指の観光イベントへと発展させました。\n\n---\n\n### 【番組用 3択クイズ】（対象：ひだ流葉スキー場）\n\n* **問題：**\n  飛騨市神岡町にある「ひだ流葉スキー場」のゲレンデ直結施設「Mプラザ」には、冷えた体を温める天然温泉が併設されています。神岡町ならではの要素を取り入れた、この温泉施設のユニークな名称は次のうちどれでしょう？\n\n  * 1. 流葉温泉施設 ニュートリノ\n  * 2. カミオカンデの湯\n  * 3. スーパー神岡の湯\n\n* **正解：**\n  **1. 流葉温泉施設 ニュートリノ**\n\n* **解説トークのポイント：**\n  神岡町といえば、地下深くで宇宙の謎を解き明かす「カミオカンデ」「スーパーカミオカンデ」による素粒子ニュートリノの研究で世界的に知られています。ゲレンデ直結の温泉施設にも、町の誇りである「ニュートリノ」の名前がしっかりと掲げられています。スキーやスノーボードを楽しんだ直後に「ニュートリノ温泉」に入って帰れるのは、日本中を探しても神岡町だけです。",
+  "research": "岐阜県飛騨市神岡町の地域ラジオ向けに、冬の冷え込む時期に心温まる「懐かしい暮らし・心が和む話」をテーマとした調査メモを作成しました。過去の話題リストと重複しない4つのトピックを選び、公的機関や民俗資料、専門機関の記述をベースに整理しています。\n\n---\n\n# 【ラジオ企画用調査メモ】昔の暮らしと道具に宿る知恵・心が和む話（4選）\n\n---\n\n### トピック1：なぜ囲炉裏の「自在鉤」には木彫りの魚がついているのか？\n\n#### 疑問\n「昔の日本家屋や古民家の囲炉裏の上から吊り下がっている自在鉤（じざいかぎ）。高さを調節する木の部分が、なぜか『魚』の形をしているのはどうして？」\n\n#### 理由\n魚がモチーフに選ばれている最大の理由は、「火除け（火災防止）」の願いです。魚は常に水の中に棲んでいるため「水」に通じ、火を扱う囲炉裏が火事を引き起こさないようにという呪術的な意味が込められています。  \nさらに、魚には人間のまぶたのような器官がなく「目を閉じない（眠らない）」ことから、「夜通し目を離さず、しっかりと火の番をして火事を起こさない」「大切な火の種を絶やさない」という見張り役の意味も重ねられています。\n\n#### 具体的な数字や比較\n* **構造と固定の力学**：自在鉤の魚（横木・小猿）は単なる飾りではなく、てこの原理と摩擦を利用したストッパーです。魚の胴体に開けられた斜めの穴に縦棒を通し、先端に重い鉄瓶や数キロ〜十数キロの鍋を吊り下げると、重みで魚が斜めに傾き、穴の縁が棒を強力に締め付けてピタリと固定されます。火加減を変えたい時は、鍋を手で持ち上げて重みを抜くだけで、上下に滑らかに動かすことができます。\n\n#### 意外な点\n自在鉤は道具であると同時に、家を守る「神仏の依り代（ヨリシロ）」として崇められていました。地域によっては「カギツケサマ」などと呼び、先端の鉤が向いた方角で正月神の恵方を占ったり、家の中で探し物（失せ物）が見つからないときに自在鉤に紙を結んで見つかるよう祈願したりする習俗が存在しました。\n\n#### ちょっとした歴史の裏話\n自在鉤の原型は平安時代から存在し、江戸時代に民家へ広く普及しました。形も魚だけでなく、末広がりの「扇」や、水を表す「波・水文字」などもありましたが、最も親しまれたのが鯉（滝を登る出世魚）や鯛（めでたい）でした。飛騨のような山間部では川魚（ヤマメやイワナ）を模した素朴な彫り物も見られ、厳しい冬を囲炉裏端で乗り切る先人たちのユーモアと祈りが込められていました。\n\n#### 出典・根拠\n* 民俗学・民具研究（佐藤健一郎・田村善次郎『藁の力―民具の心と形』淡交社など）：自在鉤の横木に魚が使われる理由（水による火除け、瞼がなく眠らない見張り番）や、先端を神格化する信仰について解説。\n* MCF JAPAN「自在鉤 - 囲炉裏を支える知恵」：火加減調整の機能美、小猿（横木）に込められた日本人の美意識と火除けの文化について記述。\n\n---\n\n### トピック2：なぜ飛騨の「輪かんじき」は、あんな細い輪っかで深い雪に沈まないのか？\n\n#### 疑問\n「豪雪の飛騨で昔から使われてきた『輪かんじき』。スノーシューのように底が全面塞がっているわけでもない細い木の輪っかなのに、なぜ腰まで埋まるような深雪を沈まずに歩けるの？」\n\n#### 理由\nかんじきが沈まないのは、物理的な「接地面積の拡大による圧力（荷重）の分散」に加え、「雪の支持力（雪の粒子同士が絡み合って固まる性質）」を巧みに利用しているためです。足が一歩踏み込まれると、輪の枠と交差して張られた縄が雪を適度に圧縮し、輪の内外に雪の「梁（アーチ構造）」が形成されて足場が固まります。底が完全に塞がっていないことで、引き上げる時に雪の抵抗（吸着力）を受けずにスッと足が抜けるという、雪国ならではの歩きやすさが計算されています。\n\n#### 具体的な数字や比較\n* **接地面積と重量**：大人の足の裏の面積（約200〜250cm²）に対し、輪かんじきを装着すると接地面積はおよそ2〜3倍（約500〜700cm²以上）に広がります。これにより体重圧が半分以下に分散されます。\n* **西洋スノーシューとの比較**：平坦な雪原を歩く大型スノーシュー（重さ1.5〜2kg前後）は浮力が大きい反面、取り回しが重く急斜面や木々の生い茂る山林では引っかかります。一方、木製の輪かんじきは重さ数百グラムと圧倒的に軽く、小回りが利き、傾斜地や藪の多い日本の山岳・豪雪地帯に完璧に適応しています。\n\n#### 意外な点\n輪かんじきは金属の釘やボルトを一切使わず、弾力のある1本の生木（クロモジやアオダモ、マンサクなど）を蒸気や熱湯で蒸して軟化させ、グッと丸く曲げて紐で縛り上げて作られます。木が本来持っている繊維の強靭さとしなりがそのまま活かされており、この「木を蒸して曲げる」伝統技術は、飛騨高山を代表する「飛騨の曲木（まげき）家具」の高度な木工技術の文化的土台にも通じています。\n\n#### ちょっとした歴史の裏話\n飛騨市内でも、かつて豪雪で知られた河合町の二ツ屋集落（現在は廃村）や古川町数河地区にはかんじき作りの名人がおり、雪質や用途（狩猟、炭焼き、日常歩行）に合わせて輪の大きさや爪（滑り止め）の形が細かく工夫されていました。現在も飛騨市宮川町の「飛騨みやがわ考古民俗館」等に多彩な実物が保存展示されており、雪と闘い、雪と共に生きた飛騨人の知恵を今に伝えています。\n\n#### 出典・根拠\n* 飛騨市宮川振興事務所・飛騨みやがわ考古民俗館資料：豪雪地帯（旧宮川村・河合村など）における輪かんじき等の積雪期用具の収集と記録。\n* 飛騨産業・岐阜県生活技術研究所「木材の曲木技術研究」：木材を高含水率・高熱状態で軟化させ、繊維を壊さずに曲げる伝統技術と力学特性の解説。\n\n---\n\n### トピック3：なぜ「有道杓子（うとうしゃくし）」には、わざわざ美しい彫り跡が残されているのか？\n\n#### 疑問\n「白洲正子が『杓子の中の王様』と称賛した飛騨高山・久々野の伝統工芸『有道杓子』。一般的なおたまや木ベラのようにヤスリでツルツルに磨かず、あえて波のような彫り跡を残してあるのはなぜ？」\n\n#### 理由\nすくう部分（つぼ）の内側に残された規則正しい鑿（ノミ）や鉋（カンナ）の彫り跡は、意図的な「機能美」です。表面にあえて微細な凹凸を残すことで、煮物や汁物をすくう際に豆腐や里芋などの柔らかい具材が滑り落ちにくく、かつ金属のおたまのように具材を崩したり傷つけたりしない滑り止めの役目を果たしています。\n\n#### 具体的な数字や比較\n* **年間生産数と衰退**：有道杓子の歴史は江戸時代に始まり、農閑期となる冬の貴重な現金収入源として集落総出で作られました。最盛期の明治時代にはなんと年間「約5万本」もの杓子が生産され、全国へ出荷されていました。しかし戦後、安価な金属製レードルやプラスチック製品の台頭で激減し、昭和後期には有道集落そのものが過疎化により集団離村（廃村）となりました。現在は地元の「有道しゃくし保存会」や若手職人の手で技術が守られています。\n\n#### 意外な点\n有道杓子は、飛騨名物「朴葉味噌」でも親しまれる「ホオノキ（朴の木）」の生木から作られます。ホオノキは狂い（乾燥後の変形や割れ）が非常に少なく、刃当たりが柔らかい上、水に強く抗菌性に優れています。ヤスリによる摩擦熱を嫌い、鋭利な「杓子鉋（曲がり鉋）」の刃物だけで削り上げるため、木の導管が潰れず、毛羽立たずに驚くほど長持ちします。\n\n#### ちょっとした歴史の裏話\n江戸時代、有道集落の寺社建築を手がけた大工・庄五郎が京都へ修行に出た際に技法を習得し、村人に伝えたのが始まりとされています。日本屈指の審美眼を持った随筆家・白洲正子が昭和期に飛騨を訪れた際、この名もなき山里の生活道具に心を奪われ、著書『日月抄』で「杓子の中の王者」と絶賛したことで、民藝運動の文脈とともに全国にその価値が知れ渡ることになりました。\n\n#### 出典・根拠\n* 飛騨高山観光公式サイト（高山市商工観光部）「有道杓子（日本遺産構成文化財）」：久々野町有道地区の歴史、ホオノキの一本木手作り、道具の特長についての公的解説。\n* 岐阜県立森林文化アカデミー「有道杓子づくり〜日本伝統のグリーンウッドワーク」：生木を割って刃物で削り出す工法と木工技術の文化的価値に関する報告。\n\n---\n\n### トピック4：なぜ囲炉裏や七輪の「炭火」で焼くと、外はパリッと中はふっくらジューシーになるのか？\n\n#### 疑問\n「囲炉裏や七輪の炭火で焼いた魚や肉は、なぜ家庭のガスコンロで焼くよりも圧倒的に香ばしく、ふっくら美味しく仕上がるの？」\n\n#### 理由\n科学的な最大の理由は「燃焼時に水蒸気が出るか出ないか」と「遠赤外線の放射量」の差です。  \n家庭用ガス（都市ガスやプロパン）は炭化水素化合物なので、燃えると酸素と結合して大量の水蒸気（水分）が発生します。そのため、ガス火で焼くと食材が自分の水分と燃焼水蒸気で蒸された状態になり、皮がパリッとしにくくなります。一方、炭（木炭）は木を蒸し焼きにして不純物や水分をあらかじめ飛ばした「ほぼ純粋な炭素のかたまり」なので、燃えても水蒸気を一切出しません。余分な水分を与えず、食材の表面をカラッと素早く焼き上げることができます。\n\n#### 具体的な数字や比較\n* **遠赤外線の放射量**：炭火が放射する電磁波（遠赤外線・近赤外線）の量は、ガス火の「約4倍」に達します。\n* **温度と強火の遠火**：ガスコンロの炎は200〜250℃程度ですが、炭火の表面温度は300〜600℃、うちわで空気を送ると一気に1000℃近くまで達します。この強い熱放射があるからこそ、炎を直接当てずに遠ざけてじっくり焼く「強火の遠火」が可能になります。\n\n#### 意外な点\n「炭火は水分が出ないなら、食材がパサパサに乾いてしまうのでは？」と思われがちですが、実際は正反対です。強烈な遠赤外線が食材表面のタンパク質を瞬時に熱変性させて「旨味の膜（クラスト）」を張り、内側の水分や肉汁をぎゅっと閉じ込めて逃がさないため、中は驚くほどふっくらジューシーに仕上がります。\n\n#### ちょっとした歴史の裏話\n料理の世界で古くから伝わる極意「強火の遠火」は、まさに昔の日本の囲炉裏や七輪の炭火から生まれた経験則です。炭から立ち上るほのかな煙（落ちた脂が炭で燻される煙）が食材にまとわりつくことで、ガス火では出せない独特の香ばしい燻煙香が生まれ、どこか懐かしく食欲をそそる風味に仕上がります。\n\n#### 出典・根拠\n* 調理科学・熱源比較研究（大阪ガス / 日本調理科学会誌関連報文）：木炭燃焼における水蒸気非発生性と炭化水素ガス燃焼における水分生成反応の比較データ。\n* プレコフーズ「焼鳥の焼きの基本と熱源」・七輪本舗「炭火料理がおいしいわけ」：炭火とガス火における遠赤外線放射量（約4倍）の物理的差異と輻射熱調理の科学。\n\n---\n\n### 【リスナー向け3択クイズ】（トピック1：自在鉤より）\n\n**【問題】**  \n昔の飛騨の家でも親しまれた、囲炉裏の上にぶら下がる「自在鉤（じざいかぎ）」。鍋の高さを調節する部分には、よく木彫りの「魚」がついています。  \n魚が選ばれた理由には、水の中に棲んでいることから「火事を防ぐ」という願掛けがありますが、実はもう一つ、**魚のある身体の特徴**にちなんだ理由があります。それは次のうちどれでしょう？\n\n1. **魚には「まぶた」がなく、眠らないように見えるから**\n2. **魚のウロコが「小判」に似ていて、お金が貯まるから**\n3. **魚は「後ろ向き（バック）」に泳ぐことができないから**\n\n---\n\n**【正解】**  \n**1番：魚には「まぶた」がなく、眠らないように見えるから**\n\n**【解説トーク用メモ】**  \n魚には人間のようなまぶたがなく、常に目を開けているため、昔の人は「魚は寝ない生き物だ」と考えていました。そこから、「夜の間も居眠りせず、目を離さないで火の番をして火事を防いでくれる」「大切な囲炉裏の火種を絶やさないように見守ってくれる」という意味を込めて、自在鉤に魚を彫り込んだと言われています。（ちなみに禅寺でお坊さんがポクポク叩く「木魚（もくぎょ）」も、同じく『魚のように眠らず修行に励め』という意味から魚の形をしています）。",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%A5%A5%E9%A3%9B%E9%A8%A8+%E7%A6%8F%E5%9C%B0%E6%B8%A9%E6%B3%89+%E9%9D%92%E3%81%A0%E3%82%8B+%E3%81%AA%E3%81%9C%E9%9D%92%E3%81%84&client=app-vertex-grounding&safesearch=active\">奥飛騨 福地温泉 青だる なぜ青い</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%A3%9B%E9%A8%A8+%E9%83%B7%E5%9C%9F%E6%96%99%E7%90%86+%E3%81%AD%E3%81%9A%E3%81%97+%E8%BE%B2%E6%9E%97%E6%B0%B4%E7%94%A3%E7%9C%81&client=app-vertex-grounding&safesearch=active\">飛騨 郷土料理 ねずし 農林水産省</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%A3%9B%E9%A8%A8+%E6%B5%81%E8%91%89%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4+%E3%83%91%E3%82%A6%E3%83%80%E3%83%BC%E3%82%B9%E3%83%8E%E3%83%BC+%E7%89%B9%E5%BE%B4&client=app-vertex-grounding&safesearch=active\">飛騨 流葉スキー場 パウダースノー 特徴</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E4%B8%8B%E5%91%82+%E7%82%AD%E9%85%B8%E6%B3%89+%E9%A3%9B%E9%A8%A8+%E6%B8%A9%E6%B3%89+%E7%82%AD%E9%85%B8%E6%BF%83%E5%BA%A6+%E6%97%A5%E6%9C%AC%E4%B8%80&client=app-vertex-grounding&safesearch=active\">下呂 炭酸泉 飛騨 温泉 炭酸濃度 日本一</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E8%BC%AA%E3%81%8B%E3%82%93%E3%81%98%E3%81%8D+%E9%A3%9B%E9%A8%A8+%E4%BB%95%E7%B5%84%E3%81%BF+%E6%AD%B4%E5%8F%B2&client=app-vertex-grounding&safesearch=active\">輪かんじき 飛騨 仕組み 歴史</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%9B%B2%E7%82%89%E8%A3%8F+%E8%87%AA%E5%9C%A8%E9%89%A4+%E9%AD%9A+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">囲炉裏 自在鉤 魚 理由</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E8%BC%AA%E3%81%8B%E3%82%93%E3%81%98%E3%81%8D+%E9%A3%9B%E9%A8%A8+%E6%9D%90%E6%96%99+%E6%9C%A8+%E6%9B%B2%E3%81%92%E3%82%8B&client=app-vertex-grounding&safesearch=active\">輪かんじき 飛騨 材料 木 曲げる</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%82%AD%E7%81%AB+%E3%82%AC%E3%82%B9%E7%81%AB+%E9%81%95%E3%81%84+%E9%81%A0%E8%B5%A4%E5%A4%96%E7%B7%9A+%E6%B0%B4%E5%88%86&client=app-vertex-grounding&safesearch=active\">炭火 ガス火 違い 遠赤外線 水分</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%9C%89%E9%81%93%E6%9D%93%E5%AD%90+%E9%A3%9B%E9%A8%A8+%E7%89%B9%E5%BE%B4+%E6%AD%B4%E5%8F%B2&client=app-vertex-grounding&safesearch=active\">有道杓子 飛騨 特徴 歴史</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESlIUEWes3pN1DXR6eZ5pwBLKdkSsQEgLsd7Ci0enCACKlM1Vk8Hm0xMmGOkeHVGyOisGYB3UnmzicTPZ_wifp1VP6pkS1Z4Ul5no8u5G7zcdJ3aDsxVBEIbbCWE5CMx9xMJOd",
-          "title": "futabanet.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwt7wNrLUVDFX1pdaS1jMB59hPBakIr9gOGlOXaE95cTk4m8qXcRdrbQo6DAvhg8vZWAK7w0RSzqqMYrsu3bQQLYL3b7mzJ6R7oOFQ7SHIc-tr-PaLZuOFV5Vt6bwoJOg97jnnRTwLGw8k2pRU6Q==",
+          "title": "fc2.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzUZPaAbKxSaowXtCIWwGtB2ztPSovqizhkwexG8mcRoDakeA5JgATdKU7QFJiMUihl_Wh2eie8junHo7GOTk34JIIUNbPINHPWVrHw3ExtyYHWe8YVw5fYyYoIRz62GORWGHR",
-          "title": "madeinlocal.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOqmH_tdzAz4dL5P9nAtmevBkg8aD4QK4M0gSn8yGNYD5F84BXuOoLl0RLVUhu1J6s4Rt75g_QCkhUpDzWYzNHu1uh5uuxW8gO5kqKLz4lEDx744RiVodJ8q73Ig5SUmyYur-i",
+          "title": "note.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDuTQe8IXaPl42KBSHdCdZR1lkVw3L60nsvI5knTrvl1Td_Xd_O4hXx_i7HO9h7ZTTZ6ZAyT-NSaeneul1iYD-nhui7rYVWIc6yEIWm8vucxTSpceKGZOc",
-          "title": "steep.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELUoZlpGsGIqobtokltAgWZmjvGt6duKKRTtmOqENIUAWnLEOBOcDGcMihntG1N8ZZk9cipulcu7KgXMzZcZJ_p_6dKUosFVSeY4goeH1i-No3FprvUqRpqo-YibE7DuksSB9DImEyypDh3ShB_38_3Vez4SjRfa3tFg==",
+          "title": "yahoo.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoH6DmWLnKu0bU4S7y27auwezOYlE8WSkrCL_KFlqyMQrxIjpg6P-eun7pwxX5R64A_NZ4n5Un4yBtRmDC76Ueq1NsHIgEXu0j8ugMLj-iTwXiAxL99DNPQ90Z6hLmRfHr2V59oJ6QfnJn7iYq6fdP6GE=",
-          "title": "harilab.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7rx7SQR9nXzhUt9tAp4LtT27uqmLg-qgTOOlMMphal4LN7w6jl7VKl3j19k6cO1LprAIb00CtR8qTEAyzMiMYBtPT_6p8qF9Yu03vuRx9H4xOjxW5P5r-Hc4rKE4N5sMKa8zMShFstPmOqEomQTg=",
+          "title": "jalan.net"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9HbZ53zirBibTnkhjWPTopC3YxgUF5fMNn_lsa3ZiKoMMxOQTry-1gxLbPrC3ImuN2UyORT-8jS1QDLfbYMmNwTkD0t8YnWUVoy-VbeiBapn8T-bDhwqYUW8taHNe4szXBOA-TePPuj6X",
-          "title": "fmgifu.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFa_RaWVmwRDjTTQCIX0-yo2U-gfugdxL_D_KuivBpCPGbySSdDit5YLS1flldG9wxUMaSArhhdK-46wjla6bzNxJFIvduumv-RsnmbFmmGb_HKGivNg9lvBTS6dmroCA==",
+          "title": "rafuju.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSKnUn1WiA8XDaSg9cuiLO_tmzus9q65a4ln4_6ZPXYjG32FSPsbGKqVH7gAUicyJg_cReYetVKxKfQAzAdnFmUgop0h2MZa-SiXEzSfZpCqUpxQBGzG3KCea8pSXu",
-          "title": "surfsnow.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxzzVcv0I1g-RMuudUCejFJHa850oy7AvoYex10b6AeB6_ybLkDyEGqdXtZWsew-4E0v0KvOOmlvMPWwcjeAFXtJpQIHKo6ssKpI8PCuNxO3jI29pFnw5LaTbulh5_vHtu",
+          "title": "7rinhonpo.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHq3kEJt1CO8vBnjdU2_gedWKIj9oqCXGH0h945wbao1vcN6BS9QdiMyeogCp7FMNNhHJ-4MIqEM32Gik36rrU92nEu329lZBJqKtY5WUutqNzd9I6tdVMXQX0oV3ITcNd7prfTJNCJZALKIg-ghYe5",
-          "title": "hidaosaka-kanko.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkvbb9LpM1YOoSy_YYB27Cr1tX7EwD3Fk8K1sSO2lW74Zhk64zHcOx9bVcKhVIlzklntCUs8C4Sshr8uXqw3mp-Oq1QEMfA-_1bw73P8VR4lwDqBfMw376w6fLiJYQUjAfh7ag0qc=",
+          "title": "mcfjapan.net"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGO2jg0nJCEJAtDgjuiRJjHUWIuTQwwk3Klqj63OJFH6xv94O_tuoXc_LoRoF4NzoL1u7c3pktS4sHdesnJY2KRrBK4rHwjJBDfXfRdY5QOHFkGPvOOYHhxvTtuc7jAk9F0roTJJC4u6MkZUV-XJQ6aZD9WbDvc6V6CysBcEbJYvEw=",
-          "title": "wikipedia.org"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFs2F6STNrs3I4VibZ1SZIupd774IcLQJ_Y_NbUrHa_oQZwH3qjB8T52tksDBWVfobuTM8V2GX_sxKX7WrIvW27G6-UaMoE7RWnnJiV9ycVtLKBeEi4t6CDgs7esYqt_n2dcJX5bD_GnRQ=",
+          "title": "ameblo.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAT11HKa8VUQ9cgK-ZTiKyyDTa8hbWez-RS1fo42vEmGavi8HZM0YIbim8fcyFi5jJKrZ1K2lC2Ro8XeMUV_So2KmHeMQX2s6DEAEwMl92nssUst5c8e7Scw==",
-          "title": "spa.or.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsIo7V2D_qLPpUrWRkqQox9ZmcnUzgzLiqRYXYm5QxJgd4TF0KZgx2kwekaSOSBERixTZ3t8Ooo-MswgiPdW-fK75OebaxP_VHBrVKpsiXHZWKq6ADq3LubGav",
+          "title": "jugem.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE83kE_-uyEdIFmgoJD_n7TkD_7H-oojRuf0MRiMfw7W-67mh-c0GazN8uUfSlN0nXkvVREfbjyitln1ffieDxFcTAnIAf74lzYPAyse6M8mUbbnWAcG_PpnPYoXV6bG4HzNtlA0GyQPUw0",
-          "title": "onsennews.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsIo7V2D_qLPpUrWRkqQox9ZmcnUzgzLiqRYXYm5QxJgd4TF0KZgx2kwekaSOSBERixTZ3t8Ooo-MswgiPdW-fK75OebaxP_VHBrVKpsiXHZWKq6ADq3LubGav",
+          "title": "jugem.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOHHOx8_wXPqr1RBjC8nC7hnsmTiUDidxzMMZGyhfpY8AYjhaDzl3CksRa3Dw_I12gU4CliE26goaxBG8XxZ-PI0PijdHwcRtp6ehapVeXZWRtO-8XZ5Aj4qJtk3Igs0UeweTPDjt7rmNN-HlITX7tcC8ZW6HvXKn1KQM6284_9t-XgFkEsnxJx6lHbmjKOVVP4Y2cfNHSoyEQZMFfVllozHRpNUDT0DOYB-pWX_AJiKVJXjvouxFz6UJE_qZeqxjwOA==",
-          "title": "inspiring-scener.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0JiYeTJPaszCuMAmfo4rle7LJREOvsRxi6GV4q_XXc6j3cJVXFWmia43GwsNvqa6cOgz7hobB5MCOcs5zOZPSQgfhpyvD920emP_sg3yWNMeI_gum99FaGuk=",
+          "title": "hidasangyo.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHEU2svGS2anRPKhqJWcg0AtrAizsvbYfztukkjVDGIgdG5jXyBMFKZKUgruvu6o43n6TIaUvLcPK5Iq7Lji1X9XkB_cVUJXy7Yx-_euq6T0DGgHH_x5F7t0HABiKHjVYnmPL-mxj4IXn1ziDl7heK0GT5upzMAMUZWDy3HuFKSXmZOPimUsicrNg6",
-          "title": "maff.go.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUDCf54tO4pQSvd467eB4YRSNsLwCe7fky9swqtKNbqvr4izljKYH9N8soPanmfz3Z4Bdd_32TlU2WL0bY4hdAGg_uMbXvgX5lSnZBnvCP8pl_VHNF-xs9QGyBhy6YxbHF9A==",
+          "title": "kinomemocho.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMoJjkA0ipAlPtBDcLc9dBFaABgYoxf4CkF6RCZUu-u7WV7Aj8YFOFRuhNIYPDb84NzY-yWsWeh6-86at8doX9X1-pZ5LDUJvdGTq7OmA4QA==",
-          "title": "k-zukan.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSevkoxASLIyugR1fe3IEuBZzjBdq4k4vypNoYClAQZ5UyuLbDyxk_SAgQa3ZER2g2aO7GIPwkozGd0FEIzSU71gf7zhPATfYh8b1FMffBHXCchNiGJCVkme1vq5A56Cak",
+          "title": "youtube.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPpk9oF-07RAF7Y7EQfnQTps4G2AgXj8ugZbGKq6d3g3lM4_iN3ka0oomgpmJh0gHK5yeCoOMKIBUhnMS2MaJfqxfK1O18r6LzjJqdYGwLuSjQAAS7CovSy0BoeritrTBJSHpZAFkgOIOP-E6-jg==",
-          "title": "gerostyle.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpmYPMkguwqnthwxcd0Ff6bzQVF0ZPCBTDYYDt08vmd_DczVG_j8WQg_Txtp7vXZtaufYx1ZUZiOzZ8CPK4wIBBnmrlegz5ZG82DD1XeC-HHlPJQiiN9GZFZSsft94syc961dRJlK5dPBFfX0=",
+          "title": "hidatakayama.or.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKXAirNFisslTLEVI8h1v9G4AF8giSvaB_bdqTdjRpoyai5K91KJs56UsFHsOJzi3C-koLWjPHJrPQXqgNW6fVSpucOJNVqInVTNBMcxeWD8Z1KnU5uRjglszFXtueWBU5HcW_kmIrlMHNwaGj1Qk=",
-          "title": "wikipedia.org"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzrkaKjf_E1aJ5cmpBws8kcHv91wJcEkyYORX0CenznbqY9WazGhLF3tvh7zl62_DMvid11bTDv6a7mfJSMXHiMe3wZoLWTANmtWUaSiR9lsToXPGmM1PLejwb5Vp0grkpugg3nml86YFyO-pkQAEI9DsKnJtPgOIwvgE48R0Cyy-i_Bko2AjA0nOelSLoqa8yjLdgoz0PuDEPTZV2cyeEh7K1wIW5ni2HsNdhkEM7Oo5rbzKMjnIL2Ay150kI2sObXU9Zu1S9G9nF_zDpYG_T-KOCoZG1D7uy3Q==",
+          "title": "chilchinbito-hiroba.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBtOFGMWPWvZeHmXtJ3g79jl9xsLYPz-j-u04Rg71StyXfFpQRyJQUR_qxHE98udGhK-ldH3TEm_E2-IrNhPDF6kblbNVP-0fWAkAyuYhsm6ZxSjwr9PfarQ==",
-          "title": "mori-tani.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvSozoFo_qjsges863f7g4TdDx_u1zUhtz-2OYVYzyQnZ0TQf-nsSeajlyEGrk1mj-FgH30Neu2mkwm1ikoKl_v91TkCa5Ho4YpF1JKKCaXLvHBV5bri49ER1B-_jirbY=",
+          "title": "nakagawa-masashichi.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrj_j3KDLPhBXHsGlkwSt69Oha8ObpemudFSQW-seC4zUrKfOjyIt1yOWAdt4b7tmMAZd9Px6M7oJ9gJ1Nmuz-Yeqn4G2S9ctBYl_Xq-BQ6PN2krFfyG86PILZlVp6rdnCHz8Bhd7ykf39mppP7jQalkCv-86LifoT3GGlsuCbwBsVV2F-ssCJsQDZuD-POtzQmw6oGv4UoRT3r9lWwvcwSkLwd6Ikosp1teU-7dE5cuc__d647q86ttL9jLXKvcIPJS_OxSrkkhJrApHYIgEui9wyoLqTkHp3Hgg89EgexMMD38ilUgmIHFQiVzWhaQSbMsRc8Lqh",
-          "title": "fukujionsen.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6FG-boRTatnaYORI0H6Gd526uUiI1540S6lbelJNeCcsyJF59h1Ty_hoSoOk6xX5yZjuPTX-f5GtuWmrZ8OT8EeGVt35KaQG2aohZTx3Ci5eRJerZhBpVVTkzHSOoq_YDaoea50UMXBuaG1KfhCkx_1dV2KuI3Zzu3ESJ",
+          "title": "jimdofree.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgKvj_yjtFySQLRCPeqCoDyfFvoqr-qIUHxmbLY25AuNgBhJ6Oyo1AUOOrkB6by0ZqbvkcbJxbKHb2aqKN7L0s6ISuJfz_67BVilEwrfmkOB_TWYipzYC_dfErRZ0=",
-          "title": "onsennews.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeE0WcuVEpijK5sB_tMBfXgGb8bFkWHqt3jdQOiKsT8H8G3HZMao2RlvW71R1B2ryITQ5JHQas2thRTVc3VsYo7SEq8U3rPt6cciyTWdst9i6b19m1IHCJibpIpqUoDFD8baPRduib9utAWG9OJRLQupo_80f8",
+          "title": "forest.ac.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuauss3G_GNeaCl-7zsdrd1o-v9j6QH5_T0cOdVbRirWwO0QFkJUeOahVFyCxfoTjQbY0geOlymLXAl3upPfdR1LQiCbPz431uenO4kqp3Yzr7",
-          "title": "tripeditor.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwNQwWJ1b63adYUa4n8OenkOKRkgKgFr_6cBMR7GqueqTT7El1nqPgfvzfyELahpCpI11Sj48EsSDhWgEc5SEDZiYPCLw1Vfy_yRLQ_KJ8o9_zCDmT3TEcsleDlle0WrxuZd9SVr7ysu6Tx5e_0RrkTQCnGHv9zmF-CLm3tp2yBd4oB544_VO4Lg==",
+          "title": "takayama.lg.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvO4aGplPI_8JwzkmTpSPuAaqbi3qpVr3eq6UiPG3ZTerATC0J8hngNCPDC5pi9ZzPyeHUfJqztCLd_g78t6owEURyogeRkGBRUWsr_KccjaxW3oyYrlvptuDzm0LZrVnloWAfi1zIAXQlrwEwgEujRWIZVE4geu2saNablKCEwl2FF35uIrTIywh3xt6K-e2gznGA9HBP-kIyeH57xFhRqx9CwkWSUOOvzzrn66uGm7r6nvgAHlS2QYqjdLFTIoeSEID-SCOUt_DbaTcLhtPp_YYUVk0LAhYFCZAMv6VyvKfoAX4386JCIVnQrOZCavArFM2bKEEdIgjtmwY=",
-          "title": "okuhida.or.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_ELPihwONGTQvMuvFT-kHWZ7yHyVoG72j4MJYUFrqhNBlDhqk2nwZl0gsoUF8dhRglC3DNNtFe0HokLfchFfVQjWa3CX1gMqrJvrXwC5rxp2lKQ==",
+          "title": "bbq-today.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUyMfJSGIKQ_0HfFB8FlLrj8zfwBGLBfPoCCYH8fQBzOLLy0hNk9wlnhBb_8bpIS3cGAzCJBAw-bVl-Bkhlvw449u-YLGFzGQgZFzcEEMyqbaSjoABHfG3m7sWMEG-BkVLCTOCNwXZB1PGsGxQiN7T3IDb11Vu3Wb2okNsV7E6KCv598ejfAGteTtW90hGTnLwi2XL",
-          "title": "inspiring-scener.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRLzAppL5g-OR3O_E-EtcETgjRRjNqzW3MtWMXWn-49hZfMFTU4DBwP74zCs1bvZ_WCndduUDh2WJ-z-__Ty5OEW33fImN_0AN_Dq0haPGuAQNQ7Tolb6gVzPgHxsDu4Zr6qlAlU43Aw0-RdMR7VuaWQ==",
+          "title": "yakiniku-shun.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJI05et1qp-EnNKwii9hafXpIxvwbdyUfI0aOBx9uu24vilhy_ZtkBoUOxtti9xr5nmgIwgQ8NRzAtB0oFg23Leu3CVinFrr-D7C_9GBUztl53WF4pNO6MnBAz2KavGPH6TgwNUgXB8lRtylP-g5ph8Wb8NW9ZBeGkJ4KBCUo=",
+          "title": "aux-ltd.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHttAsAAt7a2_JYk5RnR12VVw1DHoPEC-w1JSb8Ql2l-AOg5st425_fzHSOiN1aVw1OfeSFQJUk26ZKqA8ID18tPh7xY6chxfxvyK_VdJja99SpIhsuWcVE6gJXjKQ0QYS2Lh0ADY2CMBJearj0OBknVd8RSg==",
+          "title": "fnw.gr.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3OJ4cMP6vknPncH_gdKq4vEYtW6Tmc6DDjAjsx1PavcEaw3_6_W3gCLPaysyf0ShhIBouFRdFUyrp5lV2eqDMx2IEF076vExItYLkROUPtkvlel5h7tjQIlyz6gYjgkpU5s27LrCevF-wyefTbSDDjBuVBGpAtPme7smC",
+          "title": "precofoods.co.jp"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 458,
-          "endIndex": 710,
-          "text": "標高1,422mの流葉山南斜面に位置し、日本海からの冷たい季節風が北アルプスにぶつかる手前の絶妙な山岳気候により、水分が極めて少ない極上の粉雪（パウダースノー）が降り積もります"
+          "startIndex": 936,
+          "endIndex": 1119,
+          "text": "魚は常に水の中に棲んでいるため「水」に通じ、火を扱う囲炉裏が火事を引き起こさないようにという呪術的な意味が込められています"
         },
         "groundingChunkIndices": [
           0,
@@ -224,9 +218,9 @@
       },
       {
         "segment": {
-          "startIndex": 713,
-          "endIndex": 1115,
-          "text": "さらに、ゲレンデ構造が「下部の初心者・ファミリー向け」と「大外を回る上級者向けコース」に綺麗に分離されているため、初心者は安全に滑ることができ、上級者エリアには午後になっても誰も滑っていないノートラック（まっさらな深雪斜面）が残りやすいという理想的な設計になっています"
+          "startIndex": 1125,
+          "endIndex": 1437,
+          "text": "さらに、魚には人間のまぶたのような器官がなく「目を閉じない（眠らない）」ことから、「夜通し目を離さず、しっかりと火の番をして火事を起こさない」「大切な火の種を絶やさない」という見張り役の意味も重ねられています"
         },
         "groundingChunkIndices": [
           2,
@@ -235,41 +229,93 @@
       },
       {
         "segment": {
-          "startIndex": 1158,
-          "endIndex": 1223,
-          "text": "標高1,422m、コース数13本、最長滑走距離は3,000m超"
+          "startIndex": 1477,
+          "endIndex": 1637,
+          "text": "**構造と固定の力学**：自在鉤の魚（横木・小猿）は単なる飾りではなく、てこの原理と摩擦を利用したストッパーです"
         },
         "groundingChunkIndices": [
-          0,
+          4,
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1640,
+          "endIndex": 1886,
+          "text": "魚の胴体に開けられた斜めの穴に縦棒を通し、先端に重い鉄瓶や数キロ〜十数キロの鍋を吊り下げると、重みで魚が斜めに傾き、穴の縁が棒を強力に締め付けてピタリと固定されます"
+        },
+        "groundingChunkIndices": [
+          2,
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1889,
+          "endIndex": 2027,
+          "text": "火加減を変えたい時は、鍋を手で持ち上げて重みを抜くだけで、上下に滑らかに動かすことができます"
+        },
+        "groundingChunkIndices": [
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2050,
+          "endIndex": 2182,
+          "text": "自在鉤は道具であると同時に、家を守る「神仏の依り代（ヨリシロ）」として崇められていました"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2185,
+          "endIndex": 2476,
+          "text": "地域によっては「カギツケサマ」などと呼び、先端の鉤が向いた方角で正月神の恵方を占ったり、家の中で探し物（失せ物）が見つからないときに自在鉤に紙を結んで見つかるよう祈願したりする習俗が存在しました"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2520,
+          "endIndex": 2619,
+          "text": "自在鉤の原型は平安時代から存在し、江戸時代に民家へ広く普及しました"
+        },
+        "groundingChunkIndices": [
+          6,
           4
         ]
       },
       {
         "segment": {
-          "startIndex": 1226,
-          "endIndex": 1419,
-          "text": "全国規模のスキー場比較ランキングにおいて「パウダーを楽しめるスキー場」「コースが面白いスキー場」として1位を獲得した実績があります"
+          "startIndex": 2622,
+          "endIndex": 2832,
+          "text": "形も魚だけでなく、末広がりの「扇」や、水を表す「波・水文字」などもありましたが、最も親しまれたのが鯉（滝を登る出世魚）や鯛（めでたい）でした"
         },
         "groundingChunkIndices": [
-          2
+          0,
+          7
         ]
       },
       {
         "segment": {
-          "startIndex": 1422,
-          "endIndex": 1552,
-          "text": "また、多くの人気ゲレンデがリフト待ちで混雑するなか、「リフト待ちほぼ0分」の穴場感を誇り"
+          "startIndex": 2835,
+          "endIndex": 3054,
+          "text": "飛騨のような山間部では川魚（ヤマメやイワナ）を模した素朴な彫り物も見られ、厳しい冬を囲炉裏端で乗り切る先人たちのユーモアと祈りが込められていました"
         },
         "groundingChunkIndices": [
-          5,
-          1
+          7
         ]
       },
       {
         "segment": {
-          "startIndex": 1422,
-          "endIndex": 1708,
-          "text": "また、多くの人気ゲレンデがリフト待ちで混雑するなか、「リフト待ちほぼ0分」の穴場感を誇り、毎週金曜日には大人1日リフト券が1,500円（通常期大人1日4,000円前後）という驚愕のサービス企画も行われています"
+          "startIndex": 3082,
+          "endIndex": 3364,
+          "text": "民俗学・民具研究（佐藤健一郎・田村善次郎『藁の力―民具の心と形』淡交社など）：自在鉤の横木に魚が使われる理由（水による火除け、瞼がなく眠らない見張り番）や、先端を神格化する信仰について解説"
         },
         "groundingChunkIndices": [
           0,
@@ -278,354 +324,433 @@
       },
       {
         "segment": {
-          "startIndex": 1736,
-          "endIndex": 1957,
-          "text": "ゲレンデの拠点である交流センター「Mプラザ」には天然温泉が直結していますが、その温泉施設の正式名称は神岡町ならではの「流葉温泉施設 ニュートリノ」です"
+          "startIndex": 3370,
+          "endIndex": 3553,
+          "text": "MCF JAPAN「自在鉤 - 囲炉裏を支える知恵」：火加減調整の機能美、小猿（横木）に込められた日本人の美意識と火除けの文化について記述"
         },
         "groundingChunkIndices": [
-          1
+          6
         ]
       },
       {
         "segment": {
-          "startIndex": 1960,
-          "endIndex": 2158,
-          "text": "スキー板を外してそのまま素粒子物理学の名を冠したジャグジーや露天風呂に直行できるという、世界で神岡にしかないユニークな体験ができます"
+          "startIndex": 4934,
+          "endIndex": 5169,
+          "text": "**西洋スノーシューとの比較**：平坦な雪原を歩く大型スノーシュー（重さ1.5〜2kg前後）は浮力が大きい反面、取り回しが重く急斜面や木々の生い茂る山林では引っかかります"
         },
         "groundingChunkIndices": [
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2207,
-          "endIndex": 2477,
-          "text": "最初から大規模なリゾートとして開発されたのではなく、発祥は昭和初期から戦後にかけて地元・西地区の青年たちが手弁当でスコップを振るい、山を切り拓いて作った手作りの「西スキー場」でした"
-        },
-        "groundingChunkIndices": [
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2480,
-          "endIndex": 2638,
-          "text": "昭和34（1959）年に町営スキー場として整備され、60年以上の歴史を刻みながら地域と熱心なファンに守られてきました"
-        },
-        "groundingChunkIndices": [
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2870,
-          "endIndex": 3158,
-          "text": "霊峰・御嶽山（標高3,067m）の裾野に位置する飛騨小坂（湯屋温泉・下島温泉）では、地下深くのマグマ活動から生じる二酸化炭素ガスが地下水に高圧で溶け込み、炭酸ガスをたっぷり含んだ状態で自噴するためです"
-        },
-        "groundingChunkIndices": [
-          6,
-          7,
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3201,
-          "endIndex": 3481,
-          "text": "日本の温泉法では「お湯1リットルあたり遊離炭酸（二酸化炭素）250ppm以上」で炭酸泉と認められますが、1,000ppmを超える「高濃度天然炭酸泉」は全国に数千ある温泉の中でもわずか「約0.5%」しか存在しません"
-        },
-        "groundingChunkIndices": [
-          6,
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3484,
-          "endIndex": 3749,
-          "text": "炭酸泉として有名な大分県長湯温泉の平均遊離炭酸濃度が約777ppmであるのに対し、飛騨小坂温泉郷（湯屋・下島）の平均は1,237ppm、日帰り施設「ひめしゃがの湯」の分析値は1,412ppmを記録しています"
-        },
-        "groundingChunkIndices": [
-          7,
+          8,
           9
         ]
       },
       {
         "segment": {
-          "startIndex": 3752,
-          "endIndex": 3870,
-          "text": "湯屋温泉の源泉の中には炭酸含有量7,000mg超という日本屈指の数値を誇るものもあります"
+          "startIndex": 5172,
+          "endIndex": 5361,
+          "text": "一方、木製の輪かんじきは重さ数百グラムと圧倒的に軽く、小回りが利き、傾斜地や藪の多い日本の山岳・豪雪地帯に完璧に適応しています"
         },
         "groundingChunkIndices": [
-          7
+          8,
+          9
         ]
       },
       {
         "segment": {
-          "startIndex": 3898,
-          "endIndex": 4000,
-          "text": "お湯に浸かるだけでなく、湧出口から直接「飲泉（飲むこと）」ができます"
+          "startIndex": 5384,
+          "endIndex": 5634,
+          "text": "輪かんじきは金属の釘やボルトを一切使わず、弾力のある1本の生木（クロモジやアオダモ、マンサクなど）を蒸気や熱湯で蒸して軟化させ、グッと丸く曲げて紐で縛り上げて作られます"
         },
         "groundingChunkIndices": [
-          6,
-          10
+          10,
+          11
         ]
       },
       {
         "segment": {
-          "startIndex": 4003,
-          "endIndex": 4150,
-          "text": "口に含むと鉄の風味とともにシュワシュワと炭酸が弾け、別名「天然サイダー泉」「ラムネ泉」と呼ばれます"
+          "startIndex": 5637,
+          "endIndex": 5922,
+          "text": "木が本来持っている繊維の強靭さとしなりがそのまま活かされており、この「木を蒸して曲げる」伝統技術は、飛騨高山を代表する「飛騨の曲木（まげき）家具」の高度な木工技術の文化的土台にも通じています"
         },
         "groundingChunkIndices": [
-          9,
+          10,
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5966,
+          "endIndex": 6287,
+          "text": "飛騨市内でも、かつて豪雪で知られた河合町の二ツ屋集落（現在は廃村）や古川町数河地区にはかんじき作りの名人がおり、雪質や用途（狩猟、炭焼き、日常歩行）に合わせて輪の大きさや爪（滑り止め）の形が細かく工夫されていました"
+        },
+        "groundingChunkIndices": [
+          8,
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6290,
+          "endIndex": 6494,
+          "text": "現在も飛騨市宮川町の「飛騨みやがわ考古民俗館」等に多彩な実物が保存展示されており、雪と闘い、雪と共に生きた飛騨人の知恵を今に伝えています"
+        },
+        "groundingChunkIndices": [
           8
         ]
       },
       {
         "segment": {
-          "startIndex": 4153,
-          "endIndex": 4390,
-          "text": "さらに地元の宿や飲食店では、この温泉水で米を炊いた「鉱泉粥」や、重曹と炭酸の力で豆腐の角がとろけて白濁スープになる「炭酸泉湯豆腐」といった絶品料理が味わえます"
+          "startIndex": 6522,
+          "endIndex": 6711,
+          "text": "飛騨市宮川振興事務所・飛騨みやがわ考古民俗館資料：豪雪地帯（旧宮川村・河合村など）における輪かんじき等の積雪期用具の収集と記録"
         },
         "groundingChunkIndices": [
-          6,
-          7
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 4439,
-          "endIndex": 4640,
-          "text": "約400年前（江戸時代）の古文書にも湯屋温泉が「服用の湯（胃薬の湯）」として記録されており、古くから胃腸を整える薬湯として飲まれてきました"
+          "startIndex": 6717,
+          "endIndex": 6918,
+          "text": "飛騨産業・岐阜県生活技術研究所「木材の曲木技術研究」：木材を高含水率・高熱状態で軟化させ、繊維を壊さずに曲げる伝統技術と力学特性の解説"
         },
         "groundingChunkIndices": [
-          6,
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4643,
-          "endIndex": 4823,
-          "text": "一方、下流の下島温泉は切り傷への治癒力から「傷湯」と呼ばれ、御嶽信仰の山岳修験者や旅人の傷を癒やす湯治場として栄えました"
-        },
-        "groundingChunkIndices": [
-          7,
-          10
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5049,
-          "endIndex": 5439,
-          "text": "一般的な寿司のように米酢などの酸味料で味付けをするのではなく、炊いたご飯に「米麹」、塩漬けの魚（鱒など）、大根や人参などの冬野菜を混ぜ合わせ、樽に漬け込んで「乳酸発酵」させることで、天然の爽快な酸味とうま味を生み出しているためです（「飯寿司（いずし）」の一種）"
-        },
-        "groundingChunkIndices": [
-          11,
+          10,
           12
         ]
       },
       {
         "segment": {
-          "startIndex": 5482,
-          "endIndex": 5708,
-          "text": "握り寿司やちらし寿司のようにすぐ食べるものではなく、重石を乗せて「半月から20日間（約2〜3週間）」じっくり寝かせることから「寝寿司（ねずし）」と呼ばれます"
+          "startIndex": 7369,
+          "endIndex": 7522,
+          "text": "すくう部分（つぼ）の内側に残された規則正しい鑿（ノミ）や鉋（カンナ）の彫り跡は、意図的な「機能美」です"
         },
         "groundingChunkIndices": [
-          11,
-          13
+          13,
+          14
         ]
       },
       {
         "segment": {
-          "startIndex": 5711,
-          "endIndex": 5830,
-          "text": "12月中旬に各家庭や工房で仕込みを始め、ちょうどお正月を迎える頃に食べ頃となります"
+          "startIndex": 7525,
+          "endIndex": 7807,
+          "text": "表面にあえて微細な凹凸を残すことで、煮物や汁物をすくう際に豆腐や里芋などの柔らかい具材が滑り落ちにくく、かつ金属のおたまのように具材を崩したり傷つけたりしない滑り止めの役目を果たしています"
         },
         "groundingChunkIndices": [
-          11,
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5833,
-          "endIndex": 5969,
-          "text": "下呂市馬瀬などで作られる伝統のねずしは、令和3年度に文化庁の「100年フード」にも認定されました"
-        },
-        "groundingChunkIndices": [
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5997,
-          "endIndex": 6387,
-          "text": "発酵寿司（なれずし）というと「独特の強烈な発酵臭があって人を選ぶ」という印象を持たれがちですが、ねずしはたっぷりの米麹による糖化酵素（甘味）と、飛騨の氷点下の冬の気候（低温発酵）が組み合わさるため、生臭さがなく、甘酸っぱくマイルドで爽やかな味わいに仕上がります"
-        },
-        "groundingChunkIndices": [
-          11,
-          12,
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6436,
-          "endIndex": 6619,
-          "text": "かつて雪に閉ざされ、新鮮な青果や生魚が手に入らなかった飛騨の冬を乗り切るための貴重な動物性タンパク質・ビタミン補給源でした"
-        },
-        "groundingChunkIndices": [
-          11,
+          15,
           14,
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7847,
+          "endIndex": 8019,
+          "text": "**年間生産数と衰退**：有道杓子の歴史は江戸時代に始まり、農閑期となる冬の貴重な現金収入源として集落総出で作られました"
+        },
+        "groundingChunkIndices": [
+          13,
           15
         ]
       },
       {
         "segment": {
-          "startIndex": 6622,
-          "endIndex": 6946,
-          "text": "日本海（富山湾）の塩マスを背負って飛騨街道の険しい峠を越えてきた「歩荷（ぼっか：荷担ぎ商人）」によって製法が伝播・定着したと伝えられ、お正月の祝い膳に欠かせない「晴れのご馳走（ごっつお）」として今に受け継がれています"
+          "startIndex": 8022,
+          "endIndex": 8149,
+          "text": "最盛期の明治時代にはなんと年間「約5万本」もの杓子が生産され、全国へ出荷されていました"
         },
         "groundingChunkIndices": [
-          11,
-          14,
-          12
+          15
         ]
       },
       {
         "segment": {
-          "startIndex": 7178,
-          "endIndex": 7346,
-          "text": "岩肌から染み出た水が冬の寒さで幾重にも凍りつき、巨大な氷柱となって青く垂れ下がる現象を地元で「青だる」と呼びます"
+          "startIndex": 8152,
+          "endIndex": 8356,
+          "text": "しかし戦後、安価な金属製レードルやプラスチック製品の台頭で激減し、昭和後期には有道集落そのものが過疎化により集団離村（廃村）となりました"
         },
         "groundingChunkIndices": [
-          16,
           17,
+          15
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8359,
+          "endIndex": 8464,
+          "text": "現在は地元の「有道しゃくし保存会」や若手職人の手で技術が守られています"
+        },
+        "groundingChunkIndices": [
+          13,
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8487,
+          "endIndex": 8619,
+          "text": "有道杓子は、飛騨名物「朴葉味噌」でも親しまれる「ホオノキ（朴の木）」の生木から作られます"
+        },
+        "groundingChunkIndices": [
+          17,
+          15
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8622,
+          "endIndex": 8775,
+          "text": "ホオノキは狂い（乾燥後の変形や割れ）が非常に少なく、刃当たりが柔らかい上、水に強く抗菌性に優れています"
+        },
+        "groundingChunkIndices": [
+          13,
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8778,
+          "endIndex": 8976,
+          "text": "ヤスリによる摩擦熱を嫌い、鋭利な「杓子鉋（曲がり鉋）」の刃物だけで削り上げるため、木の導管が潰れず、毛羽立たずに驚くほど長持ちします"
+        },
+        "groundingChunkIndices": [
+          17,
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9020,
+          "endIndex": 9203,
+          "text": "江戸時代、有道集落の寺社建築を手がけた大工・庄五郎が京都へ修行に出た際に技法を習得し、村人に伝えたのが始まりとされています"
+        },
+        "groundingChunkIndices": [
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9206,
+          "endIndex": 9536,
+          "text": "日本屈指の審美眼を持った随筆家・白洲正子が昭和期に飛騨を訪れた際、この名もなき山里の生活道具に心を奪われ、著書『日月抄』で「杓子の中の王者」と絶賛したことで、民藝運動の文脈とともに全国にその価値が知れ渡ることになりました"
+        },
+        "groundingChunkIndices": [
+          13,
+          15,
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9564,
+          "endIndex": 9795,
+          "text": "飛騨高山観光公式サイト（高山市商工観光部）「有道杓子（日本遺産構成文化財）」：久々野町有道地区の歴史、ホオノキの一本木手作り、道具の特長についての公的解説"
+        },
+        "groundingChunkIndices": [
+          13,
           18
         ]
       },
       {
         "segment": {
-          "startIndex": 7782,
-          "endIndex": 8012,
-          "text": "標高約1,000mに位置する奥飛騨温泉郷福地温泉では、12月下旬（例年12月24日頃）から翌年3月下旬まで、夕方17:00〜22:00にかけて温泉街のど真ん中でライトアップが行われます"
+          "startIndex": 9801,
+          "endIndex": 10014,
+          "text": "岐阜県立森林文化アカデミー「有道杓子づくり〜日本伝統のグリーンウッドワーク」：生木を割って刃物で削り出す工法と木工技術の文化的価値に関する報告"
+        },
+        "groundingChunkIndices": [
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10372,
+          "endIndex": 10498,
+          "text": "科学的な最大の理由は「燃焼時に水蒸気が出るか出ないか」と「遠赤外線の放射量」の差です"
         },
         "groundingChunkIndices": [
           19,
-          18
+          20
         ]
       },
       {
         "segment": {
-          "startIndex": 8204,
-          "endIndex": 8419,
-          "text": "実は天然の青だるができる場所は、福地温泉の上流・オソブ谷のさらに奥にある「福地壁」と呼ばれる約64万年前の巨大噴火の火砕流が露出した険しい岩壁です"
+          "startIndex": 10504,
+          "endIndex": 10669,
+          "text": "家庭用ガス（都市ガスやプロパン）は炭化水素化合物なので、燃えると酸素と結合して大量の水蒸気（水分）が発生します"
+        },
+        "groundingChunkIndices": [
+          19,
+          20
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10672,
+          "endIndex": 10825,
+          "text": "そのため、ガス火で焼くと食材が自分の水分と燃焼水蒸気で蒸された状態になり、皮がパリッとしにくくなります"
         },
         "groundingChunkIndices": [
           20,
-          17
+          21
         ]
       },
       {
         "segment": {
-          "startIndex": 8422,
-          "endIndex": 8569,
-          "text": "真冬は豪雪と険しい地形に阻まれるため、地元の人ですら現地に見に行くことができない「幻の絶景」でした"
+          "startIndex": 10828,
+          "endIndex": 11029,
+          "text": "一方、炭（木炭）は木を蒸し焼きにして不純物や水分をあらかじめ飛ばした「ほぼ純粋な炭素のかたまり」なので、燃えても水蒸気を一切出しません"
         },
         "groundingChunkIndices": [
-          17
+          19
         ]
       },
       {
         "segment": {
-          "startIndex": 8572,
-          "endIndex": 8878,
-          "text": "そこで、「この神秘的な自然美を温泉街を訪れた人たちに見てもらいたい」と、沢の水を温泉街の木々に丁寧に噴霧・散水し、人の手と自然の寒さの共同作業によって温泉街のバス停前に再現したのが現在の名物「青だる」です"
+          "startIndex": 11032,
+          "endIndex": 11137,
+          "text": "余分な水分を与えず、食材の表面をカラッと素早く焼き上げることができます"
         },
         "groundingChunkIndices": [
-          16,
-          17
+          19
         ]
       },
       {
         "segment": {
-          "startIndex": 8927,
-          "endIndex": 9002,
-          "text": "平安時代に村上天皇が湯治に訪れた伝説を持つ福地温泉"
+          "startIndex": 11177,
+          "endIndex": 11323,
+          "text": "**遠赤外線の放射量**：炭火が放射する電磁波（遠赤外線・近赤外線）の量は、ガス火の「約4倍」に達します"
         },
         "groundingChunkIndices": [
-          17
+          22,
+          19,
+          21
         ]
       },
       {
         "segment": {
-          "startIndex": 9005,
-          "endIndex": 9353,
-          "text": "昔は冬になると深い雪に閉ざされて人の往来が途絶えてしまう厳しい土地柄でしたが、「冬の猛烈な寒さ」というかつてのハンディキャップを逆手に取り、山奥の幻の絶景を再現することで、冬にこそ人が集まる奥飛騨屈指の観光イベントへと発展させました"
+          "startIndex": 11329,
+          "endIndex": 11523,
+          "text": "**温度と強火の遠火**：ガスコンロの炎は200〜250℃程度ですが、炭火の表面温度は300〜600℃、うちわで空気を送ると一気に1000℃近くまで達します"
         },
         "groundingChunkIndices": [
-          17,
-          18
+          19
         ]
       },
       {
         "segment": {
-          "startIndex": 9630,
-          "endIndex": 9759,
-          "text": "神岡町ならではの要素を取り入れた、この温泉施設のユニークな名称は次のうちどれでしょう？"
+          "startIndex": 11526,
+          "endIndex": 11670,
+          "text": "この強い熱放射があるからこそ、炎を直接当てずに遠ざけてじっくり焼く「強火の遠火」が可能になります"
         },
         "groundingChunkIndices": [
-          1
+          23,
+          19
         ]
       },
       {
         "segment": {
-          "startIndex": 9765,
-          "endIndex": 9805,
-          "text": "1. 流葉温泉施設 ニュートリノ"
+          "startIndex": 11789,
+          "endIndex": 11843,
+          "text": "と思われがちですが、実際は正反対です"
         },
         "groundingChunkIndices": [
-          1
+          19
         ]
       },
       {
         "segment": {
-          "startIndex": 9894,
-          "endIndex": 9933,
-          "text": "流葉温泉施設 ニュートリノ**"
+          "startIndex": 11846,
+          "endIndex": 12122,
+          "text": "強烈な遠赤外線が食材表面のタンパク質を瞬時に熱変性させて「旨味の膜（クラスト）」を張り、内側の水分や肉汁をぎゅっと閉じ込めて逃がさないため、中は驚くほどふっくらジューシーに仕上がります"
         },
         "groundingChunkIndices": [
-          1
+          23,
+          19
         ]
       },
       {
         "segment": {
-          "startIndex": 10190,
-          "endIndex": 10328,
-          "text": "ゲレンデ直結の温泉施設にも、町の誇りである「ニュートリノ」の名前がしっかりと掲げられています"
+          "startIndex": 12166,
+          "endIndex": 12322,
+          "text": "料理の世界で古くから伝わる極意「強火の遠火」は、まさに昔の日本の囲炉裏や七輪の炭火から生まれた経験則です"
         },
         "groundingChunkIndices": [
-          1
+          23,
+          19
         ]
       },
       {
         "segment": {
-          "startIndex": 10331,
-          "endIndex": 10490,
-          "text": "スキーやスノーボードを楽しんだ直後に「ニュートリノ温泉」に入って帰れるのは、日本中を探しても神岡町だけです"
+          "startIndex": 12325,
+          "endIndex": 12583,
+          "text": "炭から立ち上るほのかな煙（落ちた脂が炭で燻される煙）が食材にまとわりつくことで、ガス火では出せない独特の香ばしい燻煙香が生まれ、どこか懐かしく食欲をそそる風味に仕上がります"
         },
         "groundingChunkIndices": [
-          1
+          23,
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 12611,
+          "endIndex": 12824,
+          "text": "調理科学・熱源比較研究（大阪ガス / 日本調理科学会誌関連報文）：木炭燃焼における水蒸気非発生性と炭化水素ガス燃焼における水分生成反応の比較データ"
+        },
+        "groundingChunkIndices": [
+          19,
+          20
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 12830,
+          "endIndex": 13053,
+          "text": "プレコフーズ「焼鳥の焼きの基本と熱源」・七輪本舗「炭火料理がおいしいわけ」：炭火とガス火における遠赤外線放射量（約4倍）の物理的差異と輻射熱調理の科学"
+        },
+        "groundingChunkIndices": [
+          22,
+          23,
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 14029,
+          "endIndex": 14182,
+          "text": "魚には人間のようなまぶたがなく、常に目を開けているため、昔の人は「魚は寝ない生き物だ」と考えていました"
+        },
+        "groundingChunkIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 14185,
+          "endIndex": 14470,
+          "text": "そこから、「夜の間も居眠りせず、目を離さないで火の番をして火事を防いでくれる」「大切な囲炉裏の火種を絶やさないように見守ってくれる」という意味を込めて、自在鉤に魚を彫り込んだと言われています"
+        },
+        "groundingChunkIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 14476,
+          "endIndex": 14668,
+          "text": "ちなみに禅寺でお坊さんがポクポク叩く「木魚（もくぎょ）」も、同じく『魚のように眠らず修行に励め』という意味から魚の形をしています"
+        },
+        "groundingChunkIndices": [
+          2
         ]
       }
     ],
     "webSearchQueries": [
-      "奥飛騨 福地温泉 青だる なぜ青い",
-      "飛騨 郷土料理 ねずし 農林水産省",
-      "飛騨 流葉スキー場 パウダースノー 特徴",
-      "下呂 炭酸泉 飛騨 温泉 炭酸濃度 日本一"
+      "輪かんじき 飛騨 仕組み 歴史",
+      "囲炉裏 自在鉤 魚 理由",
+      "輪かんじき 飛騨 材料 木 曲げる",
+      "炭火 ガス火 違い 遠赤外線 水分",
+      "有道杓子 飛騨 特徴 歴史"
     ]
   }
 }
