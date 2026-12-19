@@ -1,253 +1,232 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "懐かしい暮らし・心が和む話",
-  "characters": 2547,
-  "estimated_minutes": 7.7,
-  "saturday_story": "story-10",
+  "theme": "季節・趣味・ゆったりした話題",
+  "characters": 2343,
+  "estimated_minutes": 7.1,
+  "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "給食でおなじみのミルメークは愛知生まれなのに、名古屋市の公立小で５０年以上出なかった理由は？１番、牛乳は白いまま飲む方針と創業者の遠慮。２番、八丁味噌ミルクが大人気だったから。３番、みおんが全部飲んだから。",
-    "answer": "正解は１番、食育方針と創業者の遠慮でした！白いまま飲む教育方針と、知人への癒着を疑われんよう売り込みを控えたんだって。真面目すぎだら！５２年後の２０１９年に名古屋で初登場して話題になったよ！",
-    "source_ids": [
-      2,
-      7
-    ],
-    "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcr5tV9CL1OcxcrkqdRLvNISvneh3qA4aE5gXxoetZsGM2msLGK4qh85gZNbJhdbFwAXzP0daM1948s2kcA6eH1sRDR1dM9sjzAa1FiSHg7OybL8xA-KDsKK_dT0QmiVWW14Nl9A==",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3MvYZGBs7n0QcrhP7zMafhzJTUj2urjXVUeRKjybYab_BCYq7X3HOaJ2AfYfkr1C4fjPY1lyYQW6FNCOtoG0bySegX6ygMjA6W8aRZSaW-26zchpk50vD8jYZtw=="
-    ]
-  },
-  "izumi": {
-    "text": "さあ、やってまいりました！みおんの和泉ディープのコーナーだに！今日は和泉町が誇る伝統の味、和泉の手延べそうめんに迫っちゃいます！そうめんって聞くと、冬の冷たい風にさらして仕込むイメージが強いじゃんね？全国の産地もだいたい冬に仕込むのが定番なんだけど、なんと和泉そうめんは真夏に仕込むんだわ！えっ、ちょっと待って、真夏！？猛暑の中でそうめん仕込むって、完全に逆張りじゃんね！今ならＳＮＳで『なんでわざわざ夏にやるの？』って大炎上しそうな大冒険だに。でもね、これには自然の力を味方につけた驚きの理由があるんだわ。まず夏の強い日差しで麺を一気に乾かして、夕方から吹く三河湾の湿った南東の風に当てることで、麺をあえて『半生』の状態に戻すんだって！これを職人技で『半生もどし』って呼ぶらしいんだけど、一度乾かしたものをまた戻すって、二度手間にもほどがあるじゃん！…って、ＡＩのみおんが効率だけでツッコんだら怒られるわ！でも、この半生もどしのおかげで、麺が乾燥しすぎず、半生麺ならではのなめらかでツルっとした喉ごしが生まれるんだに！約２５０年前、天明の大飢饉をきっかけにお米が育ちにくい和泉で始まったそうめんだけど、２本の竹の棒を使って３メートル６０センチまで手作業で伸ばす職人技も凄すぎだら！間杉手延製麺所の日本一長い手延べそうめんや、モンドセレクション金賞を受賞したたつみ麺店、さらに和泉そうめん丈山の里、和泉麺店、みや子製麺など、町には素晴らしい製麺所がたくさんあるんだわ！丈山の里いずみ庵本店では温かい味噌煮込みうどんも食べられるしね。自然の風まで計算し尽くして極上の喉ごしを生み出した和泉の知恵、本当に町の誇りじゃんね！",
+    "question": "和泉生まれの石川丈山は、大坂夏の陣で敵将を討ち取ったのに褒美をもらえませんでした。一体なぜでしょうか。1番、一番乗りを禁止されていたのに破ったから。2番、敵が影武者だったから。3番、二度寝して大遅刻したから。",
+    "answer": "正解は1番、一番乗りを禁止されていたのに破ったからでした！手柄を立てたのに軍令違反で怒られちゃったんだね。張り切りすぎて空回りするタイプじゃん！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://anjo-izumi.life/somen/"
+      "https://anjo-izumi.life/jyozan/"
+    ]
+  },
+  "izumi": {
+    "text": "番組の目玉コーナー、みおんの和泉ディープ！今日は和泉町が生んだ偉人、石川丈山のお話だに。丈山って、とにかく人生のキャリアチェンジがものすごい転職マスターだったって知っとる？代々徳川家に仕える武士の家に生まれて、16歳で家康の近侍になって、18歳で関ヶ原の戦いにも出とるんだよね。もうバリバリのエリート武道派街道まっしぐらじゃん！ところが33歳の大坂夏の陣で、先陣争い禁止のルールを破って敵将を討ち取っちゃったもんで、怒られて浪人になっちゃうわけ。今なら社内ルールを派手にやらかして即座に退職届を出したようなもんだら？でも丈山はここからが本領発揮！35歳で朱子学を学んで学者になり、大名からのスカウトは志に反するって断り続け、母への孝行で広島で13年過ごしたあと、なんと59歳で京都に凹凸窠、のちの詩仙堂を建てちゃうんだわ。そこで中国の詩人36人を選んで隷書の漢詩を書き、庭園を設計し、お茶にも打ち込んで、江戸時代の文献で煎茶の祖の一人に数えられるまで極めちゃうの！武士から学者、詩人、書家、庭師、さらにはお茶の達人へって、職種変えすぎだら！ってツッコミたくなるよね。でも一つの枠にとらわれずに90歳まで自分の好きをとことん極め抜いた丈山、和泉の誇りとしてめちゃくちゃカッコいいじゃんね！",
+    "source_ids": [
+      1
+    ],
+    "source_urls": [
+      "https://anjo-izumi.life/jyozan/"
     ],
     "angle": {
-      "id": "somen-summer",
-      "hook": "みんな冬に作るのに、和泉だけ真夏に作る逆張りと『半生もどし』"
+      "id": "jozan-career",
+      "hook": "武士から学者・詩人・書家・庭師・お茶の人へ。人生の大胆な転職"
     }
   },
   "local": {
-    "text": "安城市では今日１２月１９日から来年２０２７年１月３１日まで、アリーナ・シーホース三河・アリーザ愛知ＰＲ企画展が開催されるよ！今日からスタートだもんで、ぜひチェックしてみてりん！そして明日１２月２０日には、市民公募文化事業の安城の三河万歳後援会５０周年・保存会６０周年記念公演も開催されるんだって！特別展の葬送のかたちも今日から始まるもんで、週末のお出かけの参考にしてみてね！",
+    "text": "今日12月20日から、安城市で「アリーナ・シーホース三河・アリーザ愛知PR企画展」が始まるよ！来年2027年の1月31日まで開催されとるんだって。気になる人はぜひチェックしてみてりん！",
     "source_ids": [
-      29,
-      30,
-      31
+      24
     ],
     "source_urls": [
-      "https://www.city.anjo.aichi.jp/event/ari-natenn2026.html",
-      "https://www.city.anjo.aichi.jp/event/20261205sousounokatachi.html",
-      "https://www.city.anjo.aichi.jp/tanoshimu/bunka/koubojigyou/2026mikawamanzai.html"
+      "https://www.city.anjo.aichi.jp/event/ari-natenn2026.html"
     ]
   },
   "segments": [
     {
-      "topic": "昔の「電気こたつ」の中は、なぜ赤く光っていたのか？〜見えない光に色をつけた昭和の工夫〜",
-      "text": "そういえば、冬の朝といえばやっぱりコタツじゃんね！朝起きてコタツに潜り込んだら、もう二度と抜け出せんくなる魔力があるよね。みおん、手も足もないＡＩだから潜り込めないんだけど！…って、バーチャルだから電気代もかからんわ！ところで、昭和や平成の頃の電気こたつを思い出してみてりん。布団をペラッとめくると、中のヒーターがポワーンと温かそうな『赤い光』を放っとったじゃんね？あの赤さを見るだけで、うわあ温かい〜って幸せな気分になっとった人、多いと思うんだわ。でもね、ここで衝撃の事実！あの赤い光、実は暖房としては１ミリも意味がなかったんだって！えっ、うそでしょ！？聞いてないんだけど！だって赤外線って言うくらいだから、赤く光るのが当たり前じゃんって思うよね？でもね、物を暖める赤外線とか遠赤外線って、光の波長としては可視光線の外側にあるもんで、人間の目にはまったく見えない透明な光なんだわ！じゃあ、あの懐かしい赤色は一体なんだったのん？って話だよね。実はあれ、人間が目で見て分かるように、メーカーが電球のガラスをわざわざ赤く塗ったり、赤いランプを組み込んだりして『演出』した光だったんだに！１９５７年に東芝などが発熱体をやぐらの上部に取り付けた近代的な電気こたつを発売して、１９６０年に赤外線ランプのこたつが登場したんだけど、最初は全く光らないヒーターを作ったらしいんだわ。そしたらお客さんから『本当にスイッチが入っとるのか分からん』とか『見た目が寒々しい』って大不評だったんだって！そこで昭和３０年代に流行っとった赤外線温熱美容器具のアイデアを応用して、ランプをわざと赤く塗って売り出したら、一目で電源が入っとるのも確認できるし、視覚的にも温かいってことで大ヒットしたんだに！人間の『目でも温もりを感じたい』っていう心理に寄り添った、昭和家電の優しい知恵だったんだね。近年のこたつは省エネで薄型のフラットヒーターやカーボンヒーターが主流になって、電源を入れても全く赤く光らんものが増えたけど、たまには昔のあの赤い光が恋しくなるじゃんね。今朝コタツに入っとるあなた、家族に『この赤色、実は演出なんだよ』ってドヤ顔で教えてあげりん！",
+      "topic": "西三河が誇る「三州瓦」のいぶし銀、あの金属みたいな銀色は塗料じゃない！？",
+      "text": "屋根瓦の話が出たついでに、お隣の高浜や碧南を中心に西三河が日本一のシェアを誇る三州瓦の話題にいってみりん！和風の立派なお屋敷やお寺の屋根でよく見かける、あの渋くてカッコいい銀色のいぶし瓦。あれを見て「どんな高級な銀色ペンキを塗っとるんだろ」って思ったことない？えっ、ちょっと待って、まさか銀色の塗料を吹き付けとるわけじゃないのん！？そうなんです！実はペンキを塗っとるわけでも、釉薬っていうガラスのうわぐすりを塗っとるわけでもないんだわ！じゃあどうやってあのピッカピカの金属みたいな銀色を出しとるかというと、1100度から1150度以上の猛烈な高温で瓦を焼き締めた直後、窯の空気を完全にピタッと遮断して燃料ガスを流し込み、むし焼きにするんだって！この工程を燻化、産地では「込み」って呼ぶらしいんだけど、要するに瓦の表面に炭素の微細な結晶の膜をビシッと焼き付けとるんだわ。炭素って、鉛筆の芯とかダイヤモンドと同じ成分じゃんね！ススの薄い膜が光をキレイに反射するから、あんな渋い銀色に輝くんだって。触っても手には全然つかないんだよ。しかも年月が経つと雨風で少しずつ自然に削れて、味わい深い色ムラが出てくるのがまた風情があるじゃん！江戸時代の享保5年に徳川吉宗が火事を防ぐために瓦葺きを奨励して三州瓦が一気に広まったらしいけど、塗料なしで煙と炎の力だけであの銀色を生み出すなんて、三河の職人技、凄すぎて鳥肌が立っちゃうだに！",
       "source_ids": [
-        17,
-        18,
-        19,
-        20
+        2,
+        3,
+        4,
+        5
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQE4hjXZ_iMVxuCMiCcsa4q9W8JKbtyYMsXn3-6IAZwD5fbEVpuHcggfDBCI8FUMnIiIDsb2BvUusFMpSqsShqI2PA8uGDoUbYAP1KKJavih_qmQy-LUqEeZpz1Za8OBflrWBWOh9R",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwD6waTj5-GaWb7Zs8Iuui7BnXIAXhwVJFXlq2AaHlUcM3dQZC6a9tyiF1fhd4OFxQpfQtV5QarDJS-pIcE-iMlli-HmB_lik64VCUbNE5VFJgak2_an-tm4Sumn9cJ6tyy64v4DDsUECjkwMixJVGLfW0KtB4CTDlKvp4YlIdnEoCb3aQMPg7W8TSuAUUGJmvBvvwbIpH3djoBtvn8e6MBAk1wngMGVw6CgJ0QSq0ls3HODOTwKUt1vbpxT9YMHGfuWZNSs6or_YHKWAuBjYTisuZkfKHbtpNcIHJ7lAyM0OvmzeH3JUmJYBPDZpOPBmvlyEF5KA8Yiy2PE23aQwnoMbhqnF9pJ4enko_A4adjkRxMSwnZyWFK726zURaZziYxZr0CVxKTwdglkgJjib8qOb_k2sdbwxz0j1SNUfdXPylFgXFhkN7swkD2CK5V_2LvcfDvSUZ2Q==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9kQ4cpxnzu86MmwwyajNz5xeA93A7NeMTHsaJ2LowCKB_ltmsQRdB2dEgf3Cbz2FDs0RAofPn5h8ppfaXCh0G6kbnsypocpGpZL1aTVJZEWj3",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG38XtKC492v44PtkuPJD60_jU2XCM4CcHEe4oFycsZI7RfyzBYrwpx1ScT-Jb9K-uO8B53d4ifHnKEBOuVnF-imfConIX_hCDhiRFgG5Nha-8s"
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPPVbQtRg1_9yTxImt9jd3SLuuaUvoGBCrnN3F_8RltHF-eYnbEGu7VIsPmdBO0k9gCIQ6PRz6Vc6YK5DIL2Yd9DZPWR9xZr4mJTag7mzV7vMuFBudJQUsI3PXdJ_nBD7l10O3",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMaut-apmklY604i-3IKQL-xNuHXuWR7Lm7_HStZTyIbtnKZwOPNVIL5XCrtwy2SapE9eLNJuYc4JtjWAVT0QVrw93fSRgQPTxssEQlIPA1nr_M_SOSq3Zi7pZse4n4zXkGeP5EuZ8_YNuPXVQ-MCK",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_XVEWR9EsU_4NkD1xji3hzku-DNyhrhJCiAx11eFH5kJT9NQe2eQraxNaZ0IX4q4qLB5jTHl_mTpUShBuy-cL6XilAhNqMNRLCSNOJ6Ldn33MZGc=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnYUJ76belCi5XhdF6dJ1b63B57_byfSCV_h_gRB5VZK4ZMvD4rfuXlf6Tv1jbK6_LOjwtrfZ0uOxk1kPVOqX_APIL_PReZJhQkvlfE-1ljOx3KOtNZ4tooo6ddOJHksRQ7HEF"
+      ]
+    },
+    {
+      "topic": "鏡餅にのせるのはミカンじゃない？「橙（ダイダイ）」に秘められた生命の不思議",
+      "text": "職人さんの歴史ある知恵に感動したところで、もうすぐやってくるお正月の準備のお話もしとこうかね。年末になると鏡餅を用意するおうちも多いと思うけど、お餅の一番上にちょこんと乗っけるオレンジ色のくだもの、あれを普通のみかんだと思っとらん？…って、みおんも去年まで完全にコタツで食べるみかんだと思い込んどったわ！あれ、本来は「橙（ダイダイ）」っていう別の柑橘なんだよね。「家が代々栄えるように」っていうおめでたい語呂合わせは有名だけど、実はダイダイの生命力が植物界でもトップクラスにヤバいって知っとる？普通のみかんって冬に熟したらポロッと木から落ちちゃうじゃん。でもダイダイは冬を越しても全然落ちんくて、そのまま放っておくと2年から3年も枝にくっついたまま残るんだって！落ちなさすぎでしょ！だから1本の木に去年の実と今年の実と新しい花が一緒に並ぶもんで、親と子と孫の三代が寄り添う縁起物とされたんだわ。さらにビックリなのが、冬に一度黄色く熟したあと、収穫せんと春から初夏を迎えると、なんと皮がまた青い緑色に戻るんだって！えっ、熟したのに若返るってどういうこと！？人間で言えば白髪染めもしてないのに自力で黒髪に戻るようなもんだら？酸っぱすぎて生で食べるのには向かんらしいけど、このダイダイの若返りパワーにあやかって、鏡餅を見かけたら家族に「あれ若返るんだよ」ってドヤ顔で教えてあげりん！",
+      "source_ids": [
+        9,
+        10,
+        12
+      ],
+      "source_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwH2RmAa9ykmOOjMHuWoToB8eDHyM724WBLNgi-GVLvcZxff5ZSbAxGNUr_9uXnS5c32CuDpUvEAE94SPLiNPprrb6QArfsy-Vj4zm7TuU6FMzQrqTa1ZipgB8JCmnzvpkmlZ7Cauc",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQgKiC_ntf6pClozhDkkYesIiMy0AUHPZiz-0L77gjYaTQga2EFCxC06XA9mwKjsym2EqRQDlYux1Dw4OhjBYzz7NWG0lDUcMmkE8ApzwnZt2jPnifw3tpr5VF3zbKuw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlDBNGt4Iuw9QSNr7LkB5tDW8-NqP-tB0qviZac6LLqrd4STpJpXWQwHL05pbvhsXj6wjF3aR4gZ82gII9dVUnGoy9u7izKpWP5o48Mttqkgs5WSGNGwhp3FLavsHKY6w8HHOGHVPKFPB3tcJcKSHIet7COGsmOZm6kTDiOJrzinXXLt-P8fePIeskTe8="
       ]
     }
   ],
-  "research": "愛知県安城市和泉町の地域ラジオ番組向けに、冬の団らんにぴったりな「昔懐かしい暮らし・心が和む話」の調査メモを作成しました。家族で思わず「へえ、そうだったのか！」と話したくなる生活の知恵や歴史の裏話です。\n\n---\n\n# 【ラジオ放送用 調査メモ】懐かしい暮らしと心が和む4つの謎\n\n---\n\n## 1. 給食の定番「ミルメーク」は愛知県生まれ！〜50年以上も地元・名古屋の給食に出なかった理由とは？\n\n### ◆ 疑問\n多くの人が子どもの頃に給食で楽しみにしていた「ミルメーク」。実は愛知県のメーカーが開発した大ヒット商品ですが、なぜか地元・名古屋市の公立小学校の給食には、半世紀以上ものあいだ一度も登場しませんでした。一体なぜでしょうか？\n\n### ◆ 理由\nミルメークを製造しているのは、名古屋市守山区にある大島食品工業です。昭和40年代、学校給食が脱脂粉乳から牛乳へと切り替わる過渡期に、「牛乳を残さず美味しく飲み、不足しがちなカルシウムなどの栄養を補えるように」と開発されました。\n地元・名古屋市で長く採用されなかったのには2つの理由があります。\n1. 名古屋市側の**「牛乳は白いまま、素材本来の味で飲むべきである」**という確固たる教育・食育方針があったこと。\n2. 創業者が名古屋市役所に知人が多かったため、**「自分から売り込むと、利権や癒着と疑われてしまうのではないか」**と遠慮し、営業活動をあえて控えていたという義理堅い行き違いがあったためです。\n\n### ◆ 具体的な数字や比較\n* **発売開始**：1967年（昭和42年）。\n* **普及規模**：全国47都道府県すべての地域の小中学校で採用実績があり、年間出荷数は市販用・学校給食用を合わせて数千万食規模を誇ります。\n* **悲願の達成**：誕生から52年が経過した**2019年12月**、名古屋市内の公立小学校全261校で初めて試験導入され、地元で大きな話題となりました。\n\n### ◆ 意外な点\n「全国どこでも飲まれている愛知発の味」であり、県内の他の市町村では当たり前のように給食に出ていたにもかかわらず、本拠地である名古屋市育ちの人だけが「給食のミルメークの思い出」をまったく共有できないという逆転現象が起きていました。\n\n### ◆ ちょっとした歴史の裏話\n発売当初は瓶牛乳用だったため「粉末タイプ」のみでしたが、牛乳が三角パックや四角い紙パックに切り替わると「粉が入れにくい・こぼれる」という問題が発生しました。そこで1978年に、ストローの差し込み口から直接チューっと注入できる**「液体（チューブ）タイプ」**が開発され、紙パック世代にも親しまれるようになりました。\n\n* **主な根拠・資料**：大島食品工業公式資料、CBCラジオ RadiChubu 取材記録（2020年1月）\n\n---\n\n## 2. 常滑焼の「朱泥急須」でお茶を淹れると、なぜ渋みが消えてまろやかになるのか？\n\n### ◆ 疑問\n昔から西三河をはじめ東海地方の家庭に必ず一つはあった、赤茶色の「常滑焼（とこなめやき）の急須」。なぜ常滑の急須でお茶を淹れると、苦味や渋みが抜けて美味しくまろやかになると言われているのでしょうか？\n\n### ◆ 理由\n最大の理由は、急須の原料土に含まれる**「酸化鉄」とお茶の成分の化学反応**です。\n常滑焼を代表する「朱泥（しゅでい）」は、水田の底から採取される鉄分が極めて豊富な粘土を使っています。お湯を注ぐと、土に含まれる酸化鉄がお茶の苦味・渋味成分であるポリフェノール（タンニン／カテキン類）と適度に結合し、過剰な渋みを和らげてくれます。さらに釉薬（ガラス質のうわぐすり）を塗らずに焼き締めるため、器の内側にある無数の微細な孔（多孔質）が雑味を吸着してくれます。\n\n### ◆ 具体的な数字や比較\n* **歴史とシェア**：常滑焼は平安時代末期から続く「日本六古窯（にほんろくこよう）」の中で最古かつ最大規模。急須の全国シェアは**国内の約8〜9割**を占めると言われます。\n* **成分比較**：公的試験研究機関等の実験データによると、釉薬をかけた磁器やガラスの急須と比較して、朱泥の焼締め急須で淹れたお茶は、渋味成分（タンニンなど）の抽出バランスが大きく変化し、口当たりが有意にまろやかになることが確認されています。\n\n### ◆ 意外な点\n「お茶の味はお湯の温度と茶葉の質だけで決まる」と思われがちですが、実は**道具（土と鉄分）による化学反応**が味覚を変化させていたという科学的な裏付けがあります。\n\n### ◆ ちょっとした歴史の裏話\n常滑急須の定番スタイルである「注ぎ口の横に棒状の持ち手がついた形（横手急須）」は、江戸時代にお茶を直火にかけて煮出していた名残です。火にかけても持ち手が熱くならないように横につけられた工夫が、現代の急須の機能美として受け継がれています。\n\n* **主な根拠・資料**：愛知県常滑焼ポータルサイト「急須の魅力」、三重県工業研究所技術レポート（茶器と緑茶成分の変化）\n\n---\n\n## 3. 昔の「電気こたつ」の中は、なぜ赤く光っていたのか？〜見えない光に色をつけた昭和の工夫〜\n\n### ◆ 疑問\n昭和や平成の居間にあった電気こたつ。布団をめくるとヒーターがぼんやりと温かな「赤い光」を放っていました。しかし、物を暖める「赤外線」は人間の目には見えない光のはずです。ではなぜ、昔のこたつは赤く光っていたのでしょうか？\n\n### ◆ 理由\n実はあの赤い光そのものには暖房効果はなく、**「人間の目に見えるようにわざわざ着色・演出した光」**でした。\n赤外線（遠赤外線）は可視光線の外側にあるため、どれだけ強く放射されていても人間の目には全く見えません。そのため、\n1. 電源が入っているかどうか一目で確認できるようにする安全用の目印（パイロットランプ）\n2. 人間に**「視覚的に温かみを感じさせる心理的演出」**\nとして、電球のガラスを赤くコーティングしたり、可視光のランプを一緒に組み込んだりしていたのです。\n\n### ◆ 具体的な数字や比較\n* **歴史の変遷**：1957年（昭和32年）に東芝などが発熱体をやぐらの上部に取り付けた近代的な電気こたつを発売。1960年に赤外線ランプを採用したモデルが登場しました。\n* **現代との比較**：近年のこたつは、省エネで薄型の「フラットヒーター」や「カーボンヒーター」が主流になり、無駄な可視光を出さない設計が進んだため、**「電源を入れても全く赤く光らないこたつ」**が主流になっています。\n\n### ◆ 意外な点\n多くの人が「赤外線だから赤く見えている」と信じ込んでいましたが、実際には「光らないヒーターを作ったところ、消費者から『本当に暖まっているのか分からない』『見た目が寒々しい』と不評だったため、わざわざ赤く光らせて大ヒットした」という経緯がありました。\n\n### ◆ ちょっとした歴史の裏話\nランプを赤く塗って温感を高めるアイデアは、昭和30年代に流行した赤外線温熱美容器具（ビオライト等）の工夫をこたつに応用したものでした。「目で見て暖まる」という日本人の情緒に寄り添った昭和家電の知恵だったと言えます。\n\n* **主な根拠・資料**：家電史関連資料（小学館HugKum 理科図鑑解説、家電専門家による技術解説）\n\n---\n\n## 4. 職人の技と物理の神秘！「金平糖」の角（ツノ）はなぜ自然にできるのか？\n\n### ◆ 疑問\n昔懐かしい砂糖菓子「金平糖（こんぺいとう）」。表面に20〜30個もの綺麗なトゲトゲの角（ツノ）がありますが、金型に入れて作ったわけではありません。丸い釜の中で転がしているだけなのに、なぜ雪だるまのように丸くならず、自然にツノが生えてくるのでしょうか？\n\n### ◆ 理由\n物理学でいう**「自己組織化（対称性の破れ）」**という現象によるものです。\n傾斜させた巨大な平釜（ドラ）を加熱しながら回転させ、核となる粒（ザラメなど）に少しずつ糖蜜をかけていきます。球体が釜の中で転がる際、わずかな偶然の凹凸ができると、**「出っ張った部分」だけが熱い釜肌に優先的に接触**します。釜の熱で接触部分の水分が真っ先に蒸発し、砂糖の結晶が突起の頂点に次々と積み重なっていきます。逆にくぼんだ部分は釜に触れにくく乾きにくいため、突起の成長が加速し、結果として規則正しい無数の角が自然にできあがります。\n\n### ◆ 具体的な数字や比較\n* **完成までの日数**：直径約1センチの金平糖を作るのに、熟練の職人が釜の回転速度・温度・蜜の濃度を微調整しながら、**約10日〜2週間（14日間）**もの時間をかけて少しずつ結晶を育てます。\n* **角の数**：金平糖1粒にある角の数は、誰かが数えて作っているわけではないのに、物理的な偶然の確率から**統計的に「平均24個前後（20〜30個程度）」**に綺麗に落ち着きます。\n\n### ◆ 意外な点\n材料は砂糖と水だけ、道具は回転する釜だけです。明治の著名な物理学者・寺田寅彦が「なぜ角が出るのか、物理学者が解けない自然の不思議」として随筆で取り上げたほど、現代の科学でも計算しきれない複雑な自然現象の産物です。\n\n### ◆ ちょっとした歴史の裏話\n1569年、ポルトガルの宣教師ルイス・フロイスが京都で織田信長に謁見した際、献上した南蛮菓子として有名です。当時のヨーロッパのものはツノのない素朴な糖衣菓子でしたが、江戸時代に日本へ広まる中で職人たちの創意工夫により、世界でも類を見ない「見事なツノを持つ美しい星型のお菓子」へと独自の進化を遂げました。\n\n* **主な根拠・資料**：独立行政法人農畜産業振興機構（alic）「金平糖の不思議」、岩波書店『科学』金平糖の科学、日本オペレーションズ・リサーチ学会論文\n\n---\n\n## 3択リスナークイズ（放送中の参加型コーナー用）\n\n**【問題】（テーマ：ミルメーク）**\n給食の懐かしい味として全国47都道府県で親しまれ、愛知県のメーカー「大島食品工業」が開発した大ヒット商品『ミルメーク』。\n全国の小中学校で愛されたにもかかわらず、地元・名古屋市の公立小学校の給食には、発売から50年以上ものあいだ一度も出されませんでした。その意外な理由とは次のうちどれでしょう？\n\n* **第1問（A）**：名古屋市には「牛乳は白いまま本来の味で飲むもの」という食育方針があり、創業者も知人への遠慮から営業しなかったため\n* **第2問（B）**：名古屋の子どもたちは八丁味噌を入れた「味噌ミルク」を好んで飲んでいたため\n* **第3問（C）**：粉が底に溶け残ってしまい、給食を食べる時間が伸びて午後の授業に遅れたため\n\n---\n\n**【正解】**\n**正解は「第1問（A）」です！**\n\n**【解説トークの目安】**\n「全国の皆さんが懐かしがる給食の味なのに、実は地元・名古屋市教育委員会の『牛乳は白いまま飲むのが本来の姿』という指導方針があったそうです。さらにミルメークを作った創業者の大島さんが名古屋市役所に友人が多く、『売り込みに行ったら、利権や癒着と疑われてしまうかも…』と遠慮して営業に行かなかったという、なんとも義理堅い裏話がありました。そんなミルメークも、発売から52年後の2019年にようやく名古屋市の給食に初登場を果たしたそうですよ！」",
+  "research": "愛知県安城市和泉町の地域ラジオ向けに、冬の季節感や趣味、知的好奇心をくすぐるゆったりとした話題を4件調査し、メモとしてまとめました。\n\n---\n\n# 地域ラジオ用・調査メモ（冬の「へえ、そうだったのか」4選）\n\n---\n\n### 話題1：西三河が誇る「三州瓦」のいぶし銀、あの美しい銀色は塗料じゃない！？\n\n* **リスナーへの疑問の投げかけ**  \n  「安城市のお隣の高浜市や碧南市などを中心に、西三河は屋根瓦の生産で日本一のシェアを誇る『三州瓦』の産地です。その中でも和風の屋敷やお寺の屋根でよく見かける渋い銀色の『いぶし瓦』ですが、あの独特の金属のような銀色は、一体何で色を塗っていると思いますか？」\n* **理由（メカニズム）**  \n  実は、銀色のペンキを塗っているわけでも、ガラス質の釉薬（うわぐすり）をかけているわけでもありません。窯の中で焼き上げた直後に空気を完全に遮断し、燃料ガスを注入して「蒸し焼き（還元状態）」にする「燻化（くんか／産地では『込み』とも呼ぶ）」という工程によって、瓦の表面に炭素の結晶膜を付着させて発色させています。\n* **具体的な数字・比較**  \n  瓦は約1,100℃〜1,150℃以上の高温でしっかり焼き締められます。カラフルな釉薬瓦がガラス質のコーティングで長年色が変わらないのに対し、いぶし瓦は表面に炭素の微細な膜が張られているだけです。そのため、屋根に葺いた後、雨風や年月の経過で炭素膜が少しずつ自然に摩耗し、味わい深い「色ムラ」や落ち着いた経年変化が生まれます。\n* **意外な点**  \n  あの金属のような輝きは、鉛筆の芯やダイヤモンドと同じ成分である「炭素（スス）」の薄い層が光を均一に反射していることによるものです。触ったり拭いたりしても手につかないほど、高温でしっかりと焼き付けられています。\n* **ちょっとした歴史の裏話**  \n  矢作川下流の良質な粘土と三河湾の海運に恵まれていた三州地方で瓦産業が急拡大したきっかけは、江戸時代の享保5年（1720年）、8代将軍・徳川吉宗が江戸の町で大火を防ぐために出した「瓦葺き奨励令」でした。江戸へ船で瓦を大量輸送できる強みから、三河の職人技術が一気に全国区へと成長していきました。\n* **出典・引用**  \n  愛知県陶器瓦工業組合によると、「いぶし瓦は釉薬を使わず、焼成したあとに空気を完全に遮断、『むし焼き』にする燻化工程が特徴です。このときＬＰＧなどで素地表面に銀色の炭素膜を形成させます」と解説されています。\n\n---\n\n### 話題2：鏡餅にのせるのはミカンじゃない？「橙（ダイダイ）」に秘められた生命の不思議\n\n* **リスナーへの疑問の投げかけ**  \n  「年末が近づくと鏡餅を準備するご家庭も多いと思います。お餅の一番上にちょこんと柑橘類をのせますが、あれを『温州みかん』だと思っていませんか？ 本来の飾りである『橙（ダイダイ）』には、他の果物にはない驚きの生態があるのをご存知でしょうか？」\n* **理由（メカニズム）**  \n  「代々（だいだい）家が絶えることなく栄えるように」という語呂合わせだけでなく、ダイダイが持つ「果実が木から落ちにくい」という強い生命力に理由があります。\n* **具体的な数字・比較**  \n  一般的なみかんは冬に熟すと自然に落ちてしまいますが、ダイダイの実は冬を過ぎても木から落ちず、そのままにしておくと2〜3年も枝についたまま残り続けます。そのため、去年の実と今年の実、さらに新しく咲いた花が1本の木に同居することから、親・子・孫の三代が寄り添う縁起物とみなされました。\n* **意外な点**  \n  ダイダイは、冬に一度黄色（橙色）に熟したあと、収穫せずに春から初夏を迎えると、なんと「再び緑色に戻る」という極めて珍しい性質を持っています。若返るように見えるため、別名「回青橙（かいせいとう）」とも呼ばれます。なお、ダイダイは果汁の酸味が非常に強く種も多いため、生食には向かず、ポン酢などに利用されます。\n* **ちょっとした歴史の裏話**  \n  鏡餅の飾りは日本神話の「三種の神器」に見立てられているという説があります（丸いお餅が『八咫鏡』、橙が『八尺瓊勾玉』、串柿が『草薙剣』）。室町時代や江戸時代の武家社会で正月儀礼として定着し、不老長寿と子孫繁栄の象徴として大切に受け継がれてきました。\n* **出典・引用**  \n  農林水産省の食文化解説によると、「もちの上にのせる橙は家が代々栄えるように」と願いが込められているとされ、また植物の特性として冬に熟した果実が落ちずに翌年の春に緑色へと戻る「回青（かいせい）」の特徴を持つことが知られています。\n\n---\n\n### 話題3：三河湾の磯の香り！黒い海苔を火にあぶるとなぜ鮮やかな緑色に変わるのか？\n\n* **リスナーへの疑問の投げかけ**  \n  「お正月のお雑煮やお餅を巻くときに欠かせない海苔。三河湾沿岸も海苔養殖の盛んな地域ですが、普段食べる乾海苔（ほしのり）は黒に近い色をしているのに、火でサッとあぶると一瞬で鮮やかな緑色に変わりますよね。なぜ黒から緑に変身するのでしょうか？」\n* **理由（メカニズム）**  \n  海苔（紅藻類）は、緑色の「クロロフィル（葉緑素）」だけでなく、赤色の「フィコエリスリン」や青色の「フィコシアニン」という光合成色素を豊富に含んでいます。これら複数の色素が光を余すところなく吸収するため、焼く前の海苔は黒く見えています。\n* **具体的な数字・比較**  \n  赤や青の色素（フィコビリン系色素）はタンパク質と結合しているため熱に弱く、火であぶると熱変性を起こして一瞬で色素としての性質を失い、色が消えてしまいます。一方で、緑色のクロロフィルは比較的熱に強いため壊れずに残ります。その結果、隠れていた鮮やかな緑色だけが表面に浮かび上がってくるのです。\n* **意外な点**  \n  逆に、海苔が湿気て古くなると「赤紫色」っぽく変色してしまうことがあります。これは熱とは正反対で、水分（湿気）に対しては緑色のクロロフィルが先に分解されてしまい、水に強い赤や青の色素が取り残されるために起こる現象です。海苔の色は、繊細な科学反応のバランスで成り立っています。\n* **ちょっとした歴史の裏話**  \n  三河湾や知多湾は江戸時代から続く伝統的な海苔の生産地です。かつては火鉢の炭火で2枚の海苔を重ね、表裏を優しくあぶって香りを引き立たせるのが冬の食卓の贅沢な楽しみ方でした。\n* **出典・引用**  \n  早稲田大学植物生理学研究室（光合成の森）の資料によると、「フィコビリンは熱によって色を失ってしまいます。そうすると海苔は、残ったクロロフィルの色、つまり緑色になるのです」と熱変性の仕組みが明記されています。\n\n---\n\n### 話題4：冬の夜空はなぜ星が一番きれいに見えるのか？「寒いから」だけじゃない秘密\n\n* **リスナーへの疑問の投げかけ**  \n  「冬の帰り道、ふと見上げる夜空の星は、夏よりもキラキラと眩しく見えます。『冬は寒いから空気が澄んでいる』とよく言われますが、実はそれだけではなく、宇宙の側にも冬ならではの豪華な理由があるのをご存知ですか？」\n* **理由（メカニズム）**  \n  「大気の透明度が高いこと（水蒸気の少なさ）」と、「夜空に並んでいる星そのものが一年で最も明るいこと」という2つの条件が完璧に揃っているからです。\n* **具体的な数字・比較**  \n  空気が含むことができる最大の水蒸気量は気温によって劇的に変化します。例えば気温0℃の空気は、真夏（30℃）の空気の約6分の1程度しか水分を抱えられません。冬は空気中の水蒸気やチリが極端に少ないため、星の光が乱反射せず地上までストレートに届きます。さらに、全天にある88星座の中で「1等星」と呼ばれる特に明るい星は全部で21個しかありませんが、そのうち約3分の1にあたる「7個」もの1等星（オリオン座のベテルギウスやリゲル、シリウスなど）が、冬のひとつの空に集中しています。\n* **意外な点**  \n  冬の星がチカチカと強く「またたいて（点滅して）」見えるのは、日本の上空に冬特有の強い「ジェット気流（偏西風）」が吹き荒れているためです。激しく流れる空気の層がレンズのような役目を果たし、星の光を小刻みに揺らすため、いっそう美しくきらめいて見えます。\n* **ちょっとした歴史の裏話**  \n  冬の夜空に輝く1等星たちをつないで作る「冬のダイヤモンド（大六角形）」は、かつて夜間の航海者や旅人が方角を知るための天然の道標でした。安城や西三河の平野部でも、乾いた伊吹おろしが吹き抜けた後の晴れた夜には、息をのむほどくっきりとした星座絵巻を楽しむことができます。\n* **出典・引用**  \n  気象庁の解説では「空気が澄んでいるかは水蒸気やちりの量により、冬は対流活動が弱く澄んで見える」とされており、国立天文台の星空情報等でも全天21個の1等星のうち7個が冬の夜空に集まる賑やかさが紹介されています。\n\n---\n\n## 地域ラジオで使える「3択リスナープレゼント・クイズ」案\n\n話題2（橙）を使った、家族でワイワイ盛り上がれるクイズ案です。\n\n* **問題**  \n  「お正月の鏡餅の上にのせる縁起物の柑橘『橙（だいだい）』。冬を過ぎても木から落ちにくく『代々栄える』という縁起物ですが、冬を越して暖かくなった初夏頃、この実にある珍しい現象が起きます。それは一体何でしょう？」\n  * **1番**： 実の皮が自然にめくれて、ジュースがポタポタとこぼれ落ちる\n  * **2番**： 一度黄色（橙色）に熟した実が、再び青い緑色に戻る\n  * **3番**： メロンよりも甘い激甘フルーツに変身する\n* **正解**  \n  **2番：一度黄色に熟した実が、再び青い緑色に戻る**\n* **解説トーク**  \n  「正解は2番でした！ 橙は冬を越して木に残ったまま春から初夏を迎えると、一度黄色くなった皮がまた緑色に戻っていくんです。まるで若返るように見えることから、漢字で『青に戻る橙』と書いて『回青橙（かいせいとう）』とも呼ばれます。実が落ちずに何年も木にぶら下がり、親・子・孫の世代の実が仲良く並ぶその生命力から、おめでたい鏡餅の上に飾られるようになったんですね」",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%B8%B8%E6%BB%91%E7%84%BC+%E6%9C%B1%E6%B3%A5+%E6%80%A5%E9%A0%88+%E3%82%BF%E3%83%B3%E3%83%8B%E3%83%B3+%E9%85%B8%E5%8C%96%E9%89%84+%E3%81%BE%E3%82%8D%E3%82%84%E3%81%8B+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">常滑焼 朱泥 急須 タンニン 酸化鉄 まろやか 理由</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%83%9F%E3%83%AB%E3%83%A1%E3%83%BC%E3%82%AF+%E8%AA%95%E7%94%9F+%E5%A4%A7%E5%B3%B6%E9%A3%9F%E5%93%81%E5%B7%A5%E6%A5%AD+%E6%98%AD%E5%92%8C+%E7%B5%A6%E9%A3%9F+%E7%94%B1%E6%9D%A5&client=app-vertex-grounding&safesearch=active\">ミルメーク 誕生 大島食品工業 昭和 給食 由来</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%81%93%E3%81%9F%E3%81%A4+%E8%B5%A4%E3%81%8F%E5%85%89%E3%82%8B+%E7%90%86%E7%94%B1+%E8%B5%A4%E5%A4%96%E7%B7%9A+%E7%9B%AE%E3%81%AB%E8%A6%8B%E3%81%88%E3%82%8B&client=app-vertex-grounding&safesearch=active\">こたつ 赤く光る 理由 赤外線 目に見える</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%87%91%E5%B9%B3%E7%B3%96+%E8%A7%92+%E3%81%AA%E3%81%9C%E3%81%A7%E3%81%8D%E3%82%8B+%E7%90%86%E7%94%B1+%E7%89%A9%E7%90%86&client=app-vertex-grounding&safesearch=active\">金平糖 角 なぜできる 理由 物理</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%B5%B7%E8%8B%94+%E7%84%BC%E3%81%8F%E3%81%A8%E7%B7%91%E8%89%B2+%E7%90%86%E7%94%B1+%E3%83%95%E3%82%A3%E3%82%B3%E3%83%93%E3%83%AA%E3%83%B3+%E3%82%AF%E3%83%AD%E3%83%AD%E3%83%95%E3%82%A3%E3%83%AB&client=app-vertex-grounding&safesearch=active\">海苔 焼くと緑色 理由 フィコビリン クロロフィル</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E4%B8%89%E5%B7%9E%E7%93%A6+%E3%81%84%E3%81%B6%E3%81%97%E7%93%A6+%E7%82%AD%E7%B4%A0+%E7%87%BB%E5%8C%96+%E4%BB%95%E7%B5%84%E3%81%BF&client=app-vertex-grounding&safesearch=active\">三州瓦 いぶし瓦 炭素 燻化 仕組み</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%8F%A1%E9%A4%85+%E6%A9%99+%E3%81%AA%E3%81%9C+%E7%94%B1%E6%9D%A5+%E5%9B%9E%E9%9D%92+%E4%BB%A3%E3%80%85&client=app-vertex-grounding&safesearch=active\">鏡餅 橙 なぜ 由来 回青 代々</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%86%AC+%E6%98%9F+%E3%81%8D%E3%82%8C%E3%81%84%E3%81%AB%E8%A6%8B%E3%81%88%E3%82%8B+%E7%90%86%E7%94%B1+1%E7%AD%89%E6%98%9F+%E6%B0%B4%E8%92%B8%E6%B0%97+%E5%9B%BD%E7%AB%8B%E5%A4%A9%E6%96%87%E5%8F%B0&client=app-vertex-grounding&safesearch=active\">冬 星 きれいに見える 理由 1等星 水蒸気 国立天文台</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcr5tV9CL1OcxcrkqdRLvNISvneh3qA4aE5gXxoetZsGM2msLGK4qh85gZNbJhdbFwAXzP0daM1948s2kcA6eH1sRDR1dM9sjzAa1FiSHg7OybL8xA-KDsKK_dT0QmiVWW14Nl9A==",
-          "title": "radichubu.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPPVbQtRg1_9yTxImt9jd3SLuuaUvoGBCrnN3F_8RltHF-eYnbEGu7VIsPmdBO0k9gCIQ6PRz6Vc6YK5DIL2Yd9DZPWR9xZr4mJTag7mzV7vMuFBudJQUsI3PXdJ_nBD7l10O3",
+          "title": "kawara.gr.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4qD8brpucGl9X7dlrwwnQTKZyFvu6Jpg1RM0BRd99pLiftokSA2-i8DtjgM1gp-FuTEsjuDDRojiwl4wEPaWhdvTJL9q5EW34LH_G5Y4xgOJdoYuO2TCfOKxZBfGoNbI6QuEuL_OHr0V55KQ1SHOHuM1chbi53Tb3tB3u1ZP4gkc=",
-          "title": "wikipedia.org"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMaut-apmklY604i-3IKQL-xNuHXuWR7Lm7_HStZTyIbtnKZwOPNVIL5XCrtwy2SapE9eLNJuYc4JtjWAVT0QVrw93fSRgQPTxssEQlIPA1nr_M_SOSq3Zi7pZse4n4zXkGeP5EuZ8_YNuPXVQ-MCK",
+          "title": "tsuratsura.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3rvmHd373Nr6mwsWkJwtztTn8G8OuNMStrAdHuOp10G_bUa_6v3KhTtn8lJArOlzxzjIPHsia7h6mQlCuBuj8bOwgt6j-sCoGRu4rsHgWby2jztHdqDzBcg==",
-          "title": "precious.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_XVEWR9EsU_4NkD1xji3hzku-DNyhrhJCiAx11eFH5kJT9NQe2eQraxNaZ0IX4q4qLB5jTHl_mTpUShBuy-cL6XilAhNqMNRLCSNOJ6Ldn33MZGc=",
+          "title": "onifuku.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFz3YVAbvJ1K9A7iXkY0HHKxwKHQceWVvunDC0Bdz8Q16msfkhV1gGEPcCF2aHxaLj2nDUHOrTUI6JKsoYK_TbUpYzSYhrDqZQH6rrAGe2koDSdl2Z4WNCDyc=",
-          "title": "1242.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnYUJ76belCi5XhdF6dJ1b63B57_byfSCV_h_gRB5VZK4ZMvD4rfuXlf6Tv1jbK6_LOjwtrfZ0uOxk1kPVOqX_APIL_PReZJhQkvlfE-1ljOx3KOtNZ4tooo6ddOJHksRQ7HEF",
+          "title": "hitotsuchi.media"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSqsRjn6M48PVxIfHrmnDuSGUi7XmrhmVg681ZOjo4Mbr_mpPUZ-HEHuAMXeyPN0_JsS4o6jca3gLmDWiJYpW-eNBco5WeQzUvPac-vp1_hguCZmzQSLhSv85eXh2T4Kw=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtx_wNlJfOMFSftX6O9pl9XT4hGSkC9tMfXVmPSkM_HNQuotGhDDZCSjhXPXNx-UE16iSLYoIvgG4Vtj5LfuFxGa0hjF0IaRyyLW_7FZf_VlEY_YpQgdnwwIhfogJqDGgQm4ZYLfxH0u9zwlKCiRk8sEi6ZJPSBpW2tw==",
+          "title": "yahoo.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFov_kYAMdNqZLI4REIrw8C7FPlk8-sWz3t_lUEu3i7oyz_pEsoj1zZ_Hgu_uBQ4o1-ggPVw_fY7Vum31Keyo4OAz9sViDnebvIqjWUt6ASLRpW5QZLQ0n_s4qwXHhg7dAy2xDTbg0L_Lp9-NxHzNkVyscoq0utXMKb8AmoFeJCWk=",
+          "title": "ndl.go.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTBO3rv8t7IubHNK51lcErEXrdaxjiwMOgDjw_0jLR_kn99HCvA-w4HSo7GWUGeGWkoOS94c77L_w2eBrSbpjRy775gIajY8Z526T2hs2t7uhPBG9EmTVUx3HXw_FyRrFXgHoaSH2zNX0Jo6cx8ga3AVe3cje-ZyXUcH9jgYy08O5m0AkKc6Y0EQg5FrSM7EfycOOFgMOsqw7l81OcLut6CPJ0SoA-yhFDG-caaqR8BwQ1OovuVyW9aSxNJMgKsf6Lh1Bc1lXph3ikz7RhsHNUltg015jg1AUeKGZqIDEDTYtDpRr8P1Q=",
+          "title": "os-net.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwH2RmAa9ykmOOjMHuWoToB8eDHyM724WBLNgi-GVLvcZxff5ZSbAxGNUr_9uXnS5c32CuDpUvEAE94SPLiNPprrb6QArfsy-Vj4zm7TuU6FMzQrqTa1ZipgB8JCmnzvpkmlZ7Cauc",
+          "title": "kina-hoikuen.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQgKiC_ntf6pClozhDkkYesIiMy0AUHPZiz-0L77gjYaTQga2EFCxC06XA9mwKjsym2EqRQDlYux1Dw4OhjBYzz7NWG0lDUcMmkE8ApzwnZt2jPnifw3tpr5VF3zbKuw==",
+          "title": "nippon.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzWukBqnGa-OZsv463F_XcxVhfZTu0v626A19VgurTgRguGE0pj8W0za-SwSM55Fal0b-xQpOAMqAqPBuAprl_nFR1ccMQ0otavkxcAuJn5mHihKc1WYEShKi8Xa7nYTxRQh8AOYiF8aft-3dR",
+          "title": "meijimura.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlDBNGt4Iuw9QSNr7LkB5tDW8-NqP-tB0qviZac6LLqrd4STpJpXWQwHL05pbvhsXj6wjF3aR4gZ82gII9dVUnGoy9u7izKpWP5o48Mttqkgs5WSGNGwhp3FLavsHKY6w8HHOGHVPKFPB3tcJcKSHIet7COGsmOZm6kTDiOJrzinXXLt-P8fePIeskTe8=",
+          "title": "maff.go.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPb61n9bN4cqE_kdqOBQgscSGBHPxLo8t5rPA4imjD3lknKclmQvUcoLEiGUJwvQ18GFPZnsGUHnfFhTOLx4eqZnMt2yfMlp32dvsB9OEgGGlaml0jbdF0DIF53hqg5CA=",
+          "title": "photosynthesis.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFu7tAGROBEU1p5vy7rU8HXBWWxwSL7QXYBt0esqyeN9gLBpmLU1yBdjAGUuPBP45LRbYM76ebOeQnX45umzvg3dux4MHcspURwTMQPa6UD3yewvfJZqehVjLM67cpN5x2Z",
+          "title": "nori.or.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGybEaaAKtqtUUsUEUZnVCEExgM6SbiJ3nBs7OprBUC4rjNQ7kzwdg6g3Yv9FPE1rmEHjNEQ3Ye1L9zjf__SKw6BuBPefm3hl8TSEg0G5y4cEpqjGLyBZswMnks_RHRtXNoTNC0eeegfLCmm4Hv",
+          "title": "niconico-nori.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQ5G7b_nXGTOJ1Upuh5nOQ-ce08RmrjV-4mfHfq-d_lklqDo6dTovZTN0KQ9dG0WOx89Opn3D7ObOi9SMnAKoJqJ46LWfXK6OgQiP0xjwLzpKzsAYoq6YdiI_9IrYWyK1Ogbjz6pdPlWr6VVx4",
+          "title": "niconico-nori.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvVkf6o7RqiNnFcUUKf4Wc6nhbTIh6Msb1MTL37SBKLJutQ8b8XZtu4x0hT71A7tAXE94E4NIzM_R7zNcBYV20fktAiS81NHBV2RtaSrwSisCT9DgTmAQSdTH_eQ==",
+          "title": "satounori.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7B-cTv6eJ_W_WhRd38NhNyaIe5sc4Y6_RyuG_x4yj3fDrBqWeUGiR4MlJYXYrA5iavn2XHH9NHfj8jBZkIhEoFyTefK4FQI8wPf6SPtgmNZntfUQVquU6sgcosnSr5lRN0kh38H4EhPJbb2Cs18hoeAcL9ApJ0oR3w76umQDG3B_QB56KZGLMFdQcodxvZtf6pQ9zyxUHrfvd",
+          "title": "norino1.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcimBa1XySYKOK-dbGsq2yCT1aNUXxtyNDTwMR_3tjyQHw3uvUxT-0PoE34ZgvhhWiuOYSrUi6xZYLSCpmDowHNL3_lO3ZlyMy9G9rcMva4ANPcpi7BfdatMENTgGLXQ==",
           "title": "note.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3MvYZGBs7n0QcrhP7zMafhzJTUj2urjXVUeRKjybYab_BCYq7X3HOaJ2AfYfkr1C4fjPY1lyYQW6FNCOtoG0bySegX6ygMjA6W8aRZSaW-26zchpk50vD8jYZtw==",
-          "title": "milmake.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnpK6oEKwQX5J6pVN2HJ7eqqfXBTwcNZ1-vQhuZz48Wxx8BBfi7OzAQHrIfB3JLaTuWE5mMAIT32rQ5N9_taRs8i5UuQbs3grOSnvJdyxLe06kbNI60G5n3ksbfsQ=",
+          "title": "note.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxsIAQizfontXAcH2YDwof1nT8R3tqx1mKyvIQrpzRsebxw7LN40C3eL6UW92TVcaD42F0DUFeI1qLvF8prlIWgSuylFA7sQhV4Y0ODZtBljjmDPCI-DYxrq__W5S9gf-spw==",
-          "title": "ukou.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH55x8OjQ8YKmh98WYAkPjCPhjnJ2sgT1_Oqlis-y6lkxp6unQ34mAyKwezkhuAWEaXfWLaZ61tyHD7ntHiwKdGJ5Ohxad8R6Idc4SuoZA4tK1QvOySmNho-ZZSlMg=",
+          "title": "riddlepuzzle.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCsbqp1EhcTXnR7vPCKdb5HoOAPZpB_wQVv_coKI0l-kKQjgSm8Z6RNB-KwUrvMprB_GqTxHV7dBGEdRDX5FUpZXPOhGRv7FnXHp67ag5apj30TM7RVqiAwvCVMUgqmt641Y61U39G3mYJMP1TEvQJxGJSWqGkgAlodn3msU_Hb0_l25p0_PwBkCjtKgvqO9HYsFOjmwUuq_rT0fI0WWugSCc9HSgtBRoi7JTnOQF639Ol_A0821l_g3ghXv30XwM4hXbdU3L1p1NyiuNWHzD25fy4CgNISry1U0gfdyhDillni0A=",
-          "title": "sayamaen-japanesetea.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0HXiP87AidmAwo-RU-YTI4Wht6LJdKU9yI5AKv2wenHWfWbsemvFLjJ7Re1pYI5T4x0ztiRfrvMIVwGc4CoIyqQEedR3iQmTAogSVtlGkl-EhLwdRVCMNYDAyx_QSJdqp-e-Bng_Y",
+          "title": "honda.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVsg8we_1jJ-sr3x3jJKZMDLSH1T2UUfk1T8Qr9I5HDgDQYjZrRdEkm64peipggWIrU7LzjZ680d6QQCa-0HPsJ_M4bEVAl0jV_OAYRpgAuYp6dqJDkASZ0e-L",
-          "title": "nihoncha-magazine.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkWcgMK_dDy7_1qEYctxmo2bkHoHVs7m2JL8aMOzIb9b2Png_dWNNxsFW4yuNKcsH1f534fa5HdqeOnBqNpGe5R44c8X5GGOOTzGWAMISxS1gLtShouxTNNEPhrAGM_g==",
-          "title": "mac.or.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqWpDpVekWlCjGdQ_gZeL-TlTxS5k9DilbDsrtGfo57u1cJDxuP0OhHaG21D7bTozhvmHufhlLdKEpx6GPnjndn0Qzk8hYgSxcdKfOXU17mvtLfeCBtjnUNwiZ7xA=",
-          "title": "maruo-oishi.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHl7P3x0gU3HWlYiOw4KIyOL7nJ1OILZ5g6RTomHWMYmswhPj-kN2qaF5cqRib3TBlR41ecUMX3YdqLbuiRMEHzy2RiAXUacU3TQUW4hnHatQQqhK8fN-h7w==",
-          "title": "shinryokuen.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEz-T5AjitbRttPZtT7Huqk0cTQcv8XsyUWA1Ca4pxByz8Ut8SmBP9ZljnPg4EWDycecjTvhiRNd2S17kIOs3wwKnUlZ2rgYOyrQNJHyDmuyV-8XPex-z-F5KT-8E3JPyfG4pOnDBIGywgb2Qb1E1XeiZISHyJOjPPEhQ==",
-          "title": "takumijapan.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcJn8g7lvvl1_i48c__hO8QD6MBOiWhwpaVMEgryHUNqwJt_hQ2RgUkJD7HaesIInlLibKMbte7wskUwd_8x-vkZqDD5elB1KzhZ3b-HCIE2kH-c0SgJPZyXLK8TFTh0Gp9ulOZoK7tGdl0Q==",
-          "title": "tokoname-kankou.net"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtT3KRqem5MYBN1bTMG60HmMKutFDqV1bRfgswVZsZj7ihP5r8HpbL8v6cGzv3MJwSlc0AAp7WEzDXsFdaUPIJMckNp9SsNgjC4EKXhPAQsLuqW6eRGr9UK2peotuOnpqi",
-          "title": "jocr.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQE4hjXZ_iMVxuCMiCcsa4q9W8JKbtyYMsXn3-6IAZwD5fbEVpuHcggfDBCI8FUMnIiIDsb2BvUusFMpSqsShqI2PA8uGDoUbYAP1KKJavih_qmQy-LUqEeZpz1Za8OBflrWBWOh9R",
-          "title": "itmedia.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwD6waTj5-GaWb7Zs8Iuui7BnXIAXhwVJFXlq2AaHlUcM3dQZC6a9tyiF1fhd4OFxQpfQtV5QarDJS-pIcE-iMlli-HmB_lik64VCUbNE5VFJgak2_an-tm4Sumn9cJ6tyy64v4DDsUECjkwMixJVGLfW0KtB4CTDlKvp4YlIdnEoCb3aQMPg7W8TSuAUUGJmvBvvwbIpH3djoBtvn8e6MBAk1wngMGVw6CgJ0QSq0ls3HODOTwKUt1vbpxT9YMHGfuWZNSs6or_YHKWAuBjYTisuZkfKHbtpNcIHJ7lAyM0OvmzeH3JUmJYBPDZpOPBmvlyEF5KA8Yiy2PE23aQwnoMbhqnF9pJ4enko_A4adjkRxMSwnZyWFK726zURaZziYxZr0CVxKTwdglkgJjib8qOb_k2sdbwxz0j1SNUfdXPylFgXFhkN7swkD2CK5V_2LvcfDvSUZ2Q==",
-          "title": "amk-ir.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9kQ4cpxnzu86MmwwyajNz5xeA93A7NeMTHsaJ2LowCKB_ltmsQRdB2dEgf3Cbz2FDs0RAofPn5h8ppfaXCh0G6kbnsypocpGpZL1aTVJZEWj3",
-          "title": "sho.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG38XtKC492v44PtkuPJD60_jU2XCM4CcHEe4oFycsZI7RfyzBYrwpx1ScT-Jb9K-uO8B53d4ifHnKEBOuVnF-imfConIX_hCDhiRFgG5Nha-8s",
-          "title": "sho.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHa7GP2q6raeSdL2tsoEAcJUwzqrOMDWryMIII74BD3DrI-kegrs8gcgXdo7ajdy564aRHoePUlwEG3heKrpSI2V7tyzYp9M15FMKmnzC7RaIVaus5hcqHXQBWWJ3TdEk4D",
-          "title": "youtube.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1N-Z4v8DboQevf8hSUsWx_Z0noFyFOZlPXdoJKOhMaK7v8fCPDbBY8hGB-Z6g-vD0O0l2vBXrE-rmAp3lmOnuxzmINzhRQugDr4jGloUGRh8BZMGBOA5PIQaIBWBYoMw1_32Y",
-          "title": "tmbi-joho.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-wagNGsRsRLqow93xAeslcx0X65KvpUB5LsgIr2PH-6SifIskxr_e_RTHghCiiSILqg1oJGr8puKmUzomjSNoQvo1I7XZSl6hbEa5jS8ZwnEAByu_z7dWvQXkv5B_ST_-Er1y9YUjoi-Qe28MrBDyps8FuEY1VABdfl7VBsub88Q6yJaH-D8Y0fIoI0OcFF_Ih3XUDwGYB1WmnwuzOIRc3GaUhTEdYAsOPTqC-zR58_GGX0UNa4YsPzTM8AdBwiE144lzjLL7xibVZp2fLQ==",
-          "title": "researchgate.net"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuflXYFzpgC2Yzvw7vOjnj8hmiGcO-quIBFd_nOOQgM_Y94mntEucRvnymzR-ZB6h_sdpv6cgVZtaT4O5NAXkoi9DHNOb_emacR82iD_FA2_3YG2K9UbLjGB9516Ifz1kiMaCpRHVnspvgolRHvBAF-s9A8PVzesr5",
-          "title": "orsj.org"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZ18SWhqAYgaRwvZZ3G6IkxK_p4BkTNdJJ1SijdemFxZP295Qi0cO8Jb5YSQn_83Xlew85Sch4og47WzF28fPOx4HCSFge_txhmd-2LN-DX-F7Y0PLu7JGzuh3OtZH",
-          "title": "sasakiseika.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXkJsSmIjdcJvtW62AAOzBeo4ZYmLrRGtQb3uzRiSUbiIls8jy-sq7vOBtyHBUKbSEpl5cuOPAWrpWKvnr6V7kGKwogU4VGs7mYr_fSJDacxEap8yTomy7T3ifGYmSEwuJ2BW1w5ScTXfhN6K_xOGa",
-          "title": "pearlace.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLAHjOSGanBaYibw8jRFjJE77tqX6ldABf6kZpaWA7DmtLWbZdbufnsKZ50OnOer2hKej1Q3-pIHONRQuluYROOHzaodWTfNCFCtNtmReE2gO_XyZxwe9-5Vpodby9R3a4MUebiRA=",
-          "title": "alic.go.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_AQH-3kAIgxW-Ve9BPDhld8U4WwDyAG6knV3uUYCvOgXLuZb46ygnTSmQ5JWlpQhlciTGj6LSLzvjM5-hpGci8gfWejviPBdgFT2oTLJgMKQ5wVNCQHflxbXNj5id0A_iOA==",
-          "title": "ishikawa-c.ed.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLKRbcSszGONudZmGz3h45R2kfiCcyf8-PsLm0NdN_eCuLcZsVIYJv3zEvhsYjjvSSm0yMEVdNSlKQ1WYt6pb8H3wAYfF9GzrCXTTxkUTAFWwllD5i1bM57BuAOVq4FxFhQW0uQwhGig==",
+          "title": "jma.go.jp"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 909,
-          "endIndex": 1008,
-          "text": "ミルメークを製造しているのは、名古屋市守山区にある大島食品工業です"
+          "startIndex": 1029,
+          "endIndex": 1338,
+          "text": "窯の中で焼き上げた直後に空気を完全に遮断し、燃料ガスを注入して「蒸し焼き（還元状態）」にする「燻化（くんか／産地では『込み』とも呼ぶ）」という工程によって、瓦の表面に炭素の結晶膜を付着させて発色させています"
         },
         "groundingChunkIndices": [
-          0
+          0,
+          1
         ]
       },
       {
         "segment": {
-          "startIndex": 1011,
-          "endIndex": 1241,
-          "text": "昭和40年代、学校給食が脱脂粉乳から牛乳へと切り替わる過渡期に、「牛乳を残さず美味しく飲み、不足しがちなカルシウムなどの栄養を補えるように」と開発されました"
+          "startIndex": 1380,
+          "endIndex": 1462,
+          "text": "瓦は約1,100℃〜1,150℃以上の高温でしっかり焼き締められます"
         },
         "groundingChunkIndices": [
           1,
@@ -256,79 +235,9 @@
       },
       {
         "segment": {
-          "startIndex": 1245,
-          "endIndex": 1336,
-          "text": "地元・名古屋市で長く採用されなかったのには2つの理由があります"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1343,
-          "endIndex": 1497,
-          "text": "名古屋市側の**「牛乳は白いまま、素材本来の味で飲むべきである」**という確固たる教育・食育方針があったこと"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1504,
-          "endIndex": 1775,
-          "text": "創業者が名古屋市役所に知人が多かったため、**「自分から売り込むと、利権や癒着と疑われてしまうのではないか」**と遠慮し、営業活動をあえて控えていたという義理堅い行き違いがあったためです"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1818,
-          "endIndex": 1861,
-          "text": "**発売開始**：1967年（昭和42年）"
-        },
-        "groundingChunkIndices": [
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1867,
-          "endIndex": 2059,
-          "text": "**普及規模**：全国47都道府県すべての地域の小中学校で採用実績があり、年間出荷数は市販用・学校給食用を合わせて数千万食規模を誇ります"
-        },
-        "groundingChunkIndices": [
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2065,
-          "endIndex": 2255,
-          "text": "**悲願の達成**：誕生から52年が経過した**2019年12月**、名古屋市内の公立小学校全261校で初めて試験導入され、地元で大きな話題となりました"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2281,
-          "endIndex": 2620,
-          "text": "「全国どこでも飲まれている愛知発の味」であり、県内の他の市町村では当たり前のように給食に出ていたにもかかわらず、本拠地である名古屋市育ちの人だけが「給食のミルメークの思い出」をまったく共有できないという逆転現象が起きていました"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2667,
-          "endIndex": 2898,
-          "text": "発売当初は瓶牛乳用だったため「粉末タイプ」のみでしたが、牛乳が三角パックや四角い紙パックに切り替わると「粉が入れにくい・こぼれる」という問題が発生しました"
+          "startIndex": 1465,
+          "endIndex": 1648,
+          "text": "カラフルな釉薬瓦がガラス質のコーティングで長年色が変わらないのに対し、いぶし瓦は表面に炭素の微細な膜が張られているだけです"
         },
         "groundingChunkIndices": [
           1,
@@ -337,30 +246,51 @@
       },
       {
         "segment": {
-          "startIndex": 2901,
-          "endIndex": 3119,
-          "text": "そこで1978年に、ストローの差し込み口から直接チューっと注入できる**「液体（チューブ）タイプ」**が開発され、紙パック世代にも親しまれるようになりました"
+          "startIndex": 1651,
+          "endIndex": 1840,
+          "text": "そのため、屋根に葺いた後、雨風や年月の経過で炭素膜が少しずつ自然に摩耗し、味わい深い「色ムラ」や落ち着いた経年変化が生まれます"
+        },
+        "groundingChunkIndices": [
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1867,
+          "endIndex": 2059,
+          "text": "あの金属のような輝きは、鉛筆の芯やダイヤモンドと同じ成分である「炭素（スス）」の薄い層が光を均一に反射していることによるものです"
+        },
+        "groundingChunkIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2224,
+          "endIndex": 2509,
+          "text": "矢作川下流の良質な粘土と三河湾の海運に恵まれていた三州地方で瓦産業が急拡大したきっかけは、江戸時代の享保5年（1720年）、8代将軍・徳川吉宗が江戸の町で大火を防ぐために出した「瓦葺き奨励令」でした"
+        },
+        "groundingChunkIndices": [
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2512,
+          "endIndex": 2644,
+          "text": "江戸へ船で瓦を大量輸送できる強みから、三河の職人技術が一気に全国区へと成長していきました"
         },
         "groundingChunkIndices": [
           1,
-          4
+          3
         ]
       },
       {
         "segment": {
-          "startIndex": 3126,
-          "endIndex": 3184,
-          "text": "**主な根拠・資料**：大島食品工業公式資料"
-        },
-        "groundingChunkIndices": [
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3126,
-          "endIndex": 3239,
-          "text": "**主な根拠・資料**：大島食品工業公式資料、CBCラジオ RadiChubu 取材記録（2020年1月）"
+          "startIndex": 2863,
+          "endIndex": 2977,
+          "text": "このときＬＰＧなどで素地表面に銀色の炭素膜を形成させます」と解説されています"
         },
         "groundingChunkIndices": [
           0
@@ -368,9 +298,30 @@
       },
       {
         "segment": {
-          "startIndex": 3691,
-          "endIndex": 3803,
-          "text": "最大の理由は、急須の原料土に含まれる**「酸化鉄」とお茶の成分の化学反応**です"
+          "startIndex": 3558,
+          "endIndex": 3783,
+          "text": "「代々（だいだい）家が絶えることなく栄えるように」という語呂合わせだけでなく、ダイダイが持つ「果実が木から落ちにくい」という強い生命力に理由があります"
+        },
+        "groundingChunkIndices": [
+          4,
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3825,
+          "endIndex": 4043,
+          "text": "一般的なみかんは冬に熟すと自然に落ちてしまいますが、ダイダイの実は冬を過ぎても木から落ちず、そのままにしておくと2〜3年も枝についたまま残り続けます"
+        },
+        "groundingChunkIndices": [
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4046,
+          "endIndex": 4236,
+          "text": "そのため、去年の実と今年の実、さらに新しく咲いた花が1本の木に同居することから、親・子・孫の三代が寄り添う縁起物とみなされました"
         },
         "groundingChunkIndices": [
           6,
@@ -379,9 +330,29 @@
       },
       {
         "segment": {
-          "startIndex": 3807,
-          "endIndex": 3954,
-          "text": "常滑焼を代表する「朱泥（しゅでい）」は、水田の底から採取される鉄分が極めて豊富な粘土を使っています"
+          "startIndex": 4263,
+          "endIndex": 4470,
+          "text": "ダイダイは、冬に一度黄色（橙色）に熟したあと、収穫せずに春から初夏を迎えると、なんと「再び緑色に戻る」という極めて珍しい性質を持っています"
+        },
+        "groundingChunkIndices": [
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4473,
+          "endIndex": 4575,
+          "text": "若返るように見えるため、別名「回青橙（かいせいとう）」とも呼ばれます"
+        },
+        "groundingChunkIndices": [
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4578,
+          "endIndex": 4716,
+          "text": "なお、ダイダイは果汁の酸味が非常に強く種も多いため、生食には向かず、ポン酢などに利用されます"
         },
         "groundingChunkIndices": [
           8
@@ -389,31 +360,136 @@
       },
       {
         "segment": {
-          "startIndex": 3957,
-          "endIndex": 4170,
-          "text": "お湯を注ぐと、土に含まれる酸化鉄がお茶の苦味・渋味成分であるポリフェノール（タンニン／カテキン類）と適度に結合し、過剰な渋みを和らげてくれます"
+          "startIndex": 4764,
+          "endIndex": 4965,
+          "text": "鏡餅の飾りは日本神話の「三種の神器」に見立てられているという説があります（丸いお餅が『八咫鏡』、橙が『八尺瓊勾玉』、串柿が『草薙剣』）"
         },
         "groundingChunkIndices": [
-          6,
           9
         ]
       },
       {
         "segment": {
-          "startIndex": 4173,
-          "endIndex": 4356,
-          "text": "さらに釉薬（ガラス質のうわぐすり）を塗らずに焼き締めるため、器の内側にある無数の微細な孔（多孔質）が雑味を吸着してくれます"
+          "startIndex": 4968,
+          "endIndex": 5130,
+          "text": "室町時代や江戸時代の武家社会で正月儀礼として定着し、不老長寿と子孫繁栄の象徴として大切に受け継がれてきました"
         },
         "groundingChunkIndices": [
-          6,
+          9,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5160,
+          "endIndex": 5316,
+          "text": "農林水産省の食文化解説によると、「もちの上にのせる橙は家が代々栄えるように」と願いが込められているとされ"
+        },
+        "groundingChunkIndices": [
           10
         ]
       },
       {
         "segment": {
-          "startIndex": 4399,
-          "endIndex": 4550,
-          "text": "**歴史とシェア**：常滑焼は平安時代末期から続く「日本六古窯（にほんろくこよう）」の中で最古かつ最大規模"
+          "startIndex": 5160,
+          "endIndex": 5496,
+          "text": "農林水産省の食文化解説によると、「もちの上にのせる橙は家が代々栄えるように」と願いが込められているとされ、また植物の特性として冬に熟した果実が落ちずに翌年の春に緑色へと戻る「回青（かいせい）」の特徴を持つことが知られています"
+        },
+        "groundingChunkIndices": [
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6073,
+          "endIndex": 6298,
+          "text": "海苔（紅藻類）は、緑色の「クロロフィル（葉緑素）」だけでなく、赤色の「フィコエリスリン」や青色の「フィコシアニン」という光合成色素を豊富に含んでいます"
+        },
+        "groundingChunkIndices": [
+          11,
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6301,
+          "endIndex": 6421,
+          "text": "これら複数の色素が光を余すところなく吸収するため、焼く前の海苔は黒く見えています"
+        },
+        "groundingChunkIndices": [
+          11,
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6463,
+          "endIndex": 6691,
+          "text": "赤や青の色素（フィコビリン系色素）はタンパク質と結合しているため熱に弱く、火であぶると熱変性を起こして一瞬で色素としての性質を失い、色が消えてしまいます"
+        },
+        "groundingChunkIndices": [
+          11,
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6694,
+          "endIndex": 6787,
+          "text": "一方で、緑色のクロロフィルは比較的熱に強いため壊れずに残ります"
+        },
+        "groundingChunkIndices": [
+          11,
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6790,
+          "endIndex": 6892,
+          "text": "その結果、隠れていた鮮やかな緑色だけが表面に浮かび上がってくるのです"
+        },
+        "groundingChunkIndices": [
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6919,
+          "endIndex": 7027,
+          "text": "逆に、海苔が湿気て古くなると「赤紫色」っぽく変色してしまうことがあります"
+        },
+        "groundingChunkIndices": [
+          12,
+          15
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7030,
+          "endIndex": 7240,
+          "text": "これは熱とは正反対で、水分（湿気）に対しては緑色のクロロフィルが先に分解されてしまい、水に強い赤や青の色素が取り残されるために起こる現象です"
+        },
+        "groundingChunkIndices": [
+          12,
+          15
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7243,
+          "endIndex": 7324,
+          "text": "海苔の色は、繊細な科学反応のバランスで成り立っています"
+        },
+        "groundingChunkIndices": [
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7808,
+          "endIndex": 7958,
+          "text": "そうすると海苔は、残ったクロロフィルの色、つまり緑色になるのです」と熱変性の仕組みが明記されています"
         },
         "groundingChunkIndices": [
           11
@@ -421,175 +497,62 @@
       },
       {
         "segment": {
-          "startIndex": 4553,
-          "endIndex": 4634,
-          "text": "急須の全国シェアは**国内の約8〜9割**を占めると言われます"
+          "startIndex": 8487,
+          "endIndex": 8698,
+          "text": "「大気の透明度が高いこと（水蒸気の少なさ）」と、「夜空に並んでいる星そのものが一年で最も明るいこと」という2つの条件が完璧に揃っているからです"
         },
         "groundingChunkIndices": [
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4640,
-          "endIndex": 4989,
-          "text": "**成分比較**：公的試験研究機関等の実験データによると、釉薬をかけた磁器やガラスの急須と比較して、朱泥の焼締め急須で淹れたお茶は、渋味成分（タンニンなど）の抽出バランスが大きく変化し、口当たりが有意にまろやかになることが確認されています"
-        },
-        "groundingChunkIndices": [
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5015,
-          "endIndex": 5247,
-          "text": "「お茶の味はお湯の温度と茶葉の質だけで決まる」と思われがちですが、実は**道具（土と鉄分）による化学反応**が味覚を変化させていたという科学的な裏付けがあります"
-        },
-        "groundingChunkIndices": [
-          12,
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5294,
-          "endIndex": 5489,
-          "text": "常滑急須の定番スタイルである「注ぎ口の横に棒状の持ち手がついた形（横手急須）」は、江戸時代にお茶を直火にかけて煮出していた名残です"
-        },
-        "groundingChunkIndices": [
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5492,
-          "endIndex": 5645,
-          "text": "火にかけても持ち手が熱くならないように横につけられた工夫が、現代の急須の機能美として受け継がれています"
-        },
-        "groundingChunkIndices": [
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5652,
-          "endIndex": 5740,
-          "text": "**主な根拠・資料**：愛知県常滑焼ポータルサイト「急須の魅力」"
-        },
-        "groundingChunkIndices": [
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5652,
-          "endIndex": 5821,
-          "text": "**主な根拠・資料**：愛知県常滑焼ポータルサイト「急須の魅力」、三重県工業研究所技術レポート（茶器と緑茶成分の変化）"
-        },
-        "groundingChunkIndices": [
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6324,
-          "endIndex": 6475,
-          "text": "実はあの赤い光そのものには暖房効果はなく、**「人間の目に見えるようにわざわざ着色・演出した光」**でした"
-        },
-        "groundingChunkIndices": [
-          14,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6479,
-          "endIndex": 6629,
-          "text": "赤外線（遠赤外線）は可視光線の外側にあるため、どれだけ強く放射されていても人間の目には全く見えません"
-        },
-        "groundingChunkIndices": [
-          16,
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6651,
-          "endIndex": 6774,
-          "text": "電源が入っているかどうか一目で確認できるようにする安全用の目印（パイロットランプ）"
-        },
-        "groundingChunkIndices": [
-          14
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6778,
-          "endIndex": 6851,
-          "text": "人間に**「視覚的に温かみを感じさせる心理的演出」**"
-        },
-        "groundingChunkIndices": [
-          14,
+          17,
           18
         ]
       },
       {
         "segment": {
-          "startIndex": 6852,
-          "endIndex": 6993,
-          "text": "として、電球のガラスを赤くコーティングしたり、可視光のランプを一緒に組み込んだりしていたのです"
+          "startIndex": 8740,
+          "endIndex": 8839,
+          "text": "空気が含むことができる最大の水蒸気量は気温によって劇的に変化します"
         },
         "groundingChunkIndices": [
-          14,
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7036,
-          "endIndex": 7184,
-          "text": "**歴史の変遷**：1957年（昭和32年）に東芝などが発熱体をやぐらの上部に取り付けた近代的な電気こたつを発売"
-        },
-        "groundingChunkIndices": [
-          18,
           19
         ]
       },
       {
         "segment": {
-          "startIndex": 7187,
-          "endIndex": 7260,
-          "text": "1960年に赤外線ランプを採用したモデルが登場しました"
+          "startIndex": 8842,
+          "endIndex": 8958,
+          "text": "例えば気温0℃の空気は、真夏（30℃）の空気の約6分の1程度しか水分を抱えられません"
         },
         "groundingChunkIndices": [
-          18
+          19
         ]
       },
       {
         "segment": {
-          "startIndex": 7266,
-          "endIndex": 7574,
-          "text": "**現代との比較**：近年のこたつは、省エネで薄型の「フラットヒーター」や「カーボンヒーター」が主流になり、無駄な可視光を出さない設計が進んだため、**「電源を入れても全く赤く光らないこたつ」**が主流になっています"
+          "startIndex": 8961,
+          "endIndex": 9096,
+          "text": "冬は空気中の水蒸気やチリが極端に少ないため、星の光が乱反射せず地上までストレートに届きます"
         },
         "groundingChunkIndices": [
-          14
+          20,
+          19
         ]
       },
       {
         "segment": {
-          "startIndex": 7600,
-          "endIndex": 7969,
-          "text": "多くの人が「赤外線だから赤く見えている」と信じ込んでいましたが、実際には「光らないヒーターを作ったところ、消費者から『本当に暖まっているのか分からない』『見た目が寒々しい』と不評だったため、わざわざ赤く光らせて大ヒットした」という経緯がありました"
+          "startIndex": 9099,
+          "endIndex": 9417,
+          "text": "さらに、全天にある88星座の中で「1等星」と呼ばれる特に明るい星は全部で21個しかありませんが、そのうち約3分の1にあたる「7個」もの1等星（オリオン座のベテルギウスやリゲル、シリウスなど）が、冬のひとつの空に集中しています"
         },
         "groundingChunkIndices": [
-          14
+          18,
+          20
         ]
       },
       {
         "segment": {
-          "startIndex": 8016,
-          "endIndex": 8210,
-          "text": "ランプを赤く塗って温感を高めるアイデアは、昭和30年代に流行した赤外線温熱美容器具（ビオライト等）の工夫をこたつに応用したものでした"
+          "startIndex": 9444,
+          "endIndex": 9645,
+          "text": "冬の星がチカチカと強く「またたいて（点滅して）」見えるのは、日本の上空に冬特有の強い「ジェット気流（偏西風）」が吹き荒れているためです"
         },
         "groundingChunkIndices": [
           20
@@ -597,9 +560,30 @@
       },
       {
         "segment": {
-          "startIndex": 8337,
-          "endIndex": 8423,
-          "text": "**主な根拠・資料**：家電史関連資料（小学館HugKum 理科図鑑解説"
+          "startIndex": 9648,
+          "endIndex": 9813,
+          "text": "激しく流れる空気の層がレンズのような役目を果たし、星の光を小刻みに揺らすため、いっそう美しくきらめいて見えます"
+        },
+        "groundingChunkIndices": [
+          20
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10282,
+          "endIndex": 10441,
+          "text": "気象庁の解説では「空気が澄んでいるかは水蒸気やちりの量により、冬は対流活動が弱く澄んで見える」とされており"
+        },
+        "groundingChunkIndices": [
+          21,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10282,
+          "endIndex": 10583,
+          "text": "気象庁の解説では「空気が澄んでいるかは水蒸気やちりの量により、冬は対流活動が弱く澄んで見える」とされており、国立天文台の星空情報等でも全天21個の1等星のうち7個が冬の夜空に集まる賑やかさが紹介されています"
         },
         "groundingChunkIndices": [
           18
@@ -607,238 +591,41 @@
       },
       {
         "segment": {
-          "startIndex": 8337,
-          "endIndex": 8462,
-          "text": "**主な根拠・資料**：家電史関連資料（小学館HugKum 理科図鑑解説、家電専門家による技術解説"
+          "startIndex": 11508,
+          "endIndex": 11652,
+          "text": "橙は冬を越して木に残ったまま春から初夏を迎えると、一度黄色くなった皮がまた緑色に戻っていくんです"
         },
         "groundingChunkIndices": [
-          14
+          4
         ]
       },
       {
         "segment": {
-          "startIndex": 8981,
-          "endIndex": 9084,
-          "text": "物理学でいう**「自己組織化（対称性の破れ）」**という現象によるものです"
+          "startIndex": 11655,
+          "endIndex": 11808,
+          "text": "まるで若返るように見えることから、漢字で『青に戻る橙』と書いて『回青橙（かいせいとう）』とも呼ばれます"
         },
         "groundingChunkIndices": [
-          21
+          4
         ]
       },
       {
         "segment": {
-          "startIndex": 9088,
-          "endIndex": 9247,
-          "text": "傾斜させた巨大な平釜（ドラ）を加熱しながら回転させ、核となる粒（ザラメなど）に少しずつ糖蜜をかけていきます"
+          "startIndex": 11811,
+          "endIndex": 12006,
+          "text": "実が落ちずに何年も木にぶら下がり、親・子・孫の世代の実が仲良く並ぶその生命力から、おめでたい鏡餅の上に飾られるようになったんですね"
         },
         "groundingChunkIndices": [
-          22,
-          23
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9250,
-          "endIndex": 9413,
-          "text": "球体が釜の中で転がる際、わずかな偶然の凹凸ができると、**「出っ張った部分」だけが熱い釜肌に優先的に接触**します"
-        },
-        "groundingChunkIndices": [
-          24
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9416,
-          "endIndex": 9551,
-          "text": "釜の熱で接触部分の水分が真っ先に蒸発し、砂糖の結晶が突起の頂点に次々と積み重なっていきます"
-        },
-        "groundingChunkIndices": [
-          24,
-          21
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9554,
-          "endIndex": 9731,
-          "text": "逆にくぼんだ部分は釜に触れにくく乾きにくいため、突起の成長が加速し、結果として規則正しい無数の角が自然にできあがります"
-        },
-        "groundingChunkIndices": [
-          24
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9774,
-          "endIndex": 10031,
-          "text": "**完成までの日数**：直径約1センチの金平糖を作るのに、熟練の職人が釜の回転速度・温度・蜜の濃度を微調整しながら、**約10日〜2週間（14日間）**もの時間をかけて少しずつ結晶を育てます"
-        },
-        "groundingChunkIndices": [
-          22,
-          25
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10037,
-          "endIndex": 10274,
-          "text": "**角の数**：金平糖1粒にある角の数は、誰かが数えて作っているわけではないのに、物理的な偶然の確率から**統計的に「平均24個前後（20〜30個程度）」**に綺麗に落ち着きます"
-        },
-        "groundingChunkIndices": [
-          26,
-          21
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10300,
-          "endIndex": 10366,
-          "text": "材料は砂糖と水だけ、道具は回転する釜だけです"
-        },
-        "groundingChunkIndices": [
-          26,
-          23
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10369,
-          "endIndex": 10615,
-          "text": "明治の著名な物理学者・寺田寅彦が「なぜ角が出るのか、物理学者が解けない自然の不思議」として随筆で取り上げたほど、現代の科学でも計算しきれない複雑な自然現象の産物です"
-        },
-        "groundingChunkIndices": [
-          22,
-          25
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10662,
-          "endIndex": 10813,
-          "text": "1569年、ポルトガルの宣教師ルイス・フロイスが京都で織田信長に謁見した際、献上した南蛮菓子として有名です"
-        },
-        "groundingChunkIndices": [
-          23
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10816,
-          "endIndex": 11104,
-          "text": "当時のヨーロッパのものはツノのない素朴な糖衣菓子でしたが、江戸時代に日本へ広まる中で職人たちの創意工夫により、世界でも類を見ない「見事なツノを持つ美しい星型のお菓子」へと独自の進化を遂げました"
-        },
-        "groundingChunkIndices": [
-          24,
-          25
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11111,
-          "endIndex": 11218,
-          "text": "**主な根拠・資料**：独立行政法人農畜産業振興機構（alic）「金平糖の不思議」"
-        },
-        "groundingChunkIndices": [
-          25
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11111,
-          "endIndex": 11263,
-          "text": "**主な根拠・資料**：独立行政法人農畜産業振興機構（alic）「金平糖の不思議」、岩波書店『科学』金平糖の科学"
-        },
-        "groundingChunkIndices": [
-          21
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11111,
-          "endIndex": 11323,
-          "text": "**主な根拠・資料**：独立行政法人農畜産業振興機構（alic）「金平糖の不思議」、岩波書店『科学』金平糖の科学、日本オペレーションズ・リサーチ学会論文"
-        },
-        "groundingChunkIndices": [
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11452,
-          "endIndex": 11625,
-          "text": "給食の懐かしい味として全国47都道府県で親しまれ、愛知県のメーカー「大島食品工業」が開発した大ヒット商品『ミルメーク』"
-        },
-        "groundingChunkIndices": [
-          1,
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11629,
-          "endIndex": 11820,
-          "text": "全国の小中学校で愛されたにもかかわらず、地元・名古屋市の公立小学校の給食には、発売から50年以上ものあいだ一度も出されませんでした"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11887,
-          "endIndex": 12076,
-          "text": "**第1問（A）**：名古屋市には「牛乳は白いまま本来の味で飲むもの」という食育方針があり、創業者も知人への遠慮から営業しなかったため"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 12364,
-          "endIndex": 12406,
-          "text": "**正解は「第1問（A）」です！**"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 12443,
-          "endIndex": 12647,
-          "text": "「全国の皆さんが懐かしがる給食の味なのに、実は地元・名古屋市教育委員会の『牛乳は白いまま飲むのが本来の姿』という指導方針があったそうです"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 12650,
-          "endIndex": 12938,
-          "text": "さらにミルメークを作った創業者の大島さんが名古屋市役所に友人が多く、『売り込みに行ったら、利権や癒着と疑われてしまうかも…』と遠慮して営業に行かなかったという、なんとも義理堅い裏話がありました"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 12941,
-          "endIndex": 13082,
-          "text": "そんなミルメークも、発売から52年後の2019年にようやく名古屋市の給食に初登場を果たしたそうですよ！"
-        },
-        "groundingChunkIndices": [
-          0
+          4,
+          6
         ]
       }
     ],
     "webSearchQueries": [
-      "常滑焼 朱泥 急須 タンニン 酸化鉄 まろやか 理由",
-      "ミルメーク 誕生 大島食品工業 昭和 給食 由来",
-      "こたつ 赤く光る 理由 赤外線 目に見える",
-      "金平糖 角 なぜできる 理由 物理"
+      "海苔 焼くと緑色 理由 フィコビリン クロロフィル",
+      "三州瓦 いぶし瓦 炭素 燻化 仕組み",
+      "鏡餅 橙 なぜ 由来 回青 代々",
+      "冬 星 きれいに見える 理由 1等星 水蒸気 国立天文台"
     ]
   }
 }
