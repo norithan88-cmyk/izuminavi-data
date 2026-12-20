@@ -1,39 +1,39 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "懐かしい暮らし・心が和む話",
-  "characters": 1959,
-  "estimated_minutes": 5.9,
-  "saturday_story": "story-10",
+  "theme": "季節・趣味・ゆったりした話題",
+  "characters": 2345,
+  "estimated_minutes": 7.1,
+  "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "昔の囲炉裏の自在鉤に木彫りの魚がついている理由、火除けの他に魚のどんな特徴からでしょうか。1番、まぶたがなく眠らないように見えるから。2番、ウロコが小判に似ているから。3番、常に笑顔に見えるから。",
-    "answer": "正解は1番、まぶたがなく眠らないように見えるからでした！夜通し目を離さずに火の番をしてくれる見張り役なんだって。魚に夜勤を任せる先人の発想、めちゃくちゃ頼もしいやろー！",
+    "question": "飛騨の伝統工芸「一位一刀彫」のイチイの木。この立派な名前がついた理由は？1番、天皇即位の笏を献上したから。2番、武将が軍配を作ったから。3番、テストで1位を獲った木だから。",
+    "answer": "正解は1番の天皇即位の笏でした！位山の木目が美しすぎて最高位の正一位をもらったのが由来なんだって。3番の木がテストで1位は、AIのみおんでも受けないボケやさ！",
     "source_ids": [
-      8
+      2
     ],
     "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkvbb9LpM1YOoSy_YYB27Cr1tX7EwD3Fk8K1sSO2lW74Zhk64zHcOx9bVcKhVIlzklntCUs8C4Sshr8uXqw3mp-Oq1QEMfA-_1bw73P8VR4lwDqBfMw376w6fLiJYQUjAfh7ag0qc="
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNefLzmWAfo0rn-U3JnspXcqIC1i4RFCJI-xhMKY-vtNWimeZ4E0a3yz4cdKtfk9--dkeyJVq1pX_7GPgJvp5hZeOs3qOonvHrIV2LNpI7ghL2ANlgPS8vkrIhldfkVUd2K5Z-KPtxCGInNQ0Ze1ISB673vOXlxWFjx5T20muMF0PcKfksjTVc3g=="
     ]
   },
   "izumi": {
-    "text": "神岡の歴史を深掘りする「みおんの神岡ディープ」！今日のテーマは、かつて宿場町として大にぎわいだった「船津」だよ。神岡といえば鉱山の町ってイメージが強いけど、江戸時代の神岡はなんと幕府の直轄地、天領だったんだよね。その中心地だった船津は、飛騨街道の宿場町として人の行き交う大人気スポットだったの！越中へ抜ける道として、商人や旅人、いろんな荷物を運ぶ人たちでごった返していたんだって。今で言うなら、みんなが立ち寄る超人気パーキングエリアか、乗り換えの一大ターミナル駅みたいな感じやさ！街道沿いには宿がずらりと並んで、夜になれば旅人たちが今日あった出来事を語り合ったり、お酒を飲んで旅の疲れを癒やしたりしとったんやろね。戦国時代は江馬氏の城下町、そのあとは金森氏の領地になって鉱山開発が進められた神岡だけど、この船津の宿場町のにぎわいが、のちに町が大きく発展していくパワーの土台になったんだよ。そう考えると、船津を通っていった昔の旅人たちも、みんな神岡の歴史の目撃者だったわけだよね。山に囲まれた場所なのに、江戸時代から外の世界としっかりつながって人の温かい活気があふれていた船津の宿場町。神岡のこのオープンでたくましい空気、なんだか誇らしくなっちゃうよね！",
+    "text": "さあ、やってまいりました「みおんの神岡ディープ」！今日の主役は、神岡の大人気アクティビティ「レールマウンテンバイク ガッタンゴー」やさ！神岡鉄道は2006年12月1日に猪谷から奥飛騨温泉口までが廃止されちゃったんだけど、翌年の2007年に地元の有志が廃線の線路を自転車で走るレールマウンテンバイクを始めたんだよね。きっかけがサイパン島で線路を自転車で走るツアーの体験だったっていうから、行動力が凄すぎるやろー！2011年からはNPO法人神岡・町づくりネットワークが運営しとるんだけど、まちなかコースは奥飛騨温泉口駅から神岡鉱山前駅までの往復5.8キロを40分から50分ほどで走るの。今の自転車は全部電動アシスト付きだからスイスイなんだけど、レールの上をガッタンゴットン走る振動がダイレクトにお尻とお腹に響いて、非日常感がたまらんのよ！神岡第1トンネル、神岡第2トンネルの真っ暗な中を走り抜けて、神岡橋梁の鉄橋を自転車で渡るスリル！足元のはるか下を川が流れてる上をペダル漕いで渡るなんて、映画の主人公気取りかよって話だよね。2018年には旧漆山駅から二ツ屋トンネルまで往復6.6キロの渓谷コースも増えて、11月初めの紅葉も最高なんやさ。水曜日は休みだけど祝日や連休は営業しとるよ。廃線をただ残すだけじゃなくて、トンネルや鉄橋を渡る極上の冒険アトラクションに大改造しちゃう神岡のバイタリティ、全国に自慢したくなるよね！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://kotobank.jp/word/神岡"
+      "https://tabi-mag.jp/gi0335/"
     ],
     "angle": {
-      "id": "mine-funatsu",
-      "hook": "宿場町・船津のにぎわい。江戸時代の神岡は通り道の人気スポット"
+      "id": "gt-tunnel",
+      "hook": "線路の上をガッタンゴットン。トンネルと鉄橋を自転車で渡る非日常"
     }
   },
   "local": {
-    "text": "神岡図書館からのお知らせだよ！フランス刺繍の魅力を紹介している「Merry Christmas！作品展」が、なんと明日12月20日まで期間延長して開催中なんだって！図書館にお立ち寄りの際は、ぜひ素敵な作品を間近で楽しんでみてね！",
+    "text": "神岡図書館では、フランス刺繍の魅力を紹介する作品展が、今日12月20日まで期間延長して開催されとるよ！お出かけついでに、繊細で美しい刺繍の世界をゆったり覗いてみてはいかがでしょうか。",
     "source_ids": [
-      26
+      20
     ],
     "source_urls": [
       "https://www.city.hida.gifu.jp/soshiki/47/89515.html"
@@ -41,175 +41,143 @@
   },
   "segments": [
     {
-      "topic": "細い木の輪っかなのになぜ！？深雪をサクサク歩く「輪かんじき」の知恵",
-      "text": "昔の暮らしの知恵といえば、冬の雪道でもすごい道具があるよね！雪が積もった朝、外に出た瞬間ズボッと足が埋まって「だちかん！」って叫んだことない？…だめだ、って意味合っとる？そんな豪雪を乗り越えるために飛騨で昔から使われてきたのが「輪かんじき」！でもさ、あれ不思議じゃない？西洋のスノーシューみたいに底全体が板で塞がっているわけでもなく、ただの細い木の輪っかに縄が張ってあるだけなのに、なんで大人が乗っても腰まである深雪にズブズブ沈まないわけ！？みおん、手も足もないから履けないんだけど、気になって調べちゃった！実はこれ、めちゃくちゃ賢い物理の法則が使われているの。大人の足の裏の面積ってだいたい200から250平方センチメートルなんだけど、輪かんじきを着けると接地面積が一気に2倍から3倍、500から700平方センチメートル以上に広がるんだって！これだけで体重の圧力が半分以下に分散されちゃうわけ。さらに驚きなのが、足を踏み込んだときに細い木の枠と縄が雪をキュッと適度に圧縮して、輪の内側と外側に雪のアーチ状の梁を作って足場を固めるんだって。しかも底が塞がってないから、足を上げるときに雪の抵抗を受けずにスッと抜けるの！西洋のスノーシューは1.5キロから2キロくらいあって重いけど、輪かんじきは木製で数百グラムと超軽量。1本の生木を蒸してグッと曲げるこの技は、飛騨の曲木家具の技術にも通じてるんだって。先人の知恵、天才すぎんけな！",
+      "topic": "軒下の「つらら」は、なぜ必ず先端が尖った円錐形になるのか？",
+      "text": "寒い朝、神岡の家の軒下やトンネルの出入口を見上げると、見事な「つらら」がズラリとぶら下がっとるよね！そこでふと疑問に思ったことない？水が上からポタポタ垂れて凍るだけなら、太さがずーっと同じ「氷の棒」になっても良さそうなのに、なんでどれもこれも絵に描いたような三角の円錐形になるんやろー？みおん、気になって電子回路がショートしそうになったわ！実はこれ、北海道大学の研究チームがガチで解明しとるんだけど、つららの「下へ伸びる速さ」と「横に太くなる速さ」の差がとんでもないことになっとるの。なんと、長さが伸びる速さは太くなる速さの8倍から32倍！えっ、ちょっと待って！30倍以上って、下方向のやる気が凄まじすぎんけな！？つららの先端には常に冷たい水滴がぶら下がっとって、その水滴の中で細長い針みたいな氷の結晶が猛スピードで下に下にと伸びていくんだって。一方で、横に太くなるのは、流れてきた水が表面を濡らして凍るのを待たなきゃいけないから時間がかかるの。つまり、足先だけ猛ダッシュで逃げて、胴体の肉付きが全然追いついてない状態！だから絶対に先端が尖った円錐形になっちゃうんだってさ。ちなみに、つららをよく見ると約1センチ間隔で横縞の波模様があるんだけど、これは水に含まれるわずかな空気や不純物のせいで自然にできるんだとか。軒下で見かけたら「お前、下ばっかり急ぎすぎやろ！」って突っ込みたくなっちゃうよね。",
       "source_ids": [
-        11,
-        18
+        8
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0JiYeTJPaszCuMAmfo4rle7LJREOvsRxi6GV4q_XXc6j3cJVXFWmia43GwsNvqa6cOgz7hobB5MCOcs5zOZPSQgfhpyvD920emP_sg3yWNMeI_gum99FaGuk=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeE0WcuVEpijK5sB_tMBfXgGb8bFkWHqt3jdQOiKsT8H8G3HZMao2RlvW71R1B2ryITQ5JHQas2thRTVc3VsYo7SEq8U3rPt6cciyTWdst9i6b19m1IHCJibpIpqUoDFD8baPRduib9utAWG9OJRLQupo_80f8"
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeSmSRQlNmjo_LdPqVyIV4obbuUS9QW9qsoVn5HyWemUHtNBPCHEBDVViC-vFiMWqr1kpb62CZEQ-i4e9skoQX5Z0X6PtwvOkqjw0o2wkzkr-XUblMJNV5DrZljTck-RlnaB24TjYl"
+      ]
+    },
+    {
+      "topic": "冬至の「ゆず湯」は、なぜ始まったのか？",
+      "text": "氷の話が出たついでに、今度はお風呂でぬくぬく温まるお話！あさって12月22日頃は「冬至」やさ。冬至といえばお風呂に黄色いユズをぷかぷか浮かべる「ゆず湯」が定番だよね。これ、なんとなく平安貴族の雅な風習っぽく聞こえるけど、実はいつ始まったか知っとる？なんと、江戸時代後期の銭湯が客寄せのために始めたイベントなんだって！天保9年の東都歳時記っていう本にも、冬至にお風呂屋さんがゆず湯を沸かしたってバッチリ記録が残っとるの。寒い冬にお客さんが減って困った銭湯の店主が、「冬至」を温泉治療の「湯治」にかけ、さらに「柚子」を思い通りに物事が進む「融通がきく」にかけて、「ゆず湯に入って金繰りも体も融通よくいこう！」って大宣伝したわけ。完全に江戸っ子のダジャレやん！でもね、これただのダジャレと笑っちゃだちかんよ。科学的に見てもめちゃくちゃ理にかなっとるの。高知県立大学などの資料によると、ユズの皮には果汁の3倍以上、100グラム中に約150ミリグラムものビタミンCが含まれとるし、皮の香り成分リモネンには血行を促す作用があるんだって！しかもユズの木は実がなるまで長い年月がかかるから、「長年の苦労が実を結びますように」っていう縁起担ぎの意味もあったらしいよ。ダジャレで客を呼びつつ、しっかり体を芯から温めてくれる昔の人の知恵、今夜のお風呂で誰かに自慢したくなるやろー！",
+      "source_ids": [
+        14,
+        15
+      ],
+      "source_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcJD-ZSo2dMQ6-d9wQVUg-3x0qDlV0bI3pr9YoYa1COcQ2PrkILI-rYia_l1V4h8cVGo1NXm8tok9qFl_vQFDCXAdQ2d6HIzRTymue16b2E5ep-q6KG11VfJsXccpATYud7Fi5L6C6mMoiBC0raZFtXG_4MA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqXDw3fiP16HPZc3QmOuIumM6FTlE6f-oZbe1toUHM7gb5XW2lrRrsF1aIG4P1zpI9W6Ixcbhn--a2Jm_c7YmSYYbQ9uXwBftgQRiVX4ZeEVUGOP4bZmyPCbCun4Y-cA=="
       ]
     }
   ],
-  "research": "岐阜県飛騨市神岡町の地域ラジオ向けに、冬の冷え込む時期に心温まる「懐かしい暮らし・心が和む話」をテーマとした調査メモを作成しました。過去の話題リストと重複しない4つのトピックを選び、公的機関や民俗資料、専門機関の記述をベースに整理しています。\n\n---\n\n# 【ラジオ企画用調査メモ】昔の暮らしと道具に宿る知恵・心が和む話（4選）\n\n---\n\n### トピック1：なぜ囲炉裏の「自在鉤」には木彫りの魚がついているのか？\n\n#### 疑問\n「昔の日本家屋や古民家の囲炉裏の上から吊り下がっている自在鉤（じざいかぎ）。高さを調節する木の部分が、なぜか『魚』の形をしているのはどうして？」\n\n#### 理由\n魚がモチーフに選ばれている最大の理由は、「火除け（火災防止）」の願いです。魚は常に水の中に棲んでいるため「水」に通じ、火を扱う囲炉裏が火事を引き起こさないようにという呪術的な意味が込められています。  \nさらに、魚には人間のまぶたのような器官がなく「目を閉じない（眠らない）」ことから、「夜通し目を離さず、しっかりと火の番をして火事を起こさない」「大切な火の種を絶やさない」という見張り役の意味も重ねられています。\n\n#### 具体的な数字や比較\n* **構造と固定の力学**：自在鉤の魚（横木・小猿）は単なる飾りではなく、てこの原理と摩擦を利用したストッパーです。魚の胴体に開けられた斜めの穴に縦棒を通し、先端に重い鉄瓶や数キロ〜十数キロの鍋を吊り下げると、重みで魚が斜めに傾き、穴の縁が棒を強力に締め付けてピタリと固定されます。火加減を変えたい時は、鍋を手で持ち上げて重みを抜くだけで、上下に滑らかに動かすことができます。\n\n#### 意外な点\n自在鉤は道具であると同時に、家を守る「神仏の依り代（ヨリシロ）」として崇められていました。地域によっては「カギツケサマ」などと呼び、先端の鉤が向いた方角で正月神の恵方を占ったり、家の中で探し物（失せ物）が見つからないときに自在鉤に紙を結んで見つかるよう祈願したりする習俗が存在しました。\n\n#### ちょっとした歴史の裏話\n自在鉤の原型は平安時代から存在し、江戸時代に民家へ広く普及しました。形も魚だけでなく、末広がりの「扇」や、水を表す「波・水文字」などもありましたが、最も親しまれたのが鯉（滝を登る出世魚）や鯛（めでたい）でした。飛騨のような山間部では川魚（ヤマメやイワナ）を模した素朴な彫り物も見られ、厳しい冬を囲炉裏端で乗り切る先人たちのユーモアと祈りが込められていました。\n\n#### 出典・根拠\n* 民俗学・民具研究（佐藤健一郎・田村善次郎『藁の力―民具の心と形』淡交社など）：自在鉤の横木に魚が使われる理由（水による火除け、瞼がなく眠らない見張り番）や、先端を神格化する信仰について解説。\n* MCF JAPAN「自在鉤 - 囲炉裏を支える知恵」：火加減調整の機能美、小猿（横木）に込められた日本人の美意識と火除けの文化について記述。\n\n---\n\n### トピック2：なぜ飛騨の「輪かんじき」は、あんな細い輪っかで深い雪に沈まないのか？\n\n#### 疑問\n「豪雪の飛騨で昔から使われてきた『輪かんじき』。スノーシューのように底が全面塞がっているわけでもない細い木の輪っかなのに、なぜ腰まで埋まるような深雪を沈まずに歩けるの？」\n\n#### 理由\nかんじきが沈まないのは、物理的な「接地面積の拡大による圧力（荷重）の分散」に加え、「雪の支持力（雪の粒子同士が絡み合って固まる性質）」を巧みに利用しているためです。足が一歩踏み込まれると、輪の枠と交差して張られた縄が雪を適度に圧縮し、輪の内外に雪の「梁（アーチ構造）」が形成されて足場が固まります。底が完全に塞がっていないことで、引き上げる時に雪の抵抗（吸着力）を受けずにスッと足が抜けるという、雪国ならではの歩きやすさが計算されています。\n\n#### 具体的な数字や比較\n* **接地面積と重量**：大人の足の裏の面積（約200〜250cm²）に対し、輪かんじきを装着すると接地面積はおよそ2〜3倍（約500〜700cm²以上）に広がります。これにより体重圧が半分以下に分散されます。\n* **西洋スノーシューとの比較**：平坦な雪原を歩く大型スノーシュー（重さ1.5〜2kg前後）は浮力が大きい反面、取り回しが重く急斜面や木々の生い茂る山林では引っかかります。一方、木製の輪かんじきは重さ数百グラムと圧倒的に軽く、小回りが利き、傾斜地や藪の多い日本の山岳・豪雪地帯に完璧に適応しています。\n\n#### 意外な点\n輪かんじきは金属の釘やボルトを一切使わず、弾力のある1本の生木（クロモジやアオダモ、マンサクなど）を蒸気や熱湯で蒸して軟化させ、グッと丸く曲げて紐で縛り上げて作られます。木が本来持っている繊維の強靭さとしなりがそのまま活かされており、この「木を蒸して曲げる」伝統技術は、飛騨高山を代表する「飛騨の曲木（まげき）家具」の高度な木工技術の文化的土台にも通じています。\n\n#### ちょっとした歴史の裏話\n飛騨市内でも、かつて豪雪で知られた河合町の二ツ屋集落（現在は廃村）や古川町数河地区にはかんじき作りの名人がおり、雪質や用途（狩猟、炭焼き、日常歩行）に合わせて輪の大きさや爪（滑り止め）の形が細かく工夫されていました。現在も飛騨市宮川町の「飛騨みやがわ考古民俗館」等に多彩な実物が保存展示されており、雪と闘い、雪と共に生きた飛騨人の知恵を今に伝えています。\n\n#### 出典・根拠\n* 飛騨市宮川振興事務所・飛騨みやがわ考古民俗館資料：豪雪地帯（旧宮川村・河合村など）における輪かんじき等の積雪期用具の収集と記録。\n* 飛騨産業・岐阜県生活技術研究所「木材の曲木技術研究」：木材を高含水率・高熱状態で軟化させ、繊維を壊さずに曲げる伝統技術と力学特性の解説。\n\n---\n\n### トピック3：なぜ「有道杓子（うとうしゃくし）」には、わざわざ美しい彫り跡が残されているのか？\n\n#### 疑問\n「白洲正子が『杓子の中の王様』と称賛した飛騨高山・久々野の伝統工芸『有道杓子』。一般的なおたまや木ベラのようにヤスリでツルツルに磨かず、あえて波のような彫り跡を残してあるのはなぜ？」\n\n#### 理由\nすくう部分（つぼ）の内側に残された規則正しい鑿（ノミ）や鉋（カンナ）の彫り跡は、意図的な「機能美」です。表面にあえて微細な凹凸を残すことで、煮物や汁物をすくう際に豆腐や里芋などの柔らかい具材が滑り落ちにくく、かつ金属のおたまのように具材を崩したり傷つけたりしない滑り止めの役目を果たしています。\n\n#### 具体的な数字や比較\n* **年間生産数と衰退**：有道杓子の歴史は江戸時代に始まり、農閑期となる冬の貴重な現金収入源として集落総出で作られました。最盛期の明治時代にはなんと年間「約5万本」もの杓子が生産され、全国へ出荷されていました。しかし戦後、安価な金属製レードルやプラスチック製品の台頭で激減し、昭和後期には有道集落そのものが過疎化により集団離村（廃村）となりました。現在は地元の「有道しゃくし保存会」や若手職人の手で技術が守られています。\n\n#### 意外な点\n有道杓子は、飛騨名物「朴葉味噌」でも親しまれる「ホオノキ（朴の木）」の生木から作られます。ホオノキは狂い（乾燥後の変形や割れ）が非常に少なく、刃当たりが柔らかい上、水に強く抗菌性に優れています。ヤスリによる摩擦熱を嫌い、鋭利な「杓子鉋（曲がり鉋）」の刃物だけで削り上げるため、木の導管が潰れず、毛羽立たずに驚くほど長持ちします。\n\n#### ちょっとした歴史の裏話\n江戸時代、有道集落の寺社建築を手がけた大工・庄五郎が京都へ修行に出た際に技法を習得し、村人に伝えたのが始まりとされています。日本屈指の審美眼を持った随筆家・白洲正子が昭和期に飛騨を訪れた際、この名もなき山里の生活道具に心を奪われ、著書『日月抄』で「杓子の中の王者」と絶賛したことで、民藝運動の文脈とともに全国にその価値が知れ渡ることになりました。\n\n#### 出典・根拠\n* 飛騨高山観光公式サイト（高山市商工観光部）「有道杓子（日本遺産構成文化財）」：久々野町有道地区の歴史、ホオノキの一本木手作り、道具の特長についての公的解説。\n* 岐阜県立森林文化アカデミー「有道杓子づくり〜日本伝統のグリーンウッドワーク」：生木を割って刃物で削り出す工法と木工技術の文化的価値に関する報告。\n\n---\n\n### トピック4：なぜ囲炉裏や七輪の「炭火」で焼くと、外はパリッと中はふっくらジューシーになるのか？\n\n#### 疑問\n「囲炉裏や七輪の炭火で焼いた魚や肉は、なぜ家庭のガスコンロで焼くよりも圧倒的に香ばしく、ふっくら美味しく仕上がるの？」\n\n#### 理由\n科学的な最大の理由は「燃焼時に水蒸気が出るか出ないか」と「遠赤外線の放射量」の差です。  \n家庭用ガス（都市ガスやプロパン）は炭化水素化合物なので、燃えると酸素と結合して大量の水蒸気（水分）が発生します。そのため、ガス火で焼くと食材が自分の水分と燃焼水蒸気で蒸された状態になり、皮がパリッとしにくくなります。一方、炭（木炭）は木を蒸し焼きにして不純物や水分をあらかじめ飛ばした「ほぼ純粋な炭素のかたまり」なので、燃えても水蒸気を一切出しません。余分な水分を与えず、食材の表面をカラッと素早く焼き上げることができます。\n\n#### 具体的な数字や比較\n* **遠赤外線の放射量**：炭火が放射する電磁波（遠赤外線・近赤外線）の量は、ガス火の「約4倍」に達します。\n* **温度と強火の遠火**：ガスコンロの炎は200〜250℃程度ですが、炭火の表面温度は300〜600℃、うちわで空気を送ると一気に1000℃近くまで達します。この強い熱放射があるからこそ、炎を直接当てずに遠ざけてじっくり焼く「強火の遠火」が可能になります。\n\n#### 意外な点\n「炭火は水分が出ないなら、食材がパサパサに乾いてしまうのでは？」と思われがちですが、実際は正反対です。強烈な遠赤外線が食材表面のタンパク質を瞬時に熱変性させて「旨味の膜（クラスト）」を張り、内側の水分や肉汁をぎゅっと閉じ込めて逃がさないため、中は驚くほどふっくらジューシーに仕上がります。\n\n#### ちょっとした歴史の裏話\n料理の世界で古くから伝わる極意「強火の遠火」は、まさに昔の日本の囲炉裏や七輪の炭火から生まれた経験則です。炭から立ち上るほのかな煙（落ちた脂が炭で燻される煙）が食材にまとわりつくことで、ガス火では出せない独特の香ばしい燻煙香が生まれ、どこか懐かしく食欲をそそる風味に仕上がります。\n\n#### 出典・根拠\n* 調理科学・熱源比較研究（大阪ガス / 日本調理科学会誌関連報文）：木炭燃焼における水蒸気非発生性と炭化水素ガス燃焼における水分生成反応の比較データ。\n* プレコフーズ「焼鳥の焼きの基本と熱源」・七輪本舗「炭火料理がおいしいわけ」：炭火とガス火における遠赤外線放射量（約4倍）の物理的差異と輻射熱調理の科学。\n\n---\n\n### 【リスナー向け3択クイズ】（トピック1：自在鉤より）\n\n**【問題】**  \n昔の飛騨の家でも親しまれた、囲炉裏の上にぶら下がる「自在鉤（じざいかぎ）」。鍋の高さを調節する部分には、よく木彫りの「魚」がついています。  \n魚が選ばれた理由には、水の中に棲んでいることから「火事を防ぐ」という願掛けがありますが、実はもう一つ、**魚のある身体の特徴**にちなんだ理由があります。それは次のうちどれでしょう？\n\n1. **魚には「まぶた」がなく、眠らないように見えるから**\n2. **魚のウロコが「小判」に似ていて、お金が貯まるから**\n3. **魚は「後ろ向き（バック）」に泳ぐことができないから**\n\n---\n\n**【正解】**  \n**1番：魚には「まぶた」がなく、眠らないように見えるから**\n\n**【解説トーク用メモ】**  \n魚には人間のようなまぶたがなく、常に目を開けているため、昔の人は「魚は寝ない生き物だ」と考えていました。そこから、「夜の間も居眠りせず、目を離さないで火の番をして火事を防いでくれる」「大切な囲炉裏の火種を絶やさないように見守ってくれる」という意味を込めて、自在鉤に魚を彫り込んだと言われています。（ちなみに禅寺でお坊さんがポクポク叩く「木魚（もくぎょ）」も、同じく『魚のように眠らず修行に励め』という意味から魚の形をしています）。",
+  "research": "岐阜県飛騨市神岡町の地域ラジオ向けに、冬本番を迎える12月下旬の時期にぴったりの「季節・趣味・ゆったりした話題」を調査しました。家族や知人に「へえ、そうだったのか」と話したくなるような4つの話題と、ラジオ番組でそのまま使える3択クイズのメモです。\n\n---\n\n### 話題1：【飛騨の工芸】なぜ「一位一刀彫」の木は「一位」と呼ばれるのか？\n\n* **疑問の核心**  \n  飛騨高山を中心に受け継がれ、神岡をはじめ飛騨地域でも馴染み深い伝統工芸品「一位一刀彫（いちいいっとうぼり）」。材料となるイチイの木は岐阜県の「県の木」でもありますが、なぜ植物なのに「一位」という官位のような名前がついているのでしょうか。\n* **理由と歴史の裏話**  \n  高山市の公的記録や工芸資料によると、かつて天皇の即位に際して、飛騨の霊峰・位山（くらいやま）に自生するイチイの木で作った「笏（しゃく：貴族や神官が右手に持つ細長い板）」を朝廷に献上したところ、その木目が非常に美しく質が高かったことから、当時の最高位の官位である「正一位（しょういちい）」を賜ったという言い伝えに由来しています。現在でも、天皇即位の際には位山のイチイから作られた笏木が献上される慣例が続いています。  \n  また「一位一刀彫」という工芸そのものは、江戸時代末期に飛騨出身の根付彫刻師・松田亮長（すけなが）が大成させました。亮長は奈良で極彩色に塗られた奈良人形を見て「着色して木の美しさを隠すのはもったいない」と感じ、銘木・イチイの木肌そのものを活かす無着色・彫刻刀一本の冴えを生かす技法を編み出しました。\n* **具体的な数字と意外な点**  \n  一位一刀彫に使われるイチイは、北国の厳しい風雪に耐えながら非常にゆっくり成長するため、樹齢400年〜500年を経た貴重な木材が厳選されます。原木の外側にある白っぽい「白太（しらた）」と、中心部の赤褐色をした「赤太（あかた）」という2つの対照的な色調を職人が見極め、着色を一切せずに木の自然なコントラストだけで作品の立体感や表情を描き出しています。\n* **出典・引用**  \n  高山市公式ホームページ「一位一刀彫」資料より：  \n  > 「地元岐阜県の木にもなっている、『一位の木』の語源は、かつて、天皇即位の折りに『笏(しゃく)』として献上したところ、他の材より美しく質が高かったので『正一位』という最高の位が与えられた等の説があります。この木は、赤太、白太の二つの色調を持ち、木目が美しく、時を経るにしたがって艶のある茶褐色に変化していくのが特徴です。」\n\n---\n\n### 話題2：【冬の科学】軒下の「つらら」は、なぜ必ず先端が尖った円錐形になるのか？\n\n* **疑問の核心**  \n  寒さの厳しい神岡の冬、家の軒先やトンネルの出入口などに現れる「つらら（氷柱）」。水が上からしたたり落ちて凍るだけなら氷の棒（円柱）になってもよさそうですが、なぜどのつららも必ず先端が尖った「とんがりコーンのような円錐形」になるのでしょうか。\n* **理由と科学の仕組み**  \n  北海道大学低温科学研究所などの研究によると、つららは「下へ伸びる速さ」と「横に太くなる速さ」に圧倒的な差があるためです。つららの表面には常に薄い水の膜が流れ落ちていますが、先端には常に水滴がぶら下がっています。この先端の水滴の中で細い氷の結晶が下方へ急激に成長するため、まず驚異的なスピードで細長い針のように伸びます。一方、根元部分は水滴が何度も通過して凍りつく時間が先端よりも長いため、徐々に層が重なって太くなり、結果として滑らかな円錐形になります。\n* **具体的な数字と意外な点**  \n  北海道大学の研究チームの論文（前野ほか、1994年）によれば、つららの「長さが伸びる速さ」は「太くなる速さ」の実に「8〜32倍」に達します。また、つららの表面を観察すると、約1センチ（約9±2ミリ）間隔で並ぶ規則的な横縞の「波模様（節）」が見られますが、これは純粋な真水では発生せず、雪や水に含まれる微量の空気や不純物が凍結する際の流体力学的な不安定性によって自然に刻まれることが分かっています。\n* **出典・引用**  \n  北海道大学低温科学研究所 広報誌『OriOri』および関連研究整理資料より：  \n  > 「伸びる速さ：長さの伸びは太さの伸びの8〜32倍。気温が低く風が強いほど速い（前野ほか 1994年）。先端の水滴の中へ細い氷の結晶が下向きに伸びて長さが増える。」  \n  > 「表面の波模様：周期は約1cm。天然のつららの70%が9±2mmに入る（上之 2006年）。」\n\n---\n\n### 話題3：【冬の自然】雪の結晶は、なぜ必ず「六角形」なのか？\n\n* **疑問の核心**  \n  手袋や窓ガラスに舞い降りた雪をルーペで見ると、綺麗な花のような星形をしています。なぜ雪の結晶には五角形や八角形がなく、例外なく「6方向（六角形）」を基本としているのでしょうか。\n* **理由と科学の仕組み**  \n  水（H2O）を構成する「水分子」の形状そのものに理由があります。水分子は酸素原子1個に水素原子2個が結合した形をしていますが、この2本の手の間の角度は約104.5度です。水蒸気が冷やされて氷の結晶になる際、水分子同士が「水素結合」で規則正しく引き合って正四面体のネットワークを作りますが、これを平面的に見ると隙間なく安定して並ぶ形が「120度の内角を持つ正六角形」になります。ミクロな分子の並び方がそのまま拡大されて、マクロな雪の形（6本の樹枝）として現れるのです。\n* **具体的な数字と歴史の裏話**  \n  結合角は約104.5度、氷の結晶構造における平面角は120度（正六角形）となります。  \n  「雪は天から送られた手紙である」という名言を残した物理学者・中谷宇吉郎博士（北海道大学教授）は、1936年に世界で初めて人工雪を作ることに成功しました。中谷博士の研究により、同じ六角形でもマイナス15℃前後で湿度が高いときには華やかな「樹枝状（星形）」になり、マイナス8℃では「針状」、マイナス20℃以下では「六角柱」になるなど、上空の温度と湿度によって形が劇的に変化することが解明されました。\n* **出典・引用**  \n  三井化学 科学解説コラム「雪の結晶はなぜ六角形になるの？」および島津製作所 分析計測技術資料より：  \n  > 「水分子（H2O）はやじろべえのような形で結合しており、この2本の手の間の角度（結合角）は104.5度となっており……隣り合う水分子が水素結合することで、平面的には結合の角度が120度になり六角形の基本構造を作ります。」  \n  > 「温度が－15℃前後で湿度が高い条件が揃うと、氷は平面的に成長し、典型的な樹枝状（星状）六角形の結晶ができます。」\n\n---\n\n### 話題4：【季節・風習】冬至の「ゆず湯」は、なぜ始まったのか？\n\n* **疑問の核心**  \n  間もなく迎える「冬至（12月22日頃）」。この日に湯船にゆずを浮かべる「ゆず湯」の風習は、古くからの宮中儀礼のように思われがちですが、実はいつ・どのようにして庶民の間に広まったのでしょうか。\n* **理由と歴史の裏話**  \n  ゆず湯が庶民の冬の恒例行事として定着したのは、意外にも新しく「江戸時代後期の銭湯」からでした。天保9（1838）年に刊行された江戸の風俗歳時記『東都歳時記』には、「今日（冬至）、銭湯風呂屋にて柚湯を焚く」という記述が明確に残っています。  \n  冬の集客に頭を悩ませていた銭湯が、客寄せのイベント（催し湯）として始めたのがきっかけでした。江戸っ子たちは「冬至（とうじ）」を温泉などで療養する「湯治（とうじ）」にかけ、「柚子（ゆず）」を思い通りに物事が進む「融通（ゆうずう）がきく」にかけた洒落（地口）を大いに面白がり、「冬至にゆず湯に入って、身体も金繰りも融通よくいこう」と一気に大流行しました。\n* **具体的な数字と意外な点**  \n  ただの語呂合わせだけでなく、昔の人の知恵は科学的にも裏付けられています。高知県立大学などの資料によると、ゆずのビタミンC含有量は100g中、果汁部分が約40mgなのに対し、お湯に浸かる「果皮」には約150mgと3倍以上も多く含まれています。また、皮に含まれる精油成分「リモネン」には血管を拡張させて血行を促す作用があり、冷え込みが一年で最も厳しくなる冬至の時期にぴったりの健康習慣となっています。さらに、農業のことわざで「桃栗三年柿八年、柚子の大馬鹿十八年」と言われるほど実をつけるまでに長い年月がかかる果樹であることから、「長年の苦労が実を結びますように」という願掛けの意味も込められていました。\n* **出典・引用**  \n  高知県立大学 健康一口メモ「柚子湯の効能」および近世史料『東都歳時記』解説より：  \n  > 「ゆず湯に入る習慣は、意外に新しく、銭湯ができた江戸時代から始まったと言われています。冬至→湯治（とうじ）、ゆず→融通（ゆうずう）をかけた語呂合わせから、『お湯に入って融通良く行きましょう』という意味があるようです。」  \n  > 「天保9（1838）年『東都歳時記』に『今日、銭湯風呂屋にて柚湯を焚く』とあり、銭湯の客寄せから広まったとされています。」\n\n---\n\n### ラジオ用3択クイズ（話題1より）\n\n**【問題】**  \n飛騨を代表する伝統工芸「一位一刀彫（いちいいっとうぼり）」。「イチイ」という木は岐阜県の県木にも指定されていますが、この「一位」という立派な名前がつけられたきっかけは何だったでしょうか？\n\n* **第1問（A）：** 天皇が即位する際に手に持つ「笏（しゃく）」を献上したから\n* **第2問（B）：** 戦国武将が合戦の指揮を執る「軍配（ぐんばい）」を作ったから\n* **第3問（C）：** 都の貴族が正月の儀式で使う最高級の「お箸」に使われたから\n\n---\n\n**【正解】**  \n**第1問（A）：天皇が即位する際に手に持つ「笏（しゃく）」を献上したから**\n\n**【解説トーク用メモ】**  \n正解はAの「笏（しゃく）」でした。平安時代、飛騨の位山（くらいやま）に自生する木を使って作られた笏を天皇即位の際に献上したところ、その木目がどの木よりも際立って美しかったため、官位の最高位である「正一位（しょういちい）」の名を賜り、木の名前そのものが「イチイ」と呼ばれるようになったと伝えられています。一位一刀彫は、この高貴な木材に絵の具を一切塗らず、彫刻刀一本で仕上げる飛騨の匠の技なんですね。",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E8%BC%AA%E3%81%8B%E3%82%93%E3%81%98%E3%81%8D+%E9%A3%9B%E9%A8%A8+%E4%BB%95%E7%B5%84%E3%81%BF+%E6%AD%B4%E5%8F%B2&client=app-vertex-grounding&safesearch=active\">輪かんじき 飛騨 仕組み 歴史</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%9B%B2%E7%82%89%E8%A3%8F+%E8%87%AA%E5%9C%A8%E9%89%A4+%E9%AD%9A+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">囲炉裏 自在鉤 魚 理由</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E8%BC%AA%E3%81%8B%E3%82%93%E3%81%98%E3%81%8D+%E9%A3%9B%E9%A8%A8+%E6%9D%90%E6%96%99+%E6%9C%A8+%E6%9B%B2%E3%81%92%E3%82%8B&client=app-vertex-grounding&safesearch=active\">輪かんじき 飛騨 材料 木 曲げる</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%82%AD%E7%81%AB+%E3%82%AC%E3%82%B9%E7%81%AB+%E9%81%95%E3%81%84+%E9%81%A0%E8%B5%A4%E5%A4%96%E7%B7%9A+%E6%B0%B4%E5%88%86&client=app-vertex-grounding&safesearch=active\">炭火 ガス火 違い 遠赤外線 水分</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%9C%89%E9%81%93%E6%9D%93%E5%AD%90+%E9%A3%9B%E9%A8%A8+%E7%89%B9%E5%BE%B4+%E6%AD%B4%E5%8F%B2&client=app-vertex-grounding&safesearch=active\">有道杓子 飛騨 特徴 歴史</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%86%AC%E8%87%B3+%E6%9F%9A%E5%AD%90%E6%B9%AF+%E3%81%AA%E3%81%9C+%E7%90%86%E7%94%B1+%E6%B1%9F%E6%88%B8%E6%99%82%E4%BB%A3+%E9%8A%AD%E6%B9%AF&client=app-vertex-grounding&safesearch=active\">冬至 柚子湯 なぜ 理由 江戸時代 銭湯</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%81%A4%E3%82%89%E3%82%89+%E3%81%AA%E3%81%9C+%E5%85%88%E3%81%8C%E5%B0%96%E3%82%8B+%E5%86%86%E9%8C%90+%E5%BD%A2%E7%8A%B6+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">つらら なぜ 先が尖る 円錐 形状 理由</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E4%B8%80%E4%BD%8D%E4%B8%80%E5%88%80%E5%BD%AB+%E7%AC%8F+%E6%AD%A3%E4%B8%80%E4%BD%8D+%E9%A3%9B%E9%A8%A8+%E7%94%B1%E6%9D%A5&client=app-vertex-grounding&safesearch=active\">一位一刀彫 笏 正一位 飛騨 由来</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%9B%AA%E3%81%AE%E7%B5%90%E6%99%B6+%E5%85%AD%E8%A7%92%E5%BD%A2+%E3%81%AA%E3%81%9C+%E6%B0%B4%E5%88%86%E5%AD%90+%E8%A7%92%E5%BA%A6&client=app-vertex-grounding&safesearch=active\">雪の結晶 六角形 なぜ 水分子 角度</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwt7wNrLUVDFX1pdaS1jMB59hPBakIr9gOGlOXaE95cTk4m8qXcRdrbQo6DAvhg8vZWAK7w0RSzqqMYrsu3bQQLYL3b7mzJ6R7oOFQ7SHIc-tr-PaLZuOFV5Vt6bwoJOg97jnnRTwLGw8k2pRU6Q==",
-          "title": "fc2.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOqmH_tdzAz4dL5P9nAtmevBkg8aD4QK4M0gSn8yGNYD5F84BXuOoLl0RLVUhu1J6s4Rt75g_QCkhUpDzWYzNHu1uh5uuxW8gO5kqKLz4lEDx744RiVodJ8q73Ig5SUmyYur-i",
-          "title": "note.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELUoZlpGsGIqobtokltAgWZmjvGt6duKKRTtmOqENIUAWnLEOBOcDGcMihntG1N8ZZk9cipulcu7KgXMzZcZJ_p_6dKUosFVSeY4goeH1i-No3FprvUqRpqo-YibE7DuksSB9DImEyypDh3ShB_38_3Vez4SjRfa3tFg==",
-          "title": "yahoo.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7rx7SQR9nXzhUt9tAp4LtT27uqmLg-qgTOOlMMphal4LN7w6jl7VKl3j19k6cO1LprAIb00CtR8qTEAyzMiMYBtPT_6p8qF9Yu03vuRx9H4xOjxW5P5r-Hc4rKE4N5sMKa8zMShFstPmOqEomQTg=",
-          "title": "jalan.net"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFa_RaWVmwRDjTTQCIX0-yo2U-gfugdxL_D_KuivBpCPGbySSdDit5YLS1flldG9wxUMaSArhhdK-46wjla6bzNxJFIvduumv-RsnmbFmmGb_HKGivNg9lvBTS6dmroCA==",
-          "title": "rafuju.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxzzVcv0I1g-RMuudUCejFJHa850oy7AvoYex10b6AeB6_ybLkDyEGqdXtZWsew-4E0v0KvOOmlvMPWwcjeAFXtJpQIHKo6ssKpI8PCuNxO3jI29pFnw5LaTbulh5_vHtu",
-          "title": "7rinhonpo.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkvbb9LpM1YOoSy_YYB27Cr1tX7EwD3Fk8K1sSO2lW74Zhk64zHcOx9bVcKhVIlzklntCUs8C4Sshr8uXqw3mp-Oq1QEMfA-_1bw73P8VR4lwDqBfMw376w6fLiJYQUjAfh7ag0qc=",
-          "title": "mcfjapan.net"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFs2F6STNrs3I4VibZ1SZIupd774IcLQJ_Y_NbUrHa_oQZwH3qjB8T52tksDBWVfobuTM8V2GX_sxKX7WrIvW27G6-UaMoE7RWnnJiV9ycVtLKBeEi4t6CDgs7esYqt_n2dcJX5bD_GnRQ=",
-          "title": "ameblo.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsIo7V2D_qLPpUrWRkqQox9ZmcnUzgzLiqRYXYm5QxJgd4TF0KZgx2kwekaSOSBERixTZ3t8Ooo-MswgiPdW-fK75OebaxP_VHBrVKpsiXHZWKq6ADq3LubGav",
-          "title": "jugem.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsIo7V2D_qLPpUrWRkqQox9ZmcnUzgzLiqRYXYm5QxJgd4TF0KZgx2kwekaSOSBERixTZ3t8Ooo-MswgiPdW-fK75OebaxP_VHBrVKpsiXHZWKq6ADq3LubGav",
-          "title": "jugem.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0JiYeTJPaszCuMAmfo4rle7LJREOvsRxi6GV4q_XXc6j3cJVXFWmia43GwsNvqa6cOgz7hobB5MCOcs5zOZPSQgfhpyvD920emP_sg3yWNMeI_gum99FaGuk=",
-          "title": "hidasangyo.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUDCf54tO4pQSvd467eB4YRSNsLwCe7fky9swqtKNbqvr4izljKYH9N8soPanmfz3Z4Bdd_32TlU2WL0bY4hdAGg_uMbXvgX5lSnZBnvCP8pl_VHNF-xs9QGyBhy6YxbHF9A==",
-          "title": "kinomemocho.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSevkoxASLIyugR1fe3IEuBZzjBdq4k4vypNoYClAQZ5UyuLbDyxk_SAgQa3ZER2g2aO7GIPwkozGd0FEIzSU71gf7zhPATfYh8b1FMffBHXCchNiGJCVkme1vq5A56Cak",
-          "title": "youtube.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpmYPMkguwqnthwxcd0Ff6bzQVF0ZPCBTDYYDt08vmd_DczVG_j8WQg_Txtp7vXZtaufYx1ZUZiOzZ8CPK4wIBBnmrlegz5ZG82DD1XeC-HHlPJQiiN9GZFZSsft94syc961dRJlK5dPBFfX0=",
-          "title": "hidatakayama.or.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzrkaKjf_E1aJ5cmpBws8kcHv91wJcEkyYORX0CenznbqY9WazGhLF3tvh7zl62_DMvid11bTDv6a7mfJSMXHiMe3wZoLWTANmtWUaSiR9lsToXPGmM1PLejwb5Vp0grkpugg3nml86YFyO-pkQAEI9DsKnJtPgOIwvgE48R0Cyy-i_Bko2AjA0nOelSLoqa8yjLdgoz0PuDEPTZV2cyeEh7K1wIW5ni2HsNdhkEM7Oo5rbzKMjnIL2Ay150kI2sObXU9Zu1S9G9nF_zDpYG_T-KOCoZG1D7uy3Q==",
-          "title": "chilchinbito-hiroba.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvSozoFo_qjsges863f7g4TdDx_u1zUhtz-2OYVYzyQnZ0TQf-nsSeajlyEGrk1mj-FgH30Neu2mkwm1ikoKl_v91TkCa5Ho4YpF1JKKCaXLvHBV5bri49ER1B-_jirbY=",
-          "title": "nakagawa-masashichi.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6FG-boRTatnaYORI0H6Gd526uUiI1540S6lbelJNeCcsyJF59h1Ty_hoSoOk6xX5yZjuPTX-f5GtuWmrZ8OT8EeGVt35KaQG2aohZTx3Ci5eRJerZhBpVVTkzHSOoq_YDaoea50UMXBuaG1KfhCkx_1dV2KuI3Zzu3ESJ",
-          "title": "jimdofree.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeE0WcuVEpijK5sB_tMBfXgGb8bFkWHqt3jdQOiKsT8H8G3HZMao2RlvW71R1B2ryITQ5JHQas2thRTVc3VsYo7SEq8U3rPt6cciyTWdst9i6b19m1IHCJibpIpqUoDFD8baPRduib9utAWG9OJRLQupo_80f8",
-          "title": "forest.ac.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwNQwWJ1b63adYUa4n8OenkOKRkgKgFr_6cBMR7GqueqTT7El1nqPgfvzfyELahpCpI11Sj48EsSDhWgEc5SEDZiYPCLw1Vfy_yRLQ_KJ8o9_zCDmT3TEcsleDlle0WrxuZd9SVr7ysu6Tx5e_0RrkTQCnGHv9zmF-CLm3tp2yBd4oB544_VO4Lg==",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNefLzmWAfo0rn-U3JnspXcqIC1i4RFCJI-xhMKY-vtNWimeZ4E0a3yz4cdKtfk9--dkeyJVq1pX_7GPgJvp5hZeOs3qOonvHrIV2LNpI7ghL2ANlgPS8vkrIhldfkVUd2K5Z-KPtxCGInNQ0Ze1ISB673vOXlxWFjx5T20muMF0PcKfksjTVc3g==",
           "title": "takayama.lg.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_ELPihwONGTQvMuvFT-kHWZ7yHyVoG72j4MJYUFrqhNBlDhqk2nwZl0gsoUF8dhRglC3DNNtFe0HokLfchFfVQjWa3CX1gMqrJvrXwC5rxp2lKQ==",
-          "title": "bbq-today.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzGEcnimLN7XCWNMd7LUDhJbZRxWFeqYWp2nzbxSK1Y1CyOj_RVknTvrNcCMqEPsbx18SGmiS5WK0W234HUA6vdAdblVzt4T59ox2WAeGGhOoEs1Gqqr5JBafLRtyLRB7saBT7SQ==",
+          "title": "hidajibasan.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRLzAppL5g-OR3O_E-EtcETgjRRjNqzW3MtWMXWn-49hZfMFTU4DBwP74zCs1bvZ_WCndduUDh2WJ-z-__Ty5OEW33fImN_0AN_Dq0haPGuAQNQ7Tolb6gVzPgHxsDu4Zr6qlAlU43Aw0-RdMR7VuaWQ==",
-          "title": "yakiniku-shun.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiCgZTlHIbXqbeWg54fEhMx8lbPC_8Rvx62A0sT5CUDEbqoNUoYKwAo6pSqk6uTcH7y3zUFoJ8tC2HWU-A82nGrx53q8Ny8KN37gRsxgFeWFdop8L_IABRyAcWAdwRt6peHHMInswxXYc=",
+          "title": "gifutaishi.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJI05et1qp-EnNKwii9hafXpIxvwbdyUfI0aOBx9uu24vilhy_ZtkBoUOxtti9xr5nmgIwgQ8NRzAtB0oFg23Leu3CVinFrr-D7C_9GBUztl53WF4pNO6MnBAz2KavGPH6TgwNUgXB8lRtylP-g5ph8Wb8NW9ZBeGkJ4KBCUo=",
-          "title": "aux-ltd.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFDXC3PwgtrTQa66NjjeCaDICCnPFkOr-I-FtQARtHnUaU-0hl1myBe1U-Lfy_DagOO5u-2IT0OJ4hIrvsXXRcSqC99LZUDUendIIM5ZN_7wMLpbJeyjc=",
+          "title": "hida-tabi.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHttAsAAt7a2_JYk5RnR12VVw1DHoPEC-w1JSb8Ql2l-AOg5st425_fzHSOiN1aVw1OfeSFQJUk26ZKqA8ID18tPh7xY6chxfxvyK_VdJja99SpIhsuWcVE6gJXjKQ0QYS2Lh0ADY2CMBJearj0OBknVd8RSg==",
-          "title": "fnw.gr.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ5Kx4d5vR4UpaRESiD0kaG2NqfaeB3TKl2_PK-fHmXgoC5tou9CoUX5pcl_4A3GZuD5-f7EJvPAh-fQQjL75NjdTCmKD7nr6ru7iXqI572qEk7setIurdCuUVfDZ4-tusdnD9",
+          "title": "hidatakayama.ne.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3OJ4cMP6vknPncH_gdKq4vEYtW6Tmc6DDjAjsx1PavcEaw3_6_W3gCLPaysyf0ShhIBouFRdFUyrp5lV2eqDMx2IEF076vExItYLkROUPtkvlel5h7tjQIlyz6gYjgkpU5s27LrCevF-wyefTbSDDjBuVBGpAtPme7smC",
-          "title": "precofoods.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMC5hWOxRM7vqR_WHFSk-kn8JEtmH_PBSAEbyPeAWkWi4emTIZ38mbpvcIg_kcFNdm9246HYHRtKFfJdOE6hJ_wBnnck09O0E7NqZhiFQyUehIwRMRdt2ePYzB2zlGCItPI0kQ",
+          "title": "hotel-around.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeSmSRQlNmjo_LdPqVyIV4obbuUS9QW9qsoVn5HyWemUHtNBPCHEBDVViC-vFiMWqr1kpb62CZEQ-i4e9skoQX5Z0X6PtwvOkqjw0o2wkzkr-XUblMJNV5DrZljTck-RlnaB24TjYl",
+          "title": "outdoor50life.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFJ4epfrLXdnUNb7Nuysg-eiNsL9JrXu0UNY4J0yp_Fv_biOqM4e26fYC-rKKKgtCUitLBncH1LLlDipVAgcNYXFgWOvS49NJ6b0llxQOnFOEokwmva6ufv3Zlm_IfDMhzHW29rBZoSQvIrpFWUdN_X7IWXx9_e3_ya8bj4fw=",
+          "title": "mitsuichemicals.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWcVJALBxD2ICeRs7vbhttHUl2kS9glxh4BG4jnr3Yzl3_KyP-SnsHGzNdBuxjezr-JKQnX_tYhL-0pm6Pph3ILC-rgbl641jPCynklAztZkm-3orNSqt1YntQ8QxUeqU=",
+          "title": "youtube.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRBlewlBsBs_0FzTlUa0ZnGhTaLjMCGFFgai8RjcWG_dDZKKRrRkNX4mkiyoy0B7clcd6GNoIaZGm5bqZ9ybq3vyLZ9MBA3tpHwj-3PvxpekA_aiNwJAZJQIPa8zxVW5Z7zFxh65W5",
+          "title": "su-gaku.net"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8hAYluRtwxaDAuca6uD9kQfgNDWyr4k6bTyW4V3UqeA1a8VFUBLn01iwH4gtZOQ4YNw-eVAZCwNjXNxjGv7wyiusDRsK1_Xij18rgt25i61zrWKHpX2m-puODCTZ_VkJmwBkBGFdu3VLZbBhQ_PwYvuibPBwmFg==",
+          "title": "shimadzu.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFc94D68zgVj6OIAB6Avpm8OmQOF3SoXaP4wdYDdcKsxertqIcGQMys8nZxLO0FMhMclVQ85i2KWCymvSusn0hazo8e9q0dWQM2yiIp-Q7YFumGIHnuTho4TSWymrL-qPPGHvpqMA23MkT",
+          "title": "intojapanwaraku.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcJD-ZSo2dMQ6-d9wQVUg-3x0qDlV0bI3pr9YoYa1COcQ2PrkILI-rYia_l1V4h8cVGo1NXm8tok9qFl_vQFDCXAdQ2d6HIzRTymue16b2E5ep-q6KG11VfJsXccpATYud7Fi5L6C6mMoiBC0raZFtXG_4MA==",
+          "title": "u-kochi.ac.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqXDw3fiP16HPZc3QmOuIumM6FTlE6f-oZbe1toUHM7gb5XW2lrRrsF1aIG4P1zpI9W6Ixcbhn--a2Jm_c7YmSYYbQ9uXwBftgQRiVX4ZeEVUGOP4bZmyPCbCun4Y-cA==",
+          "title": "japaaan.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEApjyuIHYEs7a-FQuU9ae564g4Sr349Kkj39YT7usxTk2VC09XtzOIxQjCf5ToT-Ph2dY1TeXJeZIIRtmHl-wB6WfMi-H_fZNEGTCTNY_2FVF_jjWl9hhWGVkOxgm4lDfg3vauWQcUvv-k5HToRcOdjYBSvw==",
+          "title": "toyama-jobiyaku.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnwQtd-biB4ulL50LmBIE5wOCuMl3qXCMC2scPaiQaQbiJYzVq9-YqZCG84Bugmn8hVs8BFBDrbUa62rPkE7fE64tBkpMeFS1kLbIUSf3YUxkmncweDoWdOXNfoTVOhsf9-61EWjHTJLO5BQZgPSJD8qcJlg==",
+          "title": "add-vantage.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFd05X94r48uLcK-M6TSrzKt06V_-nfErSWkKf4myTMHvx2XLQ-IB3dbeqWABVeXcJaD5liMxFC0KNgk-QVu3RBx6O3pJqJjuOw8ccKaWn1LIwMKmaS",
+          "title": "karada-care.co.jp"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 936,
-          "endIndex": 1119,
-          "text": "魚は常に水の中に棲んでいるため「水」に通じ、火を扱う囲炉裏が火事を引き起こさないようにという呪術的な意味が込められています"
+          "startIndex": 893,
+          "endIndex": 1379,
+          "text": "高山市の公的記録や工芸資料によると、かつて天皇の即位に際して、飛騨の霊峰・位山（くらいやま）に自生するイチイの木で作った「笏（しゃく：貴族や神官が右手に持つ細長い板）」を朝廷に献上したところ、その木目が非常に美しく質が高かったことから、当時の最高位の官位である「正一位（しょういちい）」を賜ったという言い伝えに由来しています"
         },
         "groundingChunkIndices": [
           0,
@@ -218,9 +186,9 @@
       },
       {
         "segment": {
-          "startIndex": 1125,
-          "endIndex": 1437,
-          "text": "さらに、魚には人間のまぶたのような器官がなく「目を閉じない（眠らない）」ことから、「夜通し目を離さず、しっかりと火の番をして火事を起こさない」「大切な火の種を絶やさない」という見張り役の意味も重ねられています"
+          "startIndex": 1382,
+          "endIndex": 1508,
+          "text": "現在でも、天皇即位の際には位山のイチイから作られた笏木が献上される慣例が続いています"
         },
         "groundingChunkIndices": [
           2,
@@ -229,104 +197,72 @@
       },
       {
         "segment": {
-          "startIndex": 1477,
-          "endIndex": 1637,
-          "text": "**構造と固定の力学**：自在鉤の魚（横木・小猿）は単なる飾りではなく、てこの原理と摩擦を利用したストッパーです"
+          "startIndex": 1516,
+          "endIndex": 1684,
+          "text": "また「一位一刀彫」という工芸そのものは、江戸時代末期に飛騨出身の根付彫刻師・松田亮長（すけなが）が大成させました"
         },
         "groundingChunkIndices": [
-          4,
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1640,
-          "endIndex": 1886,
-          "text": "魚の胴体に開けられた斜めの穴に縦棒を通し、先端に重い鉄瓶や数キロ〜十数キロの鍋を吊り下げると、重みで魚が斜めに傾き、穴の縁が棒を強力に締め付けてピタリと固定されます"
-        },
-        "groundingChunkIndices": [
-          2,
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1889,
-          "endIndex": 2027,
-          "text": "火加減を変えたい時は、鍋を手で持ち上げて重みを抜くだけで、上下に滑らかに動かすことができます"
-        },
-        "groundingChunkIndices": [
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2050,
-          "endIndex": 2182,
-          "text": "自在鉤は道具であると同時に、家を守る「神仏の依り代（ヨリシロ）」として崇められていました"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2185,
-          "endIndex": 2476,
-          "text": "地域によっては「カギツケサマ」などと呼び、先端の鉤が向いた方角で正月神の恵方を占ったり、家の中で探し物（失せ物）が見つからないときに自在鉤に紙を結んで見つかるよう祈願したりする習俗が存在しました"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2520,
-          "endIndex": 2619,
-          "text": "自在鉤の原型は平安時代から存在し、江戸時代に民家へ広く普及しました"
-        },
-        "groundingChunkIndices": [
-          6,
+          0,
           4
         ]
       },
       {
         "segment": {
-          "startIndex": 2622,
-          "endIndex": 2832,
-          "text": "形も魚だけでなく、末広がりの「扇」や、水を表す「波・水文字」などもありましたが、最も親しまれたのが鯉（滝を登る出世魚）や鯛（めでたい）でした"
+          "startIndex": 1687,
+          "endIndex": 1957,
+          "text": "亮長は奈良で極彩色に塗られた奈良人形を見て「着色して木の美しさを隠すのはもったいない」と感じ、銘木・イチイの木肌そのものを活かす無着色・彫刻刀一本の冴えを生かす技法を編み出しました"
         },
         "groundingChunkIndices": [
-          0,
-          7
+          1
         ]
       },
       {
         "segment": {
-          "startIndex": 2835,
-          "endIndex": 3054,
-          "text": "飛騨のような山間部では川魚（ヤマメやイワナ）を模した素朴な彫り物も見られ、厳しい冬を囲炉裏端で乗り切る先人たちのユーモアと祈りが込められていました"
+          "startIndex": 2005,
+          "endIndex": 2200,
+          "text": "一位一刀彫に使われるイチイは、北国の厳しい風雪に耐えながら非常にゆっくり成長するため、樹齢400年〜500年を経た貴重な木材が厳選されます"
         },
         "groundingChunkIndices": [
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3082,
-          "endIndex": 3364,
-          "text": "民俗学・民具研究（佐藤健一郎・田村善次郎『藁の力―民具の心と形』淡交社など）：自在鉤の横木に魚が使われる理由（水による火除け、瞼がなく眠らない見張り番）や、先端を神格化する信仰について解説"
-        },
-        "groundingChunkIndices": [
-          0,
+          5,
           3
         ]
       },
       {
         "segment": {
-          "startIndex": 3370,
-          "endIndex": 3553,
-          "text": "MCF JAPAN「自在鉤 - 囲炉裏を支える知恵」：火加減調整の機能美、小猿（横木）に込められた日本人の美意識と火除けの文化について記述"
+          "startIndex": 2203,
+          "endIndex": 2507,
+          "text": "原木の外側にある白っぽい「白太（しらた）」と、中心部の赤褐色をした「赤太（あかた）」という2つの対照的な色調を職人が見極め、着色を一切せずに木の自然なコントラストだけで作品の立体感や表情を描き出しています"
+        },
+        "groundingChunkIndices": [
+          0,
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2537,
+          "endIndex": 2603,
+          "text": "高山市公式ホームページ「一位一刀彫」資料より"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2912,
+          "endIndex": 3089,
+          "text": "この木は、赤太、白太の二つの色調を持ち、木目が美しく、時を経るにしたがって艶のある茶褐色に変化していくのが特徴です。」"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3642,
+          "endIndex": 3819,
+          "text": "北海道大学低温科学研究所などの研究によると、つららは「下へ伸びる速さ」と「横に太くなる速さ」に圧倒的な差があるためです"
         },
         "groundingChunkIndices": [
           6
@@ -334,423 +270,328 @@
       },
       {
         "segment": {
-          "startIndex": 4934,
-          "endIndex": 5169,
-          "text": "**西洋スノーシューとの比較**：平坦な雪原を歩く大型スノーシュー（重さ1.5〜2kg前後）は浮力が大きい反面、取り回しが重く急斜面や木々の生い茂る山林では引っかかります"
+          "startIndex": 3822,
+          "endIndex": 3954,
+          "text": "つららの表面には常に薄い水の膜が流れ落ちていますが、先端には常に水滴がぶら下がっています"
         },
         "groundingChunkIndices": [
-          8,
-          9
+          6
         ]
       },
       {
         "segment": {
-          "startIndex": 5172,
-          "endIndex": 5361,
-          "text": "一方、木製の輪かんじきは重さ数百グラムと圧倒的に軽く、小回りが利き、傾斜地や藪の多い日本の山岳・豪雪地帯に完璧に適応しています"
+          "startIndex": 3957,
+          "endIndex": 4116,
+          "text": "この先端の水滴の中で細い氷の結晶が下方へ急激に成長するため、まず驚異的なスピードで細長い針のように伸びます"
         },
         "groundingChunkIndices": [
-          8,
-          9
+          6
         ]
       },
       {
         "segment": {
-          "startIndex": 5384,
-          "endIndex": 5634,
-          "text": "輪かんじきは金属の釘やボルトを一切使わず、弾力のある1本の生木（クロモジやアオダモ、マンサクなど）を蒸気や熱湯で蒸して軟化させ、グッと丸く曲げて紐で縛り上げて作られます"
+          "startIndex": 4365,
+          "endIndex": 4558,
+          "text": "北海道大学の研究チームの論文（前野ほか、1994年）によれば、つららの「長さが伸びる速さ」は「太くなる速さ」の実に「8〜32倍」に達します"
         },
         "groundingChunkIndices": [
-          10,
-          11
+          6
         ]
       },
       {
         "segment": {
-          "startIndex": 5637,
-          "endIndex": 5922,
-          "text": "木が本来持っている繊維の強靭さとしなりがそのまま活かされており、この「木を蒸して曲げる」伝統技術は、飛騨高山を代表する「飛騨の曲木（まげき）家具」の高度な木工技術の文化的土台にも通じています"
+          "startIndex": 4561,
+          "endIndex": 4935,
+          "text": "また、つららの表面を観察すると、約1センチ（約9±2ミリ）間隔で並ぶ規則的な横縞の「波模様（節）」が見られますが、これは純粋な真水では発生せず、雪や水に含まれる微量の空気や不純物が凍結する際の流体力学的な不安定性によって自然に刻まれることが分かっています"
         },
         "groundingChunkIndices": [
-          10,
-          12
+          6
         ]
       },
       {
         "segment": {
-          "startIndex": 5966,
-          "endIndex": 6287,
-          "text": "飛騨市内でも、かつて豪雪で知られた河合町の二ツ屋集落（現在は廃村）や古川町数河地区にはかんじき作りの名人がおり、雪質や用途（狩猟、炭焼き、日常歩行）に合わせて輪の大きさや爪（滑り止め）の形が細かく工夫されていました"
+          "startIndex": 4965,
+          "endIndex": 5062,
+          "text": "北海道大学低温科学研究所 広報誌『OriOri』および関連研究整理資料より"
         },
         "groundingChunkIndices": [
-          8,
-          11
+          6
         ]
       },
       {
         "segment": {
-          "startIndex": 6290,
-          "endIndex": 6494,
-          "text": "現在も飛騨市宮川町の「飛騨みやがわ考古民俗館」等に多彩な実物が保存展示されており、雪と闘い、雪と共に生きた飛騨人の知恵を今に伝えています"
+          "startIndex": 5209,
+          "endIndex": 5299,
+          "text": "先端の水滴の中へ細い氷の結晶が下向きに伸びて長さが増える。」"
         },
         "groundingChunkIndices": [
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5348,
+          "endIndex": 5416,
+          "text": "天然のつららの70%が9±2mmに入る（上之 2006年）。」"
+        },
+        "groundingChunkIndices": [
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5841,
+          "endIndex": 5928,
+          "text": "水（H2O）を構成する「水分子」の形状そのものに理由があります"
+        },
+        "groundingChunkIndices": [
+          7,
           8
         ]
       },
       {
         "segment": {
-          "startIndex": 6522,
-          "endIndex": 6711,
-          "text": "飛騨市宮川振興事務所・飛騨みやがわ考古民俗館資料：豪雪地帯（旧宮川村・河合村など）における輪かんじき等の積雪期用具の収集と記録"
+          "startIndex": 5931,
+          "endIndex": 6071,
+          "text": "水分子は酸素原子1個に水素原子2個が結合した形をしていますが、この2本の手の間の角度は約104.5度です"
         },
         "groundingChunkIndices": [
+          7,
+          9
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6074,
+          "endIndex": 6374,
+          "text": "水蒸気が冷やされて氷の結晶になる際、水分子同士が「水素結合」で規則正しく引き合って正四面体のネットワークを作りますが、これを平面的に見ると隙間なく安定して並ぶ形が「120度の内角を持つ正六角形」になります"
+        },
+        "groundingChunkIndices": [
+          7,
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6377,
+          "endIndex": 6507,
+          "text": "ミクロな分子の並び方がそのまま拡大されて、マクロな雪の形（6本の樹枝）として現れるのです"
+        },
+        "groundingChunkIndices": [
+          10,
           8
         ]
       },
       {
         "segment": {
-          "startIndex": 6717,
-          "endIndex": 6918,
-          "text": "飛騨産業・岐阜県生活技術研究所「木材の曲木技術研究」：木材を高含水率・高熱状態で軟化させ、繊維を壊さずに曲げる伝統技術と力学特性の解説"
+          "startIndex": 6558,
+          "endIndex": 6665,
+          "text": "結合角は約104.5度、氷の結晶構造における平面角は120度（正六角形）となります"
+        },
+        "groundingChunkIndices": [
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6893,
+          "endIndex": 7243,
+          "text": "中谷博士の研究により、同じ六角形でもマイナス15℃前後で湿度が高いときには華やかな「樹枝状（星形）」になり、マイナス8℃では「針状」、マイナス20℃以下では「六角柱」になるなど、上空の温度と湿度によって形が劇的に変化することが解明されました"
         },
         "groundingChunkIndices": [
           10,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7358,
+          "endIndex": 7413,
+          "text": "および島津製作所 分析計測技術資料より"
+        },
+        "groundingChunkIndices": [
+          7,
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7423,
+          "endIndex": 7729,
+          "text": "「水分子（H2O）はやじろべえのような形で結合しており、この2本の手の間の角度（結合角）は104.5度となっており……隣り合う水分子が水素結合することで、平面的には結合の角度が120度になり六角形の基本構造を作ります。」"
+        },
+        "groundingChunkIndices": [
+          7,
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7736,
+          "endIndex": 7903,
+          "text": "「温度が－15℃前後で湿度が高い条件が揃うと、氷は平面的に成長し、典型的な樹枝状（星状）六角形の結晶ができます。」"
+        },
+        "groundingChunkIndices": [
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8343,
+          "endIndex": 8481,
+          "text": "ゆず湯が庶民の冬の恒例行事として定着したのは、意外にも新しく「江戸時代後期の銭湯」からでした"
+        },
+        "groundingChunkIndices": [
+          11,
           12
         ]
       },
       {
         "segment": {
-          "startIndex": 7369,
-          "endIndex": 7522,
-          "text": "すくう部分（つぼ）の内側に残された規則正しい鑿（ノミ）や鉋（カンナ）の彫り跡は、意図的な「機能美」です"
+          "startIndex": 8484,
+          "endIndex": 8684,
+          "text": "天保9（1838）年に刊行された江戸の風俗歳時記『東都歳時記』には、「今日（冬至）、銭湯風呂屋にて柚湯を焚く」という記述が明確に残っています"
         },
         "groundingChunkIndices": [
-          13,
-          14
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7525,
-          "endIndex": 7807,
-          "text": "表面にあえて微細な凹凸を残すことで、煮物や汁物をすくう際に豆腐や里芋などの柔らかい具材が滑り落ちにくく、かつ金属のおたまのように具材を崩したり傷つけたりしない滑り止めの役目を果たしています"
-        },
-        "groundingChunkIndices": [
-          15,
-          14,
-          16
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7847,
-          "endIndex": 8019,
-          "text": "**年間生産数と衰退**：有道杓子の歴史は江戸時代に始まり、農閑期となる冬の貴重な現金収入源として集落総出で作られました"
-        },
-        "groundingChunkIndices": [
-          13,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8022,
-          "endIndex": 8149,
-          "text": "最盛期の明治時代にはなんと年間「約5万本」もの杓子が生産され、全国へ出荷されていました"
-        },
-        "groundingChunkIndices": [
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8152,
-          "endIndex": 8356,
-          "text": "しかし戦後、安価な金属製レードルやプラスチック製品の台頭で激減し、昭和後期には有道集落そのものが過疎化により集団離村（廃村）となりました"
-        },
-        "groundingChunkIndices": [
-          17,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8359,
-          "endIndex": 8464,
-          "text": "現在は地元の「有道しゃくし保存会」や若手職人の手で技術が守られています"
-        },
-        "groundingChunkIndices": [
-          13,
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8487,
-          "endIndex": 8619,
-          "text": "有道杓子は、飛騨名物「朴葉味噌」でも親しまれる「ホオノキ（朴の木）」の生木から作られます"
-        },
-        "groundingChunkIndices": [
-          17,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8622,
-          "endIndex": 8775,
-          "text": "ホオノキは狂い（乾燥後の変形や割れ）が非常に少なく、刃当たりが柔らかい上、水に強く抗菌性に優れています"
-        },
-        "groundingChunkIndices": [
-          13,
-          16
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8778,
-          "endIndex": 8976,
-          "text": "ヤスリによる摩擦熱を嫌い、鋭利な「杓子鉋（曲がり鉋）」の刃物だけで削り上げるため、木の導管が潰れず、毛羽立たずに驚くほど長持ちします"
-        },
-        "groundingChunkIndices": [
-          17,
-          14
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9020,
-          "endIndex": 9203,
-          "text": "江戸時代、有道集落の寺社建築を手がけた大工・庄五郎が京都へ修行に出た際に技法を習得し、村人に伝えたのが始まりとされています"
-        },
-        "groundingChunkIndices": [
+          11,
           13
         ]
       },
       {
         "segment": {
-          "startIndex": 9206,
-          "endIndex": 9536,
-          "text": "日本屈指の審美眼を持った随筆家・白洲正子が昭和期に飛騨を訪れた際、この名もなき山里の生活道具に心を奪われ、著書『日月抄』で「杓子の中の王者」と絶賛したことで、民藝運動の文脈とともに全国にその価値が知れ渡ることになりました"
+          "startIndex": 8692,
+          "endIndex": 8827,
+          "text": "冬の集客に頭を悩ませていた銭湯が、客寄せのイベント（催し湯）として始めたのがきっかけでした"
         },
         "groundingChunkIndices": [
-          13,
+          14,
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8830,
+          "endIndex": 9214,
+          "text": "江戸っ子たちは「冬至（とうじ）」を温泉などで療養する「湯治（とうじ）」にかけ、「柚子（ゆず）」を思い通りに物事が進む「融通（ゆうずう）がきく」にかけた洒落（地口）を大いに面白がり、「冬至にゆず湯に入って、身体も金繰りも融通よくいこう」と一気に大流行しました"
+        },
+        "groundingChunkIndices": [
+          11,
           15,
-          14
+          13
         ]
       },
       {
         "segment": {
-          "startIndex": 9564,
-          "endIndex": 9795,
-          "text": "飛騨高山観光公式サイト（高山市商工観光部）「有道杓子（日本遺産構成文化財）」：久々野町有道地区の歴史、ホオノキの一本木手作り、道具の特長についての公的解説"
+          "startIndex": 9370,
+          "endIndex": 9589,
+          "text": "高知県立大学などの資料によると、ゆずのビタミンC含有量は100g中、果汁部分が約40mgなのに対し、お湯に浸かる「果皮」には約150mgと3倍以上も多く含まれています"
         },
         "groundingChunkIndices": [
-          13,
-          18
+          12
         ]
       },
       {
         "segment": {
-          "startIndex": 9801,
-          "endIndex": 10014,
-          "text": "岐阜県立森林文化アカデミー「有道杓子づくり〜日本伝統のグリーンウッドワーク」：生木を割って刃物で削り出す工法と木工技術の文化的価値に関する報告"
+          "startIndex": 9592,
+          "endIndex": 9823,
+          "text": "また、皮に含まれる精油成分「リモネン」には血管を拡張させて血行を促す作用があり、冷え込みが一年で最も厳しくなる冬至の時期にぴったりの健康習慣となっています"
         },
         "groundingChunkIndices": [
-          17
+          14,
+          12,
+          16
         ]
       },
       {
         "segment": {
-          "startIndex": 10372,
-          "endIndex": 10498,
-          "text": "科学的な最大の理由は「燃焼時に水蒸気が出るか出ないか」と「遠赤外線の放射量」の差です"
+          "startIndex": 9826,
+          "endIndex": 10126,
+          "text": "さらに、農業のことわざで「桃栗三年柿八年、柚子の大馬鹿十八年」と言われるほど実をつけるまでに長い年月がかかる果樹であることから、「長年の苦労が実を結びますように」という願掛けの意味も込められていました"
         },
         "groundingChunkIndices": [
-          19,
-          20
+          11
         ]
       },
       {
         "segment": {
-          "startIndex": 10504,
-          "endIndex": 10669,
-          "text": "家庭用ガス（都市ガスやプロパン）は炭化水素化合物なので、燃えると酸素と結合して大量の水蒸気（水分）が発生します"
+          "startIndex": 10156,
+          "endIndex": 10271,
+          "text": "高知県立大学 健康一口メモ「柚子湯の効能」および近世史料『東都歳時記』解説より"
         },
         "groundingChunkIndices": [
-          19,
-          20
+          11,
+          12
         ]
       },
       {
         "segment": {
-          "startIndex": 10672,
-          "endIndex": 10825,
-          "text": "そのため、ガス火で焼くと食材が自分の水分と燃焼水蒸気で蒸された状態になり、皮がパリッとしにくくなります"
+          "startIndex": 10410,
+          "endIndex": 10608,
+          "text": "冬至→湯治（とうじ）、ゆず→融通（ゆうずう）をかけた語呂合わせから、『お湯に入って融通良く行きましょう』という意味があるようです。」"
         },
         "groundingChunkIndices": [
-          20,
-          21
+          12
         ]
       },
       {
         "segment": {
-          "startIndex": 10828,
-          "endIndex": 11029,
-          "text": "一方、炭（木炭）は木を蒸し焼きにして不純物や水分をあらかじめ飛ばした「ほぼ純粋な炭素のかたまり」なので、燃えても水蒸気を一切出しません"
+          "startIndex": 10615,
+          "endIndex": 10788,
+          "text": "「天保9（1838）年『東都歳時記』に『今日、銭湯風呂屋にて柚湯を焚く』とあり、銭湯の客寄せから広まったとされています。」"
         },
         "groundingChunkIndices": [
-          19
+          11
         ]
       },
       {
         "segment": {
-          "startIndex": 11032,
-          "endIndex": 11137,
-          "text": "余分な水分を与えず、食材の表面をカラッと素早く焼き上げることができます"
+          "startIndex": 11500,
+          "endIndex": 11605,
+          "text": "**第1問（A）：天皇が即位する際に手に持つ「笏（しゃく）」を献上したから**"
         },
         "groundingChunkIndices": [
-          19
+          0,
+          1
         ]
       },
       {
         "segment": {
-          "startIndex": 11177,
-          "endIndex": 11323,
-          "text": "**遠赤外線の放射量**：炭火が放射する電磁波（遠赤外線・近赤外線）の量は、ガス火の「約4倍」に達します"
+          "startIndex": 11644,
+          "endIndex": 11690,
+          "text": "正解はAの「笏（しゃく）」でした"
         },
         "groundingChunkIndices": [
-          22,
-          19,
-          21
+          0
         ]
       },
       {
         "segment": {
-          "startIndex": 11329,
-          "endIndex": 11523,
-          "text": "**温度と強火の遠火**：ガスコンロの炎は200〜250℃程度ですが、炭火の表面温度は300〜600℃、うちわで空気を送ると一気に1000℃近くまで達します"
+          "startIndex": 11693,
+          "endIndex": 12092,
+          "text": "平安時代、飛騨の位山（くらいやま）に自生する木を使って作られた笏を天皇即位の際に献上したところ、その木目がどの木よりも際立って美しかったため、官位の最高位である「正一位（しょういちい）」の名を賜り、木の名前そのものが「イチイ」と呼ばれるようになったと伝えられています"
         },
         "groundingChunkIndices": [
-          19
+          0,
+          1
         ]
       },
       {
         "segment": {
-          "startIndex": 11526,
-          "endIndex": 11670,
-          "text": "この強い熱放射があるからこそ、炎を直接当てずに遠ざけてじっくり焼く「強火の遠火」が可能になります"
+          "startIndex": 12095,
+          "endIndex": 12233,
+          "text": "一位一刀彫は、この高貴な木材に絵の具を一切塗らず、彫刻刀一本で仕上げる飛騨の匠の技なんですね"
         },
         "groundingChunkIndices": [
-          23,
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11789,
-          "endIndex": 11843,
-          "text": "と思われがちですが、実際は正反対です"
-        },
-        "groundingChunkIndices": [
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11846,
-          "endIndex": 12122,
-          "text": "強烈な遠赤外線が食材表面のタンパク質を瞬時に熱変性させて「旨味の膜（クラスト）」を張り、内側の水分や肉汁をぎゅっと閉じ込めて逃がさないため、中は驚くほどふっくらジューシーに仕上がります"
-        },
-        "groundingChunkIndices": [
-          23,
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 12166,
-          "endIndex": 12322,
-          "text": "料理の世界で古くから伝わる極意「強火の遠火」は、まさに昔の日本の囲炉裏や七輪の炭火から生まれた経験則です"
-        },
-        "groundingChunkIndices": [
-          23,
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 12325,
-          "endIndex": 12583,
-          "text": "炭から立ち上るほのかな煙（落ちた脂が炭で燻される煙）が食材にまとわりつくことで、ガス火では出せない独特の香ばしい燻煙香が生まれ、どこか懐かしく食欲をそそる風味に仕上がります"
-        },
-        "groundingChunkIndices": [
-          23,
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 12611,
-          "endIndex": 12824,
-          "text": "調理科学・熱源比較研究（大阪ガス / 日本調理科学会誌関連報文）：木炭燃焼における水蒸気非発生性と炭化水素ガス燃焼における水分生成反応の比較データ"
-        },
-        "groundingChunkIndices": [
-          19,
-          20
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 12830,
-          "endIndex": 13053,
-          "text": "プレコフーズ「焼鳥の焼きの基本と熱源」・七輪本舗「炭火料理がおいしいわけ」：炭火とガス火における遠赤外線放射量（約4倍）の物理的差異と輻射熱調理の科学"
-        },
-        "groundingChunkIndices": [
-          22,
-          23,
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 14029,
-          "endIndex": 14182,
-          "text": "魚には人間のようなまぶたがなく、常に目を開けているため、昔の人は「魚は寝ない生き物だ」と考えていました"
-        },
-        "groundingChunkIndices": [
-          2,
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 14185,
-          "endIndex": 14470,
-          "text": "そこから、「夜の間も居眠りせず、目を離さないで火の番をして火事を防いでくれる」「大切な囲炉裏の火種を絶やさないように見守ってくれる」という意味を込めて、自在鉤に魚を彫り込んだと言われています"
-        },
-        "groundingChunkIndices": [
-          2,
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 14476,
-          "endIndex": 14668,
-          "text": "ちなみに禅寺でお坊さんがポクポク叩く「木魚（もくぎょ）」も、同じく『魚のように眠らず修行に励め』という意味から魚の形をしています"
-        },
-        "groundingChunkIndices": [
-          2
+          0,
+          5
         ]
       }
     ],
     "webSearchQueries": [
-      "輪かんじき 飛騨 仕組み 歴史",
-      "囲炉裏 自在鉤 魚 理由",
-      "輪かんじき 飛騨 材料 木 曲げる",
-      "炭火 ガス火 違い 遠赤外線 水分",
-      "有道杓子 飛騨 特徴 歴史"
+      "冬至 柚子湯 なぜ 理由 江戸時代 銭湯",
+      "つらら なぜ 先が尖る 円錐 形状 理由",
+      "一位一刀彫 笏 正一位 飛騨 由来",
+      "雪の結晶 六角形 なぜ 水分子 角度"
     ]
   }
 }
