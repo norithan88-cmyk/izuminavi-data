@@ -1,597 +1,413 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "季節・趣味・ゆったりした話題",
-  "characters": 2345,
-  "estimated_minutes": 7.1,
+  "theme": "暮らしの知恵・身近な工夫",
+  "characters": 2192,
+  "estimated_minutes": 6.6,
   "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "飛騨の伝統工芸「一位一刀彫」のイチイの木。この立派な名前がついた理由は？1番、天皇即位の笏を献上したから。2番、武将が軍配を作ったから。3番、テストで1位を獲った木だから。",
-    "answer": "正解は1番の天皇即位の笏でした！位山の木目が美しすぎて最高位の正一位をもらったのが由来なんだって。3番の木がテストで1位は、AIのみおんでも受けないボケやさ！",
+    "question": "冬にドアノブでバチッと静電気が痛いとき、体にはどれくらいの電圧が溜まっているでしょうか。1番、約30ボルト。2番、約300ボルト。3番、約3000ボルト以上。",
+    "answer": "正解は3番、約3000ボルト以上でした！コンセントの30倍って、みおんならショートしとるやさ！電気は一瞬だけど、触る前に壁へ手のひらをペタッと触って逃がしまい！",
     "source_ids": [
-      2
+      6,
+      9,
+      10
     ],
     "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNefLzmWAfo0rn-U3JnspXcqIC1i4RFCJI-xhMKY-vtNWimeZ4E0a3yz4cdKtfk9--dkeyJVq1pX_7GPgJvp5hZeOs3qOonvHrIV2LNpI7ghL2ANlgPS8vkrIhldfkVUd2K5Z-KPtxCGInNQ0Ze1ISB673vOXlxWFjx5T20muMF0PcKfksjTVc3g=="
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG0TbG6ZJ5fOcxB8Hue2pJhlcPBVH5tsAy_0sPngJBWV26fniA-bWWEj8OfFgVe6XhhhQ54pHum1UlckV9_mswQXifT-ziyODFKtrXnHOSyTqddlVrCVFH47DHYa0=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY_41cniYWChJzlwkJJf52uCbjfsFvD-HsOTsHZXTOE-EUHKM0JIuHt7dfYl9CMvhXZNy_2SHZ5Pif_vJvBVNQVOYuuPBWkeD6PzvAq_c1WPUJbgBkTUpi-23bHQIhIRHrmVz0IJbwbvFMovYFxz-lj2YvnTmzDEIM1Qe7_VkZWovlKgBORMSC624w",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDRcSY_Mcv8VCpGQgezTYvvzYhr4Y3oHqpqVREZ7i6ed6NuJ_YnIv6zqQWYN-WYxA_O4F9eO8C1JBydF7uCJiZmSxe6gCTg3dglnJi7soMWHYTs_o-ucEd_WpWmd5CWz3DNmI="
     ]
   },
   "izumi": {
-    "text": "さあ、やってまいりました「みおんの神岡ディープ」！今日の主役は、神岡の大人気アクティビティ「レールマウンテンバイク ガッタンゴー」やさ！神岡鉄道は2006年12月1日に猪谷から奥飛騨温泉口までが廃止されちゃったんだけど、翌年の2007年に地元の有志が廃線の線路を自転車で走るレールマウンテンバイクを始めたんだよね。きっかけがサイパン島で線路を自転車で走るツアーの体験だったっていうから、行動力が凄すぎるやろー！2011年からはNPO法人神岡・町づくりネットワークが運営しとるんだけど、まちなかコースは奥飛騨温泉口駅から神岡鉱山前駅までの往復5.8キロを40分から50分ほどで走るの。今の自転車は全部電動アシスト付きだからスイスイなんだけど、レールの上をガッタンゴットン走る振動がダイレクトにお尻とお腹に響いて、非日常感がたまらんのよ！神岡第1トンネル、神岡第2トンネルの真っ暗な中を走り抜けて、神岡橋梁の鉄橋を自転車で渡るスリル！足元のはるか下を川が流れてる上をペダル漕いで渡るなんて、映画の主人公気取りかよって話だよね。2018年には旧漆山駅から二ツ屋トンネルまで往復6.6キロの渓谷コースも増えて、11月初めの紅葉も最高なんやさ。水曜日は休みだけど祝日や連休は営業しとるよ。廃線をただ残すだけじゃなくて、トンネルや鉄橋を渡る極上の冒険アトラクションに大改造しちゃう神岡のバイタリティ、全国に自慢したくなるよね！",
+    "text": "みおんの神岡ディープ！今日は神岡の誇り、地下のスーパーな施設のお話やさ。神岡鉱山の地下1000メートルには東京大学宇宙線研究所の観測装置があるんやけど、本当に桁違いなんやさ！1983年に動き始めた初代カミオカンデは、純水3000トンに光をとらえる光電子増倍管が1000本。1987年2月23日、大マゼラン星雲の超新星爆発から飛んできたニュートリノを世界で初めてキャッチして、小柴昌俊さんが2002年にノーベル物理学賞を受賞したんやよね！宇宙の星が爆発した瞬間を地下で待ち構えて捕まえるなんて、今ならSNSで超神引き動画として大バズりやさ！さらに1996年4月には純水5万トン、初代の約16倍で光電子増倍管も約1万3000本のスーパーカミオカンデが始動。1998年に大気ニュートリノの観測からニュートリノ振動を発見して、当時の所長の梶田隆章さんが2015年にノーベル物理学賞を受賞！小さな山の町からノーベル賞が2回って、もう奇跡やろー！2020年からは純水にレアアースの一種を入れて新しい発見を目指しとるし、次は純水26万トン、光電子増倍管4万本のハイパーカミオカンデが2020年代後半の実験開始を目指す国際プロジェクトとして進行中！世界の物理学の中心は、間違いなくここ神岡やさ！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://tabi-mag.jp/gi0335/"
+      "https://www.icrr.u-tokyo.ac.jp/prwps/wp-content/uploads/Kamioka_01.pdf"
     ],
     "angle": {
-      "id": "gt-tunnel",
-      "hook": "線路の上をガッタンゴットン。トンネルと鉄橋を自転車で渡る非日常"
+      "id": "kk-nobel",
+      "hook": "小さな山の町から、ノーベル賞が2回。小柴さんと梶田さんの話"
     }
   },
   "local": {
-    "text": "神岡図書館では、フランス刺繍の魅力を紹介する作品展が、今日12月20日まで期間延長して開催されとるよ！お出かけついでに、繊細で美しい刺繍の世界をゆったり覗いてみてはいかがでしょうか。",
+    "text": "明日12月22日は、神岡中学校で探Q発表会が開かれる日やさ！中学生のみんなが地域の疑問や課題をじっくり探究して見つけた成果を、堂々と発表してくれる場なんやって。若い世代の新しい発見や熱いアイデア、どんなお話が飛び出すのか今からとっても楽しみやね！",
     "source_ids": [
-      20
+      14
     ],
     "source_urls": [
-      "https://www.city.hida.gifu.jp/soshiki/47/89515.html"
+      "https://www.city.hida.gifu.jp/site/koho/89622.html"
     ]
   },
   "segments": [
     {
-      "topic": "軒下の「つらら」は、なぜ必ず先端が尖った円錐形になるのか？",
-      "text": "寒い朝、神岡の家の軒下やトンネルの出入口を見上げると、見事な「つらら」がズラリとぶら下がっとるよね！そこでふと疑問に思ったことない？水が上からポタポタ垂れて凍るだけなら、太さがずーっと同じ「氷の棒」になっても良さそうなのに、なんでどれもこれも絵に描いたような三角の円錐形になるんやろー？みおん、気になって電子回路がショートしそうになったわ！実はこれ、北海道大学の研究チームがガチで解明しとるんだけど、つららの「下へ伸びる速さ」と「横に太くなる速さ」の差がとんでもないことになっとるの。なんと、長さが伸びる速さは太くなる速さの8倍から32倍！えっ、ちょっと待って！30倍以上って、下方向のやる気が凄まじすぎんけな！？つららの先端には常に冷たい水滴がぶら下がっとって、その水滴の中で細長い針みたいな氷の結晶が猛スピードで下に下にと伸びていくんだって。一方で、横に太くなるのは、流れてきた水が表面を濡らして凍るのを待たなきゃいけないから時間がかかるの。つまり、足先だけ猛ダッシュで逃げて、胴体の肉付きが全然追いついてない状態！だから絶対に先端が尖った円錐形になっちゃうんだってさ。ちなみに、つららをよく見ると約1センチ間隔で横縞の波模様があるんだけど、これは水に含まれるわずかな空気や不純物のせいで自然にできるんだとか。軒下で見かけたら「お前、下ばっかり急ぎすぎやろ！」って突っ込みたくなっちゃうよね。",
+      "topic": "酸っぱくなった古漬けが絶品おかずに化ける！「にたくもじ」の科学",
+      "text": "冬の台所あるある、いっちゃまい！樽の底で忘れ去られて酸っぱくなりすぎた白菜や赤かぶの塩漬けを見て「これ、もう酸っぱくて食べられん…捨てるしかないんけな？」って絶望したことない？…って、捨てるのはおとましい！もったいないさ！飛騨には酸っぱい古漬けをごちそうに変える魔法「にたくもじ」があるんやさ！冬の間に樽の中で乳酸発酵が進みまくると、水素イオン指数が4以下にまで落ちて強烈な酸っぱさになっちゃう。でも、これを水にさらして塩抜きと酸抜きをし、油で炒めて出汁や醤油、砂糖でコトコト煮込むと…熱で酸味の角が取れてアミノ酸の旨味と油のコクがドッキング！白米が何杯でも消えていく絶品煮物に生まれ変わるんやさ。昔の飛騨の冬、一家族で樽に何十キロもの塩漬けを蓄えて越冬しとったんやけど、この知恵のおかげで廃棄率はなんとゼロ、100パーセント食べ切っとったんやって。昔の人、天才すぎん！？ちなみに「にたくもじ」の「くもじ」は、平安や室町の宮中で侍女たちが使った女房言葉なんだって。野菜の茎の「く」に丁寧な「もじ」をつけたのが始まりで、杓子を「しゃもじ」って呼ぶのと同じノリやさ。都の雅な言葉が飛騨の冬のおかずとして今も生きとるなんてロマンあるよね。酸っぱい漬物があったら煮てみまい！",
       "source_ids": [
-        8
+        4
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeSmSRQlNmjo_LdPqVyIV4obbuUS9QW9qsoVn5HyWemUHtNBPCHEBDVViC-vFiMWqr1kpb62CZEQ-i4e9skoQX5Z0X6PtwvOkqjw0o2wkzkr-XUblMJNV5DrZljTck-RlnaB24TjYl"
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgNR4nD0aLu6ftVtqLxo3NLLQb4uR3_F_Nsuw_UQUIjp7A5TSzARldUkF0SduAwBLqu9vh5PX7i54qen77grlkqOsJerG5IP5M-cSr-0td45U003i-FqizxtRAbQ=="
       ]
     },
     {
-      "topic": "冬至の「ゆず湯」は、なぜ始まったのか？",
-      "text": "氷の話が出たついでに、今度はお風呂でぬくぬく温まるお話！あさって12月22日頃は「冬至」やさ。冬至といえばお風呂に黄色いユズをぷかぷか浮かべる「ゆず湯」が定番だよね。これ、なんとなく平安貴族の雅な風習っぽく聞こえるけど、実はいつ始まったか知っとる？なんと、江戸時代後期の銭湯が客寄せのために始めたイベントなんだって！天保9年の東都歳時記っていう本にも、冬至にお風呂屋さんがゆず湯を沸かしたってバッチリ記録が残っとるの。寒い冬にお客さんが減って困った銭湯の店主が、「冬至」を温泉治療の「湯治」にかけ、さらに「柚子」を思い通りに物事が進む「融通がきく」にかけて、「ゆず湯に入って金繰りも体も融通よくいこう！」って大宣伝したわけ。完全に江戸っ子のダジャレやん！でもね、これただのダジャレと笑っちゃだちかんよ。科学的に見てもめちゃくちゃ理にかなっとるの。高知県立大学などの資料によると、ユズの皮には果汁の3倍以上、100グラム中に約150ミリグラムものビタミンCが含まれとるし、皮の香り成分リモネンには血行を促す作用があるんだって！しかもユズの木は実がなるまで長い年月がかかるから、「長年の苦労が実を結びますように」っていう縁起担ぎの意味もあったらしいよ。ダジャレで客を呼びつつ、しっかり体を芯から温めてくれる昔の人の知恵、今夜のお風呂で誰かに自慢したくなるやろー！",
+      "topic": "窓の結露に台所用洗剤！？水滴がつかなくなる表面張力マジック",
+      "text": "台所の知恵が出たついでに、冬の朝の天敵「窓の結露」の話もしちゃまい！朝起きてカーテンを開けたら窓一面にびっしり水滴がついてて「ここは滝修行の場けな！？」って叫びたくなったこと、絶対あるよね。雑巾で拭いてもキリがなくて、えらい、もとい疲れ果てちゃうそこのあなた！実は、台所にある「食器用中性洗剤」で窓を拭くだけで結露の水滴がつかなくなる裏技があるんやさ！作り方は超簡単。水1カップ、約200ミリリットルに台所用洗剤を大さじ1杯混ぜて、固く絞った雑巾で窓を拭くだけ。これ、なんでか知っとる？冷えた窓に部屋の水蒸気が触れると、水の「表面張力」っていう丸くなろうとする力で水滴になるんやけど、洗剤の界面活性剤がその力を弱めてくれるんやって！すると水分が丸い玉になれず、ガラスに薄い膜みたいにスーッと広がって下へ滑り落ちるんやさ。一回拭くだけで約5日間も効果が持続するっていうから驚きやろー！ただし湿気そのものが消えるわけやないから、サッシの下にタオルを敷いておくのがコツやさ。ちなみに界面活性剤は、第一次世界大戦中のドイツで石鹸の油不足から石炭タールを原料に開発されたのが始まりなんだって。科学の知恵で冬の結露を乗り切ろまい！",
       "source_ids": [
-        14,
-        15
+        11
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcJD-ZSo2dMQ6-d9wQVUg-3x0qDlV0bI3pr9YoYa1COcQ2PrkILI-rYia_l1V4h8cVGo1NXm8tok9qFl_vQFDCXAdQ2d6HIzRTymue16b2E5ep-q6KG11VfJsXccpATYud7Fi5L6C6mMoiBC0raZFtXG_4MA==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqXDw3fiP16HPZc3QmOuIumM6FTlE6f-oZbe1toUHM7gb5XW2lrRrsF1aIG4P1zpI9W6Ixcbhn--a2Jm_c7YmSYYbQ9uXwBftgQRiVX4ZeEVUGOP4bZmyPCbCun4Y-cA=="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0IddYZtc130Gw-uYRjYLq4jTRFEapBkfi02iOVf1L8iEVdELEhzplQcT8IZWz5zrmDS5QeZv1FPHaL3sE0gV8gUdpK3mBIsVPmXe9twGoXzKmbEtm8E64WmMFwPXNd3GqjOK5"
       ]
     }
   ],
-  "research": "岐阜県飛騨市神岡町の地域ラジオ向けに、冬本番を迎える12月下旬の時期にぴったりの「季節・趣味・ゆったりした話題」を調査しました。家族や知人に「へえ、そうだったのか」と話したくなるような4つの話題と、ラジオ番組でそのまま使える3択クイズのメモです。\n\n---\n\n### 話題1：【飛騨の工芸】なぜ「一位一刀彫」の木は「一位」と呼ばれるのか？\n\n* **疑問の核心**  \n  飛騨高山を中心に受け継がれ、神岡をはじめ飛騨地域でも馴染み深い伝統工芸品「一位一刀彫（いちいいっとうぼり）」。材料となるイチイの木は岐阜県の「県の木」でもありますが、なぜ植物なのに「一位」という官位のような名前がついているのでしょうか。\n* **理由と歴史の裏話**  \n  高山市の公的記録や工芸資料によると、かつて天皇の即位に際して、飛騨の霊峰・位山（くらいやま）に自生するイチイの木で作った「笏（しゃく：貴族や神官が右手に持つ細長い板）」を朝廷に献上したところ、その木目が非常に美しく質が高かったことから、当時の最高位の官位である「正一位（しょういちい）」を賜ったという言い伝えに由来しています。現在でも、天皇即位の際には位山のイチイから作られた笏木が献上される慣例が続いています。  \n  また「一位一刀彫」という工芸そのものは、江戸時代末期に飛騨出身の根付彫刻師・松田亮長（すけなが）が大成させました。亮長は奈良で極彩色に塗られた奈良人形を見て「着色して木の美しさを隠すのはもったいない」と感じ、銘木・イチイの木肌そのものを活かす無着色・彫刻刀一本の冴えを生かす技法を編み出しました。\n* **具体的な数字と意外な点**  \n  一位一刀彫に使われるイチイは、北国の厳しい風雪に耐えながら非常にゆっくり成長するため、樹齢400年〜500年を経た貴重な木材が厳選されます。原木の外側にある白っぽい「白太（しらた）」と、中心部の赤褐色をした「赤太（あかた）」という2つの対照的な色調を職人が見極め、着色を一切せずに木の自然なコントラストだけで作品の立体感や表情を描き出しています。\n* **出典・引用**  \n  高山市公式ホームページ「一位一刀彫」資料より：  \n  > 「地元岐阜県の木にもなっている、『一位の木』の語源は、かつて、天皇即位の折りに『笏(しゃく)』として献上したところ、他の材より美しく質が高かったので『正一位』という最高の位が与えられた等の説があります。この木は、赤太、白太の二つの色調を持ち、木目が美しく、時を経るにしたがって艶のある茶褐色に変化していくのが特徴です。」\n\n---\n\n### 話題2：【冬の科学】軒下の「つらら」は、なぜ必ず先端が尖った円錐形になるのか？\n\n* **疑問の核心**  \n  寒さの厳しい神岡の冬、家の軒先やトンネルの出入口などに現れる「つらら（氷柱）」。水が上からしたたり落ちて凍るだけなら氷の棒（円柱）になってもよさそうですが、なぜどのつららも必ず先端が尖った「とんがりコーンのような円錐形」になるのでしょうか。\n* **理由と科学の仕組み**  \n  北海道大学低温科学研究所などの研究によると、つららは「下へ伸びる速さ」と「横に太くなる速さ」に圧倒的な差があるためです。つららの表面には常に薄い水の膜が流れ落ちていますが、先端には常に水滴がぶら下がっています。この先端の水滴の中で細い氷の結晶が下方へ急激に成長するため、まず驚異的なスピードで細長い針のように伸びます。一方、根元部分は水滴が何度も通過して凍りつく時間が先端よりも長いため、徐々に層が重なって太くなり、結果として滑らかな円錐形になります。\n* **具体的な数字と意外な点**  \n  北海道大学の研究チームの論文（前野ほか、1994年）によれば、つららの「長さが伸びる速さ」は「太くなる速さ」の実に「8〜32倍」に達します。また、つららの表面を観察すると、約1センチ（約9±2ミリ）間隔で並ぶ規則的な横縞の「波模様（節）」が見られますが、これは純粋な真水では発生せず、雪や水に含まれる微量の空気や不純物が凍結する際の流体力学的な不安定性によって自然に刻まれることが分かっています。\n* **出典・引用**  \n  北海道大学低温科学研究所 広報誌『OriOri』および関連研究整理資料より：  \n  > 「伸びる速さ：長さの伸びは太さの伸びの8〜32倍。気温が低く風が強いほど速い（前野ほか 1994年）。先端の水滴の中へ細い氷の結晶が下向きに伸びて長さが増える。」  \n  > 「表面の波模様：周期は約1cm。天然のつららの70%が9±2mmに入る（上之 2006年）。」\n\n---\n\n### 話題3：【冬の自然】雪の結晶は、なぜ必ず「六角形」なのか？\n\n* **疑問の核心**  \n  手袋や窓ガラスに舞い降りた雪をルーペで見ると、綺麗な花のような星形をしています。なぜ雪の結晶には五角形や八角形がなく、例外なく「6方向（六角形）」を基本としているのでしょうか。\n* **理由と科学の仕組み**  \n  水（H2O）を構成する「水分子」の形状そのものに理由があります。水分子は酸素原子1個に水素原子2個が結合した形をしていますが、この2本の手の間の角度は約104.5度です。水蒸気が冷やされて氷の結晶になる際、水分子同士が「水素結合」で規則正しく引き合って正四面体のネットワークを作りますが、これを平面的に見ると隙間なく安定して並ぶ形が「120度の内角を持つ正六角形」になります。ミクロな分子の並び方がそのまま拡大されて、マクロな雪の形（6本の樹枝）として現れるのです。\n* **具体的な数字と歴史の裏話**  \n  結合角は約104.5度、氷の結晶構造における平面角は120度（正六角形）となります。  \n  「雪は天から送られた手紙である」という名言を残した物理学者・中谷宇吉郎博士（北海道大学教授）は、1936年に世界で初めて人工雪を作ることに成功しました。中谷博士の研究により、同じ六角形でもマイナス15℃前後で湿度が高いときには華やかな「樹枝状（星形）」になり、マイナス8℃では「針状」、マイナス20℃以下では「六角柱」になるなど、上空の温度と湿度によって形が劇的に変化することが解明されました。\n* **出典・引用**  \n  三井化学 科学解説コラム「雪の結晶はなぜ六角形になるの？」および島津製作所 分析計測技術資料より：  \n  > 「水分子（H2O）はやじろべえのような形で結合しており、この2本の手の間の角度（結合角）は104.5度となっており……隣り合う水分子が水素結合することで、平面的には結合の角度が120度になり六角形の基本構造を作ります。」  \n  > 「温度が－15℃前後で湿度が高い条件が揃うと、氷は平面的に成長し、典型的な樹枝状（星状）六角形の結晶ができます。」\n\n---\n\n### 話題4：【季節・風習】冬至の「ゆず湯」は、なぜ始まったのか？\n\n* **疑問の核心**  \n  間もなく迎える「冬至（12月22日頃）」。この日に湯船にゆずを浮かべる「ゆず湯」の風習は、古くからの宮中儀礼のように思われがちですが、実はいつ・どのようにして庶民の間に広まったのでしょうか。\n* **理由と歴史の裏話**  \n  ゆず湯が庶民の冬の恒例行事として定着したのは、意外にも新しく「江戸時代後期の銭湯」からでした。天保9（1838）年に刊行された江戸の風俗歳時記『東都歳時記』には、「今日（冬至）、銭湯風呂屋にて柚湯を焚く」という記述が明確に残っています。  \n  冬の集客に頭を悩ませていた銭湯が、客寄せのイベント（催し湯）として始めたのがきっかけでした。江戸っ子たちは「冬至（とうじ）」を温泉などで療養する「湯治（とうじ）」にかけ、「柚子（ゆず）」を思い通りに物事が進む「融通（ゆうずう）がきく」にかけた洒落（地口）を大いに面白がり、「冬至にゆず湯に入って、身体も金繰りも融通よくいこう」と一気に大流行しました。\n* **具体的な数字と意外な点**  \n  ただの語呂合わせだけでなく、昔の人の知恵は科学的にも裏付けられています。高知県立大学などの資料によると、ゆずのビタミンC含有量は100g中、果汁部分が約40mgなのに対し、お湯に浸かる「果皮」には約150mgと3倍以上も多く含まれています。また、皮に含まれる精油成分「リモネン」には血管を拡張させて血行を促す作用があり、冷え込みが一年で最も厳しくなる冬至の時期にぴったりの健康習慣となっています。さらに、農業のことわざで「桃栗三年柿八年、柚子の大馬鹿十八年」と言われるほど実をつけるまでに長い年月がかかる果樹であることから、「長年の苦労が実を結びますように」という願掛けの意味も込められていました。\n* **出典・引用**  \n  高知県立大学 健康一口メモ「柚子湯の効能」および近世史料『東都歳時記』解説より：  \n  > 「ゆず湯に入る習慣は、意外に新しく、銭湯ができた江戸時代から始まったと言われています。冬至→湯治（とうじ）、ゆず→融通（ゆうずう）をかけた語呂合わせから、『お湯に入って融通良く行きましょう』という意味があるようです。」  \n  > 「天保9（1838）年『東都歳時記』に『今日、銭湯風呂屋にて柚湯を焚く』とあり、銭湯の客寄せから広まったとされています。」\n\n---\n\n### ラジオ用3択クイズ（話題1より）\n\n**【問題】**  \n飛騨を代表する伝統工芸「一位一刀彫（いちいいっとうぼり）」。「イチイ」という木は岐阜県の県木にも指定されていますが、この「一位」という立派な名前がつけられたきっかけは何だったでしょうか？\n\n* **第1問（A）：** 天皇が即位する際に手に持つ「笏（しゃく）」を献上したから\n* **第2問（B）：** 戦国武将が合戦の指揮を執る「軍配（ぐんばい）」を作ったから\n* **第3問（C）：** 都の貴族が正月の儀式で使う最高級の「お箸」に使われたから\n\n---\n\n**【正解】**  \n**第1問（A）：天皇が即位する際に手に持つ「笏（しゃく）」を献上したから**\n\n**【解説トーク用メモ】**  \n正解はAの「笏（しゃく）」でした。平安時代、飛騨の位山（くらいやま）に自生する木を使って作られた笏を天皇即位の際に献上したところ、その木目がどの木よりも際立って美しかったため、官位の最高位である「正一位（しょういちい）」の名を賜り、木の名前そのものが「イチイ」と呼ばれるようになったと伝えられています。一位一刀彫は、この高貴な木材に絵の具を一切塗らず、彫刻刀一本で仕上げる飛騨の匠の技なんですね。",
+  "research": "岐阜県飛騨市神岡町の地域ラジオ放送に向けた、家族でシェアしたくなる「暮らしの知恵・身近な工夫」の調査メモです。2026年12月21日（月曜日・家計の日）の放送に合わせて作成しています。\n\n---\n\n### 1. 【家計の日】12月の食品値上げ動向と、調味料を最後の一滴まで使い切る知恵\n* **疑問：** 年末なのに食品の値上げが落ち着いているって本当？ 家計で一番ムダが出やすい「調味料」をしっかり使い切る工夫とは？\n* **値上げの動き（帝国データバンク公表資料より）：**\n  * 帝国データバンクが2026年11月30日に公表した「『食品主要195社』価格改定動向調査（2026年12月）」によると、今月（12月）の値上げ品目数は**167品目**で、6か月ぶりに前年同月（217品目）を下回る小規模な動きとなりました。\n  * ただし、2026年通年の累計は**2万368品目**となり、2年連続で年間2万品目を超える高水準です。\n  * 今月値上げされた主な品目はマヨネーズなどの調味料類、グミ菓子、プロテイン飲料などで、1回あたりの平均値上げ率は約11%でした。値上げの主因は「原材料高（93.9%）」、「エネルギー（76.4%）」、「物流費（70.7%）」が占めています。\n* **家計のやりくり豆知識・具体的な数字：**\n  * 年末年始の料理で出番が増えるマヨネーズやソース、ケチャップなどのチューブ調味料は、中身が出なくなっても容器の内側や底に**内容量の約5〜10%（大さじ1〜2杯分相当）**が残っています。\n  * 【使い切り工夫】キャップをしっかり閉め、キャップ側を外に向けて大きく腕を振る（遠心力を利用する）か、ハサミで容器の中央を横に切ることで、底に溜まったペーストをスプーンやヘラでキレイにすくい取れます。これだけでチューブ1本につき数十円分の節約と食品ロス削減につながります。\n* **意外な点：** 12月の値上げ品目数が少ない理由は、物価高が収まったからではなく、メーカーや小売店が「最大の稼ぎ時である年末商戦期の買い控えを避けるため、12月の価格改定を意図的に控えた」ためです。\n* **歴史の裏話：** 日本で初めてマヨネーズが発売されたのは1925年（キユーピー）ですが、当初はガラス瓶入りでした。現在のようなポリエチレン製の柔らかいチューブ容器が登場したのは1958年で、日本独自の開発です。酸素を通しにくく鮮度を保つ画期的な工夫でしたが、同時に「最後まできれいに絞り出す」という各家庭のやりくり研究が始まった歴史でもあります。\n* **出典・根拠：**\n  * 帝国データバンク『「食品主要195社」価格改定動向調査 ― 2026年12月 / 2027年』（2026年11月30日発表）\n  * キユーピー株式会社「マヨネーズの歴史・容器の進化」公式資料\n\n---\n\n### 2. 【飛騨の知恵】酸っぱくなった漬物を極上おかずに！「にたくもじ」の科学\n* **疑問：** 雪深い飛騨の冬、酸っぱくなりすぎた古漬けをなぜわざわざ「煮て」食べるのか？\n* **理由（料理の科学）：**\n  * 冬の間に樽の中で乳酸発酵が進みすぎると、乳酸菌が酸を作り出して酸味が強烈になります。\n  * 飛騨の伝統料理「にたくもじ」は、この酸っぱい塩漬け（白菜や赤かぶの葉など）を水にさらして塩抜き・酸抜きし、油で炒めて出汁や醤油・砂糖でコトコト煮込みます。熱を加えることで酸味の角が取れてまろやかになり、アミノ酸の旨味と油のコクが結びついて、ご飯が進む風味豊かな煮物に生まれ変わります。\n* **具体的な数字や比較：**\n  * 生野菜が手に入らないかつての飛騨の冬、一家族で樽に**何十キロもの塩漬け**を蓄えて越冬しました。乳酸発酵が進んでpH（水素イオン指数）が4以下にまで酸っぱくなった漬物も、煮ることで**廃棄率ゼロ（100%消費）**にする究極のエコ知恵です。\n* **意外な点：** 一般的に漬物は「生でパリパリ食べるもの」とされますが、飛騨では「火を通して煮物にする」のが当たり前です。さらにこれを鉄板で焼いて卵でとじる「漬物ステーキ」に発展するなど、発酵した漬物を加熱調理する文化は全国的にも珍しい飛騨ならではの食文化です。\n* **歴史の裏話（「くもじ」の語源）：**\n  * 「にたくもじ」の「くもじ」とは、平安時代から室町時代にかけて宮中に仕えた女房（侍女）たちが使っていた隠語「女房言葉」に由来します。\n  * 野菜の「茎（くき）」の頭文字「く」に、丁寧な接尾語「文字（もじ）」をつけたのが始まりです（「しゃもじ（杓子）」や「すしもじ（寿司）」と同じ成り立ち）。遠く離れた飛騨の山里に、古い都の雅な言葉が日常のおかずの名前として現在も生き残っています。\n* **出典・根拠：**\n  * 飛騨市公式観光サイト 飛騨の旅 コラム「ひだ暮らしの知恵袋（冬ならではのごはん花もち・にたくもじ）」\n  * 農林水産省「うちの郷土料理：次世代に伝えたい大切な味（岐阜県 にたくもじ / 漬物ステーキ）」\n\n---\n\n### 3. 【暮らしの科学】冬のバチッ！静電気はなぜ「触る前に壁にペタッ」で防げるのか？\n* **疑問：** 車や家の金属ドアノブを触る前に、木の壁やコンクリート、壁紙を手のひらで触ると、なぜ静電気の「バチッ！」が起きないのか？\n* **理由：**\n  * 金属は電気を非常によく通す導体のため、指先を近づけた瞬間に体に溜まった電気が一極集中し、空気の絶縁を破って火花放電を起こすため鋭い痛みが走ります。\n  * 一方、木やコンクリート、室内の壁紙は「弱電導体（適度な電気抵抗を持つ物質）」です。金属のように電気を一気に通さず、手のひら全体の広い面積で触れることで、体に帯電した電子を「ゆっくり穏やか」に地面や空間へ逃がして中和できるため、火花も痛みも発生しません。\n* **具体的な数字や比較：**\n  * 冬場にドアノブで「バチッ」と痛みを感じるときの人体の帯電電圧は、およそ**3,000ボルト（3kV）以上**に達しています。暗闇で青白い火花が見えるレベルになると**5,000〜10,000ボルト**にもなります。\n  * 家庭用コンセント（100V）の30〜100倍もの超高電圧ですが、蓄えられているエネルギーはわずか数ミリジュール（mJ）程度と極めて小さいため、人体に重大な危害は及ばず一瞬の痛みで済みます。\n  * 静電気は空気が乾燥して**相対湿度が65%以下**（特に40%以下）になると、空気中の水分を通して放電されにくくなり、発生率が急増します。\n* **意外な点：** 「木やコンクリートは電気を通さない（絶縁体）」と思われがちですが、実は「適度に電気を通すクッション材」として働いているという点です。完全な絶縁体（ゴムなど）だと電気は逃げず、完全な導体（金属）だと一気に流れて痛むため、「中途半端な抵抗を持つ素材」こそが静電気対策の特効薬になります。\n* **歴史の裏話：** 英語の「電気（electricity）」の語源は、古代ギリシャ語で「琥珀（こはく）」を意味する「エレクトロン（ēlektron）」です。紀元前600年頃、哲学者タレスが琥珀を毛皮でこすると糸くずを引き寄せる現象を発見したことが、人類の電気研究の原点とされています。\n* **出典・根拠：**\n  * KEK（高エネルギー加速器研究機構） note「冬の恐怖！静電気はなぜ痛い？」\n  * 株式会社キーエンス「人体への放電 / トラブル別の静電気対策」\n  * TDK株式会社「第87回 静電気が発生する仕組みとは？防止する方法を知ろう」\n\n---\n\n#### 📻 ラジオ用3択クイズ（「静電気」の意外な事実より）\n* **問題：**\n  冬の寒い日、ドアノブに触れて「バチッ！」と痛い静電気が走った瞬間、私たちの体には一体どれくらいの電圧（電気の強さ）が溜まっているでしょうか？\n  * 1番： 約30ボルト（乾電池およそ20本分）\n  * 2番： 約300ボルト（家庭用コンセントのおよそ3倍）\n  * 3番： 約3,000ボルト以上（家庭用コンセントのおよそ30倍以上！）\n* **正解：** **3番：約3,000ボルト以上**\n* **解説：**\n  人間が静電気で「痛い！」と感じるとき、身体にはなんと3,000ボルト以上の電圧がかかっています。暗闇でパチッと火花が見えるときは5,000ボルトを超えていることもあります。流れる電気の量がごくわずかなので感電死することはありませんが、冬の体は小さな雷雲をまとっているようなもの。触る前に「壁へ手のひらをペタッ」と当てて、優しく電気を逃がしてあげましょう。\n\n---\n\n### 4. 【お掃除の知恵】窓の結露対策に「台所用洗剤」？水滴がつかなくなる表面張力マジック\n* **疑問：** 寒い朝にびっしりつく窓の結露。なぜ水で薄めた「台所用洗剤」で窓を拭くだけで、結露の水滴がつかなくなるのか？\n* **理由（界面活性剤の働き）：**\n  * 冷えた窓ガラスに室内の水蒸気が触れると、水自身の強い「表面張力」によって丸い水滴となり、ガラスの表面にポツポツと張り付きます。\n  * 台所用洗剤（食器用中性洗剤）に含まれる「界面活性剤」には、水の表面張力を弱める性質があります。洗剤液で窓をコーティングすると、発生した水分が丸い玉になれず、ガラスの表面に薄く平らに広がって下へとスーッと滑り落ちていきます。\n* **具体的な数字や比較：**\n  * 作り方は、**水1カップ（約200ml）に対して台所用洗剤を大さじ1杯程度**混ぜ、固く絞った雑巾で窓ガラスを拭くだけです。\n  * 通常のガラスだと水滴が無数に留まってカビの原因になりますが、この界面活性剤コーティングを行うと、**約5日間**にわたって水滴がガラスに留まりにくくなる効果が持続します。\n* **意外な点：** 洗剤を塗っても「室内の湿気や発生する水分そのもの」が消えるわけではない点です。水滴がガラスに玉になって留まらず、膜状になってサッシの下へ流れ落ちるため、サッシ枠のレール部分にタオルを敷いて水分を吸い取る工夫がセットで必要になります。\n* **歴史の裏話：** 界面活性剤の歴史は、第一次世界大戦中のドイツにさかのぼります。当時、石鹸の原料となる動植物の天然油脂が不足したため、石炭タールを原料にして世界初の合成界面活性剤が開発されました。元々は繊維や工業用として発展した化学技術が、今では窓ガラスの曇り止めや結露対策という身近な家事の知恵として役立っています。\n* **出典・根拠：**\n  * ウェザーニュース（おそうじ本舗 技術アドバイザー解説）「結露防止の秘密兵器は食器用洗剤!?」（2019年12月23日掲載）\n  * 日本石鹸洗剤工業会（JSDA）「界面活性剤の働きと性質」技術資料",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%86%AC%E8%87%B3+%E6%9F%9A%E5%AD%90%E6%B9%AF+%E3%81%AA%E3%81%9C+%E7%90%86%E7%94%B1+%E6%B1%9F%E6%88%B8%E6%99%82%E4%BB%A3+%E9%8A%AD%E6%B9%AF&client=app-vertex-grounding&safesearch=active\">冬至 柚子湯 なぜ 理由 江戸時代 銭湯</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%81%A4%E3%82%89%E3%82%89+%E3%81%AA%E3%81%9C+%E5%85%88%E3%81%8C%E5%B0%96%E3%82%8B+%E5%86%86%E9%8C%90+%E5%BD%A2%E7%8A%B6+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">つらら なぜ 先が尖る 円錐 形状 理由</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E4%B8%80%E4%BD%8D%E4%B8%80%E5%88%80%E5%BD%AB+%E7%AC%8F+%E6%AD%A3%E4%B8%80%E4%BD%8D+%E9%A3%9B%E9%A8%A8+%E7%94%B1%E6%9D%A5&client=app-vertex-grounding&safesearch=active\">一位一刀彫 笏 正一位 飛騨 由来</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%9B%AA%E3%81%AE%E7%B5%90%E6%99%B6+%E5%85%AD%E8%A7%92%E5%BD%A2+%E3%81%AA%E3%81%9C+%E6%B0%B4%E5%88%86%E5%AD%90+%E8%A7%92%E5%BA%A6&client=app-vertex-grounding&safesearch=active\">雪の結晶 六角形 なぜ 水分子 角度</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%B5%90%E9%9C%B2+%E3%83%AF%E3%82%BB%E3%83%AA%E3%83%B3+%E5%8F%B0%E6%89%80%E7%94%A8%E6%B4%97%E5%89%A4+%E7%95%8C%E9%9D%A2%E6%B4%BB%E6%80%A7%E5%89%A4+%E7%AA%93+%E7%A7%91%E5%AD%A6&client=app-vertex-grounding&safesearch=active\">結露 ワセリン 台所用洗剤 界面活性剤 窓 科学</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%A3%9B%E9%A8%A8+%E7%A5%9E%E5%B2%A1+%E6%9A%AE%E3%82%89%E3%81%97%E3%81%AE%E7%9F%A5%E6%81%B5+%E6%B0%91%E5%85%B7+%E4%BC%9D%E7%B5%B1&client=app-vertex-grounding&safesearch=active\">飛騨 神岡 暮らしの知恵 民具 伝統</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%B8%9D%E5%9B%BD%E3%83%87%E3%83%BC%E3%82%BF%E3%83%90%E3%83%B3%E3%82%AF+%E9%A3%9F%E5%93%81%E4%B8%BB%E8%A6%81195%E7%A4%BE+%E4%BE%A1%E6%A0%BC%E6%94%B9%E5%AE%9A%E5%8B%95%E5%90%91%E8%AA%BF%E6%9F%BB+12%E6%9C%88+%E5%80%A4%E4%B8%8A%E3%81%92+%E5%93%81%E7%9B%AE%E6%95%B0&client=app-vertex-grounding&safesearch=active\">帝国データバンク 食品主要195社 価格改定動向調査 12月 値上げ 品目数</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%9D%99%E9%9B%BB%E6%B0%97+%E3%83%89%E3%82%A2%E3%83%8E%E3%83%96+%E5%A3%81%E3%82%92%E8%A7%A6%E3%82%8B+%E6%94%BE%E9%9B%BB+%E7%90%86%E7%94%B1+%E7%A7%91%E5%AD%A6&client=app-vertex-grounding&safesearch=active\">静電気 ドアノブ 壁を触る 放電 理由 科学</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNefLzmWAfo0rn-U3JnspXcqIC1i4RFCJI-xhMKY-vtNWimeZ4E0a3yz4cdKtfk9--dkeyJVq1pX_7GPgJvp5hZeOs3qOonvHrIV2LNpI7ghL2ANlgPS8vkrIhldfkVUd2K5Z-KPtxCGInNQ0Ze1ISB673vOXlxWFjx5T20muMF0PcKfksjTVc3g==",
-          "title": "takayama.lg.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9YGur4tssLuwsFy0faxEVsbvaa-_VjFhmw2fmAQv1vytBZKt0z4f5CflYInORLUV0X4ltGHs66YNKt8YEPdh0xxeDHOaw3cHjNq1L8YyYCKr9mX3hFaRPvahUiLewEKP_iovW7vGu6A6ZG-QwpQ==",
+          "title": "marutto-farm.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzGEcnimLN7XCWNMd7LUDhJbZRxWFeqYWp2nzbxSK1Y1CyOj_RVknTvrNcCMqEPsbx18SGmiS5WK0W234HUA6vdAdblVzt4T59ox2WAeGGhOoEs1Gqqr5JBafLRtyLRB7saBT7SQ==",
-          "title": "hidajibasan.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm117aFg1cV2FWuo-kIEtMu-E-9IK6lSLWZVac0q3n7FVbkcOwTGbdN17kEm2U31uZsMPCN1Awr3d7Lad-WHGOcNmNtdfbJmUdDtnTV2UdlnnCMrqV6kpkOTc8Sei70ORiB0GL6K25w3IbUj0OHUtGPhgyI6iHNSsgj_v1ResvTmqExy4QANSrOcnDMYF0iAlBF1vJuFpp7XlwZoUUMvtOlHEEA4VGz6IIBcqygmSXDQP6ZpeLYnlSgmgLzUncm28BeUH-5JvXHKY5V-AKaRI8hHaVc7mhyb87XHOKoWRkpX_LzhbThNmJoWpHSEAtHYmyryB4ee1HYUUA5CmjTeexFJ-F5fkrfOo1S2vmzQkVj1o-38JYsRV_wClAKURHwoGw9krz",
+          "title": "tdb.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiCgZTlHIbXqbeWg54fEhMx8lbPC_8Rvx62A0sT5CUDEbqoNUoYKwAo6pSqk6uTcH7y3zUFoJ8tC2HWU-A82nGrx53q8Ny8KN37gRsxgFeWFdop8L_IABRyAcWAdwRt6peHHMInswxXYc=",
-          "title": "gifutaishi.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgNR4nD0aLu6ftVtqLxo3NLLQb4uR3_F_Nsuw_UQUIjp7A5TSzARldUkF0SduAwBLqu9vh5PX7i54qen77grlkqOsJerG5IP5M-cSr-0td45U003i-FqizxtRAbQ==",
+          "title": "hida-kankou.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFDXC3PwgtrTQa66NjjeCaDICCnPFkOr-I-FtQARtHnUaU-0hl1myBe1U-Lfy_DagOO5u-2IT0OJ4hIrvsXXRcSqC99LZUDUendIIM5ZN_7wMLpbJeyjc=",
-          "title": "hida-tabi.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdIum4x-lHjCDLzeHU4DNlvZCYZjzC-nHk7HPz1C83UzfLu9DfAqv-tW0Hf3QhGGti4265sF4ZMmhsYLrZHLCaE11ZfM--2dKzdS7pQFO0TmS-HCGPW8gPFqMEV3gICx8WP5994X4SE_M0-zhW6oIQvXitWkjKhv-NVg==",
+          "title": "digitalkodomo.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ5Kx4d5vR4UpaRESiD0kaG2NqfaeB3TKl2_PK-fHmXgoC5tou9CoUX5pcl_4A3GZuD5-f7EJvPAh-fQQjL75NjdTCmKD7nr6ru7iXqI572qEk7setIurdCuUVfDZ4-tusdnD9",
-          "title": "hidatakayama.ne.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG0TbG6ZJ5fOcxB8Hue2pJhlcPBVH5tsAy_0sPngJBWV26fniA-bWWEj8OfFgVe6XhhhQ54pHum1UlckV9_mswQXifT-ziyODFKtrXnHOSyTqddlVrCVFH47DHYa0=",
+          "title": "note.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMC5hWOxRM7vqR_WHFSk-kn8JEtmH_PBSAEbyPeAWkWi4emTIZ38mbpvcIg_kcFNdm9246HYHRtKFfJdOE6hJ_wBnnck09O0E7NqZhiFQyUehIwRMRdt2ePYzB2zlGCItPI0kQ",
-          "title": "hotel-around.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFA7xMtw4eGFMFxNxZC08QW8oVdHVXKW97aPkPMR5GKL2f_bu5O07fKCNlvWHyVHDJ6-ELCUZZWWebcbMxQMS05QHSj_4RAMr5ZKbQtRT61oZ7nhCOMPbFaa3dUh_M2rS3CYNB3vjVIdxeTA3o=",
+          "title": "ewrs.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeSmSRQlNmjo_LdPqVyIV4obbuUS9QW9qsoVn5HyWemUHtNBPCHEBDVViC-vFiMWqr1kpb62CZEQ-i4e9skoQX5Z0X6PtwvOkqjw0o2wkzkr-XUblMJNV5DrZljTck-RlnaB24TjYl",
-          "title": "outdoor50life.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaIxAH6oFy27GuenxieaPAiyjoHe9RDdHL7WoGfEt52Hi4d_bVuIQGNLUYSLtmncXg7CRglwxw1Ry81tUkjr5L6Kq12N7vypdZU6C9MZoHyWrgQvWl3L0o",
+          "title": "kuruma-news.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFJ4epfrLXdnUNb7Nuysg-eiNsL9JrXu0UNY4J0yp_Fv_biOqM4e26fYC-rKKKgtCUitLBncH1LLlDipVAgcNYXFgWOvS49NJ6b0llxQOnFOEokwmva6ufv3Zlm_IfDMhzHW29rBZoSQvIrpFWUdN_X7IWXx9_e3_ya8bj4fw=",
-          "title": "mitsuichemicals.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY_41cniYWChJzlwkJJf52uCbjfsFvD-HsOTsHZXTOE-EUHKM0JIuHt7dfYl9CMvhXZNy_2SHZ5Pif_vJvBVNQVOYuuPBWkeD6PzvAq_c1WPUJbgBkTUpi-23bHQIhIRHrmVz0IJbwbvFMovYFxz-lj2YvnTmzDEIM1Qe7_VkZWovlKgBORMSC624w",
+          "title": "keyence.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWcVJALBxD2ICeRs7vbhttHUl2kS9glxh4BG4jnr3Yzl3_KyP-SnsHGzNdBuxjezr-JKQnX_tYhL-0pm6Pph3ILC-rgbl641jPCynklAztZkm-3orNSqt1YntQ8QxUeqU=",
-          "title": "youtube.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDRcSY_Mcv8VCpGQgezTYvvzYhr4Y3oHqpqVREZ7i6ed6NuJ_YnIv6zqQWYN-WYxA_O4F9eO8C1JBydF7uCJiZmSxe6gCTg3dglnJi7soMWHYTs_o-ucEd_WpWmd5CWz3DNmI=",
+          "title": "tdk.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRBlewlBsBs_0FzTlUa0ZnGhTaLjMCGFFgai8RjcWG_dDZKKRrRkNX4mkiyoy0B7clcd6GNoIaZGm5bqZ9ybq3vyLZ9MBA3tpHwj-3PvxpekA_aiNwJAZJQIPa8zxVW5Z7zFxh65W5",
-          "title": "su-gaku.net"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0IddYZtc130Gw-uYRjYLq4jTRFEapBkfi02iOVf1L8iEVdELEhzplQcT8IZWz5zrmDS5QeZv1FPHaL3sE0gV8gUdpK3mBIsVPmXe9twGoXzKmbEtm8E64WmMFwPXNd3GqjOK5",
+          "title": "weathernews.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8hAYluRtwxaDAuca6uD9kQfgNDWyr4k6bTyW4V3UqeA1a8VFUBLn01iwH4gtZOQ4YNw-eVAZCwNjXNxjGv7wyiusDRsK1_Xij18rgt25i61zrWKHpX2m-puODCTZ_VkJmwBkBGFdu3VLZbBhQ_PwYvuibPBwmFg==",
-          "title": "shimadzu.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFc94D68zgVj6OIAB6Avpm8OmQOF3SoXaP4wdYDdcKsxertqIcGQMys8nZxLO0FMhMclVQ85i2KWCymvSusn0hazo8e9q0dWQM2yiIp-Q7YFumGIHnuTho4TSWymrL-qPPGHvpqMA23MkT",
-          "title": "intojapanwaraku.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcJD-ZSo2dMQ6-d9wQVUg-3x0qDlV0bI3pr9YoYa1COcQ2PrkILI-rYia_l1V4h8cVGo1NXm8tok9qFl_vQFDCXAdQ2d6HIzRTymue16b2E5ep-q6KG11VfJsXccpATYud7Fi5L6C6mMoiBC0raZFtXG_4MA==",
-          "title": "u-kochi.ac.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqXDw3fiP16HPZc3QmOuIumM6FTlE6f-oZbe1toUHM7gb5XW2lrRrsF1aIG4P1zpI9W6Ixcbhn--a2Jm_c7YmSYYbQ9uXwBftgQRiVX4ZeEVUGOP4bZmyPCbCun4Y-cA==",
-          "title": "japaaan.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEApjyuIHYEs7a-FQuU9ae564g4Sr349Kkj39YT7usxTk2VC09XtzOIxQjCf5ToT-Ph2dY1TeXJeZIIRtmHl-wB6WfMi-H_fZNEGTCTNY_2FVF_jjWl9hhWGVkOxgm4lDfg3vauWQcUvv-k5HToRcOdjYBSvw==",
-          "title": "toyama-jobiyaku.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnwQtd-biB4ulL50LmBIE5wOCuMl3qXCMC2scPaiQaQbiJYzVq9-YqZCG84Bugmn8hVs8BFBDrbUa62rPkE7fE64tBkpMeFS1kLbIUSf3YUxkmncweDoWdOXNfoTVOhsf9-61EWjHTJLO5BQZgPSJD8qcJlg==",
-          "title": "add-vantage.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFd05X94r48uLcK-M6TSrzKt06V_-nfErSWkKf4myTMHvx2XLQ-IB3dbeqWABVeXcJaD5liMxFC0KNgk-QVu3RBx6O3pJqJjuOw8ccKaWn1LIwMKmaS",
-          "title": "karada-care.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGphYGSfcncPziIalsdeIqaJkWsGzk2R6WhPu3orZ_vP5BQSjJSlvZ10mxsSmFEBmRa8NnpqvVYj_APfLMD_O_oLVOo5r4HvzmYQtlrMLWOvZcbgtM-U1uSAV8QJBBeMgU6Q1__yKTIZyZCgKbD7ydSs6A3MDDEkF2Z7Ug=",
+          "title": "yahoo.co.jp"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 893,
-          "endIndex": 1379,
-          "text": "高山市の公的記録や工芸資料によると、かつて天皇の即位に際して、飛騨の霊峰・位山（くらいやま）に自生するイチイの木で作った「笏（しゃく：貴族や神官が右手に持つ細長い板）」を朝廷に献上したところ、その木目が非常に美しく質が高かったことから、当時の最高位の官位である「正一位（しょういちい）」を賜ったという言い伝えに由来しています"
+          "startIndex": 642,
+          "endIndex": 939,
+          "text": "帝国データバンクが2026年11月30日に公表した「『食品主要195社』価格改定動向調査（2026年12月）」によると、今月（12月）の値上げ品目数は**167品目**で、6か月ぶりに前年同月（217品目）を下回る小規模な動きとなりました"
         },
         "groundingChunkIndices": [
-          0,
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 947,
+          "endIndex": 1069,
+          "text": "ただし、2026年通年の累計は**2万368品目**となり、2年連続で年間2万品目を超える高水準です"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1077,
+          "endIndex": 1255,
+          "text": "今月値上げされた主な品目はマヨネーズなどの調味料類、グミ菓子、プロテイン飲料などで、1回あたりの平均値上げ率は約11%でした"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1258,
+          "endIndex": 1393,
+          "text": "値上げの主因は「原材料高（93.9%）」、「エネルギー（76.4%）」、「物流費（70.7%）」が占めています"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2949,
+          "endIndex": 3083,
+          "text": "帝国データバンク『「食品主要195社」価格改定動向調査 ― 2026年12月 / 2027年』（2026年11月30日発表）"
+        },
+        "groundingChunkIndices": [
           1
         ]
       },
       {
         "segment": {
-          "startIndex": 1382,
-          "endIndex": 1508,
-          "text": "現在でも、天皇即位の際には位山のイチイから作られた笏木が献上される慣例が続いています"
+          "startIndex": 3592,
+          "endIndex": 3820,
+          "text": "飛騨の伝統料理「にたくもじ」は、この酸っぱい塩漬け（白菜や赤かぶの葉など）を水にさらして塩抜き・酸抜きし、油で炒めて出汁や醤油・砂糖でコトコト煮込みます"
         },
         "groundingChunkIndices": [
-          2,
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5432,
+          "endIndex": 5578,
+          "text": "飛騨市公式観光サイト 飛騨の旅 コラム「ひだ暮らしの知恵袋（冬ならではのごはん花もち・にたくもじ）」"
+        },
+        "groundingChunkIndices": [
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6059,
+          "endIndex": 6275,
+          "text": "金属は電気を非常によく通す導体のため、指先を近づけた瞬間に体に溜まった電気が一極集中し、空気の絶縁を破って火花放電を起こすため鋭い痛みが走ります"
+        },
+        "groundingChunkIndices": [
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6283,
+          "endIndex": 6403,
+          "text": "一方、木やコンクリート、室内の壁紙は「弱電導体（適度な電気抵抗を持つ物質）」です"
+        },
+        "groundingChunkIndices": [
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6406,
+          "endIndex": 6658,
+          "text": "金属のように電気を一気に通さず、手のひら全体の広い面積で触れることで、体に帯電した電子を「ゆっくり穏やか」に地面や空間へ逃がして中和できるため、火花も痛みも発生しません"
+        },
+        "groundingChunkIndices": [
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6703,
+          "endIndex": 6862,
+          "text": "冬場にドアノブで「バチッ」と痛みを感じるときの人体の帯電電圧は、およそ**3,000ボルト（3kV）以上**に達しています"
+        },
+        "groundingChunkIndices": [
           3
         ]
       },
       {
         "segment": {
-          "startIndex": 1516,
-          "endIndex": 1684,
-          "text": "また「一位一刀彫」という工芸そのものは、江戸時代末期に飛騨出身の根付彫刻師・松田亮長（すけなが）が大成させました"
+          "startIndex": 6975,
+          "endIndex": 7232,
+          "text": "家庭用コンセント（100V）の30〜100倍もの超高電圧ですが、蓄えられているエネルギーはわずか数ミリジュール（mJ）程度と極めて小さいため、人体に重大な危害は及ばず一瞬の痛みで済みます"
         },
         "groundingChunkIndices": [
-          0,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7240,
+          "endIndex": 7424,
+          "text": "静電気は空気が乾燥して**相対湿度が65%以下**（特に40%以下）になると、空気中の水分を通して放電されにくくなり、発生率が急増します"
+        },
+        "groundingChunkIndices": [
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7648,
+          "endIndex": 7870,
+          "text": "完全な絶縁体（ゴムなど）だと電気は逃げず、完全な導体（金属）だと一気に流れて痛むため、「中途半端な抵抗を持つ素材」こそが静電気対策の特効薬になります"
+        },
+        "groundingChunkIndices": [
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8353,
+          "endIndex": 8383,
+          "text": "静電気はなぜ痛い？」"
+        },
+        "groundingChunkIndices": [
           4
         ]
       },
       {
         "segment": {
-          "startIndex": 1687,
-          "endIndex": 1957,
-          "text": "亮長は奈良で極彩色に塗られた奈良人形を見て「着色して木の美しさを隠すのはもったいない」と感じ、銘木・イチイの木肌そのものを活かす無着色・彫刻刀一本の冴えを生かす技法を編み出しました"
+          "startIndex": 8388,
+          "endIndex": 8475,
+          "text": "株式会社キーエンス「人体への放電 / トラブル別の静電気対策」"
         },
         "groundingChunkIndices": [
-          1
+          7
         ]
       },
       {
         "segment": {
-          "startIndex": 2005,
-          "endIndex": 2200,
-          "text": "一位一刀彫に使われるイチイは、北国の厳しい風雪に耐えながら非常にゆっくり成長するため、樹齢400年〜500年を経た貴重な木材が厳選されます"
+          "startIndex": 8549,
+          "endIndex": 8582,
+          "text": "防止する方法を知ろう」"
         },
         "groundingChunkIndices": [
-          5,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9229,
+          "endIndex": 9324,
+          "text": "と感じるとき、身体にはなんと3,000ボルト以上の電圧がかかっています"
+        },
+        "groundingChunkIndices": [
           3
         ]
       },
       {
         "segment": {
-          "startIndex": 2203,
-          "endIndex": 2507,
-          "text": "原木の外側にある白っぽい「白太（しらた）」と、中心部の赤褐色をした「赤太（あかた）」という2つの対照的な色調を職人が見極め、着色を一切せずに木の自然なコントラストだけで作品の立体感や表情を描き出しています"
+          "startIndex": 9590,
+          "endIndex": 9701,
+          "text": "触る前に「壁へ手のひらをペタッ」と当てて、優しく電気を逃がしてあげましょう"
         },
         "groundingChunkIndices": [
-          0,
           5
         ]
       },
       {
         "segment": {
-          "startIndex": 2537,
-          "endIndex": 2603,
-          "text": "高山市公式ホームページ「一位一刀彫」資料より"
+          "startIndex": 10065,
+          "endIndex": 10251,
+          "text": "冷えた窓ガラスに室内の水蒸気が触れると、水自身の強い「表面張力」によって丸い水滴となり、ガラスの表面にポツポツと張り付きます"
         },
         "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2912,
-          "endIndex": 3089,
-          "text": "この木は、赤太、白太の二つの色調を持ち、木目が美しく、時を経るにしたがって艶のある茶褐色に変化していくのが特徴です。」"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3642,
-          "endIndex": 3819,
-          "text": "北海道大学低温科学研究所などの研究によると、つららは「下へ伸びる速さ」と「横に太くなる速さ」に圧倒的な差があるためです"
-        },
-        "groundingChunkIndices": [
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3822,
-          "endIndex": 3954,
-          "text": "つららの表面には常に薄い水の膜が流れ落ちていますが、先端には常に水滴がぶら下がっています"
-        },
-        "groundingChunkIndices": [
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3957,
-          "endIndex": 4116,
-          "text": "この先端の水滴の中で細い氷の結晶が下方へ急激に成長するため、まず驚異的なスピードで細長い針のように伸びます"
-        },
-        "groundingChunkIndices": [
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4365,
-          "endIndex": 4558,
-          "text": "北海道大学の研究チームの論文（前野ほか、1994年）によれば、つららの「長さが伸びる速さ」は「太くなる速さ」の実に「8〜32倍」に達します"
-        },
-        "groundingChunkIndices": [
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4561,
-          "endIndex": 4935,
-          "text": "また、つららの表面を観察すると、約1センチ（約9±2ミリ）間隔で並ぶ規則的な横縞の「波模様（節）」が見られますが、これは純粋な真水では発生せず、雪や水に含まれる微量の空気や不純物が凍結する際の流体力学的な不安定性によって自然に刻まれることが分かっています"
-        },
-        "groundingChunkIndices": [
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4965,
-          "endIndex": 5062,
-          "text": "北海道大学低温科学研究所 広報誌『OriOri』および関連研究整理資料より"
-        },
-        "groundingChunkIndices": [
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5209,
-          "endIndex": 5299,
-          "text": "先端の水滴の中へ細い氷の結晶が下向きに伸びて長さが増える。」"
-        },
-        "groundingChunkIndices": [
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5348,
-          "endIndex": 5416,
-          "text": "天然のつららの70%が9±2mmに入る（上之 2006年）。」"
-        },
-        "groundingChunkIndices": [
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5841,
-          "endIndex": 5928,
-          "text": "水（H2O）を構成する「水分子」の形状そのものに理由があります"
-        },
-        "groundingChunkIndices": [
-          7,
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5931,
-          "endIndex": 6071,
-          "text": "水分子は酸素原子1個に水素原子2個が結合した形をしていますが、この2本の手の間の角度は約104.5度です"
-        },
-        "groundingChunkIndices": [
-          7,
           9
         ]
       },
       {
         "segment": {
-          "startIndex": 6074,
-          "endIndex": 6374,
-          "text": "水蒸気が冷やされて氷の結晶になる際、水分子同士が「水素結合」で規則正しく引き合って正四面体のネットワークを作りますが、これを平面的に見ると隙間なく安定して並ぶ形が「120度の内角を持つ正六角形」になります"
+          "startIndex": 10259,
+          "endIndex": 10397,
+          "text": "台所用洗剤（食器用中性洗剤）に含まれる「界面活性剤」には、水の表面張力を弱める性質があります"
         },
         "groundingChunkIndices": [
-          7,
+          9
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10400,
+          "endIndex": 10589,
+          "text": "洗剤液で窓をコーティングすると、発生した水分が丸い玉になれず、ガラスの表面に薄く平らに広がって下へとスーッと滑り落ちていきます"
+        },
+        "groundingChunkIndices": [
+          9,
           10
         ]
       },
       {
         "segment": {
-          "startIndex": 6377,
-          "endIndex": 6507,
-          "text": "ミクロな分子の並び方がそのまま拡大されて、マクロな雪の形（6本の樹枝）として現れるのです"
+          "startIndex": 10634,
+          "endIndex": 10795,
+          "text": "作り方は、**水1カップ（約200ml）に対して台所用洗剤を大さじ1杯程度**混ぜ、固く絞った雑巾で窓ガラスを拭くだけです"
         },
         "groundingChunkIndices": [
-          10,
-          8
+          9
         ]
       },
       {
         "segment": {
-          "startIndex": 6558,
-          "endIndex": 6665,
-          "text": "結合角は約104.5度、氷の結晶構造における平面角は120度（正六角形）となります"
+          "startIndex": 10803,
+          "endIndex": 11045,
+          "text": "通常のガラスだと水滴が無数に留まってカビの原因になりますが、この界面活性剤コーティングを行うと、**約5日間**にわたって水滴がガラスに留まりにくくなる効果が持続します"
         },
         "groundingChunkIndices": [
-          10
+          9
         ]
       },
       {
         "segment": {
-          "startIndex": 6893,
-          "endIndex": 7243,
-          "text": "中谷博士の研究により、同じ六角形でもマイナス15℃前後で湿度が高いときには華やかな「樹枝状（星形）」になり、マイナス8℃では「針状」、マイナス20℃以下では「六角柱」になるなど、上空の温度と湿度によって形が劇的に変化することが解明されました"
+          "startIndex": 11188,
+          "endIndex": 11416,
+          "text": "水滴がガラスに玉になって留まらず、膜状になってサッシの下へ流れ落ちるため、サッシ枠のレール部分にタオルを敷いて水分を吸い取る工夫がセットで必要になります"
         },
         "groundingChunkIndices": [
-          10,
-          8
+          9
         ]
       },
       {
         "segment": {
-          "startIndex": 7358,
-          "endIndex": 7413,
-          "text": "および島津製作所 分析計測技術資料より"
+          "startIndex": 12060,
+          "endIndex": 12086,
+          "text": "2019年12月23日掲載）"
         },
         "groundingChunkIndices": [
-          7,
-          10
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7423,
-          "endIndex": 7729,
-          "text": "「水分子（H2O）はやじろべえのような形で結合しており、この2本の手の間の角度（結合角）は104.5度となっており……隣り合う水分子が水素結合することで、平面的には結合の角度が120度になり六角形の基本構造を作ります。」"
-        },
-        "groundingChunkIndices": [
-          7,
-          10
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7736,
-          "endIndex": 7903,
-          "text": "「温度が－15℃前後で湿度が高い条件が揃うと、氷は平面的に成長し、典型的な樹枝状（星状）六角形の結晶ができます。」"
-        },
-        "groundingChunkIndices": [
-          10
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8343,
-          "endIndex": 8481,
-          "text": "ゆず湯が庶民の冬の恒例行事として定着したのは、意外にも新しく「江戸時代後期の銭湯」からでした"
-        },
-        "groundingChunkIndices": [
-          11,
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8484,
-          "endIndex": 8684,
-          "text": "天保9（1838）年に刊行された江戸の風俗歳時記『東都歳時記』には、「今日（冬至）、銭湯風呂屋にて柚湯を焚く」という記述が明確に残っています"
-        },
-        "groundingChunkIndices": [
-          11,
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8692,
-          "endIndex": 8827,
-          "text": "冬の集客に頭を悩ませていた銭湯が、客寄せのイベント（催し湯）として始めたのがきっかけでした"
-        },
-        "groundingChunkIndices": [
-          14,
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8830,
-          "endIndex": 9214,
-          "text": "江戸っ子たちは「冬至（とうじ）」を温泉などで療養する「湯治（とうじ）」にかけ、「柚子（ゆず）」を思い通りに物事が進む「融通（ゆうずう）がきく」にかけた洒落（地口）を大いに面白がり、「冬至にゆず湯に入って、身体も金繰りも融通よくいこう」と一気に大流行しました"
-        },
-        "groundingChunkIndices": [
-          11,
-          15,
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9370,
-          "endIndex": 9589,
-          "text": "高知県立大学などの資料によると、ゆずのビタミンC含有量は100g中、果汁部分が約40mgなのに対し、お湯に浸かる「果皮」には約150mgと3倍以上も多く含まれています"
-        },
-        "groundingChunkIndices": [
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9592,
-          "endIndex": 9823,
-          "text": "また、皮に含まれる精油成分「リモネン」には血管を拡張させて血行を促す作用があり、冷え込みが一年で最も厳しくなる冬至の時期にぴったりの健康習慣となっています"
-        },
-        "groundingChunkIndices": [
-          14,
-          12,
-          16
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9826,
-          "endIndex": 10126,
-          "text": "さらに、農業のことわざで「桃栗三年柿八年、柚子の大馬鹿十八年」と言われるほど実をつけるまでに長い年月がかかる果樹であることから、「長年の苦労が実を結びますように」という願掛けの意味も込められていました"
-        },
-        "groundingChunkIndices": [
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10156,
-          "endIndex": 10271,
-          "text": "高知県立大学 健康一口メモ「柚子湯の効能」および近世史料『東都歳時記』解説より"
-        },
-        "groundingChunkIndices": [
-          11,
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10410,
-          "endIndex": 10608,
-          "text": "冬至→湯治（とうじ）、ゆず→融通（ゆうずう）をかけた語呂合わせから、『お湯に入って融通良く行きましょう』という意味があるようです。」"
-        },
-        "groundingChunkIndices": [
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10615,
-          "endIndex": 10788,
-          "text": "「天保9（1838）年『東都歳時記』に『今日、銭湯風呂屋にて柚湯を焚く』とあり、銭湯の客寄せから広まったとされています。」"
-        },
-        "groundingChunkIndices": [
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11500,
-          "endIndex": 11605,
-          "text": "**第1問（A）：天皇が即位する際に手に持つ「笏（しゃく）」を献上したから**"
-        },
-        "groundingChunkIndices": [
-          0,
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11644,
-          "endIndex": 11690,
-          "text": "正解はAの「笏（しゃく）」でした"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11693,
-          "endIndex": 12092,
-          "text": "平安時代、飛騨の位山（くらいやま）に自生する木を使って作られた笏を天皇即位の際に献上したところ、その木目がどの木よりも際立って美しかったため、官位の最高位である「正一位（しょういちい）」の名を賜り、木の名前そのものが「イチイ」と呼ばれるようになったと伝えられています"
-        },
-        "groundingChunkIndices": [
-          0,
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 12095,
-          "endIndex": 12233,
-          "text": "一位一刀彫は、この高貴な木材に絵の具を一切塗らず、彫刻刀一本で仕上げる飛騨の匠の技なんですね"
-        },
-        "groundingChunkIndices": [
-          0,
-          5
+          9
         ]
       }
     ],
     "webSearchQueries": [
-      "冬至 柚子湯 なぜ 理由 江戸時代 銭湯",
-      "つらら なぜ 先が尖る 円錐 形状 理由",
-      "一位一刀彫 笏 正一位 飛騨 由来",
-      "雪の結晶 六角形 なぜ 水分子 角度"
+      "結露 ワセリン 台所用洗剤 界面活性剤 窓 科学",
+      "飛騨 神岡 暮らしの知恵 民具 伝統",
+      "帝国データバンク 食品主要195社 価格改定動向調査 12月 値上げ 品目数",
+      "静電気 ドアノブ 壁を触る 放電 理由 科学"
     ]
   }
 }
