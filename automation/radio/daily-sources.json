@@ -1,221 +1,211 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "季節・趣味・ゆったりした話題",
-  "characters": 2343,
-  "estimated_minutes": 7.1,
+  "theme": "暮らしの知恵・身近な工夫",
+  "characters": 2394,
+  "estimated_minutes": 7.3,
   "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "和泉生まれの石川丈山は、大坂夏の陣で敵将を討ち取ったのに褒美をもらえませんでした。一体なぜでしょうか。1番、一番乗りを禁止されていたのに破ったから。2番、敵が影武者だったから。3番、二度寝して大遅刻したから。",
-    "answer": "正解は1番、一番乗りを禁止されていたのに破ったからでした！手柄を立てたのに軍令違反で怒られちゃったんだね。張り切りすぎて空回りするタイプじゃん！",
+    "question": "海苔は火で炙ると緑色になりますが、保存に失敗して湿気てしまった海苔は何色に変色するでしょうか。1番、赤紫色。2番、白褐色。3番、蛍光ピンク。",
+    "answer": "正解は1番、赤紫色でした！熱に強い緑の色素が湿気で先に壊れちゃうんだって。蛍光ピンクになったら事件だに！",
     "source_ids": [
-      1
+      11,
+      12,
+      13,
+      14
     ],
     "source_urls": [
-      "https://anjo-izumi.life/jyozan/"
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUKySr0WIk2ofpXr4ThZOJABYHsXg_74ql3YzIKR2FkeNpqB_4nUyzf640ZEluCH9ffKA07af9C3vt6jkH8HyioPMlO84V5Zkr9mmM7ht6s6DgvntZTzlRKNjUZMb25f0pNQpSVaHc5ot5Ikfp",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaQu2LY0ePGy4oRfH66o2aYr5WNzUaELt8cRe1SuOJArhRmKhs1s5_y3dJ0vxDmzGmRsNOCkMr1C8oqvZ-mDMLRhmxb7eQZxjNJP2zXxoBebLIyvcRHjgRO9GI_3MXWrY=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmHYa4MmLH8iXedRbpU0mqv6Y46dRLGNIwBkl795i6PGPVeKWyvz0o7j6kQzjuC-PutCaO2nFmtQtvrhJwq0eHGCMasSvCIeGlZiRnUz7EItHQAcoPW6cdpPY9n4PUpKY=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH41IGZajqVV3K5F1C35wzWZDRAbR5Teqj3iejMFcgMZvHuqQ1t94XhBdqE2AdMDm1RG4jJfHwbL-slkNPHWFjnVzGbR60-G7AZFy5p3TzzJoSaiyuXltkOtopEz3iS72ZB"
     ]
   },
   "izumi": {
-    "text": "番組の目玉コーナー、みおんの和泉ディープ！今日は和泉町が生んだ偉人、石川丈山のお話だに。丈山って、とにかく人生のキャリアチェンジがものすごい転職マスターだったって知っとる？代々徳川家に仕える武士の家に生まれて、16歳で家康の近侍になって、18歳で関ヶ原の戦いにも出とるんだよね。もうバリバリのエリート武道派街道まっしぐらじゃん！ところが33歳の大坂夏の陣で、先陣争い禁止のルールを破って敵将を討ち取っちゃったもんで、怒られて浪人になっちゃうわけ。今なら社内ルールを派手にやらかして即座に退職届を出したようなもんだら？でも丈山はここからが本領発揮！35歳で朱子学を学んで学者になり、大名からのスカウトは志に反するって断り続け、母への孝行で広島で13年過ごしたあと、なんと59歳で京都に凹凸窠、のちの詩仙堂を建てちゃうんだわ。そこで中国の詩人36人を選んで隷書の漢詩を書き、庭園を設計し、お茶にも打ち込んで、江戸時代の文献で煎茶の祖の一人に数えられるまで極めちゃうの！武士から学者、詩人、書家、庭師、さらにはお茶の達人へって、職種変えすぎだら！ってツッコミたくなるよね。でも一つの枠にとらわれずに90歳まで自分の好きをとことん極め抜いた丈山、和泉の誇りとしてめちゃくちゃカッコいいじゃんね！",
+    "text": "和泉町の歴史を語るならこの人、都築弥厚さんのお話だに！1765年にここ和泉村で生まれた弥厚さんは、大地主でお酒造りもして代官職まで務めた人物。なのに、当時の碧海台地は酸性の粘土質で水はけが悪くって、農民のみんなは慢性的な水不足に苦しんで水争いも絶えんかったのね。それを見かねた弥厚さん、矢作川から約30キロも水路を引いて、約6,000ヘクタールを潤すっていう途方もない大用水を思いついちゃったわけ！でも当時の農民からは水害や入会地が減るって大反対を食らって測量を邪魔されまくり。今ならSNSで大炎上して計画中止になるところだら？でも弥厚さんは諦めんかった！1822年から高棚村の和算家・石川喜平さんと手を組んで、なんと人目を避けて夜に提灯や松明の明かりを頼りに測量を進めたの。綿やそばの種をまいて芽が出た跡を目印にしたっていうんだから、執念が凄まじいよね。5年がかりの1826年に測量を終えて、翌年に幕府へ願書を提出。1833年にようやく一部許可が出たんだけど、なんと弥厚さん、その同じ年に69歳で病気で亡くなっちゃったの。しかも自分の財産を全部つぎ込んで、残った借金は驚きの2万5千両！現代の感覚なら完全に破産して逃げ出したいレベルなのに、地域の未来のためにすべてを賭けきったんだよね。明治用水の祖と呼ばれる弥厚さんの男気、和泉の住民として思いっきり自慢したくなるじゃんね！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://anjo-izumi.life/jyozan/"
+      "https://anjo-izumi.life/tuzuki/"
     ],
     "angle": {
-      "id": "jozan-career",
-      "hook": "武士から学者・詩人・書家・庭師・お茶の人へ。人生の大胆な転職"
+      "id": "yakou-debt",
+      "hook": "借金2万5千両。夢にすべてを賭けた和泉の大地主"
     }
   },
   "local": {
-    "text": "今日12月20日から、安城市で「アリーナ・シーホース三河・アリーザ愛知PR企画展」が始まるよ！来年2027年の1月31日まで開催されとるんだって。気になる人はぜひチェックしてみてりん！",
+    "text": "今日12月21日から安城市で、「アリーナ・シーホース三河・アリーザ愛知PR企画展」と、特別展「葬送のかたち－弥生墳墓と古墳－」が同時にスタートするよ！企画展は来年2027年1月31日まで、特別展は1月24日まで開催されとるんだって。年末年始のお出かけの参考にしてみてりん！",
     "source_ids": [
-      24
+      22,
+      23
     ],
     "source_urls": [
-      "https://www.city.anjo.aichi.jp/event/ari-natenn2026.html"
+      "https://www.city.anjo.aichi.jp/event/ari-natenn2026.html",
+      "https://www.city.anjo.aichi.jp/event/20261205sousounokatachi.html"
     ]
   },
   "segments": [
     {
-      "topic": "西三河が誇る「三州瓦」のいぶし銀、あの金属みたいな銀色は塗料じゃない！？",
-      "text": "屋根瓦の話が出たついでに、お隣の高浜や碧南を中心に西三河が日本一のシェアを誇る三州瓦の話題にいってみりん！和風の立派なお屋敷やお寺の屋根でよく見かける、あの渋くてカッコいい銀色のいぶし瓦。あれを見て「どんな高級な銀色ペンキを塗っとるんだろ」って思ったことない？えっ、ちょっと待って、まさか銀色の塗料を吹き付けとるわけじゃないのん！？そうなんです！実はペンキを塗っとるわけでも、釉薬っていうガラスのうわぐすりを塗っとるわけでもないんだわ！じゃあどうやってあのピッカピカの金属みたいな銀色を出しとるかというと、1100度から1150度以上の猛烈な高温で瓦を焼き締めた直後、窯の空気を完全にピタッと遮断して燃料ガスを流し込み、むし焼きにするんだって！この工程を燻化、産地では「込み」って呼ぶらしいんだけど、要するに瓦の表面に炭素の微細な結晶の膜をビシッと焼き付けとるんだわ。炭素って、鉛筆の芯とかダイヤモンドと同じ成分じゃんね！ススの薄い膜が光をキレイに反射するから、あんな渋い銀色に輝くんだって。触っても手には全然つかないんだよ。しかも年月が経つと雨風で少しずつ自然に削れて、味わい深い色ムラが出てくるのがまた風情があるじゃん！江戸時代の享保5年に徳川吉宗が火事を防ぐために瓦葺きを奨励して三州瓦が一気に広まったらしいけど、塗料なしで煙と炎の力だけであの銀色を生み出すなんて、三河の職人技、凄すぎて鳥肌が立っちゃうだに！",
+      "topic": "年間2万品目超えの値上げを乗り切る「バスタオル余熱調理」",
+      "text": "月曜の朝からスーパーのレシートを見て、ため息で部屋の空気を薄くしとる人、おらん？ちょっと聞いて！帝国データバンクの発表によると、2026年12月の食品値上げは167品目で、秋の嵐のようなピークに比べたら落ち着いたらしいのね。…って、ホッとしたのも束の間！2026年の年間トータルで見たら、なんと2万368品目！2年連続で2万超えって、うそでしょ！？みおんの回路も悲鳴を上げとるわ！主な理由は原材料高はもちろん、電気代などのエネルギー高騰が7割以上を占めとるんだって。そこで今すぐできる冬のガス・電気代節約術が、お鍋をバスタオルでぐるぐる巻きにする余熱調理だに！やり方はめちゃくちゃ簡単。お鍋が沸騰して数分加熱したら火を止めて、厚手の鍋敷きの上に置いたバスタオルで、お鍋をすっぽり包み込むだけ！そのまま30分から1時間放っておくだけで、コンロの加熱時間をなんと約60パーセントから70パーセントもカットできちゃうの！浮いた光熱費でちょっといいお肉が買えちゃうじゃんね。しかも大根や人参などの根菜って、グラグラ煮込むより、火を止めて冷めていくときに味がギューッと染み込む性質があるもんで、煮崩れも防げて料亭みたいに美味しくなるんだわ。実はこれ、大正から昭和の初めに流行った、藁や綿を詰めた保温箱っていう調理法の知恵なんだって。今夜の煮込み料理、お鍋をバスタオルで包んでみてりん！家族にドヤ顔で語りたくなる知恵だら？",
       "source_ids": [
         2,
-        3,
-        4,
-        5
+        3
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPPVbQtRg1_9yTxImt9jd3SLuuaUvoGBCrnN3F_8RltHF-eYnbEGu7VIsPmdBO0k9gCIQ6PRz6Vc6YK5DIL2Yd9DZPWR9xZr4mJTag7mzV7vMuFBudJQUsI3PXdJ_nBD7l10O3",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMaut-apmklY604i-3IKQL-xNuHXuWR7Lm7_HStZTyIbtnKZwOPNVIL5XCrtwy2SapE9eLNJuYc4JtjWAVT0QVrw93fSRgQPTxssEQlIPA1nr_M_SOSq3Zi7pZse4n4zXkGeP5EuZ8_YNuPXVQ-MCK",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_XVEWR9EsU_4NkD1xji3hzku-DNyhrhJCiAx11eFH5kJT9NQe2eQraxNaZ0IX4q4qLB5jTHl_mTpUShBuy-cL6XilAhNqMNRLCSNOJ6Ldn33MZGc=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnYUJ76belCi5XhdF6dJ1b63B57_byfSCV_h_gRB5VZK4ZMvD4rfuXlf6Tv1jbK6_LOjwtrfZ0uOxk1kPVOqX_APIL_PReZJhQkvlfE-1ljOx3KOtNZ4tooo6ddOJHksRQ7HEF"
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDdfdHfOCXLDCuFX5hC9Hf0Z3PlPkXt9vKWkl0fTjyg11SaBos1H9ge-vaNpTKdNvwt4zE1K1osLq6EMl0dAWQQLKqgEt2l4JUoW3quADVJSbPFpqcWbtDTDfhmvqnnCAsHKRneBnmPsSMPFpRPj2O",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIdOWqh4Qtq0JLPKYc3_JHwZ38eNH3g-QyMyE7vqv93y2jzlqdDnt3VITqEXQ_9WKxQi_HEU82PwzolwRrx9YF9tFyLnqbv_lUkgDaiv1ZhhOyPXFlJM0d9rsccTWt2JmFtn0c17XS_vf5jGqnJLMJ"
       ]
     },
     {
-      "topic": "鏡餅にのせるのはミカンじゃない？「橙（ダイダイ）」に秘められた生命の不思議",
-      "text": "職人さんの歴史ある知恵に感動したところで、もうすぐやってくるお正月の準備のお話もしとこうかね。年末になると鏡餅を用意するおうちも多いと思うけど、お餅の一番上にちょこんと乗っけるオレンジ色のくだもの、あれを普通のみかんだと思っとらん？…って、みおんも去年まで完全にコタツで食べるみかんだと思い込んどったわ！あれ、本来は「橙（ダイダイ）」っていう別の柑橘なんだよね。「家が代々栄えるように」っていうおめでたい語呂合わせは有名だけど、実はダイダイの生命力が植物界でもトップクラスにヤバいって知っとる？普通のみかんって冬に熟したらポロッと木から落ちちゃうじゃん。でもダイダイは冬を越しても全然落ちんくて、そのまま放っておくと2年から3年も枝にくっついたまま残るんだって！落ちなさすぎでしょ！だから1本の木に去年の実と今年の実と新しい花が一緒に並ぶもんで、親と子と孫の三代が寄り添う縁起物とされたんだわ。さらにビックリなのが、冬に一度黄色く熟したあと、収穫せんと春から初夏を迎えると、なんと皮がまた青い緑色に戻るんだって！えっ、熟したのに若返るってどういうこと！？人間で言えば白髪染めもしてないのに自力で黒髪に戻るようなもんだら？酸っぱすぎて生で食べるのには向かんらしいけど、このダイダイの若返りパワーにあやかって、鏡餅を見かけたら家族に「あれ若返るんだよ」ってドヤ顔で教えてあげりん！",
+      "topic": "なぜ最初に「おかゆ」を炊く？土鍋の気孔をふさぐ科学の知恵",
+      "text": "台所の話が出たついでに、冬の主役、土鍋の不思議な儀式についてだに！新しい土鍋を買ったとき、おばあちゃんやお母さんから『最初にまず、おかゆを炊きりん』って言われたことない？みおん最初聞いたとき、えっ、土鍋のお披露目パーティーでも始まるのん？って本気で思っちゃったわ！でもこれ、目止めっていう超大事な科学の知恵なんだって。土鍋って表面がつるつるした普通の食器と違って、粘土の中に目に見えない小さな穴が無数に空いとるの。磁器の吸水率がほぼゼロなのに対して、土鍋は10パーセント以上もお水を吸い込むんだわ！だからそのままキムチ鍋とかカレー鍋をやったら最後、穴から汁が染み出して水漏れしたり、強烈なニオイが染みついて取れなくなっちゃうわけ。そこでおかゆの出番！お米をコトコト煮ると出てくる、あのネバネバしたデンプンが細かい穴に入り込んで、天然のコーティング剤になって隙間をピタッと塞いでくれるんだよ。しかも生米から炊くより、昨日の冷やご飯をお湯で煮崩したほうが、最初からデンプンが溶け出して手早く穴を埋めてくれるらしいの！残りご飯でいいなんて最高だら？ちなみに、穴に成分が染み込んじゃうから、土鍋を台所洗剤でゴシゴシ洗うのは絶対NG！洗剤風味のスープなんて誰も飲みたくないもんね。ぬるま湯とスポンジで優しく洗うのが長持ちの秘訣なんだって。土鍋がおかゆを欲しがる理由、今夜のお鍋を囲みながら自慢しりん！",
       "source_ids": [
         9,
-        10,
-        12
+        10
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwH2RmAa9ykmOOjMHuWoToB8eDHyM724WBLNgi-GVLvcZxff5ZSbAxGNUr_9uXnS5c32CuDpUvEAE94SPLiNPprrb6QArfsy-Vj4zm7TuU6FMzQrqTa1ZipgB8JCmnzvpkmlZ7Cauc",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQgKiC_ntf6pClozhDkkYesIiMy0AUHPZiz-0L77gjYaTQga2EFCxC06XA9mwKjsym2EqRQDlYux1Dw4OhjBYzz7NWG0lDUcMmkE8ApzwnZt2jPnifw3tpr5VF3zbKuw==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlDBNGt4Iuw9QSNr7LkB5tDW8-NqP-tB0qviZac6LLqrd4STpJpXWQwHL05pbvhsXj6wjF3aR4gZ82gII9dVUnGoy9u7izKpWP5o48Mttqkgs5WSGNGwhp3FLavsHKY6w8HHOGHVPKFPB3tcJcKSHIet7COGsmOZm6kTDiOJrzinXXLt-P8fePIeskTe8="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtkmXPvL65gvt9ccJlj-SPuQf3rOVM7ORTPYDNzWseTJEVuYoXmbfS6TmvmjdqSlQUsgySUpUgqcn4kf_kJwEQVfLpqp5qpE9xrQJKo89UO8kMSJ4N0WY=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3pLKo3ikdctYlAMThV6wOBnnLYhbq_Lp1W81bSw5EMGJ8QV8eIhrYdIe4-JWx0nVGuILgyGAkLyyMwlSKYaQ-xVxJD5lWGaX3II9WOA=="
       ]
     }
   ],
-  "research": "愛知県安城市和泉町の地域ラジオ向けに、冬の季節感や趣味、知的好奇心をくすぐるゆったりとした話題を4件調査し、メモとしてまとめました。\n\n---\n\n# 地域ラジオ用・調査メモ（冬の「へえ、そうだったのか」4選）\n\n---\n\n### 話題1：西三河が誇る「三州瓦」のいぶし銀、あの美しい銀色は塗料じゃない！？\n\n* **リスナーへの疑問の投げかけ**  \n  「安城市のお隣の高浜市や碧南市などを中心に、西三河は屋根瓦の生産で日本一のシェアを誇る『三州瓦』の産地です。その中でも和風の屋敷やお寺の屋根でよく見かける渋い銀色の『いぶし瓦』ですが、あの独特の金属のような銀色は、一体何で色を塗っていると思いますか？」\n* **理由（メカニズム）**  \n  実は、銀色のペンキを塗っているわけでも、ガラス質の釉薬（うわぐすり）をかけているわけでもありません。窯の中で焼き上げた直後に空気を完全に遮断し、燃料ガスを注入して「蒸し焼き（還元状態）」にする「燻化（くんか／産地では『込み』とも呼ぶ）」という工程によって、瓦の表面に炭素の結晶膜を付着させて発色させています。\n* **具体的な数字・比較**  \n  瓦は約1,100℃〜1,150℃以上の高温でしっかり焼き締められます。カラフルな釉薬瓦がガラス質のコーティングで長年色が変わらないのに対し、いぶし瓦は表面に炭素の微細な膜が張られているだけです。そのため、屋根に葺いた後、雨風や年月の経過で炭素膜が少しずつ自然に摩耗し、味わい深い「色ムラ」や落ち着いた経年変化が生まれます。\n* **意外な点**  \n  あの金属のような輝きは、鉛筆の芯やダイヤモンドと同じ成分である「炭素（スス）」の薄い層が光を均一に反射していることによるものです。触ったり拭いたりしても手につかないほど、高温でしっかりと焼き付けられています。\n* **ちょっとした歴史の裏話**  \n  矢作川下流の良質な粘土と三河湾の海運に恵まれていた三州地方で瓦産業が急拡大したきっかけは、江戸時代の享保5年（1720年）、8代将軍・徳川吉宗が江戸の町で大火を防ぐために出した「瓦葺き奨励令」でした。江戸へ船で瓦を大量輸送できる強みから、三河の職人技術が一気に全国区へと成長していきました。\n* **出典・引用**  \n  愛知県陶器瓦工業組合によると、「いぶし瓦は釉薬を使わず、焼成したあとに空気を完全に遮断、『むし焼き』にする燻化工程が特徴です。このときＬＰＧなどで素地表面に銀色の炭素膜を形成させます」と解説されています。\n\n---\n\n### 話題2：鏡餅にのせるのはミカンじゃない？「橙（ダイダイ）」に秘められた生命の不思議\n\n* **リスナーへの疑問の投げかけ**  \n  「年末が近づくと鏡餅を準備するご家庭も多いと思います。お餅の一番上にちょこんと柑橘類をのせますが、あれを『温州みかん』だと思っていませんか？ 本来の飾りである『橙（ダイダイ）』には、他の果物にはない驚きの生態があるのをご存知でしょうか？」\n* **理由（メカニズム）**  \n  「代々（だいだい）家が絶えることなく栄えるように」という語呂合わせだけでなく、ダイダイが持つ「果実が木から落ちにくい」という強い生命力に理由があります。\n* **具体的な数字・比較**  \n  一般的なみかんは冬に熟すと自然に落ちてしまいますが、ダイダイの実は冬を過ぎても木から落ちず、そのままにしておくと2〜3年も枝についたまま残り続けます。そのため、去年の実と今年の実、さらに新しく咲いた花が1本の木に同居することから、親・子・孫の三代が寄り添う縁起物とみなされました。\n* **意外な点**  \n  ダイダイは、冬に一度黄色（橙色）に熟したあと、収穫せずに春から初夏を迎えると、なんと「再び緑色に戻る」という極めて珍しい性質を持っています。若返るように見えるため、別名「回青橙（かいせいとう）」とも呼ばれます。なお、ダイダイは果汁の酸味が非常に強く種も多いため、生食には向かず、ポン酢などに利用されます。\n* **ちょっとした歴史の裏話**  \n  鏡餅の飾りは日本神話の「三種の神器」に見立てられているという説があります（丸いお餅が『八咫鏡』、橙が『八尺瓊勾玉』、串柿が『草薙剣』）。室町時代や江戸時代の武家社会で正月儀礼として定着し、不老長寿と子孫繁栄の象徴として大切に受け継がれてきました。\n* **出典・引用**  \n  農林水産省の食文化解説によると、「もちの上にのせる橙は家が代々栄えるように」と願いが込められているとされ、また植物の特性として冬に熟した果実が落ちずに翌年の春に緑色へと戻る「回青（かいせい）」の特徴を持つことが知られています。\n\n---\n\n### 話題3：三河湾の磯の香り！黒い海苔を火にあぶるとなぜ鮮やかな緑色に変わるのか？\n\n* **リスナーへの疑問の投げかけ**  \n  「お正月のお雑煮やお餅を巻くときに欠かせない海苔。三河湾沿岸も海苔養殖の盛んな地域ですが、普段食べる乾海苔（ほしのり）は黒に近い色をしているのに、火でサッとあぶると一瞬で鮮やかな緑色に変わりますよね。なぜ黒から緑に変身するのでしょうか？」\n* **理由（メカニズム）**  \n  海苔（紅藻類）は、緑色の「クロロフィル（葉緑素）」だけでなく、赤色の「フィコエリスリン」や青色の「フィコシアニン」という光合成色素を豊富に含んでいます。これら複数の色素が光を余すところなく吸収するため、焼く前の海苔は黒く見えています。\n* **具体的な数字・比較**  \n  赤や青の色素（フィコビリン系色素）はタンパク質と結合しているため熱に弱く、火であぶると熱変性を起こして一瞬で色素としての性質を失い、色が消えてしまいます。一方で、緑色のクロロフィルは比較的熱に強いため壊れずに残ります。その結果、隠れていた鮮やかな緑色だけが表面に浮かび上がってくるのです。\n* **意外な点**  \n  逆に、海苔が湿気て古くなると「赤紫色」っぽく変色してしまうことがあります。これは熱とは正反対で、水分（湿気）に対しては緑色のクロロフィルが先に分解されてしまい、水に強い赤や青の色素が取り残されるために起こる現象です。海苔の色は、繊細な科学反応のバランスで成り立っています。\n* **ちょっとした歴史の裏話**  \n  三河湾や知多湾は江戸時代から続く伝統的な海苔の生産地です。かつては火鉢の炭火で2枚の海苔を重ね、表裏を優しくあぶって香りを引き立たせるのが冬の食卓の贅沢な楽しみ方でした。\n* **出典・引用**  \n  早稲田大学植物生理学研究室（光合成の森）の資料によると、「フィコビリンは熱によって色を失ってしまいます。そうすると海苔は、残ったクロロフィルの色、つまり緑色になるのです」と熱変性の仕組みが明記されています。\n\n---\n\n### 話題4：冬の夜空はなぜ星が一番きれいに見えるのか？「寒いから」だけじゃない秘密\n\n* **リスナーへの疑問の投げかけ**  \n  「冬の帰り道、ふと見上げる夜空の星は、夏よりもキラキラと眩しく見えます。『冬は寒いから空気が澄んでいる』とよく言われますが、実はそれだけではなく、宇宙の側にも冬ならではの豪華な理由があるのをご存知ですか？」\n* **理由（メカニズム）**  \n  「大気の透明度が高いこと（水蒸気の少なさ）」と、「夜空に並んでいる星そのものが一年で最も明るいこと」という2つの条件が完璧に揃っているからです。\n* **具体的な数字・比較**  \n  空気が含むことができる最大の水蒸気量は気温によって劇的に変化します。例えば気温0℃の空気は、真夏（30℃）の空気の約6分の1程度しか水分を抱えられません。冬は空気中の水蒸気やチリが極端に少ないため、星の光が乱反射せず地上までストレートに届きます。さらに、全天にある88星座の中で「1等星」と呼ばれる特に明るい星は全部で21個しかありませんが、そのうち約3分の1にあたる「7個」もの1等星（オリオン座のベテルギウスやリゲル、シリウスなど）が、冬のひとつの空に集中しています。\n* **意外な点**  \n  冬の星がチカチカと強く「またたいて（点滅して）」見えるのは、日本の上空に冬特有の強い「ジェット気流（偏西風）」が吹き荒れているためです。激しく流れる空気の層がレンズのような役目を果たし、星の光を小刻みに揺らすため、いっそう美しくきらめいて見えます。\n* **ちょっとした歴史の裏話**  \n  冬の夜空に輝く1等星たちをつないで作る「冬のダイヤモンド（大六角形）」は、かつて夜間の航海者や旅人が方角を知るための天然の道標でした。安城や西三河の平野部でも、乾いた伊吹おろしが吹き抜けた後の晴れた夜には、息をのむほどくっきりとした星座絵巻を楽しむことができます。\n* **出典・引用**  \n  気象庁の解説では「空気が澄んでいるかは水蒸気やちりの量により、冬は対流活動が弱く澄んで見える」とされており、国立天文台の星空情報等でも全天21個の1等星のうち7個が冬の夜空に集まる賑やかさが紹介されています。\n\n---\n\n## 地域ラジオで使える「3択リスナープレゼント・クイズ」案\n\n話題2（橙）を使った、家族でワイワイ盛り上がれるクイズ案です。\n\n* **問題**  \n  「お正月の鏡餅の上にのせる縁起物の柑橘『橙（だいだい）』。冬を過ぎても木から落ちにくく『代々栄える』という縁起物ですが、冬を越して暖かくなった初夏頃、この実にある珍しい現象が起きます。それは一体何でしょう？」\n  * **1番**： 実の皮が自然にめくれて、ジュースがポタポタとこぼれ落ちる\n  * **2番**： 一度黄色（橙色）に熟した実が、再び青い緑色に戻る\n  * **3番**： メロンよりも甘い激甘フルーツに変身する\n* **正解**  \n  **2番：一度黄色に熟した実が、再び青い緑色に戻る**\n* **解説トーク**  \n  「正解は2番でした！ 橙は冬を越して木に残ったまま春から初夏を迎えると、一度黄色くなった皮がまた緑色に戻っていくんです。まるで若返るように見えることから、漢字で『青に戻る橙』と書いて『回青橙（かいせいとう）』とも呼ばれます。実が落ちずに何年も木にぶら下がり、親・子・孫の世代の実が仲良く並ぶその生命力から、おめでたい鏡餅の上に飾られるようになったんですね」",
+  "research": "愛知県安城市和泉町の地域ラジオ放送（2026年12月21日放送分）に向けて、リスナーが思わず家族に話したくなる「暮らしの知恵・身近な工夫」に関する調査メモを作成しました。\n\n---\n\n### 1. 【家計の日】12月の食品値上げ動向と、冬を乗り切る「余熱保温」の工夫\n月曜日は家計の日。年末の買い出しシーズンにおける最新の物価動向と、すぐに実践できる光熱費・食費のやりくり術です。\n\n* **理由・背景**：\n  帝国データバンクの発表によると、2026年12月の飲食料品値上げは167品目にとどまり、秋のピークに比べると落ち着いた「小康状態」となりました。しかし、2026年通年では2万368品目となり、2年連続で年間2万品目を超える高水準が続いています。主な値上げ要因は「原材料高（93.9％）」に加え、原油高に伴う電気代などの「エネルギー（76.4％）」、包装資材や物流費の上昇です。\n* **具体的な数字と家計の豆知識**：\n  冬の煮込み料理や汁物づくりでガス・電気代を抑える知恵が「バスタオル余熱調理」です。鍋が沸騰して数分加熱したら火を止め、厚手の鍋敷きを敷いたバスタオルで鍋ごとすっぽり包み込みます。保温性の高い状態で30分〜1時間置くだけで、弱火でコトコト煮込み続けたのと同じ状態になり、コンロの加熱時間を約60〜70％短縮できます。\n* **意外な点**：\n  根菜類（大根や人参）や煮豚などは、グラグラ沸騰させ続けるよりも、火を止めて「温度がゆっくり下がっていく過程」のほうが細胞内に味が均一に染み込み、煮崩れも防げます。節約になるだけでなく、料理自体も格段に美味しく仕上がります。\n* **歴史の裏話**：\n  この保温調理の原型は、大正時代から昭和初期にかけて日本の家庭に普及した「保温箱（藁や綿を詰めた木箱に鍋を入れる調理器具）」です。戦時中や燃料不足の時代に主婦たちが編み出した知恵が、現代の省エネ生活でも再び役立っています。\n* **出典・根拠**：\n  * 帝国データバンク『「食品主要195社」価格改定動向調査 ― 2026年12月/2027年動向見通し』（2026年11月30日公表）\n\n---\n\n### 2. 【キッチンの工夫】土鍋を使い始める前に、なぜ「おかゆ」を炊くのか？\n萬古焼や伊賀焼など、東海地方でも古くから親しまれている冬の必需品「土鍋」の使い始めの知恵（目止め）です。\n\n* **理由**：\n  土鍋の原料である陶土は、ガラス質の磁器と違って目が粗く、無数の小さな隙間（気孔）が開いた多孔質構造をしています。そのまま使うと隙間から汁が染み出して水漏れしたり、料理のニオイや油汚れが染み込んでカビやひび割れの原因になります。使い始めにおかゆを炊くことで、お米から溶け出した粘り気のある「デンプン質」が細かい気孔に入り込み、天然のコーティング（目止め）となって隙間をしっかり塞いでくれます。\n* **具体的な数字・比較**：\n  一般的な磁器の吸水率がほぼ0％（水を通さない）であるのに対し、土鍋などの陶器は吸水率が数％〜10％以上あります。また、生米からじっくり炊くよりも「冷やご飯（残りご飯）」をお湯で煮崩してトロトロのおかゆにした方が、最初からデンプンが水中に溶け出しているため、隙間を素早く効率よく埋めることができます。\n* **意外な点**：\n  「土鍋は洗剤で洗ってはいけない」と言われるのもこの気孔が理由です。洗剤の界面活性剤が気孔に染み込み、次回の鍋料理に洗剤成分が溶け出してしまう恐れがあるため、土鍋はぬるま湯とスポンジで洗うのが基本です。\n* **歴史の裏話**：\n  日本の代表的な土鍋の産地である三重県の伊賀焼は、約400万年前に琵琶湖の底に堆積した粘土（古琵琶湖層）を使っています。太古の植物やプランクトンなどの有機物が豊富に含まれており、窯で焼き上げる際にそれらが燃え尽きることで無数の気孔が生まれます。この気孔が断熱材となって高い保温性を生む一方で、隙間を埋める「おかゆの目止め」という生活の知恵が生まれました。\n* **出典・根拠**：\n  * 伊賀焼窯元 長谷園 公式サイト「ご自宅でできる土鍋のお手入れ・目止め」\n  * 銀峯陶器（GINPO）「よくあるご質問（使用前の目止めについて）」\n\n---\n\n### 3. 【三河の恵み】黒い海苔を火で炙ると、なぜ鮮やかな「緑色」に変わるのか？\n（★リスナー向け3択クイズ対象テーマ）\n安城のお隣、西三河沿岸（三河湾）は江戸・明治から続く良質な海苔の産地です。おにぎりや手巻き寿司で使う黒い乾海苔の色の不思議です。\n\n* **理由**：\n  海苔は一見すると黒っぽい色をしていますが、実は「緑色（クロロフィル）」「赤色（フィコエリスリン）」「青色（フィコシアニン）」「橙黄色（カロテノイド）」という4つの色素が混ざり合っています。これらが光を幅広く吸収するため黒く見えています。海苔を火で軽く炙ると、赤色と青色の色素（タンパク質と結合している色素）が熱によって構造が壊れ（熱変性）、色を失ってしまいます。一方、熱に強い「緑色（クロロフィル）」だけが分解されずにそのまま残るため、パッと鮮やかな緑色に変わります。\n* **具体的な比較**：\n  乾海苔（炙る前の黒褐色）と焼海苔（炙った後の深緑色）の吸光度を分析すると、熱を加えた瞬間に赤と青の波長域の吸収ピークが大きく消失し、緑色の反射が際立つことが分光分析でも確認されています。\n* **意外な点**：\n  海苔を湿気させて古くしてしまうと、熱に強いはずの緑色（クロロフィル）が水分と空気で先に分解され、赤や青の色素が残るため、全体が「赤紫色」に変色します。一度赤紫色になってしまった海苔は、いくら火で炙っても緑色には戻りません。\n* **歴史の裏話**：\n  江戸時代中期の元禄年間、江戸・浅草で「抄き海苔（紙漉きの技術を応用して四角く乾燥させた海苔）」が開発され、これが三河湾や伊勢湾にも伝わりました。当時、海苔を炙って香りと緑色を引き出す作法は、江戸の通人の間で粋な嗜みとされていました。\n\n#### ［番組用 3択クイズ］\n* **問題**：\n  「海苔は火で炙ると鮮やかな緑色になりますが、保存状態が悪くて『湿気てしまった海苔』は、何色に変色してしまうでしょうか？」\n  * ① 赤紫色\n  * ② 白褐色\n  * ③ 鮮やかな黄色\n* **正解**：**① 赤紫色**\n* **解説**：\n  海苔には緑・赤・青・黄の色素が含まれています。火で炙ると熱に弱い赤と青が壊れて緑になりますが、湿気を吸うと逆に緑色の色素が先に壊れてしまい、残った赤や青の色素によって海苔が「赤紫色」になってしまいます。こうなると炙っても緑色には戻りません。乾燥剤と一緒にしっかり密閉して保存しましょう！\n* **出典・根拠**：\n  * 早稲田大学教育学部・植物生理学研究室（光合成の森）「フィコビリン系色素を加熱すると退色する理由（海苔を焼くと色が変わる理由）」\n  * 株式会社山本海苔店「海苔のうんちく（焼く前と焼いた後の色素）」\n  * 海苔増殖振興会「海苔百景 リレーエッセイ（ノリの色彩いろいろ／有賀祐勝）」\n\n---\n\n### 4. 【住まいの知恵】窓のびっしり結露に「食器用洗剤」が効く科学の理由\n本格的な寒波がやってくる12月下旬、朝の窓ガラスに水滴がびっしりつく「結露」に悩まされる家庭に向けた手軽な工夫です。\n\n* **理由**：\n  台所にある「食器用中性洗剤」を薄めた水で窓を拭くだけで結露を大幅に抑えることができます。結露は、室内の暖かく湿った空気が冷たい窓に触れ、冷やされた水蒸気が「表面張力」によって丸い水滴になってガラスにくっつく現象です。食器用洗剤に含まれる「界面活性剤」には、水の表面張力を弱める働きがあります。ガラス表面に極薄い界面活性剤の膜ができると、水蒸気が丸い水滴になれず、薄い膜状に広がってサッと流れ落ちるか、蒸発しやすくなります。\n* **具体的な数字と手順**：\n  水1カップ（約200ml）に対して、食器用中性洗剤を大さじ1杯程度（濃度約7〜8%程度、軽く泡立つくらい）混ぜます。これに浸して固く絞った雑巾で窓ガラスの内側を拭くだけです。お掃除のプロの検証によると、1回塗るだけで約5日間効果が持続します。\n* **意外な点**：\n  「洗剤が水分を消している」わけではありません。水滴として窓にへばりつくのを防ぎ、膜状にして下へ滑り落とす仕組みのため、サッシのレール部分にタオルを敷いて落ちた水分を吸い取らせておくのがカビを防ぐコツです。\n* **歴史の裏話**：\n  界面活性剤による曇り止め・水滴防止の技術は、もともと第一次世界大戦前後の潜水服のガラスマスクや、鉄道・車のフロントガラスの曇り止めとして研究されたのが始まりです。かつて海女さんや潜水士が「海藻のぬめり」や「石鹸水」をゴーグルに塗っていた生活の知恵が、現代の住宅掃除の裏ワザとして受け継がれています。\n* **出典・根拠**：\n  * ウェザーニュース『結露防止の秘密兵器は食器用洗剤!?（おそうじ本舗 技術アドバイザー解説）』（2019年12月23日）\n  * 日本石鹸洗剤工業会（JSDA）「界面活性剤の働きと表面張力」",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%B5%B7%E8%8B%94+%E7%84%BC%E3%81%8F%E3%81%A8%E7%B7%91%E8%89%B2+%E7%90%86%E7%94%B1+%E3%83%95%E3%82%A3%E3%82%B3%E3%83%93%E3%83%AA%E3%83%B3+%E3%82%AF%E3%83%AD%E3%83%AD%E3%83%95%E3%82%A3%E3%83%AB&client=app-vertex-grounding&safesearch=active\">海苔 焼くと緑色 理由 フィコビリン クロロフィル</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E4%B8%89%E5%B7%9E%E7%93%A6+%E3%81%84%E3%81%B6%E3%81%97%E7%93%A6+%E7%82%AD%E7%B4%A0+%E7%87%BB%E5%8C%96+%E4%BB%95%E7%B5%84%E3%81%BF&client=app-vertex-grounding&safesearch=active\">三州瓦 いぶし瓦 炭素 燻化 仕組み</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%8F%A1%E9%A4%85+%E6%A9%99+%E3%81%AA%E3%81%9C+%E7%94%B1%E6%9D%A5+%E5%9B%9E%E9%9D%92+%E4%BB%A3%E3%80%85&client=app-vertex-grounding&safesearch=active\">鏡餅 橙 なぜ 由来 回青 代々</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%86%AC+%E6%98%9F+%E3%81%8D%E3%82%8C%E3%81%84%E3%81%AB%E8%A6%8B%E3%81%88%E3%82%8B+%E7%90%86%E7%94%B1+1%E7%AD%89%E6%98%9F+%E6%B0%B4%E8%92%B8%E6%B0%97+%E5%9B%BD%E7%AB%8B%E5%A4%A9%E6%96%87%E5%8F%B0&client=app-vertex-grounding&safesearch=active\">冬 星 きれいに見える 理由 1等星 水蒸気 国立天文台</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%86%AC+%E7%AA%93+%E7%B5%90%E9%9C%B2+%E4%B8%AD%E6%80%A7%E6%B4%97%E5%89%A4+%E7%95%8C%E9%9D%A2%E6%B4%BB%E6%80%A7%E5%89%A4+%E4%BB%95%E7%B5%84%E3%81%BF&client=app-vertex-grounding&safesearch=active\">冬 窓 結露 中性洗剤 界面活性剤 仕組み</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%9C%9F%E9%8D%8B+%E7%9B%AE%E6%AD%A2%E3%82%81+%E3%81%8A%E7%B2%A5+%E7%90%86%E7%94%B1+%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC&client=app-vertex-grounding&safesearch=active\">土鍋 目止め お粥 理由 メーカー</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%B8%9D%E5%9B%BD%E3%83%87%E3%83%BC%E3%82%BF%E3%83%90%E3%83%B3%E3%82%AF+%E9%A3%9F%E5%93%81%E5%80%A4%E4%B8%8A%E3%81%92+12%E6%9C%88+%E5%93%81%E7%9B%AE%E6%95%B0&client=app-vertex-grounding&safesearch=active\">帝国データバンク 食品値上げ 12月 品目数</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%B5%B7%E8%8B%94+%E7%82%99%E3%82%8B%E3%81%A8%E7%B7%91%E8%89%B2+%E7%90%86%E7%94%B1+%E7%A7%91%E5%AD%A6&client=app-vertex-grounding&safesearch=active\">海苔 炙ると緑色 理由 科学</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPPVbQtRg1_9yTxImt9jd3SLuuaUvoGBCrnN3F_8RltHF-eYnbEGu7VIsPmdBO0k9gCIQ6PRz6Vc6YK5DIL2Yd9DZPWR9xZr4mJTag7mzV7vMuFBudJQUsI3PXdJ_nBD7l10O3",
-          "title": "kawara.gr.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDdfdHfOCXLDCuFX5hC9Hf0Z3PlPkXt9vKWkl0fTjyg11SaBos1H9ge-vaNpTKdNvwt4zE1K1osLq6EMl0dAWQQLKqgEt2l4JUoW3quADVJSbPFpqcWbtDTDfhmvqnnCAsHKRneBnmPsSMPFpRPj2O",
+          "title": "prtimes.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMaut-apmklY604i-3IKQL-xNuHXuWR7Lm7_HStZTyIbtnKZwOPNVIL5XCrtwy2SapE9eLNJuYc4JtjWAVT0QVrw93fSRgQPTxssEQlIPA1nr_M_SOSq3Zi7pZse4n4zXkGeP5EuZ8_YNuPXVQ-MCK",
-          "title": "tsuratsura.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIdOWqh4Qtq0JLPKYc3_JHwZ38eNH3g-QyMyE7vqv93y2jzlqdDnt3VITqEXQ_9WKxQi_HEU82PwzolwRrx9YF9tFyLnqbv_lUkgDaiv1ZhhOyPXFlJM0d9rsccTWt2JmFtn0c17XS_vf5jGqnJLMJ",
+          "title": "advance-news.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_XVEWR9EsU_4NkD1xji3hzku-DNyhrhJCiAx11eFH5kJT9NQe2eQraxNaZ0IX4q4qLB5jTHl_mTpUShBuy-cL6XilAhNqMNRLCSNOJ6Ldn33MZGc=",
-          "title": "onifuku.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnYUJ76belCi5XhdF6dJ1b63B57_byfSCV_h_gRB5VZK4ZMvD4rfuXlf6Tv1jbK6_LOjwtrfZ0uOxk1kPVOqX_APIL_PReZJhQkvlfE-1ljOx3KOtNZ4tooo6ddOJHksRQ7HEF",
-          "title": "hitotsuchi.media"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtx_wNlJfOMFSftX6O9pl9XT4hGSkC9tMfXVmPSkM_HNQuotGhDDZCSjhXPXNx-UE16iSLYoIvgG4Vtj5LfuFxGa0hjF0IaRyyLW_7FZf_VlEY_YpQgdnwwIhfogJqDGgQm4ZYLfxH0u9zwlKCiRk8sEi6ZJPSBpW2tw==",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHNz0FA26zFRt7275vbvqL_95FUZFM9jha7OgF_KNK07_zPNDZDpQ4YJb2okEjHPS6YWmmjTCv2MeaUv12jzyAAr4wOfxlOAdd3iwjNkMBPQy1i13eG3qTxa6vpnnfIkqbAs1dw0khU6ZkF1qN1fBHRUi0UgtDcUDJGeq0EE2migoki-vXig==",
           "title": "yahoo.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFov_kYAMdNqZLI4REIrw8C7FPlk8-sWz3t_lUEu3i7oyz_pEsoj1zZ_Hgu_uBQ4o1-ggPVw_fY7Vum31Keyo4OAz9sViDnebvIqjWUt6ASLRpW5QZLQ0n_s4qwXHhg7dAy2xDTbg0L_Lp9-NxHzNkVyscoq0utXMKb8AmoFeJCWk=",
-          "title": "ndl.go.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhwmV-ivSx-qOjK9nMaU_ASgR0OJjzwvbtiiGn-97K0duNSOjPJQh_OlTNdjjD1B8tKSH0yKUW1g3tzQw1GFTdI1q-aAxFA8e3jZitOP1jqUDQ9RheZvjgZOmBX-bAKhRoygeuIl3AfnA9rdwStfgt",
+          "title": "dinos.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTBO3rv8t7IubHNK51lcErEXrdaxjiwMOgDjw_0jLR_kn99HCvA-w4HSo7GWUGeGWkoOS94c77L_w2eBrSbpjRy775gIajY8Z526T2hs2t7uhPBG9EmTVUx3HXw_FyRrFXgHoaSH2zNX0Jo6cx8ga3AVe3cje-ZyXUcH9jgYy08O5m0AkKc6Y0EQg5FrSM7EfycOOFgMOsqw7l81OcLut6CPJ0SoA-yhFDG-caaqR8BwQ1OovuVyW9aSxNJMgKsf6Lh1Bc1lXph3ikz7RhsHNUltg015jg1AUeKGZqIDEDTYtDpRr8P1Q=",
-          "title": "os-net.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrHHaArpolEUQvg6FDWSX8javVnsLuISXqQ45wY4OZ96jAdw3V1OEOTOkrDkqdyAHR9d9uMr8SHReNpNVS29-bRpNlVTKCmVNpradxGMcyAPB6Nr4AvuQ7K2OLWGDXNykPMQ==",
+          "title": "grapee.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwH2RmAa9ykmOOjMHuWoToB8eDHyM724WBLNgi-GVLvcZxff5ZSbAxGNUr_9uXnS5c32CuDpUvEAE94SPLiNPprrb6QArfsy-Vj4zm7TuU6FMzQrqTa1ZipgB8JCmnzvpkmlZ7Cauc",
-          "title": "kina-hoikuen.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmaXKUXLdatZK3MyJ-wu4Be9v-ybcDrz00NINHtzcPM0-BxqGJiG2pxN3iaQVj2C4Bus5-_K9HzfmdfN9s-SGbWT6Z7OlSP1j3FOOkJAJN6nIViXb5Rucu7CM3U2wSKePK",
+          "title": "note.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQgKiC_ntf6pClozhDkkYesIiMy0AUHPZiz-0L77gjYaTQga2EFCxC06XA9mwKjsym2EqRQDlYux1Dw4OhjBYzz7NWG0lDUcMmkE8ApzwnZt2jPnifw3tpr5VF3zbKuw==",
-          "title": "nippon.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHteLeOeG2RFvm2B-zjNipxo3ujJTDP_lyMEwnZbgUsPq-ivdBwbTJfRFwvs6GBw0L69VO7hzj7qyFJ3O5IW2fz0LQ55vSG3NEYjpG4t0zQcchLfydozk2O9DGFmAAeey0zuU=",
+          "title": "cucina-shop.net"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzWukBqnGa-OZsv463F_XcxVhfZTu0v626A19VgurTgRguGE0pj8W0za-SwSM55Fal0b-xQpOAMqAqPBuAprl_nFR1ccMQ0otavkxcAuJn5mHihKc1WYEShKi8Xa7nYTxRQh8AOYiF8aft-3dR",
-          "title": "meijimura.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtkmXPvL65gvt9ccJlj-SPuQf3rOVM7ORTPYDNzWseTJEVuYoXmbfS6TmvmjdqSlQUsgySUpUgqcn4kf_kJwEQVfLpqp5qpE9xrQJKo89UO8kMSJ4N0WY=",
+          "title": "igamono.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlDBNGt4Iuw9QSNr7LkB5tDW8-NqP-tB0qviZac6LLqrd4STpJpXWQwHL05pbvhsXj6wjF3aR4gZ82gII9dVUnGoy9u7izKpWP5o48Mttqkgs5WSGNGwhp3FLavsHKY6w8HHOGHVPKFPB3tcJcKSHIet7COGsmOZm6kTDiOJrzinXXLt-P8fePIeskTe8=",
-          "title": "maff.go.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3pLKo3ikdctYlAMThV6wOBnnLYhbq_Lp1W81bSw5EMGJ8QV8eIhrYdIe4-JWx0nVGuILgyGAkLyyMwlSKYaQ-xVxJD5lWGaX3II9WOA==",
+          "title": "ginpo.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPb61n9bN4cqE_kdqOBQgscSGBHPxLo8t5rPA4imjD3lknKclmQvUcoLEiGUJwvQ18GFPZnsGUHnfFhTOLx4eqZnMt2yfMlp32dvsB9OEgGGlaml0jbdF0DIF53hqg5CA=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUKySr0WIk2ofpXr4ThZOJABYHsXg_74ql3YzIKR2FkeNpqB_4nUyzf640ZEluCH9ffKA07af9C3vt6jkH8HyioPMlO84V5Zkr9mmM7ht6s6DgvntZTzlRKNjUZMb25f0pNQpSVaHc5ot5Ikfp",
+          "title": "niconico-nori.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaQu2LY0ePGy4oRfH66o2aYr5WNzUaELt8cRe1SuOJArhRmKhs1s5_y3dJ0vxDmzGmRsNOCkMr1C8oqvZ-mDMLRhmxb7eQZxjNJP2zXxoBebLIyvcRHjgRO9GI_3MXWrY=",
+          "title": "yamamotonori-shop.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmHYa4MmLH8iXedRbpU0mqv6Y46dRLGNIwBkl795i6PGPVeKWyvz0o7j6kQzjuC-PutCaO2nFmtQtvrhJwq0eHGCMasSvCIeGlZiRnUz7EItHQAcoPW6cdpPY9n4PUpKY=",
           "title": "photosynthesis.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFu7tAGROBEU1p5vy7rU8HXBWWxwSL7QXYBt0esqyeN9gLBpmLU1yBdjAGUuPBP45LRbYM76ebOeQnX45umzvg3dux4MHcspURwTMQPa6UD3yewvfJZqehVjLM67cpN5x2Z",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH41IGZajqVV3K5F1C35wzWZDRAbR5Teqj3iejMFcgMZvHuqQ1t94XhBdqE2AdMDm1RG4jJfHwbL-slkNPHWFjnVzGbR60-G7AZFy5p3TzzJoSaiyuXltkOtopEz3iS72ZB",
           "title": "nori.or.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGybEaaAKtqtUUsUEUZnVCEExgM6SbiJ3nBs7OprBUC4rjNQ7kzwdg6g3Yv9FPE1rmEHjNEQ3Ye1L9zjf__SKw6BuBPefm3hl8TSEg0G5y4cEpqjGLyBZswMnks_RHRtXNoTNC0eeegfLCmm4Hv",
-          "title": "niconico-nori.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeBp7B-IkGmqFx37DpecSGhvyNSWCXVKThjLMjF2d0A3yWCIDTPaOvHA01r9YfsA_ZrboipC4Paia9BIOI56uUWnyZX_ewQ9i4Eg6aBNpFHGmxUDcWSbFqLbRBEVRJIGSnKKNT-1GrQg0c",
+          "title": "jf-miyagi.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQ5G7b_nXGTOJ1Upuh5nOQ-ce08RmrjV-4mfHfq-d_lklqDo6dTovZTN0KQ9dG0WOx89Opn3D7ObOi9SMnAKoJqJ46LWfXK6OgQiP0xjwLzpKzsAYoq6YdiI_9IrYWyK1Ogbjz6pdPlWr6VVx4",
-          "title": "niconico-nori.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuOhTCtkXHEbWM3CvwNrIj6LEZV3KTGLb3Meim5zhJIQeh3HnIWniPOk7HzjMdTRiFd2bR1uKPW8QzcEXAG38XqK29qXaH1NvmJlev_cTKGQrP0oJC7HMpS3p26JaDSY4=",
+          "title": "youtube.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvVkf6o7RqiNnFcUUKf4Wc6nhbTIh6Msb1MTL37SBKLJutQ8b8XZtu4x0hT71A7tAXE94E4NIzM_R7zNcBYV20fktAiS81NHBV2RtaSrwSisCT9DgTmAQSdTH_eQ==",
-          "title": "satounori.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8_kBV1rdsvLtIyRX2MZkuRziRKH8DDIHiMmREXtJD4j-s_3DIZS5Zb_hoAjxiMh5z7Zcw1shAwPNYxdwq23ux8MXbb6bxi6hdYISzUnhmzvIAITdcEh9WjfzQ3MlzMuE=",
+          "title": "youtube.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7B-cTv6eJ_W_WhRd38NhNyaIe5sc4Y6_RyuG_x4yj3fDrBqWeUGiR4MlJYXYrA5iavn2XHH9NHfj8jBZkIhEoFyTefK4FQI8wPf6SPtgmNZntfUQVquU6sgcosnSr5lRN0kh38H4EhPJbb2Cs18hoeAcL9ApJ0oR3w76umQDG3B_QB56KZGLMFdQcodxvZtf6pQ9zyxUHrfvd",
-          "title": "norino1.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHX912yAYREAoFRLdkdMNMw0ozusqtD1l_oRd6iSQ1EvkGMxJwHnnmV_gTc9uMFquO0N770XpOYIKHOBHeYNFQUSofftI2zsvkla7lcVqNA-FwDUpjCIoRfaSqeeiRI2j56moxs",
+          "title": "weathernews.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcimBa1XySYKOK-dbGsq2yCT1aNUXxtyNDTwMR_3tjyQHw3uvUxT-0PoE34ZgvhhWiuOYSrUi6xZYLSCpmDowHNL3_lO3ZlyMy9G9rcMva4ANPcpi7BfdatMENTgGLXQ==",
-          "title": "note.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuI0NNVX-QrRdcqMhDIDdSKnUpizlBgiQzL0UMygdiSuZUzaU7JDhfOPF9o9QplKMTBMYvjf1RFTBGrdn8sjT36zoaBeCjhxwnAQu3Ho84nEzMPp7ogQPb198=",
+          "title": "fumakilla.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnpK6oEKwQX5J6pVN2HJ7eqqfXBTwcNZ1-vQhuZz48Wxx8BBfi7OzAQHrIfB3JLaTuWE5mMAIT32rQ5N9_taRs8i5UuQbs3grOSnvJdyxLe06kbNI60G5n3ksbfsQ=",
-          "title": "note.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHL70ujp0hwNiK7Mr_FYEY8G-AA11FXicuK2IP-M0mBP35KR8tjqrQmTDtimCyxWat0eu2zlBIgrbYz1guAMd7c3pCLkE0f4C4Ku2tQuXi9HgXKADTqL1Ond4cZCj4tJIUsZFQ=",
+          "title": "hosoda-kenchiku.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH55x8OjQ8YKmh98WYAkPjCPhjnJ2sgT1_Oqlis-y6lkxp6unQ34mAyKwezkhuAWEaXfWLaZ61tyHD7ntHiwKdGJ5Ohxad8R6Idc4SuoZA4tK1QvOySmNho-ZZSlMg=",
-          "title": "riddlepuzzle.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0HXiP87AidmAwo-RU-YTI4Wht6LJdKU9yI5AKv2wenHWfWbsemvFLjJ7Re1pYI5T4x0ztiRfrvMIVwGc4CoIyqQEedR3iQmTAogSVtlGkl-EhLwdRVCMNYDAyx_QSJdqp-e-Bng_Y",
-          "title": "honda.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLKRbcSszGONudZmGz3h45R2kfiCcyf8-PsLm0NdN_eCuLcZsVIYJv3zEvhsYjjvSSm0yMEVdNSlKQ1WYt6pb8H3wAYfF9GzrCXTTxkUTAFWwllD5i1bM57BuAOVq4FxFhQW0uQwhGig==",
-          "title": "jma.go.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnp9zMZQMME1sK7WqISuGyVZAg3kGbIHyqcuKmPaIjl8GxAWAvxtdA_8HNRDL0wNj-657gFuyaFeGd7FA1pT8ei7dhVQFpMly1ionuAaLvKYcUOSa4erQGBCN8PENTzxcrVcUT7BhWliwjccpd5BRTPzF1uNjXxASbGmQ=",
+          "title": "yahoo.co.jp"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 1029,
-          "endIndex": 1338,
-          "text": "窯の中で焼き上げた直後に空気を完全に遮断し、燃料ガスを注入して「蒸し焼き（還元状態）」にする「燻化（くんか／産地では『込み』とも呼ぶ）」という工程によって、瓦の表面に炭素の結晶膜を付着させて発色させています"
+          "startIndex": 549,
+          "endIndex": 744,
+          "text": "帝国データバンクの発表によると、2026年12月の飲食料品値上げは167品目にとどまり、秋のピークに比べると落ち着いた「小康状態」となりました"
         },
         "groundingChunkIndices": [
           0,
@@ -224,73 +214,20 @@
       },
       {
         "segment": {
-          "startIndex": 1380,
-          "endIndex": 1462,
-          "text": "瓦は約1,100℃〜1,150℃以上の高温でしっかり焼き締められます"
+          "startIndex": 747,
+          "endIndex": 874,
+          "text": "しかし、2026年通年では2万368品目となり、2年連続で年間2万品目を超える高水準が続いています"
         },
         "groundingChunkIndices": [
-          1,
-          2
+          2,
+          0
         ]
       },
       {
         "segment": {
-          "startIndex": 1465,
-          "endIndex": 1648,
-          "text": "カラフルな釉薬瓦がガラス質のコーティングで長年色が変わらないのに対し、いぶし瓦は表面に炭素の微細な膜が張られているだけです"
-        },
-        "groundingChunkIndices": [
-          1,
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1651,
-          "endIndex": 1840,
-          "text": "そのため、屋根に葺いた後、雨風や年月の経過で炭素膜が少しずつ自然に摩耗し、味わい深い「色ムラ」や落ち着いた経年変化が生まれます"
-        },
-        "groundingChunkIndices": [
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1867,
-          "endIndex": 2059,
-          "text": "あの金属のような輝きは、鉛筆の芯やダイヤモンドと同じ成分である「炭素（スス）」の薄い層が光を均一に反射していることによるものです"
-        },
-        "groundingChunkIndices": [
-          0,
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2224,
-          "endIndex": 2509,
-          "text": "矢作川下流の良質な粘土と三河湾の海運に恵まれていた三州地方で瓦産業が急拡大したきっかけは、江戸時代の享保5年（1720年）、8代将軍・徳川吉宗が江戸の町で大火を防ぐために出した「瓦葺き奨励令」でした"
-        },
-        "groundingChunkIndices": [
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2512,
-          "endIndex": 2644,
-          "text": "江戸へ船で瓦を大量輸送できる強みから、三河の職人技術が一気に全国区へと成長していきました"
-        },
-        "groundingChunkIndices": [
-          1,
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2863,
-          "endIndex": 2977,
-          "text": "このときＬＰＧなどで素地表面に銀色の炭素膜を形成させます」と解説されています"
+          "startIndex": 877,
+          "endIndex": 1056,
+          "text": "主な値上げ要因は「原材料高（93.9％）」に加え、原油高に伴う電気代などの「エネルギー（76.4％）」、包装資材や物流費の上昇です"
         },
         "groundingChunkIndices": [
           0
@@ -298,61 +235,114 @@
       },
       {
         "segment": {
-          "startIndex": 3558,
-          "endIndex": 3783,
-          "text": "「代々（だいだい）家が絶えることなく栄えるように」という語呂合わせだけでなく、ダイダイが持つ「果実が木から落ちにくい」という強い生命力に理由があります"
+          "startIndex": 2314,
+          "endIndex": 2461,
+          "text": "帝国データバンク『「食品主要195社」価格改定動向調査 ― 2026年12月/2027年動向見通し』（2026年11月30日公表）"
         },
         "groundingChunkIndices": [
-          4,
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2751,
+          "endIndex": 2916,
+          "text": "土鍋の原料である陶土は、ガラス質の磁器と違って目が粗く、無数の小さな隙間（気孔）が開いた多孔質構造をしています"
+        },
+        "groundingChunkIndices": [
+          3,
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2919,
+          "endIndex": 3087,
+          "text": "そのまま使うと隙間から汁が染み出して水漏れしたり、料理のニオイや油汚れが染み込んでカビやひび割れの原因になります"
+        },
+        "groundingChunkIndices": [
+          3,
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3090,
+          "endIndex": 3333,
+          "text": "使い始めにおかゆを炊くことで、お米から溶け出した粘り気のある「デンプン質」が細かい気孔に入り込み、天然のコーティング（目止め）となって隙間をしっかり塞いでくれます"
+        },
+        "groundingChunkIndices": [
+          5,
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3376,
+          "endIndex": 3535,
+          "text": "一般的な磁器の吸水率がほぼ0％（水を通さない）であるのに対し、土鍋などの陶器は吸水率が数％〜10％以上あります"
+        },
+        "groundingChunkIndices": [
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3538,
+          "endIndex": 3814,
+          "text": "また、生米からじっくり炊くよりも「冷やご飯（残りご飯）」をお湯で煮崩してトロトロのおかゆにした方が、最初からデンプンが水中に溶け出しているため、隙間を素早く効率よく埋めることができます"
+        },
+        "groundingChunkIndices": [
+          5,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4170,
+          "endIndex": 4338,
+          "text": "日本の代表的な土鍋の産地である三重県の伊賀焼は、約400万年前に琵琶湖の底に堆積した粘土（古琵琶湖層）を使っています"
+        },
+        "groundingChunkIndices": [
           5
         ]
       },
       {
         "segment": {
-          "startIndex": 3825,
-          "endIndex": 4043,
-          "text": "一般的なみかんは冬に熟すと自然に落ちてしまいますが、ダイダイの実は冬を過ぎても木から落ちず、そのままにしておくと2〜3年も枝についたまま残り続けます"
+          "startIndex": 4341,
+          "endIndex": 4524,
+          "text": "太古の植物やプランクトンなどの有機物が豊富に含まれており、窯で焼き上げる際にそれらが燃え尽きることで無数の気孔が生まれます"
         },
         "groundingChunkIndices": [
-          4
+          5
         ]
       },
       {
         "segment": {
-          "startIndex": 4046,
-          "endIndex": 4236,
-          "text": "そのため、去年の実と今年の実、さらに新しく咲いた花が1本の木に同居することから、親・子・孫の三代が寄り添う縁起物とみなされました"
+          "startIndex": 4527,
+          "endIndex": 4689,
+          "text": "この気孔が断熱材となって高い保温性を生む一方で、隙間を埋める「おかゆの目止め」という生活の知恵が生まれました"
         },
         "groundingChunkIndices": [
-          6,
+          5,
           7
         ]
       },
       {
         "segment": {
-          "startIndex": 4263,
-          "endIndex": 4470,
-          "text": "ダイダイは、冬に一度黄色（橙色）に熟したあと、収穫せずに春から初夏を迎えると、なんと「再び緑色に戻る」という極めて珍しい性質を持っています"
+          "startIndex": 4722,
+          "endIndex": 4823,
+          "text": "伊賀焼窯元 長谷園 公式サイト「ご自宅でできる土鍋のお手入れ・目止め」"
         },
         "groundingChunkIndices": [
-          4
+          7
         ]
       },
       {
         "segment": {
-          "startIndex": 4473,
-          "endIndex": 4575,
-          "text": "若返るように見えるため、別名「回青橙（かいせいとう）」とも呼ばれます"
-        },
-        "groundingChunkIndices": [
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4578,
-          "endIndex": 4716,
-          "text": "なお、ダイダイは果汁の酸味が非常に強く種も多いため、生食には向かず、ポン酢などに利用されます"
+          "startIndex": 4828,
+          "endIndex": 4917,
+          "text": "銀峯陶器（GINPO）「よくあるご質問（使用前の目止めについて）」"
         },
         "groundingChunkIndices": [
           8
@@ -360,50 +350,20 @@
       },
       {
         "segment": {
-          "startIndex": 4764,
-          "endIndex": 4965,
-          "text": "鏡餅の飾りは日本神話の「三種の神器」に見立てられているという説があります（丸いお餅が『八咫鏡』、橙が『八尺瓊勾玉』、串柿が『草薙剣』）"
-        },
-        "groundingChunkIndices": [
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4968,
-          "endIndex": 5130,
-          "text": "室町時代や江戸時代の武家社会で正月儀礼として定着し、不老長寿と子孫繁栄の象徴として大切に受け継がれてきました"
+          "startIndex": 5305,
+          "endIndex": 5582,
+          "text": "海苔は一見すると黒っぽい色をしていますが、実は「緑色（クロロフィル）」「赤色（フィコエリスリン）」「青色（フィコシアニン）」「橙黄色（カロテノイド）」という4つの色素が混ざり合っています"
         },
         "groundingChunkIndices": [
           9,
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5160,
-          "endIndex": 5316,
-          "text": "農林水産省の食文化解説によると、「もちの上にのせる橙は家が代々栄えるように」と願いが込められているとされ"
-        },
-        "groundingChunkIndices": [
           10
         ]
       },
       {
         "segment": {
-          "startIndex": 5160,
-          "endIndex": 5496,
-          "text": "農林水産省の食文化解説によると、「もちの上にのせる橙は家が代々栄えるように」と願いが込められているとされ、また植物の特性として冬に熟した果実が落ちずに翌年の春に緑色へと戻る「回青（かいせい）」の特徴を持つことが知られています"
-        },
-        "groundingChunkIndices": [
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6073,
-          "endIndex": 6298,
-          "text": "海苔（紅藻類）は、緑色の「クロロフィル（葉緑素）」だけでなく、赤色の「フィコエリスリン」や青色の「フィコシアニン」という光合成色素を豊富に含んでいます"
+          "startIndex": 5585,
+          "endIndex": 5654,
+          "text": "これらが光を幅広く吸収するため黒く見えています"
         },
         "groundingChunkIndices": [
           11,
@@ -412,9 +372,20 @@
       },
       {
         "segment": {
-          "startIndex": 6301,
-          "endIndex": 6421,
-          "text": "これら複数の色素が光を余すところなく吸収するため、焼く前の海苔は黒く見えています"
+          "startIndex": 5657,
+          "endIndex": 5843,
+          "text": "海苔を火で軽く炙ると、赤色と青色の色素（タンパク質と結合している色素）が熱によって構造が壊れ（熱変性）、色を失ってしまいます"
+        },
+        "groundingChunkIndices": [
+          9,
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5846,
+          "endIndex": 6002,
+          "text": "一方、熱に強い「緑色（クロロフィル）」だけが分解されずにそのまま残るため、パッと鮮やかな緑色に変わります"
         },
         "groundingChunkIndices": [
           11,
@@ -423,73 +394,91 @@
       },
       {
         "segment": {
-          "startIndex": 6463,
-          "endIndex": 6691,
-          "text": "赤や青の色素（フィコビリン系色素）はタンパク質と結合しているため熱に弱く、火であぶると熱変性を起こして一瞬で色素としての性質を失い、色が消えてしまいます"
+          "startIndex": 6036,
+          "endIndex": 6312,
+          "text": "乾海苔（炙る前の黒褐色）と焼海苔（炙った後の深緑色）の吸光度を分析すると、熱を加えた瞬間に赤と青の波長域の吸収ピークが大きく消失し、緑色の反射が際立つことが分光分析でも確認されています"
         },
         "groundingChunkIndices": [
-          11,
-          13
+          12
         ]
       },
       {
         "segment": {
-          "startIndex": 6694,
-          "endIndex": 6787,
-          "text": "一方で、緑色のクロロフィルは比較的熱に強いため壊れずに残ります"
+          "startIndex": 6340,
+          "endIndex": 6562,
+          "text": "海苔を湿気させて古くしてしまうと、熱に強いはずの緑色（クロロフィル）が水分と空気で先に分解され、赤や青の色素が残るため、全体が「赤紫色」に変色します"
         },
         "groundingChunkIndices": [
-          11,
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6565,
+          "endIndex": 6670,
+          "text": "一度赤紫色になってしまった海苔は、いくら火で炙っても緑色には戻りません"
+        },
+        "groundingChunkIndices": [
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7350,
+          "endIndex": 7380,
+          "text": "**正解**：**① 赤紫色**"
+        },
+        "groundingChunkIndices": [
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7399,
+          "endIndex": 7465,
+          "text": "海苔には緑・赤・青・黄の色素が含まれています"
+        },
+        "groundingChunkIndices": [
+          13,
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7468,
+          "endIndex": 7537,
+          "text": "火で炙ると熱に弱い赤と青が壊れて緑になりますが"
+        },
+        "groundingChunkIndices": [
+          12,
           14
         ]
       },
       {
         "segment": {
-          "startIndex": 6790,
-          "endIndex": 6892,
-          "text": "その結果、隠れていた鮮やかな緑色だけが表面に浮かび上がってくるのです"
+          "startIndex": 7468,
+          "endIndex": 7699,
+          "text": "火で炙ると熱に弱い赤と青が壊れて緑になりますが、湿気を吸うと逆に緑色の色素が先に壊れてしまい、残った赤や青の色素によって海苔が「赤紫色」になってしまいます"
         },
         "groundingChunkIndices": [
-          13
+          12
         ]
       },
       {
         "segment": {
-          "startIndex": 6919,
-          "endIndex": 7027,
-          "text": "逆に、海苔が湿気て古くなると「赤紫色」っぽく変色してしまうことがあります"
+          "startIndex": 7702,
+          "endIndex": 7756,
+          "text": "こうなると炙っても緑色には戻りません"
         },
         "groundingChunkIndices": [
-          12,
-          15
+          12
         ]
       },
       {
         "segment": {
-          "startIndex": 7030,
-          "endIndex": 7240,
-          "text": "これは熱とは正反対で、水分（湿気）に対しては緑色のクロロフィルが先に分解されてしまい、水に強い赤や青の色素が取り残されるために起こる現象です"
-        },
-        "groundingChunkIndices": [
-          12,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7243,
-          "endIndex": 7324,
-          "text": "海苔の色は、繊細な科学反応のバランスで成り立っています"
-        },
-        "groundingChunkIndices": [
-          16
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7808,
-          "endIndex": 7958,
-          "text": "そうすると海苔は、残ったクロロフィルの色、つまり緑色になるのです」と熱変性の仕組みが明記されています"
+          "startIndex": 7858,
+          "endIndex": 8047,
+          "text": "早稲田大学教育学部・植物生理学研究室（光合成の森）「フィコビリン系色素を加熱すると退色する理由（海苔を焼くと色が変わる理由）」"
         },
         "groundingChunkIndices": [
           11
@@ -497,20 +486,105 @@
       },
       {
         "segment": {
-          "startIndex": 8487,
-          "endIndex": 8698,
-          "text": "「大気の透明度が高いこと（水蒸気の少なさ）」と、「夜空に並んでいる星そのものが一年で最も明るいこと」という2つの条件が完璧に揃っているからです"
+          "startIndex": 8052,
+          "endIndex": 8145,
+          "text": "株式会社山本海苔店「海苔のうんちく（焼く前と焼いた後の色素）」"
         },
         "groundingChunkIndices": [
-          17,
+          15,
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8150,
+          "endIndex": 8259,
+          "text": "海苔増殖振興会「海苔百景 リレーエッセイ（ノリの色彩いろいろ／有賀祐勝）」"
+        },
+        "groundingChunkIndices": [
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8560,
+          "endIndex": 8689,
+          "text": "台所にある「食器用中性洗剤」を薄めた水で窓を拭くだけで結露を大幅に抑えることができます"
+        },
+        "groundingChunkIndices": [
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8692,
+          "endIndex": 8881,
+          "text": "結露は、室内の暖かく湿った空気が冷たい窓に触れ、冷やされた水蒸気が「表面張力」によって丸い水滴になってガラスにくっつく現象です"
+        },
+        "groundingChunkIndices": [
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8884,
+          "endIndex": 8995,
+          "text": "食器用洗剤に含まれる「界面活性剤」には、水の表面張力を弱める働きがあります"
+        },
+        "groundingChunkIndices": [
+          16,
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8998,
+          "endIndex": 9190,
+          "text": "ガラス表面に極薄い界面活性剤の膜ができると、水蒸気が丸い水滴になれず、薄い膜状に広がってサッと流れ落ちるか、蒸発しやすくなります"
+        },
+        "groundingChunkIndices": [
+          16,
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9233,
+          "endIndex": 9384,
+          "text": "水1カップ（約200ml）に対して、食器用中性洗剤を大さじ1杯程度（濃度約7〜8%程度、軽く泡立つくらい）混ぜます"
+        },
+        "groundingChunkIndices": [
+          16,
           18
         ]
       },
       {
         "segment": {
-          "startIndex": 8740,
-          "endIndex": 8839,
-          "text": "空気が含むことができる最大の水蒸気量は気温によって劇的に変化します"
+          "startIndex": 9387,
+          "endIndex": 9471,
+          "text": "これに浸して固く絞った雑巾で窓ガラスの内側を拭くだけです"
+        },
+        "groundingChunkIndices": [
+          16,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9474,
+          "endIndex": 9569,
+          "text": "お掃除のプロの検証によると、1回塗るだけで約5日間効果が持続します"
+        },
+        "groundingChunkIndices": [
+          16,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9597,
+          "endIndex": 9663,
+          "text": "「洗剤が水分を消している」わけではありません"
         },
         "groundingChunkIndices": [
           19
@@ -518,114 +592,31 @@
       },
       {
         "segment": {
-          "startIndex": 8842,
-          "endIndex": 8958,
-          "text": "例えば気温0℃の空気は、真夏（30℃）の空気の約6分の1程度しか水分を抱えられません"
+          "startIndex": 9666,
+          "endIndex": 9900,
+          "text": "水滴として窓にへばりつくのを防ぎ、膜状にして下へ滑り落とす仕組みのため、サッシのレール部分にタオルを敷いて落ちた水分を吸い取らせておくのがカビを防ぐコツです"
         },
         "groundingChunkIndices": [
+          16,
           19
         ]
       },
       {
         "segment": {
-          "startIndex": 8961,
-          "endIndex": 9096,
-          "text": "冬は空気中の水蒸気やチリが極端に少ないため、星の光が乱反射せず地上までストレートに届きます"
+          "startIndex": 10485,
+          "endIndex": 10563,
+          "text": "おそうじ本舗 技術アドバイザー解説）』（2019年12月23日）"
         },
         "groundingChunkIndices": [
-          20,
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9099,
-          "endIndex": 9417,
-          "text": "さらに、全天にある88星座の中で「1等星」と呼ばれる特に明るい星は全部で21個しかありませんが、そのうち約3分の1にあたる「7個」もの1等星（オリオン座のベテルギウスやリゲル、シリウスなど）が、冬のひとつの空に集中しています"
-        },
-        "groundingChunkIndices": [
-          18,
-          20
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9444,
-          "endIndex": 9645,
-          "text": "冬の星がチカチカと強く「またたいて（点滅して）」見えるのは、日本の上空に冬特有の強い「ジェット気流（偏西風）」が吹き荒れているためです"
-        },
-        "groundingChunkIndices": [
-          20
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9648,
-          "endIndex": 9813,
-          "text": "激しく流れる空気の層がレンズのような役目を果たし、星の光を小刻みに揺らすため、いっそう美しくきらめいて見えます"
-        },
-        "groundingChunkIndices": [
-          20
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10282,
-          "endIndex": 10441,
-          "text": "気象庁の解説では「空気が澄んでいるかは水蒸気やちりの量により、冬は対流活動が弱く澄んで見える」とされており"
-        },
-        "groundingChunkIndices": [
-          21,
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10282,
-          "endIndex": 10583,
-          "text": "気象庁の解説では「空気が澄んでいるかは水蒸気やちりの量により、冬は対流活動が弱く澄んで見える」とされており、国立天文台の星空情報等でも全天21個の1等星のうち7個が冬の夜空に集まる賑やかさが紹介されています"
-        },
-        "groundingChunkIndices": [
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11508,
-          "endIndex": 11652,
-          "text": "橙は冬を越して木に残ったまま春から初夏を迎えると、一度黄色くなった皮がまた緑色に戻っていくんです"
-        },
-        "groundingChunkIndices": [
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11655,
-          "endIndex": 11808,
-          "text": "まるで若返るように見えることから、漢字で『青に戻る橙』と書いて『回青橙（かいせいとう）』とも呼ばれます"
-        },
-        "groundingChunkIndices": [
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11811,
-          "endIndex": 12006,
-          "text": "実が落ちずに何年も木にぶら下がり、親・子・孫の世代の実が仲良く並ぶその生命力から、おめでたい鏡餅の上に飾られるようになったんですね"
-        },
-        "groundingChunkIndices": [
-          4,
-          6
+          16
         ]
       }
     ],
     "webSearchQueries": [
-      "海苔 焼くと緑色 理由 フィコビリン クロロフィル",
-      "三州瓦 いぶし瓦 炭素 燻化 仕組み",
-      "鏡餅 橙 なぜ 由来 回青 代々",
-      "冬 星 きれいに見える 理由 1等星 水蒸気 国立天文台"
+      "冬 窓 結露 中性洗剤 界面活性剤 仕組み",
+      "土鍋 目止め お粥 理由 メーカー",
+      "帝国データバンク 食品値上げ 12月 品目数",
+      "海苔 炙ると緑色 理由 科学"
     ]
   }
 }
