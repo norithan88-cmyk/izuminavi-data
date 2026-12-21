@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:51:53.975Z",
+  "updated_at": "2026-12-21T00:22:51.803Z",
   "source_name": "安城市公式サイト 新着情報RSS",
   "source_urls": [
     "https://www.city.anjo.aichi.jp/kurasu/shinchaku.xml",
@@ -10,11 +10,67 @@
   "news_count": 40,
   "news": [
     {
+      "title": "生涯学習情報更新しました",
+      "url": "https://www.city.anjo.aichi.jp/manabu/shogaigakushu/index.html",
+      "summary": "",
+      "category": "学び",
+      "published_at": "2026-12-19T16:20:30+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "JAXA展",
+      "url": "https://www.city.anjo.aichi.jp/manabu/shogaigakushu/jaxa.html",
+      "summary": "",
+      "category": "学び",
+      "published_at": "2026-12-19T16:13:40+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "MAGICAL PHOTO SPOT",
+      "url": "https://www.city.anjo.aichi.jp/manabu/shogaigakushu/magicalphotospot.html",
+      "summary": "",
+      "category": "学び",
+      "published_at": "2026-12-19T13:53:20+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "桜井公民館",
+      "url": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/sakurai-kominkant.html",
+      "summary": "",
+      "category": "市政",
+      "published_at": "2026-12-19T10:51:14+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "「ＷＥＢ申込可能な公民館講座」更新しました",
+      "url": "https://www.city.anjo.aichi.jp/manabu/shogaigakushu/webkouza.html",
+      "summary": "公民館講座",
+      "category": "学び",
+      "published_at": "2026-12-19T09:01:38+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "令和8年度公民館講座",
+      "url": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/r8sakuraikouminkankouza.html",
+      "summary": "",
+      "category": "市政",
+      "published_at": "2026-12-19T08:58:41+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
       "title": "あんじょう協働リビングラボ",
       "url": "https://www.city.anjo.aichi.jp/kurasu/machidukuri/siminkatudo/sankatokyodou/machidukuribito/r8livinglab.html",
       "summary": "",
       "category": "くらし",
       "published_at": "2026-12-18T16:42:41+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "要介護認定・要支援認定申請後の進捗状況の確認",
+      "url": "https://www.city.anjo.aichi.jp/kurasu/fukushikaigo/youkaigoyoushienjoukyou.html",
+      "summary": "",
+      "category": "くらし",
+      "published_at": "2026-12-18T16:21:59+09:00",
       "source": "安城市公式サイト"
     },
     {
@@ -111,14 +167,6 @@
       "summary": "",
       "category": "文化・スポーツ",
       "published_at": "2026-12-18T09:46:46+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "桜井公民館",
-      "url": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/sakurai-kominkant.html",
-      "summary": "",
-      "category": "市政",
-      "published_at": "2026-12-18T09:23:07+09:00",
       "source": "安城市公式サイト"
     },
     {
@@ -266,14 +314,6 @@
       "source": "安城市公式サイト"
     },
     {
-      "title": "安城市長選挙の選挙公報を掲載しました。",
-      "url": "https://www.city.anjo.aichi.jp/kurasu/senkyo/kentizi-sityo/r8/tijishityosenkyo.html",
-      "summary": "",
-      "category": "くらし",
-      "published_at": "2026-12-16T10:05:34+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
       "title": "公民館だより",
       "url": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/seibu-kominkan2t.html",
       "summary": "",
@@ -287,46 +327,6 @@
       "summary": "eモニターの結果をお知らせします",
       "category": "市政",
       "published_at": "2026-12-16T09:29:21+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "医療助成制度",
-      "url": "https://www.city.anjo.aichi.jp/kurasu/fukushikaigo/iryo/index.html",
-      "summary": "",
-      "category": "くらし",
-      "published_at": "2026-12-16T09:05:23+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "令和9年4月1日から受給者証の「番号」が変わります",
-      "url": "https://www.city.anjo.aichi.jp/kurasu/fukushikaigo/iryo/number-renew.html",
-      "summary": "",
-      "category": "くらし",
-      "published_at": "2026-12-16T08:57:53+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "安城市総合交通会議",
-      "url": "https://www.city.anjo.aichi.jp/kurasu/dorokotsu/sougoukoutuukaigi.html",
-      "summary": "",
-      "category": "くらし",
-      "published_at": "2026-12-16T08:49:55+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "生活保護を受給している外国人の統計について",
-      "url": "https://www.city.anjo.aichi.jp/shisei/jouhou-hassin/2023koe/0105.html",
-      "summary": "",
-      "category": "市政",
-      "published_at": "2026-12-15T15:05:31+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "外国人への生活保護の実施について",
-      "url": "https://www.city.anjo.aichi.jp/shisei/jouhou-hassin/2023koe/0104.html",
-      "summary": "",
-      "category": "市政",
-      "published_at": "2026-12-15T15:05:18+09:00",
       "source": "安城市公式サイト"
     }
   ]
