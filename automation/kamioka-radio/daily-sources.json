@@ -1,43 +1,41 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "暮らしの知恵・身近な工夫",
-  "characters": 2192,
-  "estimated_minutes": 6.6,
+  "theme": "食べ物・台所の雑学",
+  "characters": 2034,
+  "estimated_minutes": 6.2,
   "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "冬にドアノブでバチッと静電気が痛いとき、体にはどれくらいの電圧が溜まっているでしょうか。1番、約30ボルト。2番、約300ボルト。3番、約3000ボルト以上。",
-    "answer": "正解は3番、約3000ボルト以上でした！コンセントの30倍って、みおんならショートしとるやさ！電気は一瞬だけど、触る前に壁へ手のひらをペタッと触って逃がしまい！",
+    "question": "飛騨の冬の味覚、飛騨紅かぶに関するクイズやさ！鮮やかな紅色の飛騨紅かぶが誕生したきっかけは何でしょうか。1番、畑に雷が落ちた。2番、たった1株の突然変異。3番、カラスが赤いペンキを塗った。",
+    "answer": "正解は2番、たった1株の突然変異でした！大正7年に畑で偶然見つかった1株の種を大切に増やしたのが始まりなんだって。カラスの仕業やったら大事件やさ！",
     "source_ids": [
-      6,
-      9,
-      10
+      2,
+      4
     ],
     "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG0TbG6ZJ5fOcxB8Hue2pJhlcPBVH5tsAy_0sPngJBWV26fniA-bWWEj8OfFgVe6XhhhQ54pHum1UlckV9_mswQXifT-ziyODFKtrXnHOSyTqddlVrCVFH47DHYa0=",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY_41cniYWChJzlwkJJf52uCbjfsFvD-HsOTsHZXTOE-EUHKM0JIuHt7dfYl9CMvhXZNy_2SHZ5Pif_vJvBVNQVOYuuPBWkeD6PzvAq_c1WPUJbgBkTUpi-23bHQIhIRHrmVz0IJbwbvFMovYFxz-lj2YvnTmzDEIM1Qe7_VkZWovlKgBORMSC624w",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDRcSY_Mcv8VCpGQgezTYvvzYhr4Y3oHqpqVREZ7i6ed6NuJ_YnIv6zqQWYN-WYxA_O4F9eO8C1JBydF7uCJiZmSxe6gCTg3dglnJi7soMWHYTs_o-ucEd_WpWmd5CWz3DNmI="
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsWhmtrrcqu2vtsIxs5MrX9Z9818RkuoUx6avaeVDzuooSBj1KvktkFXV1OCWSi7JTyU7CNPXgLstBtBz3oVvVbP-hxdS3fgwTYHk2NaaSyL1AkL-ST2MFhJvTQKJQTrBopj9Oijir",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCNnimPk7eil-iU0KWpQ9LAME8OxHa3GszaEcY59zQNw80Meh04ZVz-FGo3wtpiJUSaGZD5Hmd0aNbowzVH8V887stQt2CkfFi44fDpbCLLNcsIL1wltaCKap3L_vwthCz"
     ]
   },
   "izumi": {
-    "text": "みおんの神岡ディープ！今日は神岡の誇り、地下のスーパーな施設のお話やさ。神岡鉱山の地下1000メートルには東京大学宇宙線研究所の観測装置があるんやけど、本当に桁違いなんやさ！1983年に動き始めた初代カミオカンデは、純水3000トンに光をとらえる光電子増倍管が1000本。1987年2月23日、大マゼラン星雲の超新星爆発から飛んできたニュートリノを世界で初めてキャッチして、小柴昌俊さんが2002年にノーベル物理学賞を受賞したんやよね！宇宙の星が爆発した瞬間を地下で待ち構えて捕まえるなんて、今ならSNSで超神引き動画として大バズりやさ！さらに1996年4月には純水5万トン、初代の約16倍で光電子増倍管も約1万3000本のスーパーカミオカンデが始動。1998年に大気ニュートリノの観測からニュートリノ振動を発見して、当時の所長の梶田隆章さんが2015年にノーベル物理学賞を受賞！小さな山の町からノーベル賞が2回って、もう奇跡やろー！2020年からは純水にレアアースの一種を入れて新しい発見を目指しとるし、次は純水26万トン、光電子増倍管4万本のハイパーカミオカンデが2020年代後半の実験開始を目指す国際プロジェクトとして進行中！世界の物理学の中心は、間違いなくここ神岡やさ！",
+    "text": "火曜日の神岡ディープ！今日は鉱山の町・神岡が誇る、究極のリサイクルのお話やさ。神岡鉱山といえば、戦国時代から鉱山開発が進められて、三井金属鉱業のもとで亜鉛や鉛、銀などを掘りまくった大鉱山でした。でも2001年に採掘を終えて、山としての役目にピリオドを打ったんだよね。普通なら、山を掘り進めて残った地下の巨大な穴なんて、使い道がなくて途方に暮れるところじゃない？今なら不用品回収の業者を呼んでも「いや、この穴は引き取れません」って断られそうなレベルやさ！ところが神岡の穴は、ただの抜け殻では終わらなかったの。なんと、その採掘が終わった地下の跡地に「スーパーカミオカンデ」がドカンと置かれたんだよね！鉱山として地中深くまでしっかり掘られていた頑丈な空間が、まさかの宇宙の謎を解き明かす世界の最先端研究拠点にそのまま大変身したわけ。これ、部屋の片付けで出た巨大な空き箱を捨てずに、世界一ハイテクな秘密基地に大改造したようなものやろー！掘り出した穴すら無駄にせず、世界の物理学の聖地に変えちゃう神岡のスケールの大きさ、めちゃくちゃ誇らしいよね！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://www.icrr.u-tokyo.ac.jp/prwps/wp-content/uploads/Kamioka_01.pdf"
+      "https://kotobank.jp/word/神岡"
     ],
     "angle": {
-      "id": "kk-nobel",
-      "hook": "小さな山の町から、ノーベル賞が2回。小柴さんと梶田さんの話"
+      "id": "mine-after",
+      "hook": "鉱山が終わったあと、穴が世界の最先端研究の場所に。究極のリサイクル"
     }
   },
   "local": {
-    "text": "明日12月22日は、神岡中学校で探Q発表会が開かれる日やさ！中学生のみんなが地域の疑問や課題をじっくり探究して見つけた成果を、堂々と発表してくれる場なんやって。若い世代の新しい発見や熱いアイデア、どんなお話が飛び出すのか今からとっても楽しみやね！",
+    "text": "本日12月22日は、神岡中学校で「探Q発表会」が開催される日やさ！中学生たちがどんな探究の成果を発表してくれるのか、地域の学びの姿をぜひ応援したいところやね。",
     "source_ids": [
-      14
+      28
     ],
     "source_urls": [
       "https://www.city.hida.gifu.jp/site/koho/89622.html"
@@ -45,155 +43,200 @@
   },
   "segments": [
     {
-      "topic": "酸っぱくなった古漬けが絶品おかずに化ける！「にたくもじ」の科学",
-      "text": "冬の台所あるある、いっちゃまい！樽の底で忘れ去られて酸っぱくなりすぎた白菜や赤かぶの塩漬けを見て「これ、もう酸っぱくて食べられん…捨てるしかないんけな？」って絶望したことない？…って、捨てるのはおとましい！もったいないさ！飛騨には酸っぱい古漬けをごちそうに変える魔法「にたくもじ」があるんやさ！冬の間に樽の中で乳酸発酵が進みまくると、水素イオン指数が4以下にまで落ちて強烈な酸っぱさになっちゃう。でも、これを水にさらして塩抜きと酸抜きをし、油で炒めて出汁や醤油、砂糖でコトコト煮込むと…熱で酸味の角が取れてアミノ酸の旨味と油のコクがドッキング！白米が何杯でも消えていく絶品煮物に生まれ変わるんやさ。昔の飛騨の冬、一家族で樽に何十キロもの塩漬けを蓄えて越冬しとったんやけど、この知恵のおかげで廃棄率はなんとゼロ、100パーセント食べ切っとったんやって。昔の人、天才すぎん！？ちなみに「にたくもじ」の「くもじ」は、平安や室町の宮中で侍女たちが使った女房言葉なんだって。野菜の茎の「く」に丁寧な「もじ」をつけたのが始まりで、杓子を「しゃもじ」って呼ぶのと同じノリやさ。都の雅な言葉が飛騨の冬のおかずとして今も生きとるなんてロマンあるよね。酸っぱい漬物があったら煮てみまい！",
+      "topic": "海の中はお鍋じゃない！昆布が海水でダシを出さない命がけの秘密",
+      "text": "お鍋やお味噌汁に欠かせない昆布！お湯やお水にポンと浸けるだけで、あんなに濃厚で美味しいダシが出るよね。でも、ふと不思議に思ったことない？昆布って、海の中でずーっと海水に浸かってユラユラ揺れとるやん！あんなに塩水に浸かりっぱなしなら、海の中にダシがぜーんぶ流れ出て、海全体が巨大な昆布スープになっとってもおかしくないはずやろー！なんで海の中ではダシが出ないのか。その理由はズバリ、「昆布が生きとるから」なんだって！えっ、生きてるからって、海水に遠慮しとるの？って思うよね。実は人間にとってはおいしいダシの正体、グルタミン酸は、昆布自身にとっては成長するために絶対手放せない超大事な栄養素なの。だから生きて海の中にいる間は、細胞の膜がフル稼働して、旨味成分を細胞の中にガッチリ閉じ込めて鍵をかけとるんだって！海の水がダシにならないのは、昆布が命がけで旨味を死守しとるからなのね。それが陸に水揚げされて天日干しで乾燥させられると、細胞膜が壊れて、水や60度くらいのお湯に入れた瞬間に「もう守れん！」って外に溢れ出すわけ。昆布の生きる気迫を知ったら、お味噌汁を飲むとき思わず「いただきます」って拝みたくなるよね！",
       "source_ids": [
-        4
+        20
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgNR4nD0aLu6ftVtqLxo3NLLQb4uR3_F_Nsuw_UQUIjp7A5TSzARldUkF0SduAwBLqu9vh5PX7i54qen77grlkqOsJerG5IP5M-cSr-0td45U003i-FqizxtRAbQ=="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHYUhAQOwSlCsj0TaMwlMP5DAsl4CDafIndBsfdtyhEVC2WS9KRYE0UWNUAF8HVZeLUDJ1KTVinQUEWPv84e1IicEcZSPDKWZ-Fl7hdHcm93E5E1n5yqcoef0="
       ]
     },
     {
-      "topic": "窓の結露に台所用洗剤！？水滴がつかなくなる表面張力マジック",
-      "text": "台所の知恵が出たついでに、冬の朝の天敵「窓の結露」の話もしちゃまい！朝起きてカーテンを開けたら窓一面にびっしり水滴がついてて「ここは滝修行の場けな！？」って叫びたくなったこと、絶対あるよね。雑巾で拭いてもキリがなくて、えらい、もとい疲れ果てちゃうそこのあなた！実は、台所にある「食器用中性洗剤」で窓を拭くだけで結露の水滴がつかなくなる裏技があるんやさ！作り方は超簡単。水1カップ、約200ミリリットルに台所用洗剤を大さじ1杯混ぜて、固く絞った雑巾で窓を拭くだけ。これ、なんでか知っとる？冷えた窓に部屋の水蒸気が触れると、水の「表面張力」っていう丸くなろうとする力で水滴になるんやけど、洗剤の界面活性剤がその力を弱めてくれるんやって！すると水分が丸い玉になれず、ガラスに薄い膜みたいにスーッと広がって下へ滑り落ちるんやさ。一回拭くだけで約5日間も効果が持続するっていうから驚きやろー！ただし湿気そのものが消えるわけやないから、サッシの下にタオルを敷いておくのがコツやさ。ちなみに界面活性剤は、第一次世界大戦中のドイツで石鹸の油不足から石炭タールを原料に開発されたのが始まりなんだって。科学の知恵で冬の結露を乗り切ろまい！",
+      "topic": "4割が水だった！？カチカチの切り餅が風船みたいに膨らむ科学",
+      "text": "昆布のダシの話が出たついでに、お正月に向けて台所で見かけるあの子の話題！四角くてカチカチの切り餅をトースターや焼き網で焼くと、まるで生き物みたいに「ぷくーっ」と風船のように膨らんで破れるよね。見てて飽きないけど、あんなプラスチックみたいに硬いものが、なんで風船になれるのか不思議じゃない？実は、あのカチカチに見える切り餅、重さの44.5パーセント、つまり4割以上が「水分」なんだって！えっ、半分近く水なの！？みおん、乾燥しきった木の板かと思っとったから腰を抜かしかけたわ！水って加熱されて100度で水蒸気になると、体積がおよそ1700倍に大爆発する性質があるの。さらに、お餅の原料のもち米は、デンプンのほぼ100パーセントが粘り気の強い「アミロペクチン」でできとるんだよね。だから熱されると、外側はカリッと乾いて硬い皮になりつつ、内側はゴム風船みたいに強烈に伸びる膜になるわけ。逃げ場を失った水分が1700倍のスチームになって、内側から風船を膨らませるように押し広げとるんだって！硬い顔して中はスチームサウナ状態のお餅、今度ぷくーっと膨らんだら「水分が頑張っとるな」って家族に教えてあげまい！",
       "source_ids": [
-        11
+        16
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0IddYZtc130Gw-uYRjYLq4jTRFEapBkfi02iOVf1L8iEVdELEhzplQcT8IZWz5zrmDS5QeZv1FPHaL3sE0gV8gUdpK3mBIsVPmXe9twGoXzKmbEtm8E64WmMFwPXNd3GqjOK5"
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhCey1u_AAD-idqGcR7SQG3GBgvzdLaMUA8v79JyFw6du8v6kqbwe8zMmwdczDRMlv4qm6BKIBKHACaRdwIpFQ3zm8o2loj2t-n5fYiYErUW4hFq3BNGj1kG5dwV0FKr10rLCujH5N65sUvKo="
       ]
     }
   ],
-  "research": "岐阜県飛騨市神岡町の地域ラジオ放送に向けた、家族でシェアしたくなる「暮らしの知恵・身近な工夫」の調査メモです。2026年12月21日（月曜日・家計の日）の放送に合わせて作成しています。\n\n---\n\n### 1. 【家計の日】12月の食品値上げ動向と、調味料を最後の一滴まで使い切る知恵\n* **疑問：** 年末なのに食品の値上げが落ち着いているって本当？ 家計で一番ムダが出やすい「調味料」をしっかり使い切る工夫とは？\n* **値上げの動き（帝国データバンク公表資料より）：**\n  * 帝国データバンクが2026年11月30日に公表した「『食品主要195社』価格改定動向調査（2026年12月）」によると、今月（12月）の値上げ品目数は**167品目**で、6か月ぶりに前年同月（217品目）を下回る小規模な動きとなりました。\n  * ただし、2026年通年の累計は**2万368品目**となり、2年連続で年間2万品目を超える高水準です。\n  * 今月値上げされた主な品目はマヨネーズなどの調味料類、グミ菓子、プロテイン飲料などで、1回あたりの平均値上げ率は約11%でした。値上げの主因は「原材料高（93.9%）」、「エネルギー（76.4%）」、「物流費（70.7%）」が占めています。\n* **家計のやりくり豆知識・具体的な数字：**\n  * 年末年始の料理で出番が増えるマヨネーズやソース、ケチャップなどのチューブ調味料は、中身が出なくなっても容器の内側や底に**内容量の約5〜10%（大さじ1〜2杯分相当）**が残っています。\n  * 【使い切り工夫】キャップをしっかり閉め、キャップ側を外に向けて大きく腕を振る（遠心力を利用する）か、ハサミで容器の中央を横に切ることで、底に溜まったペーストをスプーンやヘラでキレイにすくい取れます。これだけでチューブ1本につき数十円分の節約と食品ロス削減につながります。\n* **意外な点：** 12月の値上げ品目数が少ない理由は、物価高が収まったからではなく、メーカーや小売店が「最大の稼ぎ時である年末商戦期の買い控えを避けるため、12月の価格改定を意図的に控えた」ためです。\n* **歴史の裏話：** 日本で初めてマヨネーズが発売されたのは1925年（キユーピー）ですが、当初はガラス瓶入りでした。現在のようなポリエチレン製の柔らかいチューブ容器が登場したのは1958年で、日本独自の開発です。酸素を通しにくく鮮度を保つ画期的な工夫でしたが、同時に「最後まできれいに絞り出す」という各家庭のやりくり研究が始まった歴史でもあります。\n* **出典・根拠：**\n  * 帝国データバンク『「食品主要195社」価格改定動向調査 ― 2026年12月 / 2027年』（2026年11月30日発表）\n  * キユーピー株式会社「マヨネーズの歴史・容器の進化」公式資料\n\n---\n\n### 2. 【飛騨の知恵】酸っぱくなった漬物を極上おかずに！「にたくもじ」の科学\n* **疑問：** 雪深い飛騨の冬、酸っぱくなりすぎた古漬けをなぜわざわざ「煮て」食べるのか？\n* **理由（料理の科学）：**\n  * 冬の間に樽の中で乳酸発酵が進みすぎると、乳酸菌が酸を作り出して酸味が強烈になります。\n  * 飛騨の伝統料理「にたくもじ」は、この酸っぱい塩漬け（白菜や赤かぶの葉など）を水にさらして塩抜き・酸抜きし、油で炒めて出汁や醤油・砂糖でコトコト煮込みます。熱を加えることで酸味の角が取れてまろやかになり、アミノ酸の旨味と油のコクが結びついて、ご飯が進む風味豊かな煮物に生まれ変わります。\n* **具体的な数字や比較：**\n  * 生野菜が手に入らないかつての飛騨の冬、一家族で樽に**何十キロもの塩漬け**を蓄えて越冬しました。乳酸発酵が進んでpH（水素イオン指数）が4以下にまで酸っぱくなった漬物も、煮ることで**廃棄率ゼロ（100%消費）**にする究極のエコ知恵です。\n* **意外な点：** 一般的に漬物は「生でパリパリ食べるもの」とされますが、飛騨では「火を通して煮物にする」のが当たり前です。さらにこれを鉄板で焼いて卵でとじる「漬物ステーキ」に発展するなど、発酵した漬物を加熱調理する文化は全国的にも珍しい飛騨ならではの食文化です。\n* **歴史の裏話（「くもじ」の語源）：**\n  * 「にたくもじ」の「くもじ」とは、平安時代から室町時代にかけて宮中に仕えた女房（侍女）たちが使っていた隠語「女房言葉」に由来します。\n  * 野菜の「茎（くき）」の頭文字「く」に、丁寧な接尾語「文字（もじ）」をつけたのが始まりです（「しゃもじ（杓子）」や「すしもじ（寿司）」と同じ成り立ち）。遠く離れた飛騨の山里に、古い都の雅な言葉が日常のおかずの名前として現在も生き残っています。\n* **出典・根拠：**\n  * 飛騨市公式観光サイト 飛騨の旅 コラム「ひだ暮らしの知恵袋（冬ならではのごはん花もち・にたくもじ）」\n  * 農林水産省「うちの郷土料理：次世代に伝えたい大切な味（岐阜県 にたくもじ / 漬物ステーキ）」\n\n---\n\n### 3. 【暮らしの科学】冬のバチッ！静電気はなぜ「触る前に壁にペタッ」で防げるのか？\n* **疑問：** 車や家の金属ドアノブを触る前に、木の壁やコンクリート、壁紙を手のひらで触ると、なぜ静電気の「バチッ！」が起きないのか？\n* **理由：**\n  * 金属は電気を非常によく通す導体のため、指先を近づけた瞬間に体に溜まった電気が一極集中し、空気の絶縁を破って火花放電を起こすため鋭い痛みが走ります。\n  * 一方、木やコンクリート、室内の壁紙は「弱電導体（適度な電気抵抗を持つ物質）」です。金属のように電気を一気に通さず、手のひら全体の広い面積で触れることで、体に帯電した電子を「ゆっくり穏やか」に地面や空間へ逃がして中和できるため、火花も痛みも発生しません。\n* **具体的な数字や比較：**\n  * 冬場にドアノブで「バチッ」と痛みを感じるときの人体の帯電電圧は、およそ**3,000ボルト（3kV）以上**に達しています。暗闇で青白い火花が見えるレベルになると**5,000〜10,000ボルト**にもなります。\n  * 家庭用コンセント（100V）の30〜100倍もの超高電圧ですが、蓄えられているエネルギーはわずか数ミリジュール（mJ）程度と極めて小さいため、人体に重大な危害は及ばず一瞬の痛みで済みます。\n  * 静電気は空気が乾燥して**相対湿度が65%以下**（特に40%以下）になると、空気中の水分を通して放電されにくくなり、発生率が急増します。\n* **意外な点：** 「木やコンクリートは電気を通さない（絶縁体）」と思われがちですが、実は「適度に電気を通すクッション材」として働いているという点です。完全な絶縁体（ゴムなど）だと電気は逃げず、完全な導体（金属）だと一気に流れて痛むため、「中途半端な抵抗を持つ素材」こそが静電気対策の特効薬になります。\n* **歴史の裏話：** 英語の「電気（electricity）」の語源は、古代ギリシャ語で「琥珀（こはく）」を意味する「エレクトロン（ēlektron）」です。紀元前600年頃、哲学者タレスが琥珀を毛皮でこすると糸くずを引き寄せる現象を発見したことが、人類の電気研究の原点とされています。\n* **出典・根拠：**\n  * KEK（高エネルギー加速器研究機構） note「冬の恐怖！静電気はなぜ痛い？」\n  * 株式会社キーエンス「人体への放電 / トラブル別の静電気対策」\n  * TDK株式会社「第87回 静電気が発生する仕組みとは？防止する方法を知ろう」\n\n---\n\n#### 📻 ラジオ用3択クイズ（「静電気」の意外な事実より）\n* **問題：**\n  冬の寒い日、ドアノブに触れて「バチッ！」と痛い静電気が走った瞬間、私たちの体には一体どれくらいの電圧（電気の強さ）が溜まっているでしょうか？\n  * 1番： 約30ボルト（乾電池およそ20本分）\n  * 2番： 約300ボルト（家庭用コンセントのおよそ3倍）\n  * 3番： 約3,000ボルト以上（家庭用コンセントのおよそ30倍以上！）\n* **正解：** **3番：約3,000ボルト以上**\n* **解説：**\n  人間が静電気で「痛い！」と感じるとき、身体にはなんと3,000ボルト以上の電圧がかかっています。暗闇でパチッと火花が見えるときは5,000ボルトを超えていることもあります。流れる電気の量がごくわずかなので感電死することはありませんが、冬の体は小さな雷雲をまとっているようなもの。触る前に「壁へ手のひらをペタッ」と当てて、優しく電気を逃がしてあげましょう。\n\n---\n\n### 4. 【お掃除の知恵】窓の結露対策に「台所用洗剤」？水滴がつかなくなる表面張力マジック\n* **疑問：** 寒い朝にびっしりつく窓の結露。なぜ水で薄めた「台所用洗剤」で窓を拭くだけで、結露の水滴がつかなくなるのか？\n* **理由（界面活性剤の働き）：**\n  * 冷えた窓ガラスに室内の水蒸気が触れると、水自身の強い「表面張力」によって丸い水滴となり、ガラスの表面にポツポツと張り付きます。\n  * 台所用洗剤（食器用中性洗剤）に含まれる「界面活性剤」には、水の表面張力を弱める性質があります。洗剤液で窓をコーティングすると、発生した水分が丸い玉になれず、ガラスの表面に薄く平らに広がって下へとスーッと滑り落ちていきます。\n* **具体的な数字や比較：**\n  * 作り方は、**水1カップ（約200ml）に対して台所用洗剤を大さじ1杯程度**混ぜ、固く絞った雑巾で窓ガラスを拭くだけです。\n  * 通常のガラスだと水滴が無数に留まってカビの原因になりますが、この界面活性剤コーティングを行うと、**約5日間**にわたって水滴がガラスに留まりにくくなる効果が持続します。\n* **意外な点：** 洗剤を塗っても「室内の湿気や発生する水分そのもの」が消えるわけではない点です。水滴がガラスに玉になって留まらず、膜状になってサッシの下へ流れ落ちるため、サッシ枠のレール部分にタオルを敷いて水分を吸い取る工夫がセットで必要になります。\n* **歴史の裏話：** 界面活性剤の歴史は、第一次世界大戦中のドイツにさかのぼります。当時、石鹸の原料となる動植物の天然油脂が不足したため、石炭タールを原料にして世界初の合成界面活性剤が開発されました。元々は繊維や工業用として発展した化学技術が、今では窓ガラスの曇り止めや結露対策という身近な家事の知恵として役立っています。\n* **出典・根拠：**\n  * ウェザーニュース（おそうじ本舗 技術アドバイザー解説）「結露防止の秘密兵器は食器用洗剤!?」（2019年12月23日掲載）\n  * 日本石鹸洗剤工業会（JSDA）「界面活性剤の働きと性質」技術資料",
+  "research": "岐阜県飛騨市神岡町の地域ラジオ向けに、冬の食卓や台所で思わず家族に話したくなる「食べ物・台所の雑学」調査メモを作成しました。飛騨地域の伝統野菜である「飛騨紅かぶ」をはじめ、お鍋やお正月に身近な食材の科学と歴史を取り上げています。\n\n---\n\n# ラジオ番組用 調査メモ：食べ物・台所の雑学（4選）\n\n---\n\n## 1. 白い実がなぜ真っ赤に染まる？「飛騨紅かぶ」の変身と誕生の奇跡\n\n### 疑問\n飛騨の冬の食卓に欠かせない「赤かぶ漬け」。切ると中は白いのに、漬け込むとなぜ全体が鮮やかなルビー色に染まるのか？ また、そもそもこの鮮やかな赤かぶはどこから来たのか？\n\n### 理由\n* **アントシアニンの酸性反応と浸透**：赤かぶの表皮にはポリフェノールの一種である赤紫色色素「アントシアニン」が多く含まれています。赤かぶを塩漬けにすると、乳酸菌の働きで乳酸が生成されて酸性になり、アントシアニンがより鮮やかな赤色へと発色します。さらに漬け込む過程で、皮から溶け出した色素が白い果肉の細胞へ均一に染み込んでいくため、中まで見事な紅色になります。\n\n### 具体的な数字や比較\n* **外と内の色の対比**：生の飛騨紅かぶは、外側は鮮やかな紅色ですが、皮をむくと内部の可食部はほぼ純白です。人工着色料を一切使わずに塩だけで漬けても、発酵によるpH低下（酸性化）だけであの鮮烈な赤色に染まり上がります。\n\n### 意外な点\n* 赤かぶ漬けの鮮やかな赤は、お酢や着色料を入れなくても、**乳酸菌の自然発酵（乳酸発酵）**によって自ら酸性化し、自分の皮の色素で中まで染め上げている点です。\n\n### ちょっとした歴史の裏話\n* **たった1株の突然変異から誕生**：飛騨の赤かぶの歴史は古く、室町時代に領主・塩屋秋貞が北国などから導入したと伝えられる「八賀（はちが）かぶ」がルーツとされています。当時の八賀かぶは青紫色（暗紫色）でした。ところが**大正7年（1918年）**、旧丹生川村（現・高山市、かつての八賀郷）の農家の畑で、八賀かぶの中から**突然変異で鮮やかな紅色をしたカブが偶然「1株」だけ発見**されました。その種を大切に選抜・育成したものが現在の「飛騨紅かぶ」です。\n\n### 根拠・出典\n* 岐阜県「ぎふの農産物（飛騨紅かぶ）」\n* 岐阜県グリーン・ツーリズムサイト「飛騨紅かぶ（八賀かぶからの突然変異株の発見）」\n\n---\n\n## 2. なぜ海の中でダシが出ない？ 昆布が海水で旨味を隠し続ける理由\n\n### 疑問\n昆布をお湯や水に浸けると美味しいダシ（グルタミン酸）がたっぷり出るのに、なぜ昆布はずっと海水の中に生えている間、海へダシが溶け出してしまわないのか？\n\n### 理由\n* **「昆布が生きているから」**：昆布のうま味成分であるアミノ酸（グルタミン酸）は、人間にとっては美味しい出汁ですが、昆布にとっては生命活動や成長に欠かせない極めて貴重な栄養素です。生きている間は、細胞の「細胞膜」が正常に機能し、浸透圧を保ちながらグルタミン酸を細胞内に厳重に閉じ込めています。\n\n### 具体的な数字や比較\n* **海水とダシの塩分比較**：海水の塩分濃度は約3.5%ですが、私たちが美味しいと感じる昆布出汁を含んだ味噌汁の塩分濃度は約0.9〜1.0%程度です。\n* 海から引き揚げられて天日干しなどで乾燥させられると、昆布の細胞が死んで細胞膜が破壊されます。その乾燥昆布を水につけたり、細胞膜が熱変性する60℃前後で加熱したりすることで、初めて旨味成分が外へ溶け出します。\n\n### 意外な点\n* 海の水が昆布ダシスープにならないのは、海水が冷たいからでも塩分が濃いからでもなく、**「昆布が命がけで旨味を外に逃がさないように細胞膜でブロックしているから」**という生物学的な理由です。\n\n### ちょっとした歴史の裏話\n* 日本人が何百年も親しんできた昆布ダシから、東京帝国大学（現・東京大学）の池田菊苗博士が1908年（明治41年）にうま味の正体である「グルタミン酸」を発見し、甘味・酸味・塩味・苦味に続く第5の基本味として「うま味（UMAMI）」と名付けました。現在では世界共通の科学用語として定着しています。\n\n### 根拠・出典\n* 一般社団法人 日本昆布協会「昆布Q&A（なぜ海の中でダシが出ないのか）」\n* 北海道大学 北方生物圏フィールド科学センター（海中での海藻細胞膜の機能解説）\n\n---\n\n## 3. カチカチの切り餅が、焼くと「ぷくーっ」と風船のように膨らむ秘密\n\n### 疑問\nお正月に食べる四角くて硬い切り餅。トースターや焼き網で熱すると、なぜまるでゴム風船のように中から大きく膨らむのか？\n\n### 理由\n* **内部の水分が気化する圧力 ＋ もち米の「アミロペクチン」の粘り**：餅の内部には水分が含まれており、加熱されると熱で水蒸気に変わります。水が水蒸気になると体積が爆発的に増えます。同時に、熱された餅のデンプン（アミロペクチン）が柔らかく伸びるゴムのような膜になり、外側は熱で先に乾いて硬い皮を作ります。逃げ場を失った水蒸気が内側から餅の皮を押し広げるため、風船のように膨らみます。\n\n### 具体的な数字や比較\n* **水分の割合**：文部科学省の日本食品標準成分表によると、乾燥して硬く見える切り餅でも、実は**全体の約44.5%（重さの4割以上）が水分**です。\n* **体積の膨張**：水が100℃で水蒸気に変化すると、体積は**約1700倍**に膨らみます（1気圧基準）。\n* **お米の違い**：普段食べるご飯（うるち米）のデンプンはアミロペクチンが約80%・アミロースが約20%ですが、もち米のデンプンは**ほぼ100%が枝分かれ構造の強い「アミロペクチン」**で構成されており、抜群の伸びと粘りのある膜を作ります。\n\n### 意外な点\n* あんなにカチカチで乾いているように見える切り餅の「重さの4割以上が水」であり、その水分が1700倍に膨らもうとする強力なスチームの力で持ち上がっている点です。\n\n### ちょっとした歴史の裏話\n* 市販の切り餅の表面や側面に小さな切れ込み（スリット）が入っているものがありますが、これは膨らんだ水蒸気が予期せぬ場所から破裂して網に垂れ落ちたり、焼きムラができたりするのを防ぐため、メーカーが精密に計算して開発した特許技術です。\n\n### 根拠・出典\n* 文部科学省「日本食品標準成分表（八訂）増補2023年」穀類/こめ/［水稲めし］/もち米・切り餅\n* 公益社団法人 日本化学会「化学だいすきクラブ（お餅が膨らむ理由）」\n\n---\n\n## 4. なぜ煮込んでも溶けない？ こんにゃくがお鍋でずっとプリプリな理由\n\n### 疑問\nおでんや煮物で何時間もグツグツ煮込んでも、ゼラチンや寒天と違って、こんにゃくはなぜ形を保ったまま溶け出さないのか？\n\n### 理由\n* **「熱不可逆性ゲル」という化学結合**：ゼリーや煮こごり（ゼラチン）は加熱すると溶けて冷やすと固まる「熱可逆性」ですが、こんにゃくは一度固まると加熱しても二度と溶けない**「熱不可逆性」**の性質を持っています。こんにゃく芋に含まれる食物繊維「グルコマンナン」に、アルカリ（水酸化カルシウムや灰汁）を加えて熱を加えると、分子から「アセチル基」という邪魔な突起が外れます（脱アセチル化）。突起が取れた分子同士が強固に結びつき、網目構造を形成するため、熱湯で煮ても解けなくなります。\n\n### 具体的な数字や比較\n* **97%が水**：板こんにゃくの成分の**約97%は水分**です。実質的にはほとんど「水」の塊であるにもかかわらず、100℃の煮汁の中で何時間煮込んでもドロドロに溶けることがありません。\n\n### 意外な点\n* こんにゃくを固めるために「消石灰（水酸化カルシウム）」などのアルカリを入れるのは、単に固める糊にするためではなく、化学反応によって「熱に溶けない強固な立体構造」へと不可逆変化させるためです。\n\n### ちょっとした歴史の裏話\n* かつて（江戸時代以前）は、植物を燃やした灰にお湯を注いだ「灰汁（あく）」の上澄み液を使って固めていました。また、生芋は冬場に腐りやすく保存が利きませんでしたが、江戸時代中期の1776年に水戸藩（茨城県）の中島藤右衛門が、芋を薄く切って乾燥させて粉にする「こんにゃく精粉（せいこ）」の製法を考案したことで、全国・年中いつでも均一なこんにゃくが作れるようになりました。\n\n### 根拠・出典\n* 一般社団法人 日本こんにゃく協会「こんにゃくの基礎知識・製造方法」\n* 一般社団法人 日本植物生理学会「みんなのひろば（こんにゃくの凝固反応について）」\n\n---\n\n## ラジオで使える3択クイズ（「飛騨紅かぶ」編）\n\n**パーソナリティの出題トーク案**：\n「さて、ここで飛騨の冬の味覚『飛騨紅かぶ』から、食卓で家族に話したくなるクイズです！\n今では飛騨の赤かぶ漬けとして親しまれている『飛騨紅かぶ』ですが、実は大正時代にある畑で偶然見つかったことがきっかけで広まりました。では、その見つかり方のきっかけとは次のうちどれだったでしょうか？」\n\n* **第1問**：畑一面のかぶが落雷に遭い、翌年すべて紅色になった\n* **第2問**：畑に植えた青紫色の八賀かぶの中に、たった1株だけ紅色の突然変異があった\n* **第3問**：野生のカラスが山から赤いかぶの種を運んできて畑に落とした\n\n**正解**：**第2問（たった1株だけ紅色の突然変異があった）**\n\n**解説トーク案**：\n「正解は2番！ 大正7年、現在の高山市丹生川町（八賀郷）で、従来作られていた青紫色の『八賀かぶ』の畑の中に、たった1株だけ鮮やかな紅色のカブが突然変異で生えているのを農家さんが発見したんです。そのたった1株から大切に種を採って増やしたものが、現在の『飛騨紅かぶ』なんですね。冬の赤かぶ漬けをいただくときは、100年前に見つかった奇跡の1株を思い浮かべて味わってみてください！」",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%B5%90%E9%9C%B2+%E3%83%AF%E3%82%BB%E3%83%AA%E3%83%B3+%E5%8F%B0%E6%89%80%E7%94%A8%E6%B4%97%E5%89%A4+%E7%95%8C%E9%9D%A2%E6%B4%BB%E6%80%A7%E5%89%A4+%E7%AA%93+%E7%A7%91%E5%AD%A6&client=app-vertex-grounding&safesearch=active\">結露 ワセリン 台所用洗剤 界面活性剤 窓 科学</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%A3%9B%E9%A8%A8+%E7%A5%9E%E5%B2%A1+%E6%9A%AE%E3%82%89%E3%81%97%E3%81%AE%E7%9F%A5%E6%81%B5+%E6%B0%91%E5%85%B7+%E4%BC%9D%E7%B5%B1&client=app-vertex-grounding&safesearch=active\">飛騨 神岡 暮らしの知恵 民具 伝統</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%B8%9D%E5%9B%BD%E3%83%87%E3%83%BC%E3%82%BF%E3%83%90%E3%83%B3%E3%82%AF+%E9%A3%9F%E5%93%81%E4%B8%BB%E8%A6%81195%E7%A4%BE+%E4%BE%A1%E6%A0%BC%E6%94%B9%E5%AE%9A%E5%8B%95%E5%90%91%E8%AA%BF%E6%9F%BB+12%E6%9C%88+%E5%80%A4%E4%B8%8A%E3%81%92+%E5%93%81%E7%9B%AE%E6%95%B0&client=app-vertex-grounding&safesearch=active\">帝国データバンク 食品主要195社 価格改定動向調査 12月 値上げ 品目数</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%9D%99%E9%9B%BB%E6%B0%97+%E3%83%89%E3%82%A2%E3%83%8E%E3%83%96+%E5%A3%81%E3%82%92%E8%A7%A6%E3%82%8B+%E6%94%BE%E9%9B%BB+%E7%90%86%E7%94%B1+%E7%A7%91%E5%AD%A6&client=app-vertex-grounding&safesearch=active\">静電気 ドアノブ 壁を触る 放電 理由 科学</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%88%87%E3%82%8A%E9%A4%85+%E7%84%BC%E3%81%8F%E3%81%A8%E8%86%A8%E3%82%89%E3%82%80+%E4%BB%95%E7%B5%84%E3%81%BF+%E6%B0%B4%E8%92%B8%E6%B0%97&client=app-vertex-grounding&safesearch=active\">切り餅 焼くと膨らむ 仕組み 水蒸気</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%A3%9B%E9%A8%A8%E7%B4%85%E3%81%8B%E3%81%B6+%E7%94%B1%E6%9D%A5+%E6%AD%B4%E5%8F%B2+%E7%AA%81%E7%84%B6%E5%A4%89%E7%95%B0+%E5%85%AB%E3%83%B6%E9%83%B7&client=app-vertex-grounding&safesearch=active\">飛騨紅かぶ 由来 歴史 突然変異 八ヶ郷</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%98%86%E5%B8%83+%E6%B5%B7%E3%81%AE%E4%B8%AD+%E3%81%A0%E3%81%97+%E5%87%BA%E3%81%AA%E3%81%84+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">昆布 海の中 だし 出ない 理由</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%81%93%E3%82%93%E3%81%AB%E3%82%83%E3%81%8F+%E7%85%AE%E3%81%A6%E3%82%82%E6%BA%B6%E3%81%91%E3%81%AA%E3%81%84+%E4%B8%8D%E5%8F%AF%E9%80%86+%E3%82%B2%E3%83%AB+%E6%B0%B4%E9%85%B8%E5%8C%96%E3%82%AB%E3%83%AB%E3%82%B7%E3%82%A6%E3%83%A0&client=app-vertex-grounding&safesearch=active\">こんにゃく 煮ても溶けない 不可逆 ゲル 水酸化カルシウム</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9YGur4tssLuwsFy0faxEVsbvaa-_VjFhmw2fmAQv1vytBZKt0z4f5CflYInORLUV0X4ltGHs66YNKt8YEPdh0xxeDHOaw3cHjNq1L8YyYCKr9mX3hFaRPvahUiLewEKP_iovW7vGu6A6ZG-QwpQ==",
-          "title": "marutto-farm.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsWhmtrrcqu2vtsIxs5MrX9Z9818RkuoUx6avaeVDzuooSBj1KvktkFXV1OCWSi7JTyU7CNPXgLstBtBz3oVvVbP-hxdS3fgwTYHk2NaaSyL1AkL-ST2MFhJvTQKJQTrBopj9Oijir",
+          "title": "gifu.lg.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm117aFg1cV2FWuo-kIEtMu-E-9IK6lSLWZVac0q3n7FVbkcOwTGbdN17kEm2U31uZsMPCN1Awr3d7Lad-WHGOcNmNtdfbJmUdDtnTV2UdlnnCMrqV6kpkOTc8Sei70ORiB0GL6K25w3IbUj0OHUtGPhgyI6iHNSsgj_v1ResvTmqExy4QANSrOcnDMYF0iAlBF1vJuFpp7XlwZoUUMvtOlHEEA4VGz6IIBcqygmSXDQP6ZpeLYnlSgmgLzUncm28BeUH-5JvXHKY5V-AKaRI8hHaVc7mhyb87XHOKoWRkpX_LzhbThNmJoWpHSEAtHYmyryB4ee1HYUUA5CmjTeexFJ-F5fkrfOo1S2vmzQkVj1o-38JYsRV_wClAKURHwoGw9krz",
-          "title": "tdb.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvasJlPa2pYx-xuhohF6X3E-JW-OZWTlcuCDOj3MBj4PWPDWa9FsbzPRoCWT-Gv623nORfmql3dTyBTh884HJWFFmSnSvbgQ2t7-ABgiMHD1CbMaUsV0JKFw==",
+          "title": "yoshima.net"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgNR4nD0aLu6ftVtqLxo3NLLQb4uR3_F_Nsuw_UQUIjp7A5TSzARldUkF0SduAwBLqu9vh5PX7i54qen77grlkqOsJerG5IP5M-cSr-0td45U003i-FqizxtRAbQ==",
-          "title": "hida-kankou.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCNnimPk7eil-iU0KWpQ9LAME8OxHa3GszaEcY59zQNw80Meh04ZVz-FGo3wtpiJUSaGZD5Hmd0aNbowzVH8V887stQt2CkfFi44fDpbCLLNcsIL1wltaCKap3L_vwthCz",
+          "title": "gifu-tisan.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdIum4x-lHjCDLzeHU4DNlvZCYZjzC-nHk7HPz1C83UzfLu9DfAqv-tW0Hf3QhGGti4265sF4ZMmhsYLrZHLCaE11ZfM--2dKzdS7pQFO0TmS-HCGPW8gPFqMEV3gICx8WP5994X4SE_M0-zhW6oIQvXitWkjKhv-NVg==",
-          "title": "digitalkodomo.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4MEkTdNwLLaPLVdonPsjVytf_PRMCMZl6eGtnbfHsJaIKLNxmWyoMb2Xmten2Q3u0MS_6cE-DMEdeIJYr4trPdfElafed72DfgJ-H-wqdxjlAB-n7ywp_dHv5iF0u0CPzfiCneg==",
+          "title": "tbs.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG0TbG6ZJ5fOcxB8Hue2pJhlcPBVH5tsAy_0sPngJBWV26fniA-bWWEj8OfFgVe6XhhhQ54pHum1UlckV9_mswQXifT-ziyODFKtrXnHOSyTqddlVrCVFH47DHYa0=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIbYGGl1Cnx_wHBDb14Y-Owcy2pGnnaEixo5Bk04pnVaXzX4beXqJ1sMytrdlZzCxzmbLDXEDIJMsdiz6XrVjq45L70vlwfTBH8I2Fq9V3u5WJPoyvDIeMiW_IF3kv_b8r2zL9pJ6YnS8=",
+          "title": "kankitsukeip.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoOyIB7n6yYjKlRF9OozbiEcjMRvjUTSRckCRfVMySCXDNS0VtR7rHyqPmGVSwAX4Kvd4Jn9gcp0rHDHB8DiajM6P5lgFwc4DdKOzZhC6sYgNIUYw8gpwod-In10giCFjQ2Ais",
+          "title": "maikon.tv"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGe2jlD-Cjkzc0mPnKlYApwGXSbtYJh4X0n-fkqybNkwpfbyaKa6763VFJnvuAFl-A5BB9lZOcCOdLqFtrnOKMpHfwqqOubQ14URlC78i6BzD6i6MaEQp6U0jVrgPm08w==",
+          "title": "mikakukyokai.net"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPyYpUBHxs4OME27FsZ5qJzlmO4UV6uKpG4inbkB18suWGhZiXcIXNZa3Z6CKkQJLpTbuv0pnOrN839kDNRq11448Qqq2dzQc3jf-3eowBHgQwwjLKb1OjDzTuklINhgtSaUP1RZYEedGXpx3xznTuU6vfJOJNAL_y",
+          "title": "yahoo.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFQcOU2ZZz8quthMGtWUmJqo7QUigMspph5uVDZecqtfl9Ha0UV4Vj1rk4hH2EruqdtIfTnT98ynfXea_RbjISrMfYrXWbG9-vDs75jjs9735Ep8QqcVectlZ90yRzq4E7L283jQ==",
+          "title": "lettuceclub.net"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5NmI9kv17fRkUdkR6BP_ch1RgB-nPl0F1QB6JkpVN_2yh9NOrPfQw4P8s2q7acF27P5cJKbGQvEkfuyMMzfuIFHkuKpQhZ01Bopf-rrGKrysoREAThWnTEI0cdb_liiQFjoo=",
+          "title": "kateigaho.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGL4r45aYOTpwyLZ0f_A_2BcFFt3ykrbtK_gvmyOrZg-ds0C8GWTHBTDBo_k9fBYiP6QDEAX_ZZPIxd63sq2TBnpWRmhFb3N2zXo4_gMv3tus75JXP04ofUnDGux5RPgQ==",
+          "title": "youtube.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQED7OscYmLkR2RY4h_Ck_p51xoA5wYhZYB5bV-BBXZlLOerzR3NA08mkWgKIYLIrFxcdNZgYigAj_962CQMoipJtP98MGKCR1EFy5pEEPNePtrsN1wyHf1EPj7rReU6Bw5HpgC_",
+          "title": "orangepage.net"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWu-Hc38ulCiZ-qo3Up_LxI1dbMiumCzXN6wn0C3PK4iALgRTv5ii1ZD_Aq0JOgkZznmMDBeii1bmeTYcUlwK9sLNodNB9sqTha05QYkDoDYLOXmW32uS2ejHCmYbUYldjOa6N",
           "title": "note.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFA7xMtw4eGFMFxNxZC08QW8oVdHVXKW97aPkPMR5GKL2f_bu5O07fKCNlvWHyVHDJ6-ELCUZZWWebcbMxQMS05QHSj_4RAMr5ZKbQtRT61oZ7nhCOMPbFaa3dUh_M2rS3CYNB3vjVIdxeTA3o=",
-          "title": "ewrs.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHalaQQZSRPEwmoF_luhjM9j-qUK4qKAYkZw4Bjm7BL7wDqg_F8bgqaiG9a3WQ5cGQkLWn80Lr0oEfekS0J5OnlWs4iN4cXdKWKY1CH4OSFccmgIHkhyjx6gGsWm3JYpQ==",
+          "title": "youtube.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaIxAH6oFy27GuenxieaPAiyjoHe9RDdHL7WoGfEt52Hi4d_bVuIQGNLUYSLtmncXg7CRglwxw1Ry81tUkjr5L6Kq12N7vypdZU6C9MZoHyWrgQvWl3L0o",
-          "title": "kuruma-news.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhCey1u_AAD-idqGcR7SQG3GBgvzdLaMUA8v79JyFw6du8v6kqbwe8zMmwdczDRMlv4qm6BKIBKHACaRdwIpFQ3zm8o2loj2t-n5fYiYErUW4hFq3BNGj1kG5dwV0FKr10rLCujH5N65sUvKo=",
+          "title": "gakken.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY_41cniYWChJzlwkJJf52uCbjfsFvD-HsOTsHZXTOE-EUHKM0JIuHt7dfYl9CMvhXZNy_2SHZ5Pif_vJvBVNQVOYuuPBWkeD6PzvAq_c1WPUJbgBkTUpi-23bHQIhIRHrmVz0IJbwbvFMovYFxz-lj2YvnTmzDEIM1Qe7_VkZWovlKgBORMSC624w",
-          "title": "keyence.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlD4btnOPag937ZbE0zAZfw0sq-Rwgf-6TXnJjsP7Dibi_xJ_JgxybMokorKhHnvEkwILdjpyv3XLfse2zD-pLgDPqHbh6laUcnmkwVOnCY7s-R4U0j3BRrcCZnBLLZK99vWuy",
+          "title": "ccn.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDRcSY_Mcv8VCpGQgezTYvvzYhr4Y3oHqpqVREZ7i6ed6NuJ_YnIv6zqQWYN-WYxA_O4F9eO8C1JBydF7uCJiZmSxe6gCTg3dglnJi7soMWHYTs_o-ucEd_WpWmd5CWz3DNmI=",
-          "title": "tdk.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6bEmnb80DibwlYdpIwlISGZq5chSO8FL2JDQgfxSY8FgqdBXyfNo3xClYvcsj35XdZo7te6xs3k8F7rswmqmqBZaaM9WlKCE4X8WBrSmKTrsEd8fYTB0qPwI2hQNKCg==",
+          "title": "youtube.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0IddYZtc130Gw-uYRjYLq4jTRFEapBkfi02iOVf1L8iEVdELEhzplQcT8IZWz5zrmDS5QeZv1FPHaL3sE0gV8gUdpK3mBIsVPmXe9twGoXzKmbEtm8E64WmMFwPXNd3GqjOK5",
-          "title": "weathernews.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm2kfYZj3wr4V9oE84sh4YC28fwbAhmc31zpK4z8eHkgFzoSpK982rbTH18XOwN3QE4YRjJ6vFRF2U3gaeiu6F83eZCm5RwEMP3mg32vbs3hPqwjDKEa4ThdDC-pVJyA==",
+          "title": "youtube.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGphYGSfcncPziIalsdeIqaJkWsGzk2R6WhPu3orZ_vP5BQSjJSlvZ10mxsSmFEBmRa8NnpqvVYj_APfLMD_O_oLVOo5r4HvzmYQtlrMLWOvZcbgtM-U1uSAV8QJBBeMgU6Q1__yKTIZyZCgKbD7ydSs6A3MDDEkF2Z7Ug=",
-          "title": "yahoo.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHYUhAQOwSlCsj0TaMwlMP5DAsl4CDafIndBsfdtyhEVC2WS9KRYE0UWNUAF8HVZeLUDJ1KTVinQUEWPv84e1IicEcZSPDKWZ-Fl7hdHcm93E5E1n5yqcoef0=",
+          "title": "quizknock.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfeBIZmJWV_-I7VMW90Ueg169mcaobVLC9Ldeb9srcO3pkr0u1hGYw_oR1l8k8swnkLu3TrcN5T_IlelEF3eD9gj8AWaiQ6fzTM6pf8Dyc377hlk55JdOG0bypkgYBRE1VahIGWQEk",
+          "title": "google.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFioaSApcdVs5ttqQr90y1CuYi2R5KgQC1ePmvZ0vyk5vgK3CMH-rpHrJV4Cd9_L952GCHJArm_Jp1uPWnuYlUtrMkzbhbwq7s-fB-cPHbNh2kAS3sMUHKxNOnf3zMXdj92uk07JVaMsQ==",
+          "title": "jspp.org"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGs0HDvXV4m_H4jo-E0sxfDy2eKd2UIBvAAlPjjl-782l9_-hgPUBppW9IN7N3gTDt5j0Hpxux_fT0_SjKzMGd5IM2jxqmnVegGMlUl5alfy23IdPXbDhpceqXANHqB_UC1x3xZykMrkRJU",
+          "title": "unitecfoods.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1oRZG_Ep_njiNIj4bgGwxBJEAWNnTgESlrON5cvWhnovL_LoBcdngpGy4qtR4u-9wu_VtOt7TNMIRY9u6MXrJ9QxKI1gSrIkmiJWoNyn9YfJgyQBw0b925nsKVng=",
+          "title": "note.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVh7YBr5xhmrLuEz8qnqnHrBUytTYQejUkRv7fwJvLYhMAJ5aE3SjFLhg6jn7k0jYWqQTtiYfjD3LJu_SFCSd_VieqVZoY7K7uEM4mmd7kiUSC1cbRm4X5Y_weaT04-r5QtMSyxxaSiR3VhHtb6KYuLJuIyjAcfj9ERd3XSxybn9cUNaY=",
+          "title": "aichi-c.ed.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGe9uRjsL_CPPfwkHF8FVoNoMlux0Un08svxUHLAkDVVX0eKcK7_P61jdaahaR3Oxtbf8etAvtkxvwHTDZ4iXwVyFY5pHVWykB8983bV_hDhLt6r1os5BplQTY=",
+          "title": "konnyaku.or.jp"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 642,
-          "endIndex": 939,
-          "text": "帝国データバンクが2026年11月30日に公表した「『食品主要195社』価格改定動向調査（2026年12月）」によると、今月（12月）の値上げ品目数は**167品目**で、6か月ぶりに前年同月（217品目）を下回る小規模な動きとなりました"
+          "startIndex": 2522,
+          "endIndex": 2609,
+          "text": "その種を大切に選抜・育成したものが現在の「飛騨紅かぶ」です"
         },
         "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 947,
-          "endIndex": 1069,
-          "text": "ただし、2026年通年の累計は**2万368品目**となり、2年連続で年間2万品目を超える高水準です"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1077,
-          "endIndex": 1255,
-          "text": "今月値上げされた主な品目はマヨネーズなどの調味料類、グミ菓子、プロテイン飲料などで、1回あたりの平均値上げ率は約11%でした"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1258,
-          "endIndex": 1393,
-          "text": "値上げの主因は「原材料高（93.9%）」、「エネルギー（76.4%）」、「物流費（70.7%）」が占めています"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2949,
-          "endIndex": 3083,
-          "text": "帝国データバンク『「食品主要195社」価格改定動向調査 ― 2026年12月 / 2027年』（2026年11月30日発表）"
-        },
-        "groundingChunkIndices": [
+          0,
           1
         ]
       },
       {
         "segment": {
-          "startIndex": 3592,
-          "endIndex": 3820,
-          "text": "飛騨の伝統料理「にたくもじ」は、この酸っぱい塩漬け（白菜や赤かぶの葉など）を水にさらして塩抜き・酸抜きし、油で炒めて出汁や醤油・砂糖でコトコト煮込みます"
+          "startIndex": 2636,
+          "endIndex": 2690,
+          "text": "岐阜県「ぎふの農産物（飛騨紅かぶ）」"
         },
         "groundingChunkIndices": [
           2
@@ -201,71 +244,41 @@
       },
       {
         "segment": {
-          "startIndex": 5432,
-          "endIndex": 5578,
-          "text": "飛騨市公式観光サイト 飛騨の旅 コラム「ひだ暮らしの知恵袋（冬ならではのごはん花もち・にたくもじ）」"
+          "startIndex": 2693,
+          "endIndex": 2813,
+          "text": "岐阜県グリーン・ツーリズムサイト「飛騨紅かぶ（八賀かぶからの突然変異株の発見）」"
         },
         "groundingChunkIndices": [
-          2
+          0
         ]
       },
       {
         "segment": {
-          "startIndex": 6059,
-          "endIndex": 6275,
-          "text": "金属は電気を非常によく通す導体のため、指先を近づけた瞬間に体に溜まった電気が一極集中し、空気の絶縁を破って火花放電を起こすため鋭い痛みが走ります"
+          "startIndex": 3164,
+          "endIndex": 3426,
+          "text": "**「昆布が生きているから」**：昆布のうま味成分であるアミノ酸（グルタミン酸）は、人間にとっては美味しい出汁ですが、昆布にとっては生命活動や成長に欠かせない極めて貴重な栄養素です"
         },
         "groundingChunkIndices": [
           3,
-          4,
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3429,
+          "endIndex": 3594,
+          "text": "生きている間は、細胞の「細胞膜」が正常に機能し、浸透圧を保ちながらグルタミン酸を細胞内に厳重に閉じ込めています"
+        },
+        "groundingChunkIndices": [
+          3,
           5
         ]
       },
       {
         "segment": {
-          "startIndex": 6283,
-          "endIndex": 6403,
-          "text": "一方、木やコンクリート、室内の壁紙は「弱電導体（適度な電気抵抗を持つ物質）」です"
-        },
-        "groundingChunkIndices": [
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6406,
-          "endIndex": 6658,
-          "text": "金属のように電気を一気に通さず、手のひら全体の広い面積で触れることで、体に帯電した電子を「ゆっくり穏やか」に地面や空間へ逃がして中和できるため、火花も痛みも発生しません"
-        },
-        "groundingChunkIndices": [
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6703,
-          "endIndex": 6862,
-          "text": "冬場にドアノブで「バチッ」と痛みを感じるときの人体の帯電電圧は、およそ**3,000ボルト（3kV）以上**に達しています"
-        },
-        "groundingChunkIndices": [
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6975,
-          "endIndex": 7232,
-          "text": "家庭用コンセント（100V）の30〜100倍もの超高電圧ですが、蓄えられているエネルギーはわずか数ミリジュール（mJ）程度と極めて小さいため、人体に重大な危害は及ばず一瞬の痛みで済みます"
-        },
-        "groundingChunkIndices": [
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7240,
-          "endIndex": 7424,
-          "text": "静電気は空気が乾燥して**相対湿度が65%以下**（特に40%以下）になると、空気中の水分を通して放電されにくくなり、発生率が急増します"
+          "startIndex": 3633,
+          "endIndex": 3825,
+          "text": "**海水とダシの塩分比較**：海水の塩分濃度は約3.5%ですが、私たちが美味しいと感じる昆布出汁を含んだ味噌汁の塩分濃度は約0.9〜1.0%程度です"
         },
         "groundingChunkIndices": [
           6
@@ -273,39 +286,52 @@
       },
       {
         "segment": {
-          "startIndex": 7648,
-          "endIndex": 7870,
-          "text": "完全な絶縁体（ゴムなど）だと電気は逃げず、完全な導体（金属）だと一気に流れて痛むため、「中途半端な抵抗を持つ素材」こそが静電気対策の特効薬になります"
+          "startIndex": 3831,
+          "endIndex": 3966,
+          "text": "海から引き揚げられて天日干しなどで乾燥させられると、昆布の細胞が死んで細胞膜が破壊されます"
         },
         "groundingChunkIndices": [
-          5
+          7,
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 8353,
-          "endIndex": 8383,
-          "text": "静電気はなぜ痛い？」"
+          "startIndex": 3969,
+          "endIndex": 4133,
+          "text": "その乾燥昆布を水につけたり、細胞膜が熱変性する60℃前後で加熱したりすることで、初めて旨味成分が外へ溶け出します"
         },
         "groundingChunkIndices": [
-          4
+          9,
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 8388,
-          "endIndex": 8475,
-          "text": "株式会社キーエンス「人体への放電 / トラブル別の静電気対策」"
+          "startIndex": 4157,
+          "endIndex": 4428,
+          "text": "海の水が昆布ダシスープにならないのは、海水が冷たいからでも塩分が濃いからでもなく、**「昆布が命がけで旨味を外に逃がさないように細胞膜でブロックしているから」**という生物学的な理由です"
         },
         "groundingChunkIndices": [
-          7
+          3,
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 8549,
-          "endIndex": 8582,
-          "text": "防止する方法を知ろう」"
+          "startIndex": 4908,
+          "endIndex": 5008,
+          "text": "一般社団法人 日本昆布協会「昆布Q&A（なぜ海の中でダシが出ないのか）」"
+        },
+        "groundingChunkIndices": [
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5011,
+          "endIndex": 5123,
+          "text": "北海道大学 北方生物圏フィールド科学センター（海中での海藻細胞膜の機能解説）"
         },
         "groundingChunkIndices": [
           8
@@ -313,101 +339,248 @@
       },
       {
         "segment": {
-          "startIndex": 9229,
-          "endIndex": 9324,
-          "text": "と感じるとき、身体にはなんと3,000ボルト以上の電圧がかかっています"
+          "startIndex": 5428,
+          "endIndex": 5623,
+          "text": "**内部の水分が気化する圧力 ＋ もち米の「アミロペクチン」の粘り**：餅の内部には水分が含まれており、加熱されると熱で水蒸気に変わります"
         },
         "groundingChunkIndices": [
-          3
+          11,
+          12
         ]
       },
       {
         "segment": {
-          "startIndex": 9590,
-          "endIndex": 9701,
-          "text": "触る前に「壁へ手のひらをペタッ」と当てて、優しく電気を逃がしてあげましょう"
+          "startIndex": 5626,
+          "endIndex": 5686,
+          "text": "水が水蒸気になると体積が爆発的に増えます"
         },
         "groundingChunkIndices": [
-          5
+          11,
+          13
         ]
       },
       {
         "segment": {
-          "startIndex": 10065,
-          "endIndex": 10251,
-          "text": "冷えた窓ガラスに室内の水蒸気が触れると、水自身の強い「表面張力」によって丸い水滴となり、ガラスの表面にポツポツと張り付きます"
+          "startIndex": 5689,
+          "endIndex": 5869,
+          "text": "同時に、熱された餅のデンプン（アミロペクチン）が柔らかく伸びるゴムのような膜になり、外側は熱で先に乾いて硬い皮を作ります"
         },
         "groundingChunkIndices": [
-          9
+          14,
+          15,
+          16
         ]
       },
       {
         "segment": {
-          "startIndex": 10259,
-          "endIndex": 10397,
-          "text": "台所用洗剤（食器用中性洗剤）に含まれる「界面活性剤」には、水の表面張力を弱める性質があります"
+          "startIndex": 5872,
+          "endIndex": 5986,
+          "text": "逃げ場を失った水蒸気が内側から餅の皮を押し広げるため、風船のように膨らみます"
         },
         "groundingChunkIndices": [
-          9
+          12,
+          13,
+          15
         ]
       },
       {
         "segment": {
-          "startIndex": 10400,
-          "endIndex": 10589,
-          "text": "洗剤液で窓をコーティングすると、発生した水分が丸い玉になれず、ガラスの表面に薄く平らに広がって下へとスーッと滑り落ちていきます"
+          "startIndex": 6025,
+          "endIndex": 6219,
+          "text": "**水分の割合**：文部科学省の日本食品標準成分表によると、乾燥して硬く見える切り餅でも、実は**全体の約44.5%（重さの4割以上）が水分**です"
         },
         "groundingChunkIndices": [
-          9,
-          10
+          17,
+          13
         ]
       },
       {
         "segment": {
-          "startIndex": 10634,
-          "endIndex": 10795,
-          "text": "作り方は、**水1カップ（約200ml）に対して台所用洗剤を大さじ1杯程度**混ぜ、固く絞った雑巾で窓ガラスを拭くだけです"
+          "startIndex": 6225,
+          "endIndex": 6352,
+          "text": "**体積の膨張**：水が100℃で水蒸気に変化すると、体積は**約1700倍**に膨らみます（1気圧基準）"
         },
         "groundingChunkIndices": [
-          9
+          17,
+          13
         ]
       },
       {
         "segment": {
-          "startIndex": 10803,
-          "endIndex": 11045,
-          "text": "通常のガラスだと水滴が無数に留まってカビの原因になりますが、この界面活性剤コーティングを行うと、**約5日間**にわたって水滴がガラスに留まりにくくなる効果が持続します"
+          "startIndex": 6358,
+          "endIndex": 6682,
+          "text": "**お米の違い**：普段食べるご飯（うるち米）のデンプンはアミロペクチンが約80%・アミロースが約20%ですが、もち米のデンプンは**ほぼ100%が枝分かれ構造の強い「アミロペクチン」**で構成されており、抜群の伸びと粘りのある膜を作ります"
         },
         "groundingChunkIndices": [
-          9
+          12,
+          13,
+          18
         ]
       },
       {
         "segment": {
-          "startIndex": 11188,
-          "endIndex": 11416,
-          "text": "水滴がガラスに玉になって留まらず、膜状になってサッシの下へ流れ落ちるため、サッシ枠のレール部分にタオルを敷いて水分を吸い取る工夫がセットで必要になります"
+          "startIndex": 6706,
+          "endIndex": 6930,
+          "text": "あんなにカチカチで乾いているように見える切り餅の「重さの4割以上が水」であり、その水分が1700倍に膨らもうとする強力なスチームの力で持ち上がっている点です"
         },
         "groundingChunkIndices": [
-          9
+          13
         ]
       },
       {
         "segment": {
-          "startIndex": 12060,
-          "endIndex": 12086,
-          "text": "2019年12月23日掲載）"
+          "startIndex": 6975,
+          "endIndex": 7314,
+          "text": "市販の切り餅の表面や側面に小さな切れ込み（スリット）が入っているものがありますが、これは膨らんだ水蒸気が予期せぬ場所から破裂して網に垂れ落ちたり、焼きムラができたりするのを防ぐため、メーカーが精密に計算して開発した特許技術です"
         },
         "groundingChunkIndices": [
-          9
+          17,
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7341,
+          "endIndex": 7468,
+          "text": "文部科学省「日本食品標準成分表（八訂）増補2023年」穀類/こめ/［水稲めし］/もち米・切り餅"
+        },
+        "groundingChunkIndices": [
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7471,
+          "endIndex": 7568,
+          "text": "公益社団法人 日本化学会「化学だいすきクラブ（お餅が膨らむ理由）」"
+        },
+        "groundingChunkIndices": [
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7874,
+          "endIndex": 8176,
+          "text": "**「熱不可逆性ゲル」という化学結合**：ゼリーや煮こごり（ゼラチン）は加熱すると溶けて冷やすと固まる「熱可逆性」ですが、こんにゃくは一度固まると加熱しても二度と溶けない**「熱不可逆性」**の性質を持っています"
+        },
+        "groundingChunkIndices": [
+          19,
+          20
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8179,
+          "endIndex": 8437,
+          "text": "こんにゃく芋に含まれる食物繊維「グルコマンナン」に、アルカリ（水酸化カルシウムや灰汁）を加えて熱を加えると、分子から「アセチル基」という邪魔な突起が外れます（脱アセチル化）"
+        },
+        "groundingChunkIndices": [
+          19,
+          21
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8440,
+          "endIndex": 8575,
+          "text": "突起が取れた分子同士が強固に結びつき、網目構造を形成するため、熱湯で煮ても解けなくなります"
+        },
+        "groundingChunkIndices": [
+          19,
+          22
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8614,
+          "endIndex": 8685,
+          "text": "**97%が水**：板こんにゃくの成分の**約97%は水分**です"
+        },
+        "groundingChunkIndices": [
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8883,
+          "endIndex": 9165,
+          "text": "こんにゃくを固めるために「消石灰（水酸化カルシウム）」などのアルカリを入れるのは、単に固める糊にするためではなく、化学反応によって「熱に溶けない強固な立体構造」へと不可逆変化させるためです"
+        },
+        "groundingChunkIndices": [
+          19,
+          20
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9210,
+          "endIndex": 9366,
+          "text": "かつて（江戸時代以前）は、植物を燃やした灰にお湯を注いだ「灰汁（あく）」の上澄み液を使って固めていました"
+        },
+        "groundingChunkIndices": [
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9772,
+          "endIndex": 9869,
+          "text": "一般社団法人 日本こんにゃく協会「こんにゃくの基礎知識・製造方法」"
+        },
+        "groundingChunkIndices": [
+          24
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9872,
+          "endIndex": 9990,
+          "text": "一般社団法人 日本植物生理学会「みんなのひろば（こんにゃくの凝固反応について）」"
+        },
+        "groundingChunkIndices": [
+          20
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10850,
+          "endIndex": 10932,
+          "text": "**正解**：**第2問（たった1株だけ紅色の突然変異があった）**"
+        },
+        "groundingChunkIndices": [
+          0,
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10980,
+          "endIndex": 11237,
+          "text": "大正7年、現在の高山市丹生川町（八賀郷）で、従来作られていた青紫色の『八賀かぶ』の畑の中に、たった1株だけ鮮やかな紅色のカブが突然変異で生えているのを農家さんが発見したんです"
+        },
+        "groundingChunkIndices": [
+          0,
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11240,
+          "endIndex": 11358,
+          "text": "そのたった1株から大切に種を採って増やしたものが、現在の『飛騨紅かぶ』なんですね"
+        },
+        "groundingChunkIndices": [
+          0,
+          1
         ]
       }
     ],
     "webSearchQueries": [
-      "結露 ワセリン 台所用洗剤 界面活性剤 窓 科学",
-      "飛騨 神岡 暮らしの知恵 民具 伝統",
-      "帝国データバンク 食品主要195社 価格改定動向調査 12月 値上げ 品目数",
-      "静電気 ドアノブ 壁を触る 放電 理由 科学"
+      "切り餅 焼くと膨らむ 仕組み 水蒸気",
+      "飛騨紅かぶ 由来 歴史 突然変異 八ヶ郷",
+      "昆布 海の中 だし 出ない 理由",
+      "こんにゃく 煮ても溶けない 不可逆 ゲル 水酸化カルシウム"
     ]
   }
 }
