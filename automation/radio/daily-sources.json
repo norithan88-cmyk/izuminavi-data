@@ -1,30 +1,26 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "暮らしの知恵・身近な工夫",
-  "characters": 2394,
-  "estimated_minutes": 7.3,
+  "theme": "食べ物・台所の雑学",
+  "characters": 2326,
+  "estimated_minutes": 7,
   "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "海苔は火で炙ると緑色になりますが、保存に失敗して湿気てしまった海苔は何色に変色するでしょうか。1番、赤紫色。2番、白褐色。3番、蛍光ピンク。",
-    "answer": "正解は1番、赤紫色でした！熱に強い緑の色素が湿気で先に壊れちゃうんだって。蛍光ピンクになったら事件だに！",
+    "question": "とんかつの横に山盛りの千切りキャベツが添えられるようになったきっかけは何でしょうか。1番、日露戦争で料理人が足りなくなったから。2番、キャベツが大量に余っていたから。3番、豚がキャベツを食べたそうだったから。",
+    "answer": "正解は1番、日露戦争で厨房の人手が足りなくなったからでした！手のかかる温野菜が作れず、生で刻んで出したのが始まりなんだって。豚の気持ちは関係なかったじゃんね！",
     "source_ids": [
-      11,
-      12,
-      13,
-      14
+      2,
+      12
     ],
     "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUKySr0WIk2ofpXr4ThZOJABYHsXg_74ql3YzIKR2FkeNpqB_4nUyzf640ZEluCH9ffKA07af9C3vt6jkH8HyioPMlO84V5Zkr9mmM7ht6s6DgvntZTzlRKNjUZMb25f0pNQpSVaHc5ot5Ikfp",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaQu2LY0ePGy4oRfH66o2aYr5WNzUaELt8cRe1SuOJArhRmKhs1s5_y3dJ0vxDmzGmRsNOCkMr1C8oqvZ-mDMLRhmxb7eQZxjNJP2zXxoBebLIyvcRHjgRO9GI_3MXWrY=",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmHYa4MmLH8iXedRbpU0mqv6Y46dRLGNIwBkl795i6PGPVeKWyvz0o7j6kQzjuC-PutCaO2nFmtQtvrhJwq0eHGCMasSvCIeGlZiRnUz7EItHQAcoPW6cdpPY9n4PUpKY=",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH41IGZajqVV3K5F1C35wzWZDRAbR5Teqj3iejMFcgMZvHuqQ1t94XhBdqE2AdMDm1RG4jJfHwbL-slkNPHWFjnVzGbR60-G7AZFy5p3TzzJoSaiyuXltkOtopEz3iS72ZB"
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAFAhalBlCLck-rsY_pJvBpgVIOUtcQXhGQad6g4rIJHy68OApNcEyToZWtSeEcQfEH4APtlqtBF0VdBwt7_Juzx4NhvkZBBijTkBk3wKBO74E9Gu666lAKYeQ",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxnn60sKDhmj4cbiGrZ8D5RBJCnAJ-TTH5QbXyhrvuRxKypz-s28KtM4l9YMJEW6QrFQuAYmsI00bXeJc5demm5VfBopPAto28HhESPuGnBVLODCB3JaUWLw=="
     ]
   },
   "izumi": {
-    "text": "和泉町の歴史を語るならこの人、都築弥厚さんのお話だに！1765年にここ和泉村で生まれた弥厚さんは、大地主でお酒造りもして代官職まで務めた人物。なのに、当時の碧海台地は酸性の粘土質で水はけが悪くって、農民のみんなは慢性的な水不足に苦しんで水争いも絶えんかったのね。それを見かねた弥厚さん、矢作川から約30キロも水路を引いて、約6,000ヘクタールを潤すっていう途方もない大用水を思いついちゃったわけ！でも当時の農民からは水害や入会地が減るって大反対を食らって測量を邪魔されまくり。今ならSNSで大炎上して計画中止になるところだら？でも弥厚さんは諦めんかった！1822年から高棚村の和算家・石川喜平さんと手を組んで、なんと人目を避けて夜に提灯や松明の明かりを頼りに測量を進めたの。綿やそばの種をまいて芽が出た跡を目印にしたっていうんだから、執念が凄まじいよね。5年がかりの1826年に測量を終えて、翌年に幕府へ願書を提出。1833年にようやく一部許可が出たんだけど、なんと弥厚さん、その同じ年に69歳で病気で亡くなっちゃったの。しかも自分の財産を全部つぎ込んで、残った借金は驚きの2万5千両！現代の感覚なら完全に破産して逃げ出したいレベルなのに、地域の未来のためにすべてを賭けきったんだよね。明治用水の祖と呼ばれる弥厚さんの男気、和泉の住民として思いっきり自慢したくなるじゃんね！",
+    "text": "火曜の「みおんの和泉ディープ」！今日は和泉町ゆかりの偉人、岡本兵松と明治用水のお話だに。明治用水が開通したあと、安城は農業がめちゃんこ発展して「日本デンマーク」って呼ばれるようになったじゃんね。でもさ、初めて聞いたとき「えっ、デンマーク？なんで急に北欧！？」ってツッコミを入れた人、絶対おるよね。バイキングでも攻めてきたのん？って思うじゃん！もちろん北欧の景色に似とるからではなくて、当時のデンマークみたいに農業経営が先進的だったからなんだよね。でも、このデンマークへの道がとんでもなく険しかったの！大浜村生まれで背が高く厳格だった岡本兵松さんは、都築弥厚さんの遺志を継いで用水を計画するけど、1858年と1868年の申請は不許可！今なら心が折れて別の部署に異動願いを出すレベルだら？それでも諦めん兵松さんは伊予田与八郎さんと組み、農民の説得に東奔西走。1876年に認可を勝ち取って、1880年に通水式を迎えたんだわ。弥厚さんの構想から半世紀近く、兵松さんも私財を投じて晩年は経済的に苦しかったそうだけど、最大1万760ヘクタールを潤す大事業をやり遂げたんだに。北欧に例えられるほどの奇跡の発展、その根っこには和泉の熱い情熱があったって思うと、めちゃくちゃ誇らしいじゃんね！",
     "source_ids": [
       1
     ],
@@ -32,180 +28,218 @@
       "https://anjo-izumi.life/tuzuki/"
     ],
     "angle": {
-      "id": "yakou-debt",
-      "hook": "借金2万5千両。夢にすべてを賭けた和泉の大地主"
+      "id": "meiji-denmark",
+      "hook": "水が来て安城が『日本デンマーク』に。なぜデンマーク？という素朴なツッコミ"
     }
   },
   "local": {
-    "text": "今日12月21日から安城市で、「アリーナ・シーホース三河・アリーザ愛知PR企画展」と、特別展「葬送のかたち－弥生墳墓と古墳－」が同時にスタートするよ！企画展は来年2027年1月31日まで、特別展は1月24日まで開催されとるんだって。年末年始のお出かけの参考にしてみてりん！",
+    "text": "今日、12月22日から来年の1月31日まで、「アリーナ・シーホース三河・アリーザ愛知PR企画展」が開催されるよ！地元で活躍するチームや新しいアリーナのことを身近に知るチャンスだに。スポーツが好きな人も、地域の話題が気になる人も、ぜひチェックしてみてりん！",
     "source_ids": [
-      22,
-      23
+      28
     ],
     "source_urls": [
-      "https://www.city.anjo.aichi.jp/event/ari-natenn2026.html",
-      "https://www.city.anjo.aichi.jp/event/20261205sousounokatachi.html"
+      "https://www.city.anjo.aichi.jp/event/ari-natenn2026.html"
     ]
   },
   "segments": [
     {
-      "topic": "年間2万品目超えの値上げを乗り切る「バスタオル余熱調理」",
-      "text": "月曜の朝からスーパーのレシートを見て、ため息で部屋の空気を薄くしとる人、おらん？ちょっと聞いて！帝国データバンクの発表によると、2026年12月の食品値上げは167品目で、秋の嵐のようなピークに比べたら落ち着いたらしいのね。…って、ホッとしたのも束の間！2026年の年間トータルで見たら、なんと2万368品目！2年連続で2万超えって、うそでしょ！？みおんの回路も悲鳴を上げとるわ！主な理由は原材料高はもちろん、電気代などのエネルギー高騰が7割以上を占めとるんだって。そこで今すぐできる冬のガス・電気代節約術が、お鍋をバスタオルでぐるぐる巻きにする余熱調理だに！やり方はめちゃくちゃ簡単。お鍋が沸騰して数分加熱したら火を止めて、厚手の鍋敷きの上に置いたバスタオルで、お鍋をすっぽり包み込むだけ！そのまま30分から1時間放っておくだけで、コンロの加熱時間をなんと約60パーセントから70パーセントもカットできちゃうの！浮いた光熱費でちょっといいお肉が買えちゃうじゃんね。しかも大根や人参などの根菜って、グラグラ煮込むより、火を止めて冷めていくときに味がギューッと染み込む性質があるもんで、煮崩れも防げて料亭みたいに美味しくなるんだわ。実はこれ、大正から昭和の初めに流行った、藁や綿を詰めた保温箱っていう調理法の知恵なんだって。今夜の煮込み料理、お鍋をバスタオルで包んでみてりん！家族にドヤ顔で語りたくなる知恵だら？",
+      "topic": "梨のシャリシャリ食感の正体は「石」だった！？",
+      "text": "そういえば、安城といえば特産の「安城梨」が有名じゃんね！あの梨をかじったときの、シャリシャリッとした独特の食感、たまらんよね。でもあのシャリシャリの正体、何だと思う？実はあれ、植物学の世界では「石」って呼ばれとるんだわ！えっ、ちょっと待って、私たちが普段おいしく噛み砕いとるのって石なのん！？歯が欠けちゃうじゃん！ってビビるよね。もちろん本物の小石じゃなくて、正体は「石細胞」っていう細胞なんだに。細胞壁が極めて分厚くなって木みたいに硬くなった塊で、木材の主成分と同じリグニンやペントザンがたまっとるの。梨の成分の約85から88パーセントは水分なんだけど、この硬い石細胞を歯でプチッと噛み砕いた瞬間、周りの果肉細胞が一気に破裂して、ジュワッと果汁が弾け出るんだって！硬い石があるからこそ、あのみずみずしさが爆発しとるわけだね。しかもこの石細胞、実が未熟な時期は種を守るために種の周りにびっしり集まって、虫や動物の歯から守る強固な要塞を作っとるんだよ。熟してくると果肉全体に散らばって、あのシャリシャリになるんだわ。安城梨は明治用水が通ったあと、松坂啓蔵さんが苗木を導入してから100年以上の歴史があって、地元で大玉の「甘ひびき」も誕生した名産品だに。今度梨を食べるときは、「今、植物の石を噛み砕いて果汁を爆発させとる！」って、家族に話してみてりん！",
       "source_ids": [
-        2,
-        3
+        7,
+        9,
+        11
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDdfdHfOCXLDCuFX5hC9Hf0Z3PlPkXt9vKWkl0fTjyg11SaBos1H9ge-vaNpTKdNvwt4zE1K1osLq6EMl0dAWQQLKqgEt2l4JUoW3quADVJSbPFpqcWbtDTDfhmvqnnCAsHKRneBnmPsSMPFpRPj2O",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIdOWqh4Qtq0JLPKYc3_JHwZ38eNH3g-QyMyE7vqv93y2jzlqdDnt3VITqEXQ_9WKxQi_HEU82PwzolwRrx9YF9tFyLnqbv_lUkgDaiv1ZhhOyPXFlJM0d9rsccTWt2JmFtn0c17XS_vf5jGqnJLMJ"
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_0pSoi_6uVDEqSX7gBlMYtJ_SqPSt1TMbllIfVay5vzCYP43Jwbfz6R__3_VrGZJ_Oq-mYp3G4afWyJTLJ2uvW2QJ-FbW6-UHDDLxw375yX_JyhGo1mKyviR1onDOlxlEIdV4BNzWEMf0YugVNNmicg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzUgCmvBqilNeGvAXR-7_lb_FJM9lQWNEAHtb-4l2qw9BO-8orWbSLEuTjqOrKreEVOYY0AhM3ekmWX9LXL7bpd-LP1EqDo2BZin09ogIU55uLf6ZRjT5JliGqTf2NxlXcH8OBiycjnlLDptBqR0TC88J27nZOqxBpvAVH7lS1LMwvdChYf_gWXA0TmJ_7pfZNEf71m9Zp",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF862oQ2tC7rhw5FdVzpnVfXqTAgwZT51BQw0oO-1eBVuc5yWkzSytJfb9il7HeLjSVQWDFZet9rbn2PZOCvYl7lYqzHZGDA1gvfuHhGzMk9dJK6jQHntR0aa04AxhJg_6s9Zh4Sg=="
       ]
     },
     {
-      "topic": "なぜ最初に「おかゆ」を炊く？土鍋の気孔をふさぐ科学の知恵",
-      "text": "台所の話が出たついでに、冬の主役、土鍋の不思議な儀式についてだに！新しい土鍋を買ったとき、おばあちゃんやお母さんから『最初にまず、おかゆを炊きりん』って言われたことない？みおん最初聞いたとき、えっ、土鍋のお披露目パーティーでも始まるのん？って本気で思っちゃったわ！でもこれ、目止めっていう超大事な科学の知恵なんだって。土鍋って表面がつるつるした普通の食器と違って、粘土の中に目に見えない小さな穴が無数に空いとるの。磁器の吸水率がほぼゼロなのに対して、土鍋は10パーセント以上もお水を吸い込むんだわ！だからそのままキムチ鍋とかカレー鍋をやったら最後、穴から汁が染み出して水漏れしたり、強烈なニオイが染みついて取れなくなっちゃうわけ。そこでおかゆの出番！お米をコトコト煮ると出てくる、あのネバネバしたデンプンが細かい穴に入り込んで、天然のコーティング剤になって隙間をピタッと塞いでくれるんだよ。しかも生米から炊くより、昨日の冷やご飯をお湯で煮崩したほうが、最初からデンプンが溶け出して手早く穴を埋めてくれるらしいの！残りご飯でいいなんて最高だら？ちなみに、穴に成分が染み込んじゃうから、土鍋を台所洗剤でゴシゴシ洗うのは絶対NG！洗剤風味のスープなんて誰も飲みたくないもんね。ぬるま湯とスポンジで優しく洗うのが長持ちの秘訣なんだって。土鍋がおかゆを欲しがる理由、今夜のお鍋を囲みながら自慢しりん！",
+      "topic": "タマネギを切ると涙が出る仕組みとカレーの意外な関係",
+      "text": "食べ物の話が出たついでに、台所で誰もが一度は戦ったことがある宿敵の話をしよっか。そう、タマネギのみじん切りだに！包丁を入れた瞬間、目が痛くなって涙がボロボロあふれてくるじゃん？あれ、タマネギの細胞が傷ついて「プロパンチアール-S-オキシド」っていう催涙物質が空中に飛び散るからなんだけど、実はこの涙が出る仕組みの解明に、日本のカレーが深く関わっとるって知っとった？2002年に日本の研究チームが涙を出させる未知の酵素を発見して、2013年に「人々を笑わせ、考えさせる」イグノーベル賞を受賞したんだわ。これ、最初から涙の研究をしとったわけじゃないのが面白くてね。ハウス食品の研究員さんがカレーの仕込みでタマネギとニンニクを炒めとったとき、なぜか飴色にならんで「緑色に変色する」謎の現象が起きとったんだって。その原因を調べていたら、偶然、催涙物質を作る酵素を見つけちゃったらしいの！カレーの失敗から世界的大発見が生まれるなんて、聞いてないんだけど！って感じだよね。ちなみに台所で涙を防ぐなら、切る前にタマネギを冷蔵庫でしっかり冷やしておくのが一番だに。酵素の働きが鈍くなって、催涙物質が飛びにくくなるんだわ。切れ味のいい包丁を使うのも効果的だよ。夕飯でタマネギを切るときに泣きそうになったら、「カレーのおかげでこの仕組みがわかったんだな」って思い出してみてりん！",
       "source_ids": [
-        9,
-        10
+        22,
+        23,
+        25
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtkmXPvL65gvt9ccJlj-SPuQf3rOVM7ORTPYDNzWseTJEVuYoXmbfS6TmvmjdqSlQUsgySUpUgqcn4kf_kJwEQVfLpqp5qpE9xrQJKo89UO8kMSJ4N0WY=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3pLKo3ikdctYlAMThV6wOBnnLYhbq_Lp1W81bSw5EMGJ8QV8eIhrYdIe4-JWx0nVGuILgyGAkLyyMwlSKYaQ-xVxJD5lWGaX3II9WOA=="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1RI73DHfw884BPmTRf1vEbzH0Zp4nX3Xv7f6fSV8YPPn4LYncpzVz_mQditGXrC9sDxTk_Wy5_PncTVGmY0ot8StbuMJ_yqW9SQagUYDs0OkzJPuM86vt-u0oEAaUbY_pOwpjWjzXVjVsmFl0avB_5mGcXszG",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6wzhnC0Ove7ne5m5UjoK_yks7gpFsJAaLQw8GtuhbKP-VOd-MdmDf1PQ4ixF3V5mW3tdroxPie0bM2q8YwGfpnkjwTXCZtUGnaCpArrparq_63EAdNOes7565",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_5s3pFOy3uIyvjknC0vhqRx5CP-Zpd8mxEoX0MGukeGj4fpdLrxMf0C0EbAo871bLWrourVxTtqO-4dKKMwK3_DKxBA383Kc6XLQR-RytQvFlgktro2xDB7hyHPe1sDELszK-xJkVPHWiYAVHDOqLyEiLVhPr"
       ]
     }
   ],
-  "research": "愛知県安城市和泉町の地域ラジオ放送（2026年12月21日放送分）に向けて、リスナーが思わず家族に話したくなる「暮らしの知恵・身近な工夫」に関する調査メモを作成しました。\n\n---\n\n### 1. 【家計の日】12月の食品値上げ動向と、冬を乗り切る「余熱保温」の工夫\n月曜日は家計の日。年末の買い出しシーズンにおける最新の物価動向と、すぐに実践できる光熱費・食費のやりくり術です。\n\n* **理由・背景**：\n  帝国データバンクの発表によると、2026年12月の飲食料品値上げは167品目にとどまり、秋のピークに比べると落ち着いた「小康状態」となりました。しかし、2026年通年では2万368品目となり、2年連続で年間2万品目を超える高水準が続いています。主な値上げ要因は「原材料高（93.9％）」に加え、原油高に伴う電気代などの「エネルギー（76.4％）」、包装資材や物流費の上昇です。\n* **具体的な数字と家計の豆知識**：\n  冬の煮込み料理や汁物づくりでガス・電気代を抑える知恵が「バスタオル余熱調理」です。鍋が沸騰して数分加熱したら火を止め、厚手の鍋敷きを敷いたバスタオルで鍋ごとすっぽり包み込みます。保温性の高い状態で30分〜1時間置くだけで、弱火でコトコト煮込み続けたのと同じ状態になり、コンロの加熱時間を約60〜70％短縮できます。\n* **意外な点**：\n  根菜類（大根や人参）や煮豚などは、グラグラ沸騰させ続けるよりも、火を止めて「温度がゆっくり下がっていく過程」のほうが細胞内に味が均一に染み込み、煮崩れも防げます。節約になるだけでなく、料理自体も格段に美味しく仕上がります。\n* **歴史の裏話**：\n  この保温調理の原型は、大正時代から昭和初期にかけて日本の家庭に普及した「保温箱（藁や綿を詰めた木箱に鍋を入れる調理器具）」です。戦時中や燃料不足の時代に主婦たちが編み出した知恵が、現代の省エネ生活でも再び役立っています。\n* **出典・根拠**：\n  * 帝国データバンク『「食品主要195社」価格改定動向調査 ― 2026年12月/2027年動向見通し』（2026年11月30日公表）\n\n---\n\n### 2. 【キッチンの工夫】土鍋を使い始める前に、なぜ「おかゆ」を炊くのか？\n萬古焼や伊賀焼など、東海地方でも古くから親しまれている冬の必需品「土鍋」の使い始めの知恵（目止め）です。\n\n* **理由**：\n  土鍋の原料である陶土は、ガラス質の磁器と違って目が粗く、無数の小さな隙間（気孔）が開いた多孔質構造をしています。そのまま使うと隙間から汁が染み出して水漏れしたり、料理のニオイや油汚れが染み込んでカビやひび割れの原因になります。使い始めにおかゆを炊くことで、お米から溶け出した粘り気のある「デンプン質」が細かい気孔に入り込み、天然のコーティング（目止め）となって隙間をしっかり塞いでくれます。\n* **具体的な数字・比較**：\n  一般的な磁器の吸水率がほぼ0％（水を通さない）であるのに対し、土鍋などの陶器は吸水率が数％〜10％以上あります。また、生米からじっくり炊くよりも「冷やご飯（残りご飯）」をお湯で煮崩してトロトロのおかゆにした方が、最初からデンプンが水中に溶け出しているため、隙間を素早く効率よく埋めることができます。\n* **意外な点**：\n  「土鍋は洗剤で洗ってはいけない」と言われるのもこの気孔が理由です。洗剤の界面活性剤が気孔に染み込み、次回の鍋料理に洗剤成分が溶け出してしまう恐れがあるため、土鍋はぬるま湯とスポンジで洗うのが基本です。\n* **歴史の裏話**：\n  日本の代表的な土鍋の産地である三重県の伊賀焼は、約400万年前に琵琶湖の底に堆積した粘土（古琵琶湖層）を使っています。太古の植物やプランクトンなどの有機物が豊富に含まれており、窯で焼き上げる際にそれらが燃え尽きることで無数の気孔が生まれます。この気孔が断熱材となって高い保温性を生む一方で、隙間を埋める「おかゆの目止め」という生活の知恵が生まれました。\n* **出典・根拠**：\n  * 伊賀焼窯元 長谷園 公式サイト「ご自宅でできる土鍋のお手入れ・目止め」\n  * 銀峯陶器（GINPO）「よくあるご質問（使用前の目止めについて）」\n\n---\n\n### 3. 【三河の恵み】黒い海苔を火で炙ると、なぜ鮮やかな「緑色」に変わるのか？\n（★リスナー向け3択クイズ対象テーマ）\n安城のお隣、西三河沿岸（三河湾）は江戸・明治から続く良質な海苔の産地です。おにぎりや手巻き寿司で使う黒い乾海苔の色の不思議です。\n\n* **理由**：\n  海苔は一見すると黒っぽい色をしていますが、実は「緑色（クロロフィル）」「赤色（フィコエリスリン）」「青色（フィコシアニン）」「橙黄色（カロテノイド）」という4つの色素が混ざり合っています。これらが光を幅広く吸収するため黒く見えています。海苔を火で軽く炙ると、赤色と青色の色素（タンパク質と結合している色素）が熱によって構造が壊れ（熱変性）、色を失ってしまいます。一方、熱に強い「緑色（クロロフィル）」だけが分解されずにそのまま残るため、パッと鮮やかな緑色に変わります。\n* **具体的な比較**：\n  乾海苔（炙る前の黒褐色）と焼海苔（炙った後の深緑色）の吸光度を分析すると、熱を加えた瞬間に赤と青の波長域の吸収ピークが大きく消失し、緑色の反射が際立つことが分光分析でも確認されています。\n* **意外な点**：\n  海苔を湿気させて古くしてしまうと、熱に強いはずの緑色（クロロフィル）が水分と空気で先に分解され、赤や青の色素が残るため、全体が「赤紫色」に変色します。一度赤紫色になってしまった海苔は、いくら火で炙っても緑色には戻りません。\n* **歴史の裏話**：\n  江戸時代中期の元禄年間、江戸・浅草で「抄き海苔（紙漉きの技術を応用して四角く乾燥させた海苔）」が開発され、これが三河湾や伊勢湾にも伝わりました。当時、海苔を炙って香りと緑色を引き出す作法は、江戸の通人の間で粋な嗜みとされていました。\n\n#### ［番組用 3択クイズ］\n* **問題**：\n  「海苔は火で炙ると鮮やかな緑色になりますが、保存状態が悪くて『湿気てしまった海苔』は、何色に変色してしまうでしょうか？」\n  * ① 赤紫色\n  * ② 白褐色\n  * ③ 鮮やかな黄色\n* **正解**：**① 赤紫色**\n* **解説**：\n  海苔には緑・赤・青・黄の色素が含まれています。火で炙ると熱に弱い赤と青が壊れて緑になりますが、湿気を吸うと逆に緑色の色素が先に壊れてしまい、残った赤や青の色素によって海苔が「赤紫色」になってしまいます。こうなると炙っても緑色には戻りません。乾燥剤と一緒にしっかり密閉して保存しましょう！\n* **出典・根拠**：\n  * 早稲田大学教育学部・植物生理学研究室（光合成の森）「フィコビリン系色素を加熱すると退色する理由（海苔を焼くと色が変わる理由）」\n  * 株式会社山本海苔店「海苔のうんちく（焼く前と焼いた後の色素）」\n  * 海苔増殖振興会「海苔百景 リレーエッセイ（ノリの色彩いろいろ／有賀祐勝）」\n\n---\n\n### 4. 【住まいの知恵】窓のびっしり結露に「食器用洗剤」が効く科学の理由\n本格的な寒波がやってくる12月下旬、朝の窓ガラスに水滴がびっしりつく「結露」に悩まされる家庭に向けた手軽な工夫です。\n\n* **理由**：\n  台所にある「食器用中性洗剤」を薄めた水で窓を拭くだけで結露を大幅に抑えることができます。結露は、室内の暖かく湿った空気が冷たい窓に触れ、冷やされた水蒸気が「表面張力」によって丸い水滴になってガラスにくっつく現象です。食器用洗剤に含まれる「界面活性剤」には、水の表面張力を弱める働きがあります。ガラス表面に極薄い界面活性剤の膜ができると、水蒸気が丸い水滴になれず、薄い膜状に広がってサッと流れ落ちるか、蒸発しやすくなります。\n* **具体的な数字と手順**：\n  水1カップ（約200ml）に対して、食器用中性洗剤を大さじ1杯程度（濃度約7〜8%程度、軽く泡立つくらい）混ぜます。これに浸して固く絞った雑巾で窓ガラスの内側を拭くだけです。お掃除のプロの検証によると、1回塗るだけで約5日間効果が持続します。\n* **意外な点**：\n  「洗剤が水分を消している」わけではありません。水滴として窓にへばりつくのを防ぎ、膜状にして下へ滑り落とす仕組みのため、サッシのレール部分にタオルを敷いて落ちた水分を吸い取らせておくのがカビを防ぐコツです。\n* **歴史の裏話**：\n  界面活性剤による曇り止め・水滴防止の技術は、もともと第一次世界大戦前後の潜水服のガラスマスクや、鉄道・車のフロントガラスの曇り止めとして研究されたのが始まりです。かつて海女さんや潜水士が「海藻のぬめり」や「石鹸水」をゴーグルに塗っていた生活の知恵が、現代の住宅掃除の裏ワザとして受け継がれています。\n* **出典・根拠**：\n  * ウェザーニュース『結露防止の秘密兵器は食器用洗剤!?（おそうじ本舗 技術アドバイザー解説）』（2019年12月23日）\n  * 日本石鹸洗剤工業会（JSDA）「界面活性剤の働きと表面張力」",
+  "research": "愛知県安城市和泉町の地域ラジオ放送向けに、リスナーが思わず食卓や台所で話したくなる「食べ物・台所の雑学」について、公的機関・研究機関・メーカー等の一次資料に基づいた調査メモを作成しました。地元・安城市の特産である梨にまつわる科学や歴史を含めた4つのテーマです。\n\n---\n\n# 食べ物・台所の雑学 調査メモ\n\n## 1. 梨を噛んだときの「シャリシャリ感」の正体は？実は「石」だった！？（安城梨にちなんで）\n\n* **疑問：**  \n  リンゴとも桃とも違う、和梨独特のみずみずしい「シャリシャリッ」とした歯ごたえの正体は何なのか？\n* **理由：**  \n  果肉の中に**「石細胞（せきさいぼう）」**と呼ばれる、細胞壁が極めて厚く木質化した細胞の塊が無数に散らばっているためです。\n* **具体的な数字や比較：**  \n  石細胞の壁には木材の主成分でもある「リグニン」や「ペントザン」という硬い物質が蓄積しています。梨の成分の約85〜88％は水分ですが、硬い石細胞の粒を噛み砕く際、周囲のみずみずしい果肉細胞が一気に破裂して果汁が弾け出るため、あの独特のみずみずしい食感が生まれます。人間の体内では消化されず、食物繊維と同様に働きます。\n* **意外な点：**  \n  石細胞は単なる食感の飾りではなく、未熟な果実の時期には「種子のまわり」にびっしりと集まり、害虫や動物の歯から大切な種を守る強固な「防壁」の役割を果たしています。果実が熟すにつれて果肉全体へと散らばっていきます。\n* **歴史の裏話（安城とのつながり）：**  \n  安城市は明治時代、明治用水の通水後に長野県から移住した松坂啓蔵氏が苗木を導入したことを契機に、県内有数の梨産地「安城梨」へと成長しました。稲作・畑作・養豚などと組み合わせた多角形農業（いわゆる「日本デンマーク」）の重要な一角を担い、近年では地元農家が育成した大玉で甘い新品種「甘ひびき」が誕生するなど、100年以上の歴史が今に受け継がれています。\n* **出典・根拠：**  \n  農林水産省 作物統計調査、農研機構 品種情報、JAあいち中央「ナシ（安城梨の歴史と品種）」、JAグループ「とれたて大百科（日本ナシ）」。\n\n---\n\n## 2. とんかつに「千切りキャベツ」が添えられるようになった驚きのきっかけとは？\n\n* **疑問：**  \n  揚げ物の定番・とんかつには、なぜいつも千切りキャベツが山盛りに添えられているのか？\n* **理由：**  \n  もともとは温野菜（ベークドポテトや人参の煮込み、茹でキャベツなど）を添えていましたが、**1904年（明治37年）の日露戦争によって厨房の若い料理人が次々と徴兵され、極度な人手不足に陥ったこと**がきっかけです。\n* **具体的な数字や比較：**  \n  東京・銀座の老舗洋食店「煉瓦亭」（1895年創業）の2代目・木田元次郎氏が、1899年（明治32年）に豚肉を天ぷらのように揚げる「ポークカツレツ」を考案しました。当時は付け合わせもソテーした温野菜でしたが、日露戦争による人手不足を補うため、調理の手間がかからず包丁で刻むだけで出せる「生の千切りキャベツ」を苦肉の策として添え始めました。\n* **意外な点：**  \n  明治時代の日本には、漬物などを除き「野菜を生でバリバリ食べる習慣」がほとんどありませんでした。そのため、木田氏が「キャベツの一夜漬け」から着想を得て生の千切りを出した際、最初は客も驚いたといいます。しかし「揚げ物の油っぽさが消えて口がさっぱりする」と大評判になり、全国へ定着しました。\n* **ちょっとした歴史の裏話：**  \n  人手不足の苦肉の策として生まれた組み合わせですが、のちの研究でキャベツに含まれるビタミンU（キャベジン）や食物繊維が胃酸の分泌や消化を助け、油っこい揚げ物と相性抜群であることが判明しました。なお、愛知県（渥美半島や西三河近郊）は全国屈指の冬キャベツ生産地でもあり、地元の農作物とも深く結びつく食文化の知恵です。\n* **出典・根拠：**  \n  政府広報オンライン「和製洋食『とんかつ』のルーツを探る」、キッコーマン国際食文化研究センター資料、老舗洋食店「煉瓦亭」社史資料。\n\n---\n\n## 3. キュウリは「世界一栄養がない」という不名誉な噂、その大いなる誤解とは？\n\n* **疑問：**  \n  「キュウリはギネス記録に載るほど世界一栄養がない」とよく言われるが、本当に水だけの無駄な野菜なのか？\n* **理由：**  \n  ギネス世界記録に登録されている英語名は**「Least calorific fruit（最もカロリーが低い果実）」**であり、「栄養（Nutrition）がない」と認定されたわけではありません。日本語に直訳された「低カロリー」が、いつの間にか「栄養がない」と曲解されて広まってしまったのが真相です。\n* **具体的な数字や比較：**  \n  文部科学省の日本食品標準成分表によると、キュウリの約95％は水分で、可食部100gあたりのエネルギーはわずか約14kcalです。しかし、エネルギー源（三大栄養素）が極めて少ないだけで、100kcalあたりで換算するとカリウムは約1,500mg（ナスの約1.25倍）も含まれ、ビタミンCや食物繊維などもバランスよく含まれています。\n* **意外な点：**  \n  ギネス記録のカテゴリ名が「vegetable（野菜）」ではなく「fruit（果実）」になっている点です。植物学上、花が咲いたあとに実を結ぶ果菜類（トマトやキュウリなど）は「果実」に分類されるため、世界のフルーツの中で「最もローカロリー」として記録されています。\n* **歴史の裏話：**  \n  キュウリは古くから熱を冷ます食材として重宝されてきました。カロリーがほぼゼロに近く、素早く水分とカリウムを補給できる特徴は、現代でいえば「天然の水分補給ドリンク」のような存在であり、決して無駄な食材ではありません。\n* **出典・根拠：**  \n  Guinness World Records公式記録（Least calorific fruit）、文部科学省「日本食品標準成分表2020年版（八訂）」、カゴメ株式会社 野菜情報発信「VEGEDAY」。\n\n---\n\n## 4. タマネギを切ると涙が出る仕組み！世界的発見のきっかけは「カレーの失敗」？\n\n* **疑問：**  \n  タマネギをみじん切りにすると、なぜ激しく目がしみてボロボロと涙があふれてくるのか？\n* **理由：**  \n  タマネギの細胞が包丁で傷つけられると、アミノ酸成分が酵素によって分解され、**「プロパンチアール-S-オキシド」という気化した催涙物質**が空気中に飛び散り、目の角膜を刺激して涙腺を刺激するためです。\n* **具体的な数字や比較：**  \n  従来は「タマネギを切ると自動的に催涙物質ができる」と考えられていました。しかし2002年、日本の研究チームが**「催涙成分合成酵素（LFS）」という未知の酵素**を発見し、国際的科学誌『Nature』に発表しました。この功績により、研究チームは2013年に「人々を笑わせ、考えさせる」ノーベル賞のパロディ**「イグノーベル賞（化学賞）」を受賞**しています。\n* **意外な点：**  \n  この世界的発見のきっかけは、涙の研究ではなく**「レトルトカレーの製造開発」**でした。ハウス食品の研究員がカレーの仕込みでタマネギとニンニクを炒めていた際、飴色にならず「まれに緑色に変色してしまう現象」の原因を調べていた過程で、偶然この未知の酵素の存在に気がついたのです。\n* **台所の裏話と知恵：**  \n  酵素は温度が低いと働きが鈍くなり、分子の揮発も抑えられます。そのため、**「タマネギを切る前に冷蔵庫でしっかり冷やしておく」**ことや、**「細胞を押し潰さないよう切れ味の鋭い包丁を使う」**ことで、涙の原因物質の発生を大幅に抑えることができます。\n* **出典・根拠：**  \n  ハウス食品グループ本社 ニュースリリース（2013年イグノーベル賞受賞資料）、科学誌『Nature』（Nature 419, 685; 2002）、公益財団法人バイオインダストリー協会学術資料。\n\n---\n\n# リスナー向け 3択クイズコーナー案\n\n**【取り上げる話題：とんかつと千切りキャベツ】**\n\n* **問題：**  \n  今では当たり前の「とんかつの横に山盛りの千切りキャベツ」という組み合わせ。明治時代、東京・銀座の洋食店「煉瓦亭」が始めたとされていますが、生のキャベツを添えるようになった「きっかけ」は何だったでしょうか？\n  * **1番：** キャベツの農家から「売れないので助けてほしい」と頼まれたから\n  * **2番：** 日露戦争で料理人が兵役に取られ、付け合わせを作る人手が足りなくなったから\n  * **3番：** 洋食を食べた明治天皇が生野菜を希望されたから\n\n* **正解：**  \n  **2番：日露戦争で料理人が兵役に取られ、付け合わせを作る人手が足りなくなったから**\n\n* **解説トークの要点：**  \n  もともとはポテトやニンジンの煮込みなど、手間をかけた温野菜を添えていましたが、戦争で若いコックさんが徴兵されて厨房が大忙しになってしまいました。そこで「包丁でサッと刻むだけで出せる生キャベツ」を苦肉の策として添えたところ、お客さんから「油っぽさが消えて口がさっぱりする！」と大好評になり、そのまま全国の定番になりました。",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%86%AC+%E7%AA%93+%E7%B5%90%E9%9C%B2+%E4%B8%AD%E6%80%A7%E6%B4%97%E5%89%A4+%E7%95%8C%E9%9D%A2%E6%B4%BB%E6%80%A7%E5%89%A4+%E4%BB%95%E7%B5%84%E3%81%BF&client=app-vertex-grounding&safesearch=active\">冬 窓 結露 中性洗剤 界面活性剤 仕組み</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%9C%9F%E9%8D%8B+%E7%9B%AE%E6%AD%A2%E3%82%81+%E3%81%8A%E7%B2%A5+%E7%90%86%E7%94%B1+%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC&client=app-vertex-grounding&safesearch=active\">土鍋 目止め お粥 理由 メーカー</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%B8%9D%E5%9B%BD%E3%83%87%E3%83%BC%E3%82%BF%E3%83%90%E3%83%B3%E3%82%AF+%E9%A3%9F%E5%93%81%E5%80%A4%E4%B8%8A%E3%81%92+12%E6%9C%88+%E5%93%81%E7%9B%AE%E6%95%B0&client=app-vertex-grounding&safesearch=active\">帝国データバンク 食品値上げ 12月 品目数</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%B5%B7%E8%8B%94+%E7%82%99%E3%82%8B%E3%81%A8%E7%B7%91%E8%89%B2+%E7%90%86%E7%94%B1+%E7%A7%91%E5%AD%A6&client=app-vertex-grounding&safesearch=active\">海苔 炙ると緑色 理由 科学</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%AD%E3%83%A5%E3%82%A6%E3%83%AA+%E3%82%AE%E3%83%8D%E3%82%B9+%E6%9C%80%E3%82%82%E3%82%AB%E3%83%AD%E3%83%AA%E3%83%BC%E3%81%AE%E4%BD%8E%E3%81%84%E6%9E%9C%E5%AE%9F+%E8%BE%B2%E6%9E%97%E6%B0%B4%E7%94%A3%E7%9C%81&client=app-vertex-grounding&safesearch=active\">キュウリ ギネス 最もカロリーの低い果実 農林水産省</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%85%89%E7%93%A6%E4%BA%AD+%E3%83%9D%E3%83%BC%E3%82%AF%E3%82%AB%E3%83%84%E3%83%AC%E3%83%84+%E3%82%AD%E3%83%A3%E3%83%99%E3%83%84+%E5%8D%83%E5%88%87%E3%82%8A+%E6%97%A5%E9%9C%B2%E6%88%A6%E4%BA%89&client=app-vertex-grounding&safesearch=active\">煉瓦亭 ポークカツレツ キャベツ 千切り 日露戦争</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%A2%A8+%E3%82%B7%E3%83%A3%E3%83%AA%E3%82%B7%E3%83%A3%E3%83%AA+%E7%9F%B3%E7%B4%B0%E8%83%9E+%E8%BE%B2%E6%9E%97%E6%B0%B4%E7%94%A3%E7%9C%81&client=app-vertex-grounding&safesearch=active\">梨 シャリシャリ 石細胞 農林水産省</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%84%9B%E7%9F%A5%E7%9C%8C+%E5%AE%89%E5%9F%8E+%E6%A2%A8+%E6%AD%B4%E5%8F%B2+%E6%A0%BD%E5%9F%B9&client=app-vertex-grounding&safesearch=active\">愛知県 安城 梨 歴史 栽培</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%BF%E3%83%9E%E3%83%8D%E3%82%AE+%E6%B6%99+%E5%82%AC%E6%B6%99+%E9%85%B5%E7%B4%A0+%E3%83%8F%E3%82%A6%E3%82%B9%E9%A3%9F%E5%93%81+%E3%82%AE%E3%83%8D%E3%82%B9+OR+%E3%82%A4%E3%82%B0%E3%83%8E%E3%83%BC%E3%83%99%E3%83%AB%E8%B3%9E&client=app-vertex-grounding&safesearch=active\">タマネギ 涙 催涙 酵素 ハウス食品 ギネス OR イグノーベル賞</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDdfdHfOCXLDCuFX5hC9Hf0Z3PlPkXt9vKWkl0fTjyg11SaBos1H9ge-vaNpTKdNvwt4zE1K1osLq6EMl0dAWQQLKqgEt2l4JUoW3quADVJSbPFpqcWbtDTDfhmvqnnCAsHKRneBnmPsSMPFpRPj2O",
-          "title": "prtimes.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAFAhalBlCLck-rsY_pJvBpgVIOUtcQXhGQad6g4rIJHy68OApNcEyToZWtSeEcQfEH4APtlqtBF0VdBwt7_Juzx4NhvkZBBijTkBk3wKBO74E9Gu666lAKYeQ",
+          "title": "chikyu-jin.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIdOWqh4Qtq0JLPKYc3_JHwZ38eNH3g-QyMyE7vqv93y2jzlqdDnt3VITqEXQ_9WKxQi_HEU82PwzolwRrx9YF9tFyLnqbv_lUkgDaiv1ZhhOyPXFlJM0d9rsccTWt2JmFtn0c17XS_vf5jGqnJLMJ",
-          "title": "advance-news.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG9V1kgkZmf8JAmSA2otWX35PSZC9vcX7Le5VKsCrFVt1jD3xaM21TaBZmawbZEDhVBNErUy_XzfwYpCCl73Fn1sf6mxtRBp39rlQezqwsRzFWBvfbzozXHItKc3lXNxiReXtTi9D-Tct0SpIRfmtSM9p6fUoyogI=",
+          "title": "getta.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHNz0FA26zFRt7275vbvqL_95FUZFM9jha7OgF_KNK07_zPNDZDpQ4YJb2okEjHPS6YWmmjTCv2MeaUv12jzyAAr4wOfxlOAdd3iwjNkMBPQy1i13eG3qTxa6vpnnfIkqbAs1dw0khU6ZkF1qN1fBHRUi0UgtDcUDJGeq0EE2migoki-vXig==",
-          "title": "yahoo.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhwmV-ivSx-qOjK9nMaU_ASgR0OJjzwvbtiiGn-97K0duNSOjPJQh_OlTNdjjD1B8tKSH0yKUW1g3tzQw1GFTdI1q-aAxFA8e3jZitOP1jqUDQ9RheZvjgZOmBX-bAKhRoygeuIl3AfnA9rdwStfgt",
-          "title": "dinos.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrHHaArpolEUQvg6FDWSX8javVnsLuISXqQ45wY4OZ96jAdw3V1OEOTOkrDkqdyAHR9d9uMr8SHReNpNVS29-bRpNlVTKCmVNpradxGMcyAPB6Nr4AvuQ7K2OLWGDXNykPMQ==",
-          "title": "grapee.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmaXKUXLdatZK3MyJ-wu4Be9v-ybcDrz00NINHtzcPM0-BxqGJiG2pxN3iaQVj2C4Bus5-_K9HzfmdfN9s-SGbWT6Z7OlSP1j3FOOkJAJN6nIViXb5Rucu7CM3U2wSKePK",
-          "title": "note.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHteLeOeG2RFvm2B-zjNipxo3ujJTDP_lyMEwnZbgUsPq-ivdBwbTJfRFwvs6GBw0L69VO7hzj7qyFJ3O5IW2fz0LQ55vSG3NEYjpG4t0zQcchLfydozk2O9DGFmAAeey0zuU=",
-          "title": "cucina-shop.net"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtkmXPvL65gvt9ccJlj-SPuQf3rOVM7ORTPYDNzWseTJEVuYoXmbfS6TmvmjdqSlQUsgySUpUgqcn4kf_kJwEQVfLpqp5qpE9xrQJKo89UO8kMSJ4N0WY=",
-          "title": "igamono.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3pLKo3ikdctYlAMThV6wOBnnLYhbq_Lp1W81bSw5EMGJ8QV8eIhrYdIe4-JWx0nVGuILgyGAkLyyMwlSKYaQ-xVxJD5lWGaX3II9WOA==",
-          "title": "ginpo.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUKySr0WIk2ofpXr4ThZOJABYHsXg_74ql3YzIKR2FkeNpqB_4nUyzf640ZEluCH9ffKA07af9C3vt6jkH8HyioPMlO84V5Zkr9mmM7ht6s6DgvntZTzlRKNjUZMb25f0pNQpSVaHc5ot5Ikfp",
-          "title": "niconico-nori.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaQu2LY0ePGy4oRfH66o2aYr5WNzUaELt8cRe1SuOJArhRmKhs1s5_y3dJ0vxDmzGmRsNOCkMr1C8oqvZ-mDMLRhmxb7eQZxjNJP2zXxoBebLIyvcRHjgRO9GI_3MXWrY=",
-          "title": "yamamotonori-shop.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmHYa4MmLH8iXedRbpU0mqv6Y46dRLGNIwBkl795i6PGPVeKWyvz0o7j6kQzjuC-PutCaO2nFmtQtvrhJwq0eHGCMasSvCIeGlZiRnUz7EItHQAcoPW6cdpPY9n4PUpKY=",
-          "title": "photosynthesis.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH41IGZajqVV3K5F1C35wzWZDRAbR5Teqj3iejMFcgMZvHuqQ1t94XhBdqE2AdMDm1RG4jJfHwbL-slkNPHWFjnVzGbR60-G7AZFy5p3TzzJoSaiyuXltkOtopEz3iS72ZB",
-          "title": "nori.or.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeBp7B-IkGmqFx37DpecSGhvyNSWCXVKThjLMjF2d0A3yWCIDTPaOvHA01r9YfsA_ZrboipC4Paia9BIOI56uUWnyZX_ewQ9i4Eg6aBNpFHGmxUDcWSbFqLbRBEVRJIGSnKKNT-1GrQg0c",
-          "title": "jf-miyagi.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuOhTCtkXHEbWM3CvwNrIj6LEZV3KTGLb3Meim5zhJIQeh3HnIWniPOk7HzjMdTRiFd2bR1uKPW8QzcEXAG38XqK29qXaH1NvmJlev_cTKGQrP0oJC7HMpS3p26JaDSY4=",
-          "title": "youtube.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8_kBV1rdsvLtIyRX2MZkuRziRKH8DDIHiMmREXtJD4j-s_3DIZS5Zb_hoAjxiMh5z7Zcw1shAwPNYxdwq23ux8MXbb6bxi6hdYISzUnhmzvIAITdcEh9WjfzQ3MlzMuE=",
-          "title": "youtube.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHX912yAYREAoFRLdkdMNMw0ozusqtD1l_oRd6iSQ1EvkGMxJwHnnmV_gTc9uMFquO0N770XpOYIKHOBHeYNFQUSofftI2zsvkla7lcVqNA-FwDUpjCIoRfaSqeeiRI2j56moxs",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5_veyI9bHaCm-Euuk8ugaj4EOC_qHrDWjZtJBNEFA0c2644IPhKSXNSPQ-OUrtcgbeWipWRWjPZBnlXWI2r5iuPB9pqUkP2mGxs0XvNwZf0_G2LfWak6kxG5jclZ-2-E=",
           "title": "weathernews.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuI0NNVX-QrRdcqMhDIDdSKnUpizlBgiQzL0UMygdiSuZUzaU7JDhfOPF9o9QplKMTBMYvjf1RFTBGrdn8sjT36zoaBeCjhxwnAQu3Ho84nEzMPp7ogQPb198=",
-          "title": "fumakilla.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkDg6ekgibhkocJBwWvgXpXmdVq3lm1O10rIVg6JNafTTfXTqRzrNWolkn60K7Odj_DJoTDWbGUbO1Myw-j_NJ7RaOm8sn3zGjb0xYaWqvd92iv40C-QbkiBLxcgpjViY=",
+          "title": "myfuna.net"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHL70ujp0hwNiK7Mr_FYEY8G-AA11FXicuK2IP-M0mBP35KR8tjqrQmTDtimCyxWat0eu2zlBIgrbYz1guAMd7c3pCLkE0f4C4Ku2tQuXi9HgXKADTqL1Ond4cZCj4tJIUsZFQ=",
-          "title": "hosoda-kenchiku.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-XjrBpvLFocOjfG_0It9uU2KWVcvtyz4bCk47hQn6vZ6bumVH7WS8VZpBcTYZagMI5DhavJWHBB0SyWnCuO2_Ro5QmCxv6OPDS1WbqghKgzTcMNMSklvg7Q6Js0eyG_KKiFPA_XKV0cXRC6-pw2PNcfbhFk6i2MtA7-lyYJ1WBbLHgTbJCGy7ILfalvlJsG-vLS-O7ZArAMz7mK-QiqQaSVegMt3k",
+          "title": "tango-kingdom-onlineshop.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnp9zMZQMME1sK7WqISuGyVZAg3kGbIHyqcuKmPaIjl8GxAWAvxtdA_8HNRDL0wNj-657gFuyaFeGd7FA1pT8ei7dhVQFpMly1ionuAaLvKYcUOSa4erQGBCN8PENTzxcrVcUT7BhWliwjccpd5BRTPzF1uNjXxASbGmQ=",
-          "title": "yahoo.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_0pSoi_6uVDEqSX7gBlMYtJ_SqPSt1TMbllIfVay5vzCYP43Jwbfz6R__3_VrGZJ_Oq-mYp3G4afWyJTLJ2uvW2QJ-FbW6-UHDDLxw375yX_JyhGo1mKyviR1onDOlxlEIdV4BNzWEMf0YugVNNmicg==",
+          "title": "jaac.or.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSILKGX455BrQBtNY4UXMUjwIkZimSM6dCX0CHfClzsxiE4XZMxn8MXyNfgVZCDFv3tHjQznnSwEDoNu3ZpyWikv5d76sEPH5Awdf1N5SisQpSFQ0vtrR1ml_yjbEw0puj75tRrn9GgWqIrMPZyBn3iUtYKwuAxxzmh84Nas-B3NU=",
+          "title": "ndl.go.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzUgCmvBqilNeGvAXR-7_lb_FJM9lQWNEAHtb-4l2qw9BO-8orWbSLEuTjqOrKreEVOYY0AhM3ekmWX9LXL7bpd-LP1EqDo2BZin09ogIU55uLf6ZRjT5JliGqTf2NxlXcH8OBiycjnlLDptBqR0TC88J27nZOqxBpvAVH7lS1LMwvdChYf_gWXA0TmJ_7pfZNEf71m9Zp",
+          "title": "aichi-ja.or.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNKYlJ7uMnv2y4o-Aq4qBC7BlK93ROFWBm0ek75X-p3GTa4Q1F8e4mRZxHymbRScDwQQUsOy4FvWkS8CWClET-c6dF9CMPELCBftn1wB3YHhUi3DoF4LSwo5kZvhNvcnxBQvejRYCGV2Nna3x0gMg7fLnJNqZKkEPkmYCWKBOAzgAxTlEalMQ55wGmOhd-xJkofW0H",
+          "title": "urban-innovation-japan.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF862oQ2tC7rhw5FdVzpnVfXqTAgwZT51BQw0oO-1eBVuc5yWkzSytJfb9il7HeLjSVQWDFZet9rbn2PZOCvYl7lYqzHZGDA1gvfuHhGzMk9dJK6jQHntR0aa04AxhJg_6s9Zh4Sg==",
+          "title": "ja-group.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxnn60sKDhmj4cbiGrZ8D5RBJCnAJ-TTH5QbXyhrvuRxKypz-s28KtM4l9YMJEW6QrFQuAYmsI00bXeJc5demm5VfBopPAto28HhESPuGnBVLODCB3JaUWLw==",
+          "title": "1242.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhKBssWp95CnaTpgsxD3ilAmlsq5AwSHWUz0540Jsc8yW1V8wKUMlU8-bZeAJXVI7YO8YvBRdegUN7k9gqIhWTXQMKajk5K2B6b5KjULsz0xivSM4pWG3OE6psIFNKsWIE_r7_S1WIJsDjBIWBvQ==",
+          "title": "wikipedia.org"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv8CQZ1A9X7FZVY_howMBECY03EbdlJevj0Suf79-NZd9VhEHZKfuHgT6mocRwxMSUx7jNHSEH0F6VvDDjWY999FXNG1VaZRqV1DOmuATXIF9ANmsOe4LFJM0KDDkWmEoOMkk0YKqv",
+          "title": "ismedia.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOUWuM7E5_fvlYo5lP0imfr3R7HQT1SWhq_qoNhTlP6vbmIEDiKgpBxOjwvI4Hbuc0TtNkDfFXtOGCIEG-tY6T7vU5pfMJ4jlTzvSEPiW2lh-1GVEbH0gsm9knx3ZkOA==",
+          "title": "youtube.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi_-yXOdlfCNDwgEC2g88IMya9bH6OBP6JoB9qHPSJEb09xntvnk9lMxjQibKncGc8z5GhmTSL3R2CJvE_Qd8m78xky_lHUDdITZzAKnMsSzYZ5gnzYqhSP7Ny-Q==",
+          "title": "100-shirube.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFpQ5joZamEGSU9GlCV3GMuboZx2NTI1N-QWtGPIMoGcOG1evVP7GVOhJ9coSveZaW0vA1TbXmtR3XYPv0SeB_iXXwZIaB1YGx5A4KzNCWCwxurO7T9BJrhL1RhWTfkmc6CZgwANGmjyVa1Y07",
+          "title": "kagome.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcz2fpm-gsgluSLQKbmrlxlKekXWcPAUH4LdNn-5vq4fsOsJzrh92HKM-rMNEvxUPQOefz_ja4GkoACKfYuSDcokTrQ0N83TwPht4_9UEnXSQ8VuBpLmTHomNUaoXgqZwmJIT9Xcuvep-aryCLDbkbpa8MwkE=",
+          "title": "guinnessworldrecords.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhkWz8JvyTPnIVF1l0zaYm2vXF9VbDAKAu0MfNujljrWHY1n0kDlB4031DmaBPPEO9DTN6sZd3fHDubMUf44bkxM0aKN5mHqpoJxHOpLbsSYaE",
+          "title": "prezo.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHm940usjvFR05kzTgwv-O5_bEBQ1gxHH6cmxaVRSS2igeGUW5zaUqcxXX7poYO0J7IWgvfkwUgCnJed-3XAH1rPRraNuCzBhSfoQ740XGbkzllxOq3oluK8OLRz96J",
+          "title": "tokubai.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEjWvfZkHA3tRnasIQtn34qLqaSTasiRjQjzzMU_kEYPtcbzlf_N1Kl9uGBrDbV2WnBKP_xIHbDFfjLe5RNJAWe_mjRiBM0IgT9mE1jD-OM_0KRtnc48_1oIPksVuigs91WKpb3yQ44EYytCcyA9VXcBQrZKe0Wby5uLy6ZsUML52uaw==",
+          "title": "keyaki.life"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1RI73DHfw884BPmTRf1vEbzH0Zp4nX3Xv7f6fSV8YPPn4LYncpzVz_mQditGXrC9sDxTk_Wy5_PncTVGmY0ot8StbuMJ_yqW9SQagUYDs0OkzJPuM86vt-u0oEAaUbY_pOwpjWjzXVjVsmFl0avB_5mGcXszG",
+          "title": "housefoods.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6wzhnC0Ove7ne5m5UjoK_yks7gpFsJAaLQw8GtuhbKP-VOd-MdmDf1PQ4ixF3V5mW3tdroxPie0bM2q8YwGfpnkjwTXCZtUGnaCpArrparq_63EAdNOes7565",
+          "title": "ignobel-archive.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKQuyP8jKR5ydWgubzv60IwuO1ruksUXrmxzTGEMmuMsoqKEl6ARJQ2YhF1IsmodN15G8jeSwL2BEBV7F3G0Zp6JEgS5Ulo1eSs5ovTIS9uprjFM92nIReAhiJhrmaMKLxqKm7i7c_Q17JeXW4u5k0_JVMcETYrpPBC-kmztgX6gSSs4ewGpSWJOkMsgh1_KvSQLStPIpjsqRKtcQOXOL-dY-2p_6YzM4f5y9h3NwYKtxZC_5ntxv9GsoZFBrCKEWbxsKhP9fcSufneIN5SRU=",
+          "title": "kazusa.or.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_5s3pFOy3uIyvjknC0vhqRx5CP-Zpd8mxEoX0MGukeGj4fpdLrxMf0C0EbAo871bLWrourVxTtqO-4dKKMwK3_DKxBA383Kc6XLQR-RytQvFlgktro2xDB7hyHPe1sDELszK-xJkVPHWiYAVHDOqLyEiLVhPr",
+          "title": "housefoods-group.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFsN-3SxB_BVFjIC3BzPXYIdqqPScb8rcRGBzqHQ8h0fldcs5ARX-iDsQokqINReIoiVD-rl4RXbuFFd8OXlhId4ZSTXt5esGDy-JHTvIEfbtFUcY4BQAC20w-DvHlvA==",
+          "title": "note.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFApHeli1I8P-x1gJ3653m5mmM4E4aqdsztk1hccYmHiMh21MWWp9cjRIUsQf8B9jyAE33rDNB-9mkvwpzTJXYBaefCjUBcjcVxhJbYfFfgyjH-gLGLPtvzJl4=",
+          "title": "jba.or.jp"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 549,
-          "endIndex": 744,
-          "text": "帝国データバンクの発表によると、2026年12月の飲食料品値上げは167品目にとどまり、秋のピークに比べると落ち着いた「小康状態」となりました"
+          "startIndex": 755,
+          "endIndex": 930,
+          "text": "果肉の中に**「石細胞（せきさいぼう）」**と呼ばれる、細胞壁が極めて厚く木質化した細胞の塊が無数に散らばっているためです"
         },
         "groundingChunkIndices": [
           0,
@@ -214,83 +248,63 @@
       },
       {
         "segment": {
-          "startIndex": 747,
-          "endIndex": 874,
-          "text": "しかし、2026年通年では2万368品目となり、2年連続で年間2万品目を超える高水準が続いています"
+          "startIndex": 975,
+          "endIndex": 1113,
+          "text": "石細胞の壁には木材の主成分でもある「リグニン」や「ペントザン」という硬い物質が蓄積しています"
         },
         "groundingChunkIndices": [
           2,
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 877,
-          "endIndex": 1056,
-          "text": "主な値上げ要因は「原材料高（93.9％）」に加え、原油高に伴う電気代などの「エネルギー（76.4％）」、包装資材や物流費の上昇です"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2314,
-          "endIndex": 2461,
-          "text": "帝国データバンク『「食品主要195社」価格改定動向調査 ― 2026年12月/2027年動向見通し』（2026年11月30日公表）"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2751,
-          "endIndex": 2916,
-          "text": "土鍋の原料である陶土は、ガラス質の磁器と違って目が粗く、無数の小さな隙間（気孔）が開いた多孔質構造をしています"
-        },
-        "groundingChunkIndices": [
-          3,
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2919,
-          "endIndex": 3087,
-          "text": "そのまま使うと隙間から汁が染み出して水漏れしたり、料理のニオイや油汚れが染み込んでカビやひび割れの原因になります"
-        },
-        "groundingChunkIndices": [
-          3,
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3090,
-          "endIndex": 3333,
-          "text": "使い始めにおかゆを炊くことで、お米から溶け出した粘り気のある「デンプン質」が細かい気孔に入り込み、天然のコーティング（目止め）となって隙間をしっかり塞いでくれます"
-        },
-        "groundingChunkIndices": [
-          5,
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3376,
-          "endIndex": 3535,
-          "text": "一般的な磁器の吸水率がほぼ0％（水を通さない）であるのに対し、土鍋などの陶器は吸水率が数％〜10％以上あります"
-        },
-        "groundingChunkIndices": [
           3
         ]
       },
       {
         "segment": {
-          "startIndex": 3538,
-          "endIndex": 3814,
-          "text": "また、生米からじっくり炊くよりも「冷やご飯（残りご飯）」をお湯で煮崩してトロトロのおかゆにした方が、最初からデンプンが水中に溶け出しているため、隙間を素早く効率よく埋めることができます"
+          "startIndex": 1116,
+          "endIndex": 1357,
+          "text": "梨の成分の約85〜88％は水分ですが、硬い石細胞の粒を噛み砕く際、周囲のみずみずしい果肉細胞が一気に破裂して果汁が弾け出るため、あの独特のみずみずしい食感が生まれます"
+        },
+        "groundingChunkIndices": [
+          1,
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1360,
+          "endIndex": 1435,
+          "text": "人間の体内では消化されず、食物繊維と同様に働きます"
+        },
+        "groundingChunkIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1465,
+          "endIndex": 1702,
+          "text": "石細胞は単なる食感の飾りではなく、未熟な果実の時期には「種子のまわり」にびっしりと集まり、害虫や動物の歯から大切な種を守る強固な「防壁」の役割を果たしています"
+        },
+        "groundingChunkIndices": [
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1705,
+          "endIndex": 1777,
+          "text": "果実が熟すにつれて果肉全体へと散らばっていきます"
+        },
+        "groundingChunkIndices": [
+          3,
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1840,
+          "endIndex": 2044,
+          "text": "安城市は明治時代、明治用水の通水後に長野県から移住した松坂啓蔵氏が苗木を導入したことを契機に、県内有数の梨産地「安城梨」へと成長しました"
         },
         "groundingChunkIndices": [
           5,
@@ -299,93 +313,72 @@
       },
       {
         "segment": {
-          "startIndex": 4170,
-          "endIndex": 4338,
-          "text": "日本の代表的な土鍋の産地である三重県の伊賀焼は、約400万年前に琵琶湖の底に堆積した粘土（古琵琶湖層）を使っています"
-        },
-        "groundingChunkIndices": [
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4341,
-          "endIndex": 4524,
-          "text": "太古の植物やプランクトンなどの有機物が豊富に含まれており、窯で焼き上げる際にそれらが燃え尽きることで無数の気孔が生まれます"
-        },
-        "groundingChunkIndices": [
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4527,
-          "endIndex": 4689,
-          "text": "この気孔が断熱材となって高い保温性を生む一方で、隙間を埋める「おかゆの目止め」という生活の知恵が生まれました"
+          "startIndex": 2047,
+          "endIndex": 2350,
+          "text": "稲作・畑作・養豚などと組み合わせた多角形農業（いわゆる「日本デンマーク」）の重要な一角を担い、近年では地元農家が育成した大玉で甘い新品種「甘ひびき」が誕生するなど、100年以上の歴史が今に受け継がれています"
         },
         "groundingChunkIndices": [
           5,
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4722,
-          "endIndex": 4823,
-          "text": "伊賀焼窯元 長谷園 公式サイト「ご自宅でできる土鍋のお手入れ・目止め」"
-        },
-        "groundingChunkIndices": [
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4828,
-          "endIndex": 4917,
-          "text": "銀峯陶器（GINPO）「よくあるご質問（使用前の目止めについて）」"
-        },
-        "groundingChunkIndices": [
+          7,
           8
         ]
       },
       {
         "segment": {
-          "startIndex": 5305,
-          "endIndex": 5582,
-          "text": "海苔は一見すると黒っぽい色をしていますが、実は「緑色（クロロフィル）」「赤色（フィコエリスリン）」「青色（フィコシアニン）」「橙黄色（カロテノイド）」という4つの色素が混ざり合っています"
+          "startIndex": 2383,
+          "endIndex": 2417,
+          "text": "農林水産省 作物統計調査"
         },
         "groundingChunkIndices": [
-          9,
-          10
+          1
         ]
       },
       {
         "segment": {
-          "startIndex": 5585,
-          "endIndex": 5654,
-          "text": "これらが光を幅広く吸収するため黒く見えています"
+          "startIndex": 2383,
+          "endIndex": 2445,
+          "text": "農林水産省 作物統計調査、農研機構 品種情報"
         },
         "groundingChunkIndices": [
-          11,
-          12
+          0
         ]
       },
       {
         "segment": {
-          "startIndex": 5657,
-          "endIndex": 5843,
-          "text": "海苔を火で軽く炙ると、赤色と青色の色素（タンパク質と結合している色素）が熱によって構造が壊れ（熱変性）、色を失ってしまいます"
+          "startIndex": 2383,
+          "endIndex": 2510,
+          "text": "農林水産省 作物統計調査、農研機構 品種情報、JAあいち中央「ナシ（安城梨の歴史と品種）」"
         },
         "groundingChunkIndices": [
-          9,
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2383,
+          "endIndex": 2572,
+          "text": "農林水産省 作物統計調査、農研機構 品種情報、JAあいち中央「ナシ（安城梨の歴史と品種）」、JAグループ「とれたて大百科（日本ナシ）」"
+        },
+        "groundingChunkIndices": [
+          9
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2862,
+          "endIndex": 3157,
+          "text": "もともとは温野菜（ベークドポテトや人参の煮込み、茹でキャベツなど）を添えていましたが、**1904年（明治37年）の日露戦争によって厨房の若い料理人が次々と徴兵され、極度な人手不足に陥ったこと**がきっかけです"
+        },
+        "groundingChunkIndices": [
+          10,
           11
         ]
       },
       {
         "segment": {
-          "startIndex": 5846,
-          "endIndex": 6002,
-          "text": "一方、熱に強い「緑色（クロロフィル）」だけが分解されずにそのまま残るため、パッと鮮やかな緑色に変わります"
+          "startIndex": 3202,
+          "endIndex": 3420,
+          "text": "東京・銀座の老舗洋食店「煉瓦亭」（1895年創業）の2代目・木田元次郎氏が、1899年（明治32年）に豚肉を天ぷらのように揚げる「ポークカツレツ」を考案しました"
         },
         "groundingChunkIndices": [
           11,
@@ -394,229 +387,318 @@
       },
       {
         "segment": {
-          "startIndex": 6036,
-          "endIndex": 6312,
-          "text": "乾海苔（炙る前の黒褐色）と焼海苔（炙った後の深緑色）の吸光度を分析すると、熱を加えた瞬間に赤と青の波長域の吸収ピークが大きく消失し、緑色の反射が際立つことが分光分析でも確認されています"
+          "startIndex": 3423,
+          "endIndex": 3681,
+          "text": "当時は付け合わせもソテーした温野菜でしたが、日露戦争による人手不足を補うため、調理の手間がかからず包丁で刻むだけで出せる「生の千切りキャベツ」を苦肉の策として添え始めました"
         },
         "groundingChunkIndices": [
-          12
+          10,
+          11
         ]
       },
       {
         "segment": {
-          "startIndex": 6340,
-          "endIndex": 6562,
-          "text": "海苔を湿気させて古くしてしまうと、熱に強いはずの緑色（クロロフィル）が水分と空気で先に分解され、赤や青の色素が残るため、全体が「赤紫色」に変色します"
+          "startIndex": 3711,
+          "endIndex": 3849,
+          "text": "明治時代の日本には、漬物などを除き「野菜を生でバリバリ食べる習慣」がほとんどありませんでした"
         },
         "groundingChunkIndices": [
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6565,
-          "endIndex": 6670,
-          "text": "一度赤紫色になってしまった海苔は、いくら火で炙っても緑色には戻りません"
-        },
-        "groundingChunkIndices": [
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7350,
-          "endIndex": 7380,
-          "text": "**正解**：**① 赤紫色**"
-        },
-        "groundingChunkIndices": [
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7399,
-          "endIndex": 7465,
-          "text": "海苔には緑・赤・青・黄の色素が含まれています"
-        },
-        "groundingChunkIndices": [
-          13,
           10
         ]
       },
       {
         "segment": {
-          "startIndex": 7468,
-          "endIndex": 7537,
-          "text": "火で炙ると熱に弱い赤と青が壊れて緑になりますが"
+          "startIndex": 3852,
+          "endIndex": 4005,
+          "text": "そのため、木田氏が「キャベツの一夜漬け」から着想を得て生の千切りを出した際、最初は客も驚いたといいます"
         },
         "groundingChunkIndices": [
-          12,
+          10,
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4008,
+          "endIndex": 4134,
+          "text": "しかし「揚げ物の油っぽさが消えて口がさっぱりする」と大評判になり、全国へ定着しました"
+        },
+        "groundingChunkIndices": [
+          10,
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4185,
+          "endIndex": 4465,
+          "text": "人手不足の苦肉の策として生まれた組み合わせですが、のちの研究でキャベツに含まれるビタミンU（キャベジン）や食物繊維が胃酸の分泌や消化を助け、油っこい揚げ物と相性抜群であることが判明しました"
+        },
+        "groundingChunkIndices": [
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4678,
+          "endIndex": 4762,
+          "text": "政府広報オンライン「和製洋食『とんかつ』のルーツを探る」"
+        },
+        "groundingChunkIndices": [
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4678,
+          "endIndex": 4822,
+          "text": "政府広報オンライン「和製洋食『とんかつ』のルーツを探る」、キッコーマン国際食文化研究センター資料"
+        },
+        "groundingChunkIndices": [
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4678,
+          "endIndex": 4867,
+          "text": "政府広報オンライン「和製洋食『とんかつ』のルーツを探る」、キッコーマン国際食文化研究センター資料、老舗洋食店「煉瓦亭」社史資料"
+        },
+        "groundingChunkIndices": [
+          11,
           14
         ]
       },
       {
         "segment": {
-          "startIndex": 7468,
-          "endIndex": 7699,
-          "text": "火で炙ると熱に弱い赤と青が壊れて緑になりますが、湿気を吸うと逆に緑色の色素が先に壊れてしまい、残った赤や青の色素によって海苔が「赤紫色」になってしまいます"
+          "startIndex": 5181,
+          "endIndex": 5401,
+          "text": "ギネス世界記録に登録されている英語名は**「Least calorific fruit（最もカロリーが低い果実）」**であり、「栄養（Nutrition）がない」と認定されたわけではありません"
         },
         "groundingChunkIndices": [
-          12
+          15,
+          16
         ]
       },
       {
         "segment": {
-          "startIndex": 7702,
-          "endIndex": 7756,
-          "text": "こうなると炙っても緑色には戻りません"
+          "startIndex": 5404,
+          "endIndex": 5557,
+          "text": "日本語に直訳された「低カロリー」が、いつの間にか「栄養がない」と曲解されて広まってしまったのが真相です"
         },
         "groundingChunkIndices": [
-          12
+          15,
+          17
         ]
       },
       {
         "segment": {
-          "startIndex": 7858,
-          "endIndex": 8047,
-          "text": "早稲田大学教育学部・植物生理学研究室（光合成の森）「フィコビリン系色素を加熱すると退色する理由（海苔を焼くと色が変わる理由）」"
+          "startIndex": 5602,
+          "endIndex": 5767,
+          "text": "文部科学省の日本食品標準成分表によると、キュウリの約95％は水分で、可食部100gあたりのエネルギーはわずか約14kcalです"
         },
         "groundingChunkIndices": [
+          18,
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5770,
+          "endIndex": 6029,
+          "text": "しかし、エネルギー源（三大栄養素）が極めて少ないだけで、100kcalあたりで換算するとカリウムは約1,500mg（ナスの約1.25倍）も含まれ、ビタミンCや食物繊維などもバランスよく含まれています"
+        },
+        "groundingChunkIndices": [
+          15,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6059,
+          "endIndex": 6184,
+          "text": "ギネス記録のカテゴリ名が「vegetable（野菜）」ではなく「fruit（果実）」になっている点です"
+        },
+        "groundingChunkIndices": [
+          15
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6187,
+          "endIndex": 6418,
+          "text": "植物学上、花が咲いたあとに実を結ぶ果菜類（トマトやキュウリなど）は「果実」に分類されるため、世界のフルーツの中で「最もローカロリー」として記録されています"
+        },
+        "groundingChunkIndices": [
+          15,
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6538,
+          "endIndex": 6769,
+          "text": "カロリーがほぼゼロに近く、素早く水分とカリウムを補給できる特徴は、現代でいえば「天然の水分補給ドリンク」のような存在であり、決して無駄な食材ではありません"
+        },
+        "groundingChunkIndices": [
+          19,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6802,
+          "endIndex": 6863,
+          "text": "Guinness World Records公式記録（Least calorific fruit）"
+        },
+        "groundingChunkIndices": [
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6802,
+          "endIndex": 6936,
+          "text": "Guinness World Records公式記録（Least calorific fruit）、文部科学省「日本食品標準成分表2020年版（八訂）」"
+        },
+        "groundingChunkIndices": [
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6802,
+          "endIndex": 6992,
+          "text": "Guinness World Records公式記録（Least calorific fruit）、文部科学省「日本食品標準成分表2020年版（八訂）」、カゴメ株式会社 野菜情報発信「VEGEDAY」"
+        },
+        "groundingChunkIndices": [
+          15
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7282,
+          "endIndex": 7565,
+          "text": "タマネギの細胞が包丁で傷つけられると、アミノ酸成分が酵素によって分解され、**「プロパンチアール-S-オキシド」という気化した催涙物質**が空気中に飛び散り、目の角膜を刺激して涙腺を刺激するためです"
+        },
+        "groundingChunkIndices": [
+          20,
+          21
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7718,
+          "endIndex": 7897,
+          "text": "しかし2002年、日本の研究チームが**「催涙成分合成酵素（LFS）」という未知の酵素**を発見し、国際的科学誌『Nature』に発表しました"
+        },
+        "groundingChunkIndices": [
+          20,
+          22
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7900,
+          "endIndex": 8094,
+          "text": "この功績により、研究チームは2013年に「人々を笑わせ、考えさせる」ノーベル賞のパロディ**「イグノーベル賞（化学賞）」を受賞**しています"
+        },
+        "groundingChunkIndices": [
+          20,
+          22
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8124,
+          "endIndex": 8245,
+          "text": "この世界的発見のきっかけは、涙の研究ではなく**「レトルトカレーの製造開発」**でした"
+        },
+        "groundingChunkIndices": [
+          23,
+          24
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8248,
+          "endIndex": 8524,
+          "text": "ハウス食品の研究員がカレーの仕込みでタマネギとニンニクを炒めていた際、飴色にならず「まれに緑色に変色してしまう現象」の原因を調べていた過程で、偶然この未知の酵素の存在に気がついたのです"
+        },
+        "groundingChunkIndices": [
+          23,
+          24
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8952,
+          "endIndex": 9056,
+          "text": "ハウス食品グループ本社 ニュースリリース（2013年イグノーベル賞受賞資料）"
+        },
+        "groundingChunkIndices": [
+          20
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8952,
+          "endIndex": 9107,
+          "text": "ハウス食品グループ本社 ニュースリリース（2013年イグノーベル賞受賞資料）、科学誌『Nature』（Nature 419, 685; 2002）"
+        },
+        "groundingChunkIndices": [
+          20
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8952,
+          "endIndex": 9176,
+          "text": "ハウス食品グループ本社 ニュースリリース（2013年イグノーベル賞受賞資料）、科学誌『Nature』（Nature 419, 685; 2002）、公益財団法人バイオインダストリー協会学術資料"
+        },
+        "groundingChunkIndices": [
+          25
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9972,
+          "endIndex": 10091,
+          "text": "**2番：日露戦争で料理人が兵役に取られ、付け合わせを作る人手が足りなくなったから**"
+        },
+        "groundingChunkIndices": [
+          10,
           11
         ]
       },
       {
         "segment": {
-          "startIndex": 8052,
-          "endIndex": 8145,
-          "text": "株式会社山本海苔店「海苔のうんちく（焼く前と焼いた後の色素）」"
+          "startIndex": 10131,
+          "endIndex": 10344,
+          "text": "もともとはポテトやニンジンの煮込みなど、手間をかけた温野菜を添えていましたが、戦争で若いコックさんが徴兵されて厨房が大忙しになってしまいました"
         },
         "groundingChunkIndices": [
-          15,
           10
         ]
       },
       {
         "segment": {
-          "startIndex": 8150,
-          "endIndex": 8259,
-          "text": "海苔増殖振興会「海苔百景 リレーエッセイ（ノリの色彩いろいろ／有賀祐勝）」"
+          "startIndex": 10539,
+          "endIndex": 10608,
+          "text": "と大好評になり、そのまま全国の定番になりました"
         },
         "groundingChunkIndices": [
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8560,
-          "endIndex": 8689,
-          "text": "台所にある「食器用中性洗剤」を薄めた水で窓を拭くだけで結露を大幅に抑えることができます"
-        },
-        "groundingChunkIndices": [
-          16
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8692,
-          "endIndex": 8881,
-          "text": "結露は、室内の暖かく湿った空気が冷たい窓に触れ、冷やされた水蒸気が「表面張力」によって丸い水滴になってガラスにくっつく現象です"
-        },
-        "groundingChunkIndices": [
-          16
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8884,
-          "endIndex": 8995,
-          "text": "食器用洗剤に含まれる「界面活性剤」には、水の表面張力を弱める働きがあります"
-        },
-        "groundingChunkIndices": [
-          16,
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8998,
-          "endIndex": 9190,
-          "text": "ガラス表面に極薄い界面活性剤の膜ができると、水蒸気が丸い水滴になれず、薄い膜状に広がってサッと流れ落ちるか、蒸発しやすくなります"
-        },
-        "groundingChunkIndices": [
-          16,
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9233,
-          "endIndex": 9384,
-          "text": "水1カップ（約200ml）に対して、食器用中性洗剤を大さじ1杯程度（濃度約7〜8%程度、軽く泡立つくらい）混ぜます"
-        },
-        "groundingChunkIndices": [
-          16,
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9387,
-          "endIndex": 9471,
-          "text": "これに浸して固く絞った雑巾で窓ガラスの内側を拭くだけです"
-        },
-        "groundingChunkIndices": [
-          16,
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9474,
-          "endIndex": 9569,
-          "text": "お掃除のプロの検証によると、1回塗るだけで約5日間効果が持続します"
-        },
-        "groundingChunkIndices": [
-          16,
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9597,
-          "endIndex": 9663,
-          "text": "「洗剤が水分を消している」わけではありません"
-        },
-        "groundingChunkIndices": [
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9666,
-          "endIndex": 9900,
-          "text": "水滴として窓にへばりつくのを防ぎ、膜状にして下へ滑り落とす仕組みのため、サッシのレール部分にタオルを敷いて落ちた水分を吸い取らせておくのがカビを防ぐコツです"
-        },
-        "groundingChunkIndices": [
-          16,
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10485,
-          "endIndex": 10563,
-          "text": "おそうじ本舗 技術アドバイザー解説）』（2019年12月23日）"
-        },
-        "groundingChunkIndices": [
-          16
+          10,
+          11
         ]
       }
     ],
     "webSearchQueries": [
-      "冬 窓 結露 中性洗剤 界面活性剤 仕組み",
-      "土鍋 目止め お粥 理由 メーカー",
-      "帝国データバンク 食品値上げ 12月 品目数",
-      "海苔 炙ると緑色 理由 科学"
+      "キュウリ ギネス 最もカロリーの低い果実 農林水産省",
+      "煉瓦亭 ポークカツレツ キャベツ 千切り 日露戦争",
+      "梨 シャリシャリ 石細胞 農林水産省",
+      "愛知県 安城 梨 歴史 栽培",
+      "タマネギ 涙 催涙 酵素 ハウス食品 ギネス OR イグノーベル賞"
     ]
   }
 }
