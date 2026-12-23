@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T02:40:03.250Z",
+  "updated_at": "2026-12-23T01:23:03.016Z",
   "source_name": "安城市公式サイト 新着情報RSS",
   "source_urls": [
     "https://www.city.anjo.aichi.jp/kurasu/shinchaku.xml",
@@ -10,6 +10,134 @@
   "news_count": 40,
   "news": [
     {
+      "title": "オンライン申請・予約",
+      "url": "https://www.city.anjo.aichi.jp/shisei/degital/onloine-yoyaku-shinsei.html",
+      "summary": "",
+      "category": "市政",
+      "published_at": "2026-12-23T09:52:22+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "個人番号（マイナンバー）",
+      "url": "https://www.city.anjo.aichi.jp/kurasu/todokede/mynumber/mynumbertop.html",
+      "summary": "",
+      "category": "くらし",
+      "published_at": "2026-12-23T09:49:43+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "財政援助団体等監査",
+      "url": "https://www.city.anjo.aichi.jp/shisei/kansa/kansakekka/zaienkansa.html",
+      "summary": "",
+      "category": "市政",
+      "published_at": "2026-12-23T09:05:37+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "オンラインによる転出届",
+      "url": "https://www.city.anjo.aichi.jp/kurasu/todokede/jusyoido/smartsinseitensyutu.html",
+      "summary": "",
+      "category": "くらし",
+      "published_at": "2026-12-22T16:57:15+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "届出・証明・旅券・個人番号",
+      "url": "https://www.city.anjo.aichi.jp/kurasu/todokede/index.html",
+      "summary": "安城市役所市民課 届出、証明、旅券（パスポート）、個人番号（マイナンバー）などのご案内",
+      "category": "くらし",
+      "published_at": "2026-12-22T16:46:51+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "受験生応援！学習スペース開放",
+      "url": "https://www.city.anjo.aichi.jp/manabu/seishonen/gakushuu.html",
+      "summary": "",
+      "category": "学び",
+      "published_at": "2026-12-22T16:29:45+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "安城市長選挙の選挙公報を掲載しました。",
+      "url": "https://www.city.anjo.aichi.jp/kurasu/senkyo/kentizi-sityo/r8/tijishityosenkyo.html",
+      "summary": "",
+      "category": "くらし",
+      "published_at": "2026-12-22T16:29:44+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "工事に伴う施設使用不可のお知らせ（秋葉公園テニスコート及び和泉公園運動広場）",
+      "url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/shisetsu-teishi.html",
+      "summary": "",
+      "category": "文化・スポーツ",
+      "published_at": "2026-12-22T16:03:14+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "スポーツ施設について",
+      "url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/sportstop.html",
+      "summary": "",
+      "category": "文化・スポーツ",
+      "published_at": "2026-12-22T16:01:48+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "安城市総合交通会議",
+      "url": "https://www.city.anjo.aichi.jp/kurasu/dorokotsu/sougoukoutuukaigi.html",
+      "summary": "",
+      "category": "くらし",
+      "published_at": "2026-12-22T14:58:01+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "安城市地域公共交通運賃料金協議会",
+      "url": "https://www.city.anjo.aichi.jp/kurasu/dorokotsu/ankurubus/hekou.html",
+      "summary": "",
+      "category": "くらし",
+      "published_at": "2026-12-22T14:56:39+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "訓練の様子",
+      "url": "https://www.city.anjo.aichi.jp/kurasu/suido/josuido/kunrennoyousu.html",
+      "summary": "訓練",
+      "category": "くらし",
+      "published_at": "2026-12-22T12:35:04+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "就学援助各種様式",
+      "url": "https://www.city.anjo.aichi.jp/manabu/gakko/shogaku/shugakuenjyo-youshiki.html",
+      "summary": "",
+      "category": "学び",
+      "published_at": "2026-12-22T11:17:17+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "みのわ保育園",
+      "url": "https://www.city.anjo.aichi.jp/shisei/shisetsu/hoiku/minowa.html",
+      "summary": "",
+      "category": "市政",
+      "published_at": "2026-12-22T11:14:19+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "就学援助費",
+      "url": "https://www.city.anjo.aichi.jp/manabu/gakko/shogaku/shugakuenjyo.html",
+      "summary": "",
+      "category": "学び",
+      "published_at": "2026-12-22T11:11:13+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "学校用務員の募集について",
+      "url": "https://www.city.anjo.aichi.jp/manabu/gakko/gakkoyomuinbosyu.html",
+      "summary": "",
+      "category": "学び",
+      "published_at": "2026-12-22T10:40:01+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
       "title": "当日、投票に行けないときは",
       "url": "https://www.city.anjo.aichi.jp/kurasu/senkyo/kentizi-sityo/r8/tojitutohyoniikenaitokiha.html",
       "summary": "",
@@ -18,11 +146,27 @@
       "source": "安城市公式サイト"
     },
     {
+      "title": "学校に勤務する会計年度任用職員を募集します",
+      "url": "https://www.city.anjo.aichi.jp/manabu/gakko/kaikeinendo.html",
+      "summary": "",
+      "category": "学び",
+      "published_at": "2026-12-22T10:35:34+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
       "title": "都市計画に関するお知らせ",
       "url": "https://www.city.anjo.aichi.jp/kurasu/machidukuri/toshikeikaku/oshirase/oshirase2.html",
       "summary": "",
       "category": "くらし",
       "published_at": "2026-12-22T09:15:06+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "柿田公園及び里緑地指定管理者の募集",
+      "url": "https://www.city.anjo.aichi.jp/tanoshimu/koen/kakitashiteikanri.html",
+      "summary": "",
+      "category": "文化・スポーツ",
+      "published_at": "2026-12-21T16:35:31+09:00",
       "source": "安城市公式サイト"
     },
     {
@@ -47,6 +191,22 @@
       "summary": "",
       "category": "くらし",
       "published_at": "2026-12-21T16:19:16+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "献立表",
+      "url": "https://www.city.anjo.aichi.jp/manabu/gakko/kyusyoku/kondate.html",
+      "summary": "",
+      "category": "学び",
+      "published_at": "2026-12-21T16:13:36+09:00",
+      "source": "安城市公式サイト"
+    },
+    {
+      "title": "公民連携の取組み",
+      "url": "https://www.city.anjo.aichi.jp/shisei/gyokaku/kominrenkei.html",
+      "summary": "安城市の行う公民連携事業はこちら！",
+      "category": "市政",
+      "published_at": "2026-12-21T15:55:06+09:00",
       "source": "安城市公式サイト"
     },
     {
@@ -106,11 +266,11 @@
       "source": "安城市公式サイト"
     },
     {
-      "title": "パスポートのオンライン申請",
-      "url": "https://www.city.anjo.aichi.jp/kurasu/todokede/passport/passport-denshishinsei.html",
-      "summary": "パスポート更新手続きの電子申請",
+      "title": "安城市長選挙事前審査及び届出様式",
+      "url": "https://www.city.anjo.aichi.jp/kurasu/senkyo/kentizi-sityo/r8/sicyojizensinsatodokede.html",
+      "summary": "",
       "category": "くらし",
-      "published_at": "2026-12-21T09:28:31+09:00",
+      "published_at": "2026-12-21T09:44:35+09:00",
       "source": "安城市公式サイト"
     },
     {
@@ -167,166 +327,6 @@
       "summary": "",
       "category": "市政",
       "published_at": "2026-12-19T10:51:14+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "「ＷＥＢ申込可能な公民館講座」更新しました",
-      "url": "https://www.city.anjo.aichi.jp/manabu/shogaigakushu/webkouza.html",
-      "summary": "公民館講座",
-      "category": "学び",
-      "published_at": "2026-12-19T09:01:38+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "令和8年度公民館講座",
-      "url": "https://www.city.anjo.aichi.jp/shisei/shisetsu/kyoikushisetsu/r8sakuraikouminkankouza.html",
-      "summary": "",
-      "category": "市政",
-      "published_at": "2026-12-19T08:58:41+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "安城市生活手册",
-      "url": "https://www.city.anjo.aichi.jp/shisei/kokusai/documents/life-guidebook-china.html",
-      "summary": "",
-      "category": "市政",
-      "published_at": "2026-12-18T19:24:10+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "GUIA PARA VIVER NA CIDADE DE ANJO",
-      "url": "https://www.city.anjo.aichi.jp/shisei/kokusai/documents/life-guidebook-portugal.html",
-      "summary": "",
-      "category": "市政",
-      "published_at": "2026-12-18T19:20:32+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "Sách hướng dẫn sinh hoạt của thành phố Anjo",
-      "url": "https://www.city.anjo.aichi.jp/shisei/kokusai/documents/life-guidebook-betonamu.html",
-      "summary": "",
-      "category": "市政",
-      "published_at": "2026-12-18T18:47:55+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "安城市総合計画審議会",
-      "url": "https://www.city.anjo.aichi.jp/shisei/joreikeikaku/sogokeikaku/sougoukeikakusingikai.html",
-      "summary": "安城市総合計画の調整及び実施に関する事項について、審議します。",
-      "category": "市政",
-      "published_at": "2026-12-18T17:00:09+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "あんじょう協働リビングラボ",
-      "url": "https://www.city.anjo.aichi.jp/kurasu/machidukuri/siminkatudo/sankatokyodou/machidukuribito/r8livinglab.html",
-      "summary": "",
-      "category": "くらし",
-      "published_at": "2026-12-18T16:42:41+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "要介護認定・要支援認定申請後の進捗状況の確認",
-      "url": "https://www.city.anjo.aichi.jp/kurasu/fukushikaigo/youkaigoyoushienjoukyou.html",
-      "summary": "",
-      "category": "くらし",
-      "published_at": "2026-12-18T16:21:59+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "期日前投票投票立会人を募集します",
-      "url": "https://www.city.anjo.aichi.jp/kurasu/senkyo/senkyo-arbeit/senkyo-arbeit.html",
-      "summary": "",
-      "category": "くらし",
-      "published_at": "2026-12-18T15:22:30+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "子ども会新聞",
-      "url": "https://www.city.anjo.aichi.jp/manabu/seishonen/kodomokai/kodomokaishinbun.html",
-      "summary": "",
-      "category": "学び",
-      "published_at": "2026-12-18T14:42:33+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "安城市子ども会",
-      "url": "https://www.city.anjo.aichi.jp/manabu/seishonen/kodomokai/kodomokai.html",
-      "summary": "",
-      "category": "学び",
-      "published_at": "2026-12-18T14:39:04+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "eフェスNEXT成果発表イベントを開催します",
-      "url": "https://www.city.anjo.aichi.jp/shisei/digital-human-ivent.html",
-      "summary": "",
-      "category": "市政",
-      "published_at": "2026-12-18T12:33:46+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "市民公募文化事業「安城の三河万歳後援会50周年・保存会60周年記念公演」",
-      "url": "https://www.city.anjo.aichi.jp/tanoshimu/bunka/koubojigyou/2026mikawamanzai.html",
-      "summary": "安城の三河万歳の後援会50周年と保存会60周年を記念して、記念公演を開催します。",
-      "category": "文化・スポーツ",
-      "published_at": "2026-12-18T11:04:02+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "市民公募文化事業「安城の三河万歳後援会50周年・保存会60周年記念公演」",
-      "url": "https://www.city.anjo.aichi.jp/tanoshimu/bunka/shiminkoubo/20261220mikawamanzai.html",
-      "summary": "後援会50周年と保存会60周年を記念として「安城の三河万歳記念公演」を実施します。",
-      "category": "文化・スポーツ",
-      "published_at": "2026-12-18T11:00:33+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "市民公募文化事業",
-      "url": "https://www.city.anjo.aichi.jp/tanoshimu/bunka/koubojigyou/2025shiminkobomenu.html",
-      "summary": "安城市市民公募文化事業を紹介するページです。",
-      "category": "文化・スポーツ",
-      "published_at": "2026-12-18T10:58:04+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "Anjo Pamumuhay sa Lungsod Guidebook",
-      "url": "https://www.city.anjo.aichi.jp/shisei/kokusai/documents/life-guidebook-tagalog.html",
-      "summary": "",
-      "category": "市政",
-      "published_at": "2026-12-18T10:28:31+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "Anjo Resident Guidebook",
-      "url": "https://www.city.anjo.aichi.jp/shisei/kokusai/documents/life-guidebook-english.html",
-      "summary": "",
-      "category": "市政",
-      "published_at": "2026-12-18T10:22:31+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "公園",
-      "url": "https://www.city.anjo.aichi.jp/tanoshimu/koen/index.html",
-      "summary": "",
-      "category": "文化・スポーツ",
-      "published_at": "2026-12-18T09:47:52+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "柿田公園及び里緑地指定管理者の募集",
-      "url": "https://www.city.anjo.aichi.jp/tanoshimu/koen/kakitashiteikanri.html",
-      "summary": "",
-      "category": "文化・スポーツ",
-      "published_at": "2026-12-18T09:46:46+09:00",
-      "source": "安城市公式サイト"
-    },
-    {
-      "title": "不動産・空き家相談(無料)",
-      "url": "https://www.city.anjo.aichi.jp/kurasu/sumai/hudosan-akiyasoudan.html",
-      "summary": "",
-      "category": "くらし",
-      "published_at": "2026-12-18T08:15:31+09:00",
       "source": "安城市公式サイト"
     }
   ]
