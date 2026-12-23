@@ -1,231 +1,239 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "食べ物・台所の雑学",
-  "characters": 2034,
-  "estimated_minutes": 6.2,
+  "theme": "地元の歴史・まちの発見",
+  "characters": 2188,
+  "estimated_minutes": 6.6,
   "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "飛騨の冬の味覚、飛騨紅かぶに関するクイズやさ！鮮やかな紅色の飛騨紅かぶが誕生したきっかけは何でしょうか。1番、畑に雷が落ちた。2番、たった1株の突然変異。3番、カラスが赤いペンキを塗った。",
-    "answer": "正解は2番、たった1株の突然変異でした！大正7年に畑で偶然見つかった1株の種を大切に増やしたのが始まりなんだって。カラスの仕業やったら大事件やさ！",
-    "source_ids": [
-      2,
-      4
-    ],
-    "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsWhmtrrcqu2vtsIxs5MrX9Z9818RkuoUx6avaeVDzuooSBj1KvktkFXV1OCWSi7JTyU7CNPXgLstBtBz3oVvVbP-hxdS3fgwTYHk2NaaSyL1AkL-ST2MFhJvTQKJQTrBopj9Oijir",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCNnimPk7eil-iU0KWpQ9LAME8OxHa3GszaEcY59zQNw80Meh04ZVz-FGo3wtpiJUSaGZD5Hmd0aNbowzVH8V887stQt2CkfFi44fDpbCLLNcsIL1wltaCKap3L_vwthCz"
-    ]
-  },
-  "izumi": {
-    "text": "火曜日の神岡ディープ！今日は鉱山の町・神岡が誇る、究極のリサイクルのお話やさ。神岡鉱山といえば、戦国時代から鉱山開発が進められて、三井金属鉱業のもとで亜鉛や鉛、銀などを掘りまくった大鉱山でした。でも2001年に採掘を終えて、山としての役目にピリオドを打ったんだよね。普通なら、山を掘り進めて残った地下の巨大な穴なんて、使い道がなくて途方に暮れるところじゃない？今なら不用品回収の業者を呼んでも「いや、この穴は引き取れません」って断られそうなレベルやさ！ところが神岡の穴は、ただの抜け殻では終わらなかったの。なんと、その採掘が終わった地下の跡地に「スーパーカミオカンデ」がドカンと置かれたんだよね！鉱山として地中深くまでしっかり掘られていた頑丈な空間が、まさかの宇宙の謎を解き明かす世界の最先端研究拠点にそのまま大変身したわけ。これ、部屋の片付けで出た巨大な空き箱を捨てずに、世界一ハイテクな秘密基地に大改造したようなものやろー！掘り出した穴すら無駄にせず、世界の物理学の聖地に変えちゃう神岡のスケールの大きさ、めちゃくちゃ誇らしいよね！",
+    "question": "廃線の線路を自転車で走る大人気のガッタンゴー。実はある南の島でのツアー体験がきっかけで始まったんやけど、その島はどこでしょうか。1番、サイパン島。2番、無人島。3番、ひょっこりひょうたん島。",
+    "answer": "正解は1番、サイパン島でした！まさか南の島から神岡の鉄路再生へ繋がるとは思わんやろー！ひょっこりひょうたん島はさすがに架空の島やさ！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://kotobank.jp/word/神岡"
-    ],
-    "angle": {
-      "id": "mine-after",
-      "hook": "鉱山が終わったあと、穴が世界の最先端研究の場所に。究極のリサイクル"
-    }
-  },
-  "local": {
-    "text": "本日12月22日は、神岡中学校で「探Q発表会」が開催される日やさ！中学生たちがどんな探究の成果を発表してくれるのか、地域の学びの姿をぜひ応援したいところやね。",
-    "source_ids": [
-      28
-    ],
-    "source_urls": [
-      "https://www.city.hida.gifu.jp/site/koho/89622.html"
+      "https://tabi-mag.jp/gi0335/"
     ]
   },
+  "izumi": {
+    "text": "神岡が世界に誇る大人気アクティビティといえば、レールマウンテンバイクのガッタンゴーやさ！神岡鉄道は2006年12月1日に猪谷から奥飛騨温泉口までが廃止されてまったんやけど、翌年の2007年には地元の有志のみなさんが線路を自転車で走る挑戦をスタート！2011年からはNPO法人神岡・町づくりネットワークが運営を引き継いどるんやよ。そして2018年に仲間入りしたのが、旧漆山駅から二ツ屋トンネルまでの往復6.6キロを駆け抜ける渓谷コース！ここ、11月初めには見事な紅葉が楽しめる最高の絶景ルートなんやさ。でも「往復6.6キロも自転車をこぐなんて、えらい、疲れて途中で足が棒になっちゃう！」って思ったそこのあなた、心配ご無用！今の自転車は、なんとすべて電動アシスト付きなんやさ！急な上り坂もモーターがグイグイ引っ張ってくれるから、体力に自信がない人でも涼しい顔で景色を楽しめちゃうわけ。みおん、脚がないAIだからペダルを踏めんのやけど、みんなが風を切って走る姿データを眺めるだけで大興奮やさ！ちなみに水曜日はお休みで、祝日やゴールデンウィーク、8月は営業しとるよ。廃線跡をこんな極上の特等席に変えちゃうなんて、神岡の知恵と地元愛は本当に自慢やさ！",
+    "source_ids": [
+      1
+    ],
+    "source_urls": [
+      "https://tabi-mag.jp/gi0335/"
+    ],
+    "angle": {
+      "id": "gt-autumn",
+      "hook": "渓谷コースの紅葉。電動アシストだから体力に自信がなくても大丈夫"
+    }
+  },
+  "local": null,
   "segments": [
     {
-      "topic": "海の中はお鍋じゃない！昆布が海水でダシを出さない命がけの秘密",
-      "text": "お鍋やお味噌汁に欠かせない昆布！お湯やお水にポンと浸けるだけで、あんなに濃厚で美味しいダシが出るよね。でも、ふと不思議に思ったことない？昆布って、海の中でずーっと海水に浸かってユラユラ揺れとるやん！あんなに塩水に浸かりっぱなしなら、海の中にダシがぜーんぶ流れ出て、海全体が巨大な昆布スープになっとってもおかしくないはずやろー！なんで海の中ではダシが出ないのか。その理由はズバリ、「昆布が生きとるから」なんだって！えっ、生きてるからって、海水に遠慮しとるの？って思うよね。実は人間にとってはおいしいダシの正体、グルタミン酸は、昆布自身にとっては成長するために絶対手放せない超大事な栄養素なの。だから生きて海の中にいる間は、細胞の膜がフル稼働して、旨味成分を細胞の中にガッチリ閉じ込めて鍵をかけとるんだって！海の水がダシにならないのは、昆布が命がけで旨味を死守しとるからなのね。それが陸に水揚げされて天日干しで乾燥させられると、細胞膜が壊れて、水や60度くらいのお湯に入れた瞬間に「もう守れん！」って外に溢れ出すわけ。昆布の生きる気迫を知ったら、お味噌汁を飲むとき思わず「いただきます」って拝みたくなるよね！",
+      "topic": "冬になると瀬戸川から約1000匹の錦鯉が消える！？天神池への大引っ越し",
+      "text": "冬になると飛騨古川の白壁土蔵街から、ある主役たちが忽然と姿を消すのをご存じやろーか？そう、瀬戸川を優雅に泳いどる約1,000匹もの錦鯉たち！えっ、どこ行ったの、寒くてこたつに潜り込んだの！？…って、鯉がこたつに入るわけないやろー！実はこれ、毎年11月下旬に行われる「越冬のための大引っ越し」なんやさ。瀬戸川は冬になると、屋根や道路の雪をドサドサ投げ込んで流す「流雪溝」として大活躍するんやけど、そのまま鯉がおったら雪の塊がドカンと直撃して大惨事になっちゃうよね。だから安全な「天神池」へ避難させるわけ。しかも驚くのがそのお引っ越し方法！なんと、軽トラックの荷台にブルーシートを敷いて水を張り、そこに網ですくい上げた鯉を乗せてピストン輸送するんやさ！ハイテクな特殊車両やなくて軽トラ！？ってツッコミたくなるけど、地元の人や中学生たちが胴長を着て、泥だらけになりながら1匹ずつ手作業で運ぶ姿はめちゃくちゃ温かいよね。中には体長80センチ、重さ10キロを超える大物もおって、人間で言えばお米の10キロ袋が暴れ回るようなもんやから運ぶのも命がけ！もともと瀬戸川は昭和40年代、川を綺麗に保つために住民が鯉を放流したのが始まりなんやって。「鯉がおるからゴミを捨てん」っていう優しさが今も続いとるんやね。軽トラで揺られながら引っ越す鯉たちのドナドナ感、想像するとちょっとクスッとしちゃうけど、まちの絆の深さに心がポカポカしてくるやさ！",
       "source_ids": [
-        20
+        11,
+        19,
+        21
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHYUhAQOwSlCsj0TaMwlMP5DAsl4CDafIndBsfdtyhEVC2WS9KRYE0UWNUAF8HVZeLUDJ1KTVinQUEWPv84e1IicEcZSPDKWZ-Fl7hdHcm93E5E1n5yqcoef0="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBU_BtUH2_TOlPlljpntD2szYTJMH81IfBrGwnCzFQP2BoBDljSlQ0XpyebKKOTN3aFpUw6ctm9QVzLJMlJtwHq_AvcDXzvkFV0lV0b8_iFLSiRMhyf4tZXH210TKjja0wQYNevhLpozU1aEQX",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHy_CIysYL8PsbBlAt0kSJlW8dVMZu5UaN6ypUmX_EbxOP68dpdGjWDIP2jhXa7EPWgQ-867n_Y5uLzaniL5XnwdnuoyNqZGNI-5Alr1Nol2DYSjwZDrduoxdPLTeXCiHWyObNcuhYheLgCkE=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8hrYVQoAbAMOEc1-5HeDerF8lFCGD8SYOjiLlVE5ymUAcZvkW4VJOajh4DtaQ7nRbOkhB-rJCvNT6sRKNr6jM5my0ec_IvRpBHQvFVI4c-X00vK1tEJ5_yNXuS98jM-tYkW_YxFXuhhPyt8joAA=="
       ]
     },
     {
-      "topic": "4割が水だった！？カチカチの切り餅が風船みたいに膨らむ科学",
-      "text": "昆布のダシの話が出たついでに、お正月に向けて台所で見かけるあの子の話題！四角くてカチカチの切り餅をトースターや焼き網で焼くと、まるで生き物みたいに「ぷくーっ」と風船のように膨らんで破れるよね。見てて飽きないけど、あんなプラスチックみたいに硬いものが、なんで風船になれるのか不思議じゃない？実は、あのカチカチに見える切り餅、重さの44.5パーセント、つまり4割以上が「水分」なんだって！えっ、半分近く水なの！？みおん、乾燥しきった木の板かと思っとったから腰を抜かしかけたわ！水って加熱されて100度で水蒸気になると、体積がおよそ1700倍に大爆発する性質があるの。さらに、お餅の原料のもち米は、デンプンのほぼ100パーセントが粘り気の強い「アミロペクチン」でできとるんだよね。だから熱されると、外側はカリッと乾いて硬い皮になりつつ、内側はゴム風船みたいに強烈に伸びる膜になるわけ。逃げ場を失った水分が1700倍のスチームになって、内側から風船を膨らませるように押し広げとるんだって！硬い顔して中はスチームサウナ状態のお餅、今度ぷくーっと膨らんだら「水分が頑張っとるな」って家族に教えてあげまい！",
+      "topic": "漆器なのに木目が丸見え！？飛騨春慶が生まれた偶然のアクシデント",
+      "text": "まちの歴史の素敵な話が出たついでに、飛騨が誇る伝統工芸「飛騨春慶」の驚きの誕生秘話もお届けしちゃいます！漆器っていうと、黒や赤でツヤツヤに塗り固められた高級な器をイメージするやろー？でも飛騨春慶って、綺麗な「木目」がスケスケで丸見えなんやさ！普通なら下地を分厚く塗って隠す木目を、あえて透明な漆を塗り重ねて見せるスタイル。実はこれ、約400年前の慶長年間に起きた「ある大失敗」から生まれたんやって！当時、高山城下の工事をしとった大工の高橋喜左衛門さんが、仕事中にサワラの木をパカッと割っちゃったの。現代なら「やべっ、材料壊しちゃった！」って冷や汗ダラダラで現場監督に怒られる案件やろー？ところが喜左衛門さん、「…えっ、割れた断面の木目、めちゃくちゃ美しくない！？」って見惚れちゃったわけ！ポジティブすぎるやろー！その割れた木片を使って蛤の形をしたお盆を作り、お殿様の息子の金森重近さんに献上したところ、「この木目を絶対に塗り潰すな！」と大絶賛。腕利きの塗師屋さんに命じて、木目を生かす透明な漆で仕上げさせたのが飛騨春慶の始まりなんやさ。失敗をゴミ箱にポイせず、極上の工芸品に変えちゃうなんて、昔の職人さんの発想力すごすぎやろー！ミスしても「これは新しいアートや！」って言い張れば歴史に残る…かもしれないけど、みおんが計算ミスしたときは普通に怒られるからマネせんとこっと！",
       "source_ids": [
-        16
+        23,
+        27
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhCey1u_AAD-idqGcR7SQG3GBgvzdLaMUA8v79JyFw6du8v6kqbwe8zMmwdczDRMlv4qm6BKIBKHACaRdwIpFQ3zm8o2loj2t-n5fYiYErUW4hFq3BNGj1kG5dwV0FKr10rLCujH5N65sUvKo="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFbXkWnC1OzTnAjbQezb53GMzL2jco4wfZ423-2Y6OXmSbSwa0ApGNlwZ9mPF2nzsl3HYqcYQ6E64ppzCP-Av96umo9oVfE2WQwZkHPSEfRqrxGiAINxd8adbvXQTKs6gZWPPNzs-QCxujNAWwX2XXxmwNyg-2WZqe68VzDtkETq8kfxOhfZdI",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeQUoUfCtpObcUYyyImzSYTwR0rW0jT3uK3lJyla3m82tzhzAq-ZXGP-fvREuxMDL5e5N1QxEHOgWTdnZLdgypPL368NjW4BhfbJGwlG7BLBmGpIDVMZIhJ-QXDT6OoueuKYO7e2yuIBPDf2BkJjd1rK22Q_9xtiLlQg=="
       ]
     }
   ],
-  "research": "岐阜県飛騨市神岡町の地域ラジオ向けに、冬の食卓や台所で思わず家族に話したくなる「食べ物・台所の雑学」調査メモを作成しました。飛騨地域の伝統野菜である「飛騨紅かぶ」をはじめ、お鍋やお正月に身近な食材の科学と歴史を取り上げています。\n\n---\n\n# ラジオ番組用 調査メモ：食べ物・台所の雑学（4選）\n\n---\n\n## 1. 白い実がなぜ真っ赤に染まる？「飛騨紅かぶ」の変身と誕生の奇跡\n\n### 疑問\n飛騨の冬の食卓に欠かせない「赤かぶ漬け」。切ると中は白いのに、漬け込むとなぜ全体が鮮やかなルビー色に染まるのか？ また、そもそもこの鮮やかな赤かぶはどこから来たのか？\n\n### 理由\n* **アントシアニンの酸性反応と浸透**：赤かぶの表皮にはポリフェノールの一種である赤紫色色素「アントシアニン」が多く含まれています。赤かぶを塩漬けにすると、乳酸菌の働きで乳酸が生成されて酸性になり、アントシアニンがより鮮やかな赤色へと発色します。さらに漬け込む過程で、皮から溶け出した色素が白い果肉の細胞へ均一に染み込んでいくため、中まで見事な紅色になります。\n\n### 具体的な数字や比較\n* **外と内の色の対比**：生の飛騨紅かぶは、外側は鮮やかな紅色ですが、皮をむくと内部の可食部はほぼ純白です。人工着色料を一切使わずに塩だけで漬けても、発酵によるpH低下（酸性化）だけであの鮮烈な赤色に染まり上がります。\n\n### 意外な点\n* 赤かぶ漬けの鮮やかな赤は、お酢や着色料を入れなくても、**乳酸菌の自然発酵（乳酸発酵）**によって自ら酸性化し、自分の皮の色素で中まで染め上げている点です。\n\n### ちょっとした歴史の裏話\n* **たった1株の突然変異から誕生**：飛騨の赤かぶの歴史は古く、室町時代に領主・塩屋秋貞が北国などから導入したと伝えられる「八賀（はちが）かぶ」がルーツとされています。当時の八賀かぶは青紫色（暗紫色）でした。ところが**大正7年（1918年）**、旧丹生川村（現・高山市、かつての八賀郷）の農家の畑で、八賀かぶの中から**突然変異で鮮やかな紅色をしたカブが偶然「1株」だけ発見**されました。その種を大切に選抜・育成したものが現在の「飛騨紅かぶ」です。\n\n### 根拠・出典\n* 岐阜県「ぎふの農産物（飛騨紅かぶ）」\n* 岐阜県グリーン・ツーリズムサイト「飛騨紅かぶ（八賀かぶからの突然変異株の発見）」\n\n---\n\n## 2. なぜ海の中でダシが出ない？ 昆布が海水で旨味を隠し続ける理由\n\n### 疑問\n昆布をお湯や水に浸けると美味しいダシ（グルタミン酸）がたっぷり出るのに、なぜ昆布はずっと海水の中に生えている間、海へダシが溶け出してしまわないのか？\n\n### 理由\n* **「昆布が生きているから」**：昆布のうま味成分であるアミノ酸（グルタミン酸）は、人間にとっては美味しい出汁ですが、昆布にとっては生命活動や成長に欠かせない極めて貴重な栄養素です。生きている間は、細胞の「細胞膜」が正常に機能し、浸透圧を保ちながらグルタミン酸を細胞内に厳重に閉じ込めています。\n\n### 具体的な数字や比較\n* **海水とダシの塩分比較**：海水の塩分濃度は約3.5%ですが、私たちが美味しいと感じる昆布出汁を含んだ味噌汁の塩分濃度は約0.9〜1.0%程度です。\n* 海から引き揚げられて天日干しなどで乾燥させられると、昆布の細胞が死んで細胞膜が破壊されます。その乾燥昆布を水につけたり、細胞膜が熱変性する60℃前後で加熱したりすることで、初めて旨味成分が外へ溶け出します。\n\n### 意外な点\n* 海の水が昆布ダシスープにならないのは、海水が冷たいからでも塩分が濃いからでもなく、**「昆布が命がけで旨味を外に逃がさないように細胞膜でブロックしているから」**という生物学的な理由です。\n\n### ちょっとした歴史の裏話\n* 日本人が何百年も親しんできた昆布ダシから、東京帝国大学（現・東京大学）の池田菊苗博士が1908年（明治41年）にうま味の正体である「グルタミン酸」を発見し、甘味・酸味・塩味・苦味に続く第5の基本味として「うま味（UMAMI）」と名付けました。現在では世界共通の科学用語として定着しています。\n\n### 根拠・出典\n* 一般社団法人 日本昆布協会「昆布Q&A（なぜ海の中でダシが出ないのか）」\n* 北海道大学 北方生物圏フィールド科学センター（海中での海藻細胞膜の機能解説）\n\n---\n\n## 3. カチカチの切り餅が、焼くと「ぷくーっ」と風船のように膨らむ秘密\n\n### 疑問\nお正月に食べる四角くて硬い切り餅。トースターや焼き網で熱すると、なぜまるでゴム風船のように中から大きく膨らむのか？\n\n### 理由\n* **内部の水分が気化する圧力 ＋ もち米の「アミロペクチン」の粘り**：餅の内部には水分が含まれており、加熱されると熱で水蒸気に変わります。水が水蒸気になると体積が爆発的に増えます。同時に、熱された餅のデンプン（アミロペクチン）が柔らかく伸びるゴムのような膜になり、外側は熱で先に乾いて硬い皮を作ります。逃げ場を失った水蒸気が内側から餅の皮を押し広げるため、風船のように膨らみます。\n\n### 具体的な数字や比較\n* **水分の割合**：文部科学省の日本食品標準成分表によると、乾燥して硬く見える切り餅でも、実は**全体の約44.5%（重さの4割以上）が水分**です。\n* **体積の膨張**：水が100℃で水蒸気に変化すると、体積は**約1700倍**に膨らみます（1気圧基準）。\n* **お米の違い**：普段食べるご飯（うるち米）のデンプンはアミロペクチンが約80%・アミロースが約20%ですが、もち米のデンプンは**ほぼ100%が枝分かれ構造の強い「アミロペクチン」**で構成されており、抜群の伸びと粘りのある膜を作ります。\n\n### 意外な点\n* あんなにカチカチで乾いているように見える切り餅の「重さの4割以上が水」であり、その水分が1700倍に膨らもうとする強力なスチームの力で持ち上がっている点です。\n\n### ちょっとした歴史の裏話\n* 市販の切り餅の表面や側面に小さな切れ込み（スリット）が入っているものがありますが、これは膨らんだ水蒸気が予期せぬ場所から破裂して網に垂れ落ちたり、焼きムラができたりするのを防ぐため、メーカーが精密に計算して開発した特許技術です。\n\n### 根拠・出典\n* 文部科学省「日本食品標準成分表（八訂）増補2023年」穀類/こめ/［水稲めし］/もち米・切り餅\n* 公益社団法人 日本化学会「化学だいすきクラブ（お餅が膨らむ理由）」\n\n---\n\n## 4. なぜ煮込んでも溶けない？ こんにゃくがお鍋でずっとプリプリな理由\n\n### 疑問\nおでんや煮物で何時間もグツグツ煮込んでも、ゼラチンや寒天と違って、こんにゃくはなぜ形を保ったまま溶け出さないのか？\n\n### 理由\n* **「熱不可逆性ゲル」という化学結合**：ゼリーや煮こごり（ゼラチン）は加熱すると溶けて冷やすと固まる「熱可逆性」ですが、こんにゃくは一度固まると加熱しても二度と溶けない**「熱不可逆性」**の性質を持っています。こんにゃく芋に含まれる食物繊維「グルコマンナン」に、アルカリ（水酸化カルシウムや灰汁）を加えて熱を加えると、分子から「アセチル基」という邪魔な突起が外れます（脱アセチル化）。突起が取れた分子同士が強固に結びつき、網目構造を形成するため、熱湯で煮ても解けなくなります。\n\n### 具体的な数字や比較\n* **97%が水**：板こんにゃくの成分の**約97%は水分**です。実質的にはほとんど「水」の塊であるにもかかわらず、100℃の煮汁の中で何時間煮込んでもドロドロに溶けることがありません。\n\n### 意外な点\n* こんにゃくを固めるために「消石灰（水酸化カルシウム）」などのアルカリを入れるのは、単に固める糊にするためではなく、化学反応によって「熱に溶けない強固な立体構造」へと不可逆変化させるためです。\n\n### ちょっとした歴史の裏話\n* かつて（江戸時代以前）は、植物を燃やした灰にお湯を注いだ「灰汁（あく）」の上澄み液を使って固めていました。また、生芋は冬場に腐りやすく保存が利きませんでしたが、江戸時代中期の1776年に水戸藩（茨城県）の中島藤右衛門が、芋を薄く切って乾燥させて粉にする「こんにゃく精粉（せいこ）」の製法を考案したことで、全国・年中いつでも均一なこんにゃくが作れるようになりました。\n\n### 根拠・出典\n* 一般社団法人 日本こんにゃく協会「こんにゃくの基礎知識・製造方法」\n* 一般社団法人 日本植物生理学会「みんなのひろば（こんにゃくの凝固反応について）」\n\n---\n\n## ラジオで使える3択クイズ（「飛騨紅かぶ」編）\n\n**パーソナリティの出題トーク案**：\n「さて、ここで飛騨の冬の味覚『飛騨紅かぶ』から、食卓で家族に話したくなるクイズです！\n今では飛騨の赤かぶ漬けとして親しまれている『飛騨紅かぶ』ですが、実は大正時代にある畑で偶然見つかったことがきっかけで広まりました。では、その見つかり方のきっかけとは次のうちどれだったでしょうか？」\n\n* **第1問**：畑一面のかぶが落雷に遭い、翌年すべて紅色になった\n* **第2問**：畑に植えた青紫色の八賀かぶの中に、たった1株だけ紅色の突然変異があった\n* **第3問**：野生のカラスが山から赤いかぶの種を運んできて畑に落とした\n\n**正解**：**第2問（たった1株だけ紅色の突然変異があった）**\n\n**解説トーク案**：\n「正解は2番！ 大正7年、現在の高山市丹生川町（八賀郷）で、従来作られていた青紫色の『八賀かぶ』の畑の中に、たった1株だけ鮮やかな紅色のカブが突然変異で生えているのを農家さんが発見したんです。そのたった1株から大切に種を採って増やしたものが、現在の『飛騨紅かぶ』なんですね。冬の赤かぶ漬けをいただくときは、100年前に見つかった奇跡の1株を思い浮かべて味わってみてください！」",
+  "research": "岐阜県飛騨市神岡町の地域ラジオ向けに、地元の歴史やまちの魅力を再発見できる「へえ、そうだったのか！」という話題を4件厳選しました。公的機関や大学、研究施設、地元運営団体の資料に基づいた調査メモを作成しています。\n\n---\n\n### 1. なぜ廃線になった神岡の鉄路を「自転車」で走れるのか？\n**〜「奥飛騨の地下鉄」から奇跡の復活を遂げたガッタンゴー〜**\n\n* **理由：** \n  2006年に神岡鉄道が廃線となった際、レールやトンネルなどの貴重な鉄道資産を解体・撤去せず、「そのままの形で後世に残したい」という住民や有志の熱意によって、線路の上を走る専用の「レールマウンテンバイク（ガッタンゴー）」が考案されたためです。\n* **具体的な数字や比較：** \n  旧神岡鉄道は全長19.9kmのうち、なんと**約6割がトンネルと鉄橋**という山岳路線で、豪雪地帯を力強く貫く姿から「奥飛騨の地下鉄」と呼ばれていました。現在運行されているコース（まちなかコース往復約5.8km、渓谷コース往復約6.6km）では、当初の予想を大きく超えて**年間4万人以上、累計20万人以上**が訪れる全国屈指の人気アクティビティへと成長しました。\n* **意外な点：** \n  線路の上を自転車が走れるのは、特別な車両を一から海外から輸入したわけではなく、**地元の鉄工所が設計図を引き、試行錯誤の末に生み出したオリジナルのガイド枠**に市販のマウンテンバイクを固定している点です。継ぎ目を越えるときの「ガッタンゴットン」という本物の電車の振動と音を自らの脚力で体感できる乗り物は、日本中探しても極めて珍しい存在です。\n* **ちょっとした歴史の裏話：** \n  神岡鉄道は、営業収益の約8割を占めていた神岡鉱山からの貨物輸送（硫酸輸送など）が2004年にトラック輸送へ切り替えられたことで存続が困難となり、2006年に廃線へと追い込まれました。しかし昭和56（1981）年の「五六豪雪」の際、道路も国鉄高山線も雪で寸断される中、神鉄だけは運行を続け、神岡を孤立から救った歴史があります。地元にとって「町を救ってくれた命の鉄路」だったからこそ、住民たちは廃線後も線路を愛し、手放さずに守り抜いたのです。\n* **主な出典：**\n  * レールマウンテンバイク Gattan Go!! 公式サイト「誕生の経緯」\n  * 飛騨市観光協会・岐阜県観光連盟「レールマウンテンバイクで温故知新の旅」\n\n---\n\n### 2. なぜ世界最先端の素粒子観測所が「神岡の地下1,000メートル」に作られたのか？\n**〜ノーベル賞を支えた超頑丈な「飛騨片麻岩」の奇跡〜**\n\n* **理由：** \n  宇宙から降り注ぐニュートリノを観測するためには、邪魔になる宇宙線（ミューオンなど）を山肌で遮蔽する必要があり、地下深くであること、そして巨大な水タンクを収める巨大空洞を掘っても崩れない「強固な岩盤」が必要だったからです。\n* **具体的な数字や比較：** \n  地下1,000メートルまで潜ると、観測の邪魔になる宇宙線の量は**地上の約10万分の1**まで激減します。さらにスーパーカミオカンデのタンクは直径39.3m・高さ41.4m（5万トンの水を貯水）という巨大なもので、この大空洞を支えているのが神岡の「飛騨片麻岩（ひだへんまがん）」です。この岩盤は**一般的なコンクリートの約5倍の硬さ**を誇り、莫大な地圧がかかる深さ1,000mでも崩落せずに巨大空間を保つことができます。\n* **意外な点：** \n  「地下の科学実験室」というと純粋な学術研究の力だけで建設されたと思われがちですが、実際には**神岡鉱山が100年以上の歴史の中で培った民間の採鉱・岩盤掘削技術（三井金属グループの岩盤エンジニアリング）**がなければ、これほど巨大な地下空洞を安全かつ短期間に掘り抜くことは不可能でした。\n* **ちょっとした歴史の裏話：** \n  小柴昌俊博士が初代「カミオカンデ」の場所を探していた1981年、東大からの相談を受けた当時の神岡鉱山側は「科学の発展に寄与できるなら」と即座に受け入れを決定し、驚異的なスピードで巨大空間を掘り抜きました。この神岡の岩盤と鉱山技術がなければ、1987年の超新星爆発からのニュートリノ検出（2002年ノーベル賞）も、その後の梶田隆章博士によるニュートリノ振動の発見（2015年ノーベル賞）も、他国に先を越されていたかもしれないと言われています。\n* **主な出典：**\n  * 東京大学宇宙線研究所 神岡宇宙素粒子研究施設 公式サイト\n  * 三井金属株式会社「宇宙誕生の謎に挑む神岡鉱山」\n  * ひだ宇宙科学館 カミオカラボ「なぜ神岡鉱山なの」\n\n---\n\n### 3. 冬になると瀬戸川から約1,000匹の錦鯉が消える！？\n**〜飛騨古川の冬支度「天神池への大引っ越し」の知恵〜**\n\n* **理由：** \n  瀬戸川は冬の間、道路や屋根の雪を流すための「流雪溝（りゅうせつこう）」として機能するため、雪の塊との衝突や急激な水温低下から鯉を守るため、毎年11月下旬になると別の安全な池へ避難させるからです。\n* **具体的な数字や比較：** \n  引っ越しをする鯉は**約1,000匹〜1,200匹**にのぼります。中には**体長80センチ、体重10キロを超える巨大な鯉**も多数含まれており、大人の男性でも両手で抱え上げるのがやっとの重さです。\n* **意外な点：** \n  1,000匹もの魚を運ぶため、トラックの水槽や専用コンテナではなく、**軽トラックの荷台にシートを敷いて水を張り、網ですくい上げた鯉を何往復もピストン輸送する**という、非常にアナログで温かい人海戦術で行われます。地元のボランティアや古川中学校の生徒たちが胴長を着て池に入り、泥だらけになりながら作業を行うのが冬の恒例行事です。\n* **ちょっとした歴史の裏話：** \n  約400年前に城下町の新田開発・防火用水として築かれた瀬戸川ですが、高度経済成長期には生活排水やゴミで水質が悪化していました。昭和40年代（約50年前）、「川を綺麗にしよう」と立ち上がった地域住民が美化活動の一環として鯉を放流したのが始まりです。「鯉がいるから川を汚せない」という住民の美意識が定着し、現在のような美しい白壁土蔵街の景観が守られるようになりました。\n* **主な出典：**\n  * 飛騨市公式ウェブサイト「春の風物詩『瀬戸川の鯉の引っ越し』」\n  * 飛騨市観光協会 観光ニュース\n\n---\n\n### 4. 漆器なのに木目が丸見え！？ \n**〜飛騨の伝統工芸「飛騨春慶」が生まれた偶然の事件〜**\n\n* **理由：** \n  一般的な漆器が下地を厚く塗って木目を完全に隠し、金箔や蒔絵で装飾するのに対し、飛騨春慶は「木目そのものの美しさ」を鑑賞するために透明な「透き漆（すきうるし）」を重ねて仕上げているからです。\n* **具体的な数字や比較：** \n  全国に多数ある漆器産地の中でも、飛騨春慶は**約400年前の慶長年間（1600年前後）**から一貫して「自然の木目を透かして見せる」スタイルを貫いてきました。木目を隠せないため、木地（きじ）に一切の節や狂いが許されず、材料には樹齢を重ねたサワラやヒノキの極上品のみが使われます。\n* **意外な点：** \n  この世界に誇る名工芸が生まれたきっかけは、**大工さんが仕事中に偶然木をパカッと割ってしまったアクシデント**でした。割れた木片の美しさに目を奪われた職人のひらめきから誕生した工芸品です。\n* **ちょっとした歴史の裏話：** \n  慶長年間、高山城下の社寺造営をしていた名工・高橋喜左衛門が、たまたま割ったサワラの「へぎ目（木目）」の美しさに心を打たれ、これを蛤（はまぐり）の形をしたお盆に仕立てて高山城主・金森可重の息子である金森重近（のちの茶道宗和流の開祖・金森宗和）に献上しました。重近はその美しさに驚き、御用塗師の成田三右衛門に「この木目を決して塗り潰さず、生かして仕上げよ」と命じ、透明な漆で塗り上げたのが「飛騨春慶」の始まりと伝わっています。\n* **主な出典：**\n  * 高山市公式ウェブサイト「伝統的工芸品・飛騨春慶」\n  * 文化庁 日本遺産ポータルサイト「構成文化財：飛騨春慶」\n\n---\n\n### 【番組用3択クイズ】（話題2：スーパーカミオカンデより）\n\n**【問題】**  \n神岡鉱山の地下1,000メートルにある素粒子観測装置「スーパーカミオカンデ」。ここには直径約40m、高さ約41mもの超巨大な水タンクが入っています。通常なら押しつぶされそうな地下深くに、なぜこれほど巨大な空洞を作ることができたのでしょうか？\n\n* **①** 観測タンクの周りを大量の風船で支えて圧力を逃がしているから\n* **②** 周りの岩盤（飛騨片麻岩）が、コンクリートの約5倍も硬く頑丈だったから\n* **③** 巨大空洞の壁全体にダイヤモンドを敷き詰めて補強したから\n\n**【正解】**  \n**② 周りの岩盤（飛騨片麻岩）が、コンクリートの約5倍も硬く頑丈だったから**\n\n**【解説ひとこと】**  \n神岡の山を形作る「飛騨片麻岩（ひだへんまがん）」は、日本列島でも最も古い時代の非常に緻密で硬い岩石です。一般的なコンクリートの約5倍もの強度があるため、地下1,000メートルという莫大な地圧がかかる深さでも巨大な空間を掘ることが可能でした。神岡の太古の大地と鉱山技術があったからこそ、ノーベル賞の研究が実現したという、町が世界に誇れる歴史です。",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%88%87%E3%82%8A%E9%A4%85+%E7%84%BC%E3%81%8F%E3%81%A8%E8%86%A8%E3%82%89%E3%82%80+%E4%BB%95%E7%B5%84%E3%81%BF+%E6%B0%B4%E8%92%B8%E6%B0%97&client=app-vertex-grounding&safesearch=active\">切り餅 焼くと膨らむ 仕組み 水蒸気</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%A3%9B%E9%A8%A8%E7%B4%85%E3%81%8B%E3%81%B6+%E7%94%B1%E6%9D%A5+%E6%AD%B4%E5%8F%B2+%E7%AA%81%E7%84%B6%E5%A4%89%E7%95%B0+%E5%85%AB%E3%83%B6%E9%83%B7&client=app-vertex-grounding&safesearch=active\">飛騨紅かぶ 由来 歴史 突然変異 八ヶ郷</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%98%86%E5%B8%83+%E6%B5%B7%E3%81%AE%E4%B8%AD+%E3%81%A0%E3%81%97+%E5%87%BA%E3%81%AA%E3%81%84+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">昆布 海の中 だし 出ない 理由</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%81%93%E3%82%93%E3%81%AB%E3%82%83%E3%81%8F+%E7%85%AE%E3%81%A6%E3%82%82%E6%BA%B6%E3%81%91%E3%81%AA%E3%81%84+%E4%B8%8D%E5%8F%AF%E9%80%86+%E3%82%B2%E3%83%AB+%E6%B0%B4%E9%85%B8%E5%8C%96%E3%82%AB%E3%83%AB%E3%82%B7%E3%82%A6%E3%83%A0&client=app-vertex-grounding&safesearch=active\">こんにゃく 煮ても溶けない 不可逆 ゲル 水酸化カルシウム</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%A3%9B%E9%A8%A8%E6%98%A5%E6%85%B6+%E5%A7%8B%E3%81%BE%E3%82%8A+%E3%82%B5%E3%83%AF%E3%83%A9+%E5%89%B2%E3%82%8C%E3%81%9F+%E5%B7%A5%E5%8C%A0+%E9%A3%9B%E9%A8%A8%E9%AB%98%E5%B1%B1&client=app-vertex-grounding&safesearch=active\">飛騨春慶 始まり サワラ 割れた 工匠 飛騨高山</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AB%E3%83%9F%E3%82%AA%E3%82%AB%E3%83%B3%E3%83%87+%E3%81%AA%E3%81%9C%E7%A5%9E%E5%B2%A1+%E9%A3%9B%E9%A8%A8%E7%89%87%E9%BA%BB%E5%B2%A9+%E5%9C%B0%E4%B8%8B+1000m&client=app-vertex-grounding&safesearch=active\">スーパーカミオカンデ なぜ神岡 飛騨片麻岩 地下 1000m</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%AC%E3%83%83%E3%82%BF%E3%83%B3%E3%82%B4%E3%83%BC+%E3%83%AC%E3%83%BC%E3%83%AB%E3%83%9E%E3%82%A6%E3%83%B3%E3%83%86%E3%83%B3%E3%83%90%E3%82%A4%E3%82%AF+%E7%A5%9E%E5%B2%A1%E9%89%84%E9%81%93+%E5%A7%8B%E3%81%BE%E3%82%8A+%E3%81%8D%E3%81%A3%E3%81%8B%E3%81%91&client=app-vertex-grounding&safesearch=active\">ガッタンゴー レールマウンテンバイク 神岡鉄道 始まり きっかけ</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%80%AC%E6%88%B8%E5%B7%9D+%E9%AF%89+%E5%BC%95%E3%81%A3%E8%B6%8A%E3%81%97+%E8%B6%8A%E5%86%AC+%E9%A3%9B%E9%A8%A8%E5%B8%82+%E5%A7%8B%E3%81%BE%E3%82%8A+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">瀬戸川 鯉 引っ越し 越冬 飛騨市 始まり 理由</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsWhmtrrcqu2vtsIxs5MrX9Z9818RkuoUx6avaeVDzuooSBj1KvktkFXV1OCWSi7JTyU7CNPXgLstBtBz3oVvVbP-hxdS3fgwTYHk2NaaSyL1AkL-ST2MFhJvTQKJQTrBopj9Oijir",
-          "title": "gifu.lg.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8SgZB-r2Qg_5Ja4Itpvgq8pi6UEpiDhX8SUmDETDNN_xFYvao1uyAgtylqOpSqoZR6R2Q3Y0KN3NO941_qiyjDYT49hKTc7WlrLA9A_p1rEmLrwZdH-YF",
+          "title": "rail-mtb.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvasJlPa2pYx-xuhohF6X3E-JW-OZWTlcuCDOj3MBj4PWPDWa9FsbzPRoCWT-Gv623nORfmql3dTyBTh884HJWFFmSnSvbgQ2t7-ABgiMHD1CbMaUsV0JKFw==",
-          "title": "yoshima.net"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESbII2oXjCsLIj9ukKxCd5QrgYHKjwERCYyd7h8_y5i-TKj276vojczlmlS7JYZZSZEeYRg-h_k3vlDoAT8UZfXQXpdFS-VjiZAnszmQmo7bGVHHS-8sf3ns5h9Q==",
+          "title": "tbsradio.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCNnimPk7eil-iU0KWpQ9LAME8OxHa3GszaEcY59zQNw80Meh04ZVz-FGo3wtpiJUSaGZD5Hmd0aNbowzVH8V887stQt2CkfFi44fDpbCLLNcsIL1wltaCKap3L_vwthCz",
-          "title": "gifu-tisan.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLUQ9B4RW_NKm7g8pCU8WEdvQnaZtWFqPFL9aBWTdI5u3N_I6wTp0Qona48tG6VJehXHffy_9ITImoZzqViX_ur24lnjGqPZ5hVyTRLMldSs6Q2i1RsY_EMG5LMxggX0OGOIDOkQjsAfXr58UmCJPDUGxvQtk=",
+          "title": "rakuten.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4MEkTdNwLLaPLVdonPsjVytf_PRMCMZl6eGtnbfHsJaIKLNxmWyoMb2Xmten2Q3u0MS_6cE-DMEdeIJYr4trPdfElafed72DfgJ-H-wqdxjlAB-n7ywp_dHv5iF0u0CPzfiCneg==",
-          "title": "tbs.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCRqPnOMsUUv0NXf-n9fFk7He2tcpvyeaGKgHY0wYgBuRhjgC2VheacMTXBAU1ngH6eWzp4ZP5B-iNkqvv9EpQCWKImNzn8gMoPTen5ReEFrH1g1Syju7O",
+          "title": "jcci.or.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIbYGGl1Cnx_wHBDb14Y-Owcy2pGnnaEixo5Bk04pnVaXzX4beXqJ1sMytrdlZzCxzmbLDXEDIJMsdiz6XrVjq45L70vlwfTBH8I2Fq9V3u5WJPoyvDIeMiW_IF3kv_b8r2zL9pJ6YnS8=",
-          "title": "kankitsukeip.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzIAylcpDWae3ZtQuhA1fwr0-MivRlCvHD_bZyQF_b-wF89wHxzlSQj8karZttjOgEUJM4SzvOUDpk7pEG8DZVvYC3SjWwYZijS67i4-pBaqBEPP4VAF9xobq26bTBwrG1LhZvZNk=",
+          "title": "kankou-gifu.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoOyIB7n6yYjKlRF9OozbiEcjMRvjUTSRckCRfVMySCXDNS0VtR7rHyqPmGVSwAX4Kvd4Jn9gcp0rHDHB8DiajM6P5lgFwc4DdKOzZhC6sYgNIUYw8gpwod-In10giCFjQ2Ais",
-          "title": "maikon.tv"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0S7R9miFN59iODP6YUGLhZVSZL-O9tCKYchqlYmW07v0SgFq-B9Bl4KWvji-ydMCOy7F18RBSdaeYzr01G9m1IUC_OpGq2ymmpKohPjCYug==",
+          "title": "rail-mtb.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGe2jlD-Cjkzc0mPnKlYApwGXSbtYJh4X0n-fkqybNkwpfbyaKa6763VFJnvuAFl-A5BB9lZOcCOdLqFtrnOKMpHfwqqOubQ14URlC78i6BzD6i6MaEQp6U0jVrgPm08w==",
-          "title": "mikakukyokai.net"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlJ_yXKGSNbjjuGQstnEwGSnFiuZwD5KiJXG37ELaft5fvvcV287meQv1XPwYCfGwJsrwcTkYWJkzoXjfNXlJ-2dcKRY_sdkIKSJn2-Hz38orycGMmRTVrJceW5VcCEdaQK0-Wbn8QnUXSvZnpwjTV_WCN6qiBgqMzh5yQ",
+          "title": "global-produce.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPyYpUBHxs4OME27FsZ5qJzlmO4UV6uKpG4inbkB18suWGhZiXcIXNZa3Z6CKkQJLpTbuv0pnOrN839kDNRq11448Qqq2dzQc3jf-3eowBHgQwwjLKb1OjDzTuklINhgtSaUP1RZYEedGXpx3xznTuU6vfJOJNAL_y",
-          "title": "yahoo.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqIEG1pQgtBO_hky2Mgo7X1g0SF7qbmtvgjErIXWb1DJI4g5uQ9WCo8zC3wImpyMjZ2T9bfIr-F_zzMGRtXZEBPYepXJFUBkgkMB1RhOEq3xrIAJb07IGFAb3qX2uetTbP1FO48mA=",
+          "title": "u-tokyo.ac.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFQcOU2ZZz8quthMGtWUmJqo7QUigMspph5uVDZecqtfl9Ha0UV4Vj1rk4hH2EruqdtIfTnT98ynfXea_RbjISrMfYrXWbG9-vDs75jjs9735Ep8QqcVectlZ90yRzq4E7L283jQ==",
-          "title": "lettuceclub.net"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWY4gu974_Phn3qUzYhwANu7b3uBk6xhF9reAY2NATHKGk4VQOoQ7qhXp5sHcjpw-aCeD62X538K3F-mOcZ0N_BtSXhPBZsNUUgMF6OIHBPx-dPhjbICwKawlqovDD_g==",
+          "title": "note.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5NmI9kv17fRkUdkR6BP_ch1RgB-nPl0F1QB6JkpVN_2yh9NOrPfQw4P8s2q7acF27P5cJKbGQvEkfuyMMzfuIFHkuKpQhZ01Bopf-rrGKrysoREAThWnTEI0cdb_liiQFjoo=",
-          "title": "kateigaho.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBU_BtUH2_TOlPlljpntD2szYTJMH81IfBrGwnCzFQP2BoBDljSlQ0XpyebKKOTN3aFpUw6ctm9QVzLJMlJtwHq_AvcDXzvkFV0lV0b8_iFLSiRMhyf4tZXH210TKjja0wQYNevhLpozU1aEQX",
+          "title": "city.hida.gifu.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGL4r45aYOTpwyLZ0f_A_2BcFFt3ykrbtK_gvmyOrZg-ds0C8GWTHBTDBo_k9fBYiP6QDEAX_ZZPIxd63sq2TBnpWRmhFb3N2zXo4_gMv3tus75JXP04ofUnDGux5RPgQ==",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVdSftRtDu_rCbhOrUo-iwFxDCzkzchepJFDhAwrTEPBFIEgujCXAjtCoCSCsNzrO5i7Z7DPARnibrMuddwQ8yFt3_e1wWeIlAxYR_WskX6_cyItwDFTNzMkCK7ZfA-J9AuH16qY5t5S7wipapSHDDV2c7-LaTm-FxioAxaO85VoK2PXP44a2xIoeuJkiu7wFxaUdTQhDqMFUdBlewv8zuIGywNs8J929u64_qAA==",
+          "title": "wikipedia.org"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGTDGhTZTr-wN8m-8opYxkJiNdsb-w3AvPvklYU32uB1MOv2-QK_jNR6udhG7PJXSKqFKaJzsbmzMCvCdaUorOu8g36RloLqC6kwDH3Y1OfGygnBzQ",
+          "title": "tateyama.me"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFv5uWq0n6vQwg5CEOqO3gyR7dJd23sHT1kduWblHpZMpML1zDyGGTplrxDUnTcgKGxClrsAy2UYaI_A_qzj1tmQ7JFgmxnbxb442brUzIaQCsiVhYxIsjfxLDCaLI_gSD-Uw==",
+          "title": "mitsui-kinzoku.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG19ewbTGDqCj0fXaEFdzJuFLVEIAkU2iCxRajZ1Hwi3Za3AGgoGv8kTsomuBUZKFILsdjK3kX-1sEBLPH0LsstNmftSS91BurSVmTcno0_2TRg4dc1BOJhMxc=",
+          "title": "mitsui-kinzoku.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUU9bgmx0wyB3mifEus70Yl3HFfwvF5Y_EbEnYtmjrdRXHtpj8xGhUgsmr_-2Zk3A2hvcVlD5OkW1ClbfwIqy6qQQ3uSnOqbMZCZ3a5IDSNjlm1BGKZsboAmHUhI8lHRaMJqXeNDZ74w==",
+          "title": "u-tokyo.ac.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEK8Nb4v7zbDh8kurwKaTO-qIHhrUunx0OBtdrI1eUospaYlnbbiA1aMML7ZVmf3r9gOx_mlmXF6nNVHFUGBo1N8cF5XaerfWO5sGl5vXVglOx1dL_rueIfk4npv9E-R02Mj5MLssjd-inJxQeYqI8=",
+          "title": "prtimes.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFc4sisqEvLJuvxxksONXjfSm_CYCHrKxHioOg08HxO-E0oeoZQiVbvyO-M6GbY6muEQa7MghbI-eoxrUiD027bExRvYjwaLpcuL4T8F9LjY0kqOm7oXbBNjeMOuhO5juM=",
           "title": "youtube.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQED7OscYmLkR2RY4h_Ck_p51xoA5wYhZYB5bV-BBXZlLOerzR3NA08mkWgKIYLIrFxcdNZgYigAj_962CQMoipJtP98MGKCR1EFy5pEEPNePtrsN1wyHf1EPj7rReU6Bw5HpgC_",
-          "title": "orangepage.net"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHy_CIysYL8PsbBlAt0kSJlW8dVMZu5UaN6ypUmX_EbxOP68dpdGjWDIP2jhXa7EPWgQ-867n_Y5uLzaniL5XnwdnuoyNqZGNI-5Alr1Nol2DYSjwZDrduoxdPLTeXCiHWyObNcuhYheLgCkE=",
+          "title": "city.hida.gifu.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWu-Hc38ulCiZ-qo3Up_LxI1dbMiumCzXN6wn0C3PK4iALgRTv5ii1ZD_Aq0JOgkZznmMDBeii1bmeTYcUlwK9sLNodNB9sqTha05QYkDoDYLOXmW32uS2ejHCmYbUYldjOa6N",
-          "title": "note.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsd5_lV8QRW-U1KI7Z-9-47L61DolsA02skZR04MXrpUvVQQnxzEJUMl2lJQRrNhXHnHYv1S2HBsL-NI8h_9VcGzxXFUYneRgGF-l3c81rjBjlkAQ4_X6SasgCmSoxLys8y2JBrP5hpKRJSl49Uv4=",
+          "title": "prtimes.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHalaQQZSRPEwmoF_luhjM9j-qUK4qKAYkZw4Bjm7BL7wDqg_F8bgqaiG9a3WQ5cGQkLWn80Lr0oEfekS0J5OnlWs4iN4cXdKWKY1CH4OSFccmgIHkhyjx6gGsWm3JYpQ==",
-          "title": "youtube.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8hrYVQoAbAMOEc1-5HeDerF8lFCGD8SYOjiLlVE5ymUAcZvkW4VJOajh4DtaQ7nRbOkhB-rJCvNT6sRKNr6jM5my0ec_IvRpBHQvFVI4c-X00vK1tEJ5_yNXuS98jM-tYkW_YxFXuhhPyt8joAA==",
+          "title": "city.hida.gifu.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhCey1u_AAD-idqGcR7SQG3GBgvzdLaMUA8v79JyFw6du8v6kqbwe8zMmwdczDRMlv4qm6BKIBKHACaRdwIpFQ3zm8o2loj2t-n5fYiYErUW4hFq3BNGj1kG5dwV0FKr10rLCujH5N65sUvKo=",
-          "title": "gakken.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8FK_OIrqrHaHNk9Nm-Iac9fGCaSl2joT8H-fQM1uT6RBihldDR91i0yZI267JmjNoxgps4QfW_kiCs88SgLYORNjAdeD18LSHOpr9YrmKCfxScvIRkPOV6A==",
+          "title": "hida-kankou.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlD4btnOPag937ZbE0zAZfw0sq-Rwgf-6TXnJjsP7Dibi_xJ_JgxybMokorKhHnvEkwILdjpyv3XLfse2zD-pLgDPqHbh6laUcnmkwVOnCY7s-R4U0j3BRrcCZnBLLZK99vWuy",
-          "title": "ccn.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFbXkWnC1OzTnAjbQezb53GMzL2jco4wfZ423-2Y6OXmSbSwa0ApGNlwZ9mPF2nzsl3HYqcYQ6E64ppzCP-Av96umo9oVfE2WQwZkHPSEfRqrxGiAINxd8adbvXQTKs6gZWPPNzs-QCxujNAWwX2XXxmwNyg-2WZqe68VzDtkETq8kfxOhfZdI",
+          "title": "takayama.lg.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6bEmnb80DibwlYdpIwlISGZq5chSO8FL2JDQgfxSY8FgqdBXyfNo3xClYvcsj35XdZo7te6xs3k8F7rswmqmqBZaaM9WlKCE4X8WBrSmKTrsEd8fYTB0qPwI2hQNKCg==",
-          "title": "youtube.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhe2JlZ66tnC5OJlXqCvuK0w31HqxMU8jfXhT0vlC0B4YaZabZkvcBcHX0XTXVlJKFEY06OlLNxvn3Rdbg5Q-Ywu9Be1T6-5E57Awp7Xq5_6lK0LkE9coRa9UcQUJ_FJ6k",
+          "title": "ramenmatsuri.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm2kfYZj3wr4V9oE84sh4YC28fwbAhmc31zpK4z8eHkgFzoSpK982rbTH18XOwN3QE4YRjJ6vFRF2U3gaeiu6F83eZCm5RwEMP3mg32vbs3hPqwjDKEa4ThdDC-pVJyA==",
-          "title": "youtube.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVYDIPtIZ1v_7GECrUF4fbFyTtnBP8oy4mhm_GB0LVHJjGUhi82bLeNOUNRHooBeUy6tMHWPTKlm9L17bC10WWLMTMWubg8TKs_xPmkiFNMY8SIPuo0OelYqzbmjZCILnNIMUB3dSZ_W-rKTf0ldA7a4FSip631_EyjZVn_QCErKrMwzw-",
+          "title": "hidanokagu.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHYUhAQOwSlCsj0TaMwlMP5DAsl4CDafIndBsfdtyhEVC2WS9KRYE0UWNUAF8HVZeLUDJ1KTVinQUEWPv84e1IicEcZSPDKWZ-Fl7hdHcm93E5E1n5yqcoef0=",
-          "title": "quizknock.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-hZk-p40Qy5T02zf5yFYx-PQpaMKQRrV_XnUaMXnhnR0N3ph3ikYObskzyHd-XpsKCXJDChjyNhq88CJxUlNe2aoOX4WoDrSqby9Ab0Bf-CQYpJI=",
+          "title": "genda.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfeBIZmJWV_-I7VMW90Ueg169mcaobVLC9Ldeb9srcO3pkr0u1hGYw_oR1l8k8swnkLu3TrcN5T_IlelEF3eD9gj8AWaiQ6fzTM6pf8Dyc377hlk55JdOG0bypkgYBRE1VahIGWQEk",
-          "title": "google.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeQUoUfCtpObcUYyyImzSYTwR0rW0jT3uK3lJyla3m82tzhzAq-ZXGP-fvREuxMDL5e5N1QxEHOgWTdnZLdgypPL368NjW4BhfbJGwlG7BLBmGpIDVMZIhJ-QXDT6OoueuKYO7e2yuIBPDf2BkJjd1rK22Q_9xtiLlQg==",
+          "title": "bunka.go.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFioaSApcdVs5ttqQr90y1CuYi2R5KgQC1ePmvZ0vyk5vgK3CMH-rpHrJV4Cd9_L952GCHJArm_Jp1uPWnuYlUtrMkzbhbwq7s-fB-cPHbNh2kAS3sMUHKxNOnf3zMXdj92uk07JVaMsQ==",
-          "title": "jspp.org"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGs0HDvXV4m_H4jo-E0sxfDy2eKd2UIBvAAlPjjl-782l9_-hgPUBppW9IN7N3gTDt5j0Hpxux_fT0_SjKzMGd5IM2jxqmnVegGMlUl5alfy23IdPXbDhpceqXANHqB_UC1x3xZykMrkRJU",
-          "title": "unitecfoods.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1oRZG_Ep_njiNIj4bgGwxBJEAWNnTgESlrON5cvWhnovL_LoBcdngpGy4qtR4u-9wu_VtOt7TNMIRY9u6MXrJ9QxKI1gSrIkmiJWoNyn9YfJgyQBw0b925nsKVng=",
-          "title": "note.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVh7YBr5xhmrLuEz8qnqnHrBUytTYQejUkRv7fwJvLYhMAJ5aE3SjFLhg6jn7k0jYWqQTtiYfjD3LJu_SFCSd_VieqVZoY7K7uEM4mmd7kiUSC1cbRm4X5Y_weaT04-r5QtMSyxxaSiR3VhHtb6KYuLJuIyjAcfj9ERd3XSxybn9cUNaY=",
-          "title": "aichi-c.ed.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGe9uRjsL_CPPfwkHF8FVoNoMlux0Un08svxUHLAkDVVX0eKcK7_P61jdaahaR3Oxtbf8etAvtkxvwHTDZ4iXwVyFY5pHVWykB8983bV_hDhLt6r1os5BplQTY=",
-          "title": "konnyaku.or.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8m0-gan1IdX8kDgQ5sHd38Hv1UUw1zgVXxwQZbyhNvvNRyVO73V4tPL1-wP1rurUHf1SAnAgYQiGstgUIml8sTXmeZ9AOat5Cn5bgt58fSTI48AJb13KkNoYNqOAjNQLSiQw=",
+          "title": "hotel-around.com"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 2522,
-          "endIndex": 2609,
-          "text": "その種を大切に選抜・育成したものが現在の「飛騨紅かぶ」です"
+          "startIndex": 515,
+          "endIndex": 864,
+          "text": "2006年に神岡鉄道が廃線となった際、レールやトンネルなどの貴重な鉄道資産を解体・撤去せず、「そのままの形で後世に残したい」という住民や有志の熱意によって、線路の上を走る専用の「レールマウンテンバイク（ガッタンゴー）」が考案されたためです"
         },
         "groundingChunkIndices": [
           0,
@@ -234,9 +242,20 @@
       },
       {
         "segment": {
-          "startIndex": 2636,
-          "endIndex": 2690,
-          "text": "岐阜県「ぎふの農産物（飛騨紅かぶ）」"
+          "startIndex": 908,
+          "endIndex": 1114,
+          "text": "旧神岡鉄道は全長19.9kmのうち、なんと**約6割がトンネルと鉄橋**という山岳路線で、豪雪地帯を力強く貫く姿から「奥飛騨の地下鉄」と呼ばれていました"
+        },
+        "groundingChunkIndices": [
+          0,
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1117,
+          "endIndex": 1232,
+          "text": "現在運行されているコース（まちなかコース往復約5.8km、渓谷コース往復約6.6km）では"
         },
         "groundingChunkIndices": [
           2
@@ -244,9 +263,73 @@
       },
       {
         "segment": {
-          "startIndex": 2693,
-          "endIndex": 2813,
-          "text": "岐阜県グリーン・ツーリズムサイト「飛騨紅かぶ（八賀かぶからの突然変異株の発見）」"
+          "startIndex": 1117,
+          "endIndex": 1395,
+          "text": "現在運行されているコース（まちなかコース往復約5.8km、渓谷コース往復約6.6km）では、当初の予想を大きく超えて**年間4万人以上、累計20万人以上**が訪れる全国屈指の人気アクティビティへと成長しました"
+        },
+        "groundingChunkIndices": [
+          3,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1424,
+          "endIndex": 1719,
+          "text": "線路の上を自転車が走れるのは、特別な車両を一から海外から輸入したわけではなく、**地元の鉄工所が設計図を引き、試行錯誤の末に生み出したオリジナルのガイド枠**に市販のマウンテンバイクを固定している点です"
+        },
+        "groundingChunkIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1722,
+          "endIndex": 1923,
+          "text": "継ぎ目を越えるときの「ガッタンゴットン」という本物の電車の振動と音を自らの脚力で体感できる乗り物は、日本中探しても極めて珍しい存在です"
+        },
+        "groundingChunkIndices": [
+          4,
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1973,
+          "endIndex": 2225,
+          "text": "神岡鉄道は、営業収益の約8割を占めていた神岡鉱山からの貨物輸送（硫酸輸送など）が2004年にトラック輸送へ切り替えられたことで存続が困難となり、2006年に廃線へと追い込まれました"
+        },
+        "groundingChunkIndices": [
+          0,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2228,
+          "endIndex": 2426,
+          "text": "しかし昭和56（1981）年の「五六豪雪」の際、道路も国鉄高山線も雪で寸断される中、神鉄だけは運行を続け、神岡を孤立から救った歴史があります"
+        },
+        "groundingChunkIndices": [
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2429,
+          "endIndex": 2597,
+          "text": "地元にとって「町を救ってくれた命の鉄路」だったからこそ、住民たちは廃線後も線路を愛し、手放さずに守り抜いたのです"
+        },
+        "groundingChunkIndices": [
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2673,
+          "endIndex": 2709,
+          "text": "公式サイト「誕生の経緯」"
         },
         "groundingChunkIndices": [
           0
@@ -254,74 +337,344 @@
       },
       {
         "segment": {
-          "startIndex": 3164,
-          "endIndex": 3426,
-          "text": "**「昆布が生きているから」**：昆布のうま味成分であるアミノ酸（グルタミン酸）は、人間にとっては美味しい出汁ですが、昆布にとっては生命活動や成長に欠かせない極めて貴重な栄養素です"
+          "startIndex": 2714,
+          "endIndex": 2819,
+          "text": "飛騨市観光協会・岐阜県観光連盟「レールマウンテンバイクで温故知新の旅」"
         },
         "groundingChunkIndices": [
-          3,
           4
         ]
       },
       {
         "segment": {
-          "startIndex": 3429,
-          "endIndex": 3594,
-          "text": "生きている間は、細胞の「細胞膜」が正常に機能し、浸透圧を保ちながらグルタミン酸を細胞内に厳重に閉じ込めています"
-        },
-        "groundingChunkIndices": [
-          3,
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3633,
-          "endIndex": 3825,
-          "text": "**海水とダシの塩分比較**：海水の塩分濃度は約3.5%ですが、私たちが美味しいと感じる昆布出汁を含んだ味噌汁の塩分濃度は約0.9〜1.0%程度です"
-        },
-        "groundingChunkIndices": [
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3831,
-          "endIndex": 3966,
-          "text": "海から引き揚げられて天日干しなどで乾燥させられると、昆布の細胞が死んで細胞膜が破壊されます"
+          "startIndex": 3041,
+          "endIndex": 3368,
+          "text": "宇宙から降り注ぐニュートリノを観測するためには、邪魔になる宇宙線（ミューオンなど）を山肌で遮蔽する必要があり、地下深くであること、そして巨大な水タンクを収める巨大空洞を掘っても崩れない「強固な岩盤」が必要だったからです"
         },
         "groundingChunkIndices": [
           7,
-          8
+          8,
+          9
         ]
       },
       {
         "segment": {
-          "startIndex": 3969,
-          "endIndex": 4133,
-          "text": "その乾燥昆布を水につけたり、細胞膜が熱変性する60℃前後で加熱したりすることで、初めて旨味成分が外へ溶け出します"
+          "startIndex": 3547,
+          "endIndex": 3684,
+          "text": "さらにスーパーカミオカンデのタンクは直径39.3m・高さ41.4m（5万トンの水を貯水）という巨大なもので"
+        },
+        "groundingChunkIndices": [
+          10,
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3792,
+          "endIndex": 3869,
+          "text": "この岩盤は**一般的なコンクリートの約5倍の硬さ**を誇り"
+        },
+        "groundingChunkIndices": [
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3792,
+          "endIndex": 3974,
+          "text": "この岩盤は**一般的なコンクリートの約5倍の硬さ**を誇り、莫大な地圧がかかる深さ1,000mでも崩落せずに巨大空間を保つことができます"
         },
         "groundingChunkIndices": [
           9,
-          8
+          12
         ]
       },
       {
         "segment": {
-          "startIndex": 4157,
-          "endIndex": 4428,
-          "text": "海の水が昆布ダシスープにならないのは、海水が冷たいからでも塩分が濃いからでもなく、**「昆布が命がけで旨味を外に逃がさないように細胞膜でブロックしているから」**という生物学的な理由です"
+          "startIndex": 4003,
+          "endIndex": 4412,
+          "text": "「地下の科学実験室」というと純粋な学術研究の力だけで建設されたと思われがちですが、実際には**神岡鉱山が100年以上の歴史の中で培った民間の採鉱・岩盤掘削技術（三井金属グループの岩盤エンジニアリング）**がなければ、これほど巨大な地下空洞を安全かつ短期間に掘り抜くことは不可能でした"
         },
         "groundingChunkIndices": [
-          3,
+          13,
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4462,
+          "endIndex": 4757,
+          "text": "小柴昌俊博士が初代「カミオカンデ」の場所を探していた1981年、東大からの相談を受けた当時の神岡鉱山側は「科学の発展に寄与できるなら」と即座に受け入れを決定し、驚異的なスピードで巨大空間を掘り抜きました"
+        },
+        "groundingChunkIndices": [
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4760,
+          "endIndex": 5087,
+          "text": "この神岡の岩盤と鉱山技術がなければ、1987年の超新星爆発からのニュートリノ検出（2002年ノーベル賞）も、その後の梶田隆章博士によるニュートリノ振動の発見（2015年ノーベル賞）も、他国に先を越されていたかもしれないと言われています"
+        },
+        "groundingChunkIndices": [
+          13,
+          14,
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5117,
+          "endIndex": 5197,
+          "text": "東京大学宇宙線研究所 神岡宇宙素粒子研究施設 公式サイト"
+        },
+        "groundingChunkIndices": [
+          14,
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5202,
+          "endIndex": 5271,
+          "text": "三井金属株式会社「宇宙誕生の謎に挑む神岡鉱山」"
+        },
+        "groundingChunkIndices": [
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5276,
+          "endIndex": 5346,
+          "text": "ひだ宇宙科学館 カミオカラボ「なぜ神岡鉱山なの」"
+        },
+        "groundingChunkIndices": [
           8
         ]
       },
       {
         "segment": {
-          "startIndex": 4908,
-          "endIndex": 5008,
-          "text": "一般社団法人 日本昆布協会「昆布Q&A（なぜ海の中でダシが出ないのか）」"
+          "startIndex": 5529,
+          "endIndex": 5813,
+          "text": "瀬戸川は冬の間、道路や屋根の雪を流すための「流雪溝（りゅうせつこう）」として機能するため、雪の塊との衝突や急激な水温低下から鯉を守るため、毎年11月下旬になると別の安全な池へ避難させるからです"
+        },
+        "groundingChunkIndices": [
+          15,
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5857,
+          "endIndex": 5928,
+          "text": "引っ越しをする鯉は**約1,000匹〜1,200匹**にのぼります"
+        },
+        "groundingChunkIndices": [
+          15,
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5931,
+          "endIndex": 6029,
+          "text": "中には**体長80センチ、体重10キロを超える巨大な鯉**も多数含まれており"
+        },
+        "groundingChunkIndices": [
+          15,
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5931,
+          "endIndex": 6107,
+          "text": "中には**体長80センチ、体重10キロを超える巨大な鯉**も多数含まれており、大人の男性でも両手で抱え上げるのがやっとの重さです"
+        },
+        "groundingChunkIndices": [
+          15
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6136,
+          "endIndex": 6436,
+          "text": "1,000匹もの魚を運ぶため、トラックの水槽や専用コンテナではなく、**軽トラックの荷台にシートを敷いて水を張り、網ですくい上げた鯉を何往復もピストン輸送する**という、非常にアナログで温かい人海戦術で行われます"
+        },
+        "groundingChunkIndices": [
+          15,
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6439,
+          "endIndex": 6607,
+          "text": "地元のボランティアや古川中学校の生徒たちが胴長を着て池に入り、泥だらけになりながら作業を行うのが冬の恒例行事です"
+        },
+        "groundingChunkIndices": [
+          15,
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6657,
+          "endIndex": 6837,
+          "text": "約400年前に城下町の新田開発・防火用水として築かれた瀬戸川ですが、高度経済成長期には生活排水やゴミで水質が悪化していました"
+        },
+        "groundingChunkIndices": [
+          15,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6840,
+          "endIndex": 7009,
+          "text": "昭和40年代（約50年前）、「川を綺麗にしよう」と立ち上がった地域住民が美化活動の一環として鯉を放流したのが始まりです"
+        },
+        "groundingChunkIndices": [
+          15,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7015,
+          "endIndex": 7186,
+          "text": "鯉がいるから川を汚せない」という住民の美意識が定着し、現在のような美しい白壁土蔵街の景観が守られるようになりました"
+        },
+        "groundingChunkIndices": [
+          15,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7216,
+          "endIndex": 7306,
+          "text": "飛騨市公式ウェブサイト「春の風物詩『瀬戸川の鯉の引っ越し』」"
+        },
+        "groundingChunkIndices": [
+          19,
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7311,
+          "endIndex": 7351,
+          "text": "飛騨市観光協会 観光ニュース"
+        },
+        "groundingChunkIndices": [
+          20,
+          15
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7506,
+          "endIndex": 7785,
+          "text": "一般的な漆器が下地を厚く塗って木目を完全に隠し、金箔や蒔絵で装飾するのに対し、飛騨春慶は「木目そのものの美しさ」を鑑賞するために透明な「透き漆（すきうるし）」を重ねて仕上げているからです"
+        },
+        "groundingChunkIndices": [
+          21,
+          22
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7829,
+          "endIndex": 8041,
+          "text": "全国に多数ある漆器産地の中でも、飛騨春慶は**約400年前の慶長年間（1600年前後）**から一貫して「自然の木目を透かして見せる」スタイルを貫いてきました"
+        },
+        "groundingChunkIndices": [
+          21,
+          22
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8044,
+          "endIndex": 8221,
+          "text": "木目を隠せないため、木地（きじ）に一切の節や狂いが許されず、材料には樹齢を重ねたサワラやヒノキの極上品のみが使われます"
+        },
+        "groundingChunkIndices": [
+          23,
+          24
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8250,
+          "endIndex": 8416,
+          "text": "この世界に誇る名工芸が生まれたきっかけは、**大工さんが仕事中に偶然木をパカッと割ってしまったアクシデント**でした"
+        },
+        "groundingChunkIndices": [
+          21,
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8419,
+          "endIndex": 8521,
+          "text": "割れた木片の美しさに目を奪われた職人のひらめきから誕生した工芸品です"
+        },
+        "groundingChunkIndices": [
+          21,
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8571,
+          "endIndex": 8952,
+          "text": "慶長年間、高山城下の社寺造営をしていた名工・高橋喜左衛門が、たまたま割ったサワラの「へぎ目（木目）」の美しさに心を打たれ、これを蛤（はまぐり）の形をしたお盆に仕立てて高山城主・金森可重の息子である金森重近（のちの茶道宗和流の開祖・金森宗和）に献上しました"
+        },
+        "groundingChunkIndices": [
+          21,
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8955,
+          "endIndex": 9201,
+          "text": "重近はその美しさに驚き、御用塗師の成田三右衛門に「この木目を決して塗り潰さず、生かして仕上げよ」と命じ、透明な漆で塗り上げたのが「飛騨春慶」の始まりと伝わっています"
+        },
+        "groundingChunkIndices": [
+          21,
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9231,
+          "endIndex": 9303,
+          "text": "高山市公式ウェブサイト「伝統的工芸品・飛騨春慶」"
+        },
+        "groundingChunkIndices": [
+          21
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9308,
+          "endIndex": 9387,
+          "text": "文化庁 日本遺産ポータルサイト「構成文化財：飛騨春慶」"
+        },
+        "groundingChunkIndices": [
+          25
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9499,
+          "endIndex": 9603,
+          "text": "神岡鉱山の地下1,000メートルにある素粒子観測装置「スーパーカミオカンデ」"
         },
         "groundingChunkIndices": [
           10
@@ -329,258 +682,73 @@
       },
       {
         "segment": {
-          "startIndex": 5011,
-          "endIndex": 5123,
-          "text": "北海道大学 北方生物圏フィールド科学センター（海中での海藻細胞膜の機能解説）"
+          "startIndex": 9606,
+          "endIndex": 9696,
+          "text": "ここには直径約40m、高さ約41mもの超巨大な水タンクが入っています"
         },
         "groundingChunkIndices": [
-          8
+          26,
+          10
         ]
       },
       {
         "segment": {
-          "startIndex": 5428,
-          "endIndex": 5623,
-          "text": "**内部の水分が気化する圧力 ＋ もち米の「アミロペクチン」の粘り**：餅の内部には水分が含まれており、加熱されると熱で水蒸気に変わります"
+          "startIndex": 10160,
+          "endIndex": 10268,
+          "text": "**② 周りの岩盤（飛騨片麻岩）が、コンクリートの約5倍も硬く頑丈だったから**"
         },
         "groundingChunkIndices": [
-          11,
           12
         ]
       },
       {
         "segment": {
-          "startIndex": 5626,
-          "endIndex": 5686,
-          "text": "水が水蒸気になると体積が爆発的に増えます"
+          "startIndex": 10301,
+          "endIndex": 10454,
+          "text": "神岡の山を形作る「飛騨片麻岩（ひだへんまがん）」は、日本列島でも最も古い時代の非常に緻密で硬い岩石です"
         },
         "groundingChunkIndices": [
-          11,
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5689,
-          "endIndex": 5869,
-          "text": "同時に、熱された餅のデンプン（アミロペクチン）が柔らかく伸びるゴムのような膜になり、外側は熱で先に乾いて硬い皮を作ります"
-        },
-        "groundingChunkIndices": [
-          14,
-          15,
-          16
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5872,
-          "endIndex": 5986,
-          "text": "逃げ場を失った水蒸気が内側から餅の皮を押し広げるため、風船のように膨らみます"
-        },
-        "groundingChunkIndices": [
-          12,
           13,
-          15
+          9
         ]
       },
       {
         "segment": {
-          "startIndex": 6025,
-          "endIndex": 6219,
-          "text": "**水分の割合**：文部科学省の日本食品標準成分表によると、乾燥して硬く見える切り餅でも、実は**全体の約44.5%（重さの4割以上）が水分**です"
+          "startIndex": 10457,
+          "endIndex": 10524,
+          "text": "一般的なコンクリートの約5倍もの強度があるため"
         },
         "groundingChunkIndices": [
-          17,
-          13
+          12
         ]
       },
       {
         "segment": {
-          "startIndex": 6225,
-          "endIndex": 6352,
-          "text": "**体積の膨張**：水が100℃で水蒸気に変化すると、体積は**約1700倍**に膨らみます（1気圧基準）"
+          "startIndex": 10457,
+          "endIndex": 10646,
+          "text": "一般的なコンクリートの約5倍もの強度があるため、地下1,000メートルという莫大な地圧がかかる深さでも巨大な空間を掘ることが可能でした"
         },
         "groundingChunkIndices": [
-          17,
-          13
+          9,
+          12
         ]
       },
       {
         "segment": {
-          "startIndex": 6358,
-          "endIndex": 6682,
-          "text": "**お米の違い**：普段食べるご飯（うるち米）のデンプンはアミロペクチンが約80%・アミロースが約20%ですが、もち米のデンプンは**ほぼ100%が枝分かれ構造の強い「アミロペクチン」**で構成されており、抜群の伸びと粘りのある膜を作ります"
-        },
-        "groundingChunkIndices": [
-          12,
-          13,
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6706,
-          "endIndex": 6930,
-          "text": "あんなにカチカチで乾いているように見える切り餅の「重さの4割以上が水」であり、その水分が1700倍に膨らもうとする強力なスチームの力で持ち上がっている点です"
+          "startIndex": 10649,
+          "endIndex": 10802,
+          "text": "神岡の太古の大地と鉱山技術があったからこそ、ノーベル賞の研究が実現したという、町が世界に誇れる歴史です"
         },
         "groundingChunkIndices": [
           13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6975,
-          "endIndex": 7314,
-          "text": "市販の切り餅の表面や側面に小さな切れ込み（スリット）が入っているものがありますが、これは膨らんだ水蒸気が予期せぬ場所から破裂して網に垂れ落ちたり、焼きムラができたりするのを防ぐため、メーカーが精密に計算して開発した特許技術です"
-        },
-        "groundingChunkIndices": [
-          17,
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7341,
-          "endIndex": 7468,
-          "text": "文部科学省「日本食品標準成分表（八訂）増補2023年」穀類/こめ/［水稲めし］/もち米・切り餅"
-        },
-        "groundingChunkIndices": [
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7471,
-          "endIndex": 7568,
-          "text": "公益社団法人 日本化学会「化学だいすきクラブ（お餅が膨らむ理由）」"
-        },
-        "groundingChunkIndices": [
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7874,
-          "endIndex": 8176,
-          "text": "**「熱不可逆性ゲル」という化学結合**：ゼリーや煮こごり（ゼラチン）は加熱すると溶けて冷やすと固まる「熱可逆性」ですが、こんにゃくは一度固まると加熱しても二度と溶けない**「熱不可逆性」**の性質を持っています"
-        },
-        "groundingChunkIndices": [
-          19,
-          20
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8179,
-          "endIndex": 8437,
-          "text": "こんにゃく芋に含まれる食物繊維「グルコマンナン」に、アルカリ（水酸化カルシウムや灰汁）を加えて熱を加えると、分子から「アセチル基」という邪魔な突起が外れます（脱アセチル化）"
-        },
-        "groundingChunkIndices": [
-          19,
-          21
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8440,
-          "endIndex": 8575,
-          "text": "突起が取れた分子同士が強固に結びつき、網目構造を形成するため、熱湯で煮ても解けなくなります"
-        },
-        "groundingChunkIndices": [
-          19,
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8614,
-          "endIndex": 8685,
-          "text": "**97%が水**：板こんにゃくの成分の**約97%は水分**です"
-        },
-        "groundingChunkIndices": [
-          23
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8883,
-          "endIndex": 9165,
-          "text": "こんにゃくを固めるために「消石灰（水酸化カルシウム）」などのアルカリを入れるのは、単に固める糊にするためではなく、化学反応によって「熱に溶けない強固な立体構造」へと不可逆変化させるためです"
-        },
-        "groundingChunkIndices": [
-          19,
-          20
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9210,
-          "endIndex": 9366,
-          "text": "かつて（江戸時代以前）は、植物を燃やした灰にお湯を注いだ「灰汁（あく）」の上澄み液を使って固めていました"
-        },
-        "groundingChunkIndices": [
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9772,
-          "endIndex": 9869,
-          "text": "一般社団法人 日本こんにゃく協会「こんにゃくの基礎知識・製造方法」"
-        },
-        "groundingChunkIndices": [
-          24
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9872,
-          "endIndex": 9990,
-          "text": "一般社団法人 日本植物生理学会「みんなのひろば（こんにゃくの凝固反応について）」"
-        },
-        "groundingChunkIndices": [
-          20
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10850,
-          "endIndex": 10932,
-          "text": "**正解**：**第2問（たった1株だけ紅色の突然変異があった）**"
-        },
-        "groundingChunkIndices": [
-          0,
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10980,
-          "endIndex": 11237,
-          "text": "大正7年、現在の高山市丹生川町（八賀郷）で、従来作られていた青紫色の『八賀かぶ』の畑の中に、たった1株だけ鮮やかな紅色のカブが突然変異で生えているのを農家さんが発見したんです"
-        },
-        "groundingChunkIndices": [
-          0,
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11240,
-          "endIndex": 11358,
-          "text": "そのたった1株から大切に種を採って増やしたものが、現在の『飛騨紅かぶ』なんですね"
-        },
-        "groundingChunkIndices": [
-          0,
-          1
         ]
       }
     ],
     "webSearchQueries": [
-      "切り餅 焼くと膨らむ 仕組み 水蒸気",
-      "飛騨紅かぶ 由来 歴史 突然変異 八ヶ郷",
-      "昆布 海の中 だし 出ない 理由",
-      "こんにゃく 煮ても溶けない 不可逆 ゲル 水酸化カルシウム"
+      "飛騨春慶 始まり サワラ 割れた 工匠 飛騨高山",
+      "スーパーカミオカンデ なぜ神岡 飛騨片麻岩 地下 1000m",
+      "ガッタンゴー レールマウンテンバイク 神岡鉄道 始まり きっかけ",
+      "瀬戸川 鯉 引っ越し 越冬 飛騨市 始まり 理由"
     ]
   }
 }
