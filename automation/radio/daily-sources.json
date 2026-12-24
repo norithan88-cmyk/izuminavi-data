@@ -1,312 +1,270 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "地元の歴史・まちの発見",
-  "characters": 2189,
-  "estimated_minutes": 6.6,
+  "theme": "科学・自然のなぜ",
+  "characters": 2061,
+  "estimated_minutes": 6.2,
   "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "和泉生まれの文人・石川丈山。彼が武士を辞める転機となった大坂夏の陣での大失敗とは？1番、二度寝して大遅刻。2番、抜け駆け禁止の命令を破り敵陣へ突撃。3番、戦の最中に風流なお茶会を開いた。",
-    "answer": "正解は2番、抜け駆け禁止を破って敵陣へ突撃でした！手柄を焦って一番乗りしちゃって家康の怒りを買ったんだって。武闘派から文化人へ転身するって、人生の振り幅が凄すぎるじゃんね！",
+    "question": "三河湾にもいる世界最小級のイルカ「スナメリ」の体にみられる意外な特徴はどれでしょうか。1番、背びれがまったくない。2番、エラ呼吸をしている。3番、背中にソーラーパネルがある。",
+    "answer": "正解は1番、背びれがまったくない、でした！浅い海で小回りよく泳ぐために退化させたんだって。3番のソーラーパネルは、みおんの充電用じゃないんだからね！",
     "source_ids": [
-      2,
-      3
+      4,
+      8
     ],
     "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCxVcVI06VmdIX-JsO0rHjyss5t4btwXYiqjZ2VoG6P-FW7f_s4IKIVHlASfw0cbpylkei7-5Tdfz01P4cr0POYaauPjY1D60mS5z4PP7S",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEG366eR0XqAahE9uiyIQ1f9PzEU98KDu1mrJE-x1Yy36rPEiN7HCvqUSEwJGjps7pqlqxwjybG59DU4Ae5TVznR_NGXRNuMLFm0JCLj2HfSqHBWpcnTjeZ_U8V0M23lJsZ-Xf5QG92-A-oEiRTRakfN0hJIF_Wl47SsHCwSRaN6A=="
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRCAzt7M3K1rXkn4xFoLExrgibNPvoAjkCKOvz11v36jcU-r-cWOHCAlCbGI4zE4ey9ysI4Ru0bT4lWIVtkssOCa519NAdeLISwkUySaW46FZye2KvAVWGDUx_GcEqdVG3kX4bFklFs_4k_GBhNFGtekCePefUZVFymSTDdCAlXvgzZ3wgRmlwu3hsyvv0zkPjiK4Veg==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENEGfyfLCqCC8VLcBTqJZiwSdmTB98sNFy3AWNfOz00XyeuiH-lCNHB_caEeXihXH49B0SS_W-U9aqEUdAbxbpxxKEn20jIojKLGnXREuYvi1IhJL7Su-Go1zJYHyKJ_TPzcEwZUueLswYB5mpfHY="
     ]
   },
   "izumi": {
-    "text": "さあ、水曜のいずみディープ！今日は和泉そうめんの誕生に迫るよ！今でこそ和泉そうめんといえば、喉ごし抜群でみんなに愛されとる名物だけど、誕生のきっかけは約250年前、なんと天明の大飢饉だったとされるんだに。当時、和泉町はお米が育ちにくい土地だったの。そこに大飢饉が直撃して絶体絶命の大ピンチ！普通なら『もう終わりだー！』って絶望して布団かぶって泣くところじゃん？でも、昔の和泉の先人たちはタダ者じゃなかった！『米がだめなら、小麦でいこう！』って、ものすごい超ポジティブ思考を発揮したんだよね！今で言えば、本業が大赤字になった瞬間に『じゃあ新事業立ち上げまーす』って即決で方向転換するベンチャー起業家みたいなノリだら！こうして小麦を使ったそうめん作りが町中に広まっていったんだって。2本の竹の棒を使って手作業で3メートル60センチほどまで伸ばす技を生み出し、夏の日差しと三河湾の風を味方につけて、あの唯一無二のコシと喉ごしを完成させたんだよ。ピンチを最大のチャンスに変えて、250年も愛される名物にしちゃうなんて、和泉のたくましすぎる知恵と歴史、みんなに自慢したくなっちゃうよね！",
+    "text": "和泉が生んだスーパー偉人、石川丈山のお話！大坂夏の陣で命令違反の一番乗りをやらかして、武士をスパッと辞めちゃった丈山。京都で学問に没頭しとった彼のもとには、いろんな大名から「うちで働きませんか？」ってスカウトが殺到したんだよね。現代で言えば、ヘッドハンティングの電話が鳴りやまない状態じゃんね！でも丈山は「自分の志に反する」って、ぜーんぶ断り続けたの。超クールで頑固なフリーランスって感じ！…なんだけど、そんな頑固者がコロッと態度を変えた事件があるんです。それが「お母さん」の存在！年老いたお母さんを養って親孝行するためだけに、広島の浅野家からの仕官を受けて、なんと13年間も真面目に勤め上げたんだって！自分のプライドよりも母ちゃんのご飯！家族のためにあっさりポリシーを曲げちゃうこの柔軟さ、めちゃくちゃ優しくてグッとこん？13年もお母さんに尽くしたあと、母が亡くなったらあっさり京都へ戻っていく引き際の美学もシブすぎる！天下の徳川家康にも屈しなかった男を動かしたのは、お母さんへの深い愛だったんだね。信念を貫く強さと、親思いの温かさを両方持った丈山、やっぱり和泉の誇りだに！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://anjo-izumi.life/somen/"
+      "https://anjo-izumi.life/jyozan/"
     ],
     "angle": {
-      "id": "somen-origin",
-      "hook": "天明の大飢饉から生まれた。米がだめなら小麦でいこう、の発想"
+      "id": "jozan-mother",
+      "hook": "仕官の誘いは断り続けたのに、お母さんのためなら広島で13年。親孝行エピソード"
     }
   },
   "local": {
-    "text": "安城市で今日、12月23日から特別展『葬送のかたち－弥生墳墓と古墳－』が始まるよ！来年1月24日まで開催されとるんだって。弥生時代から古墳時代にかけてのお墓の歴史をじっくり学べる機会だに。歴史好きな人はぜひチェックしてみてりん！",
+    "text": "今日12月24日から来年2027年1月31日まで、アリーナ・シーホース三河・アリーザ愛知PR企画展が開催されるよ！気になる人はぜひチェックしてみてりん！",
     "source_ids": [
-      26
+      29
     ],
     "source_urls": [
-      "https://www.city.anjo.aichi.jp/event/20261205sousounokatachi.html"
+      "https://www.city.anjo.aichi.jp/event/ari-natenn2026.html"
     ]
   },
   "segments": [
     {
-      "topic": "不毛の台地を救った明治用水の父！都築弥厚の命がけ深夜ゲリラ測量",
-      "text": "知恵とたくましさといえば、和泉町が誇るもう一人のとんでもない偉人を忘れちゃいかんよね！そう、明治用水の生みの親、都築弥厚さん！かつて水不足でカラカラだった碧海台地を救うため、矢作川から水を引いて約4200ヘクタールもの新田を開く計画を立てた人なんだけど、この測量エピソードが完全にスパイ映画なの！なんと深夜にコソコソ隠れて測量しとったんだって！えっ、自分の町を救う大プロジェクトなのに、なんで夜中のゲリラ活動なのん！？って思うじゃん。実は下流の農民たちが『水害が起きる！水が奪われる！』って大誤解して猛反発！木杭を打っても片っ端から抜かれちゃうし、竹やりで襲われそうになるわ、『弥厚キツネにだまされて川は掘っても水はコンコン』なんて悪口の歌まで囃し立てられる始末！みおんならメンタル崩壊して速攻で電源切るレベルだに。でも弥厚さんは諦めんかった！暗闇のなか提灯や火縄の明かりを頼りに、目印として綿や蕎麦の種をまいて、その芽の並びで高低差を測ったんだって！アイデアが斜め上すぎて凄すぎるだら！私財を投げ打って今の価値で約50億円もの借金を背負い、完成を見ずに病没しちゃったけど、その志が受け継がれて明治13年に通水したんだよ。今の緑豊かな安城があるのは、夜中に蕎麦の種をまき続けた弥厚さんのおかげなんだね！",
+      "topic": "大根おろしはなぜ「先端」だけ飛び上がるほど辛いのか？",
+      "text": "冬はお鍋や焼き魚で大根おろしが大活躍じゃんね！でもさ、葉っぱに近い上の方はお砂糖みたいに甘いのに、下の先端っぽをおろすと「かっらー！」って飛び上がることない？同じ一本の大根なのに、なんであんなに味が違うのん？実はあれ、大根が命がけで仕掛けた化学兵器なんだって！そのままかじっても辛くないのに、おろし金ですりおろして細胞がバリバリ壊された瞬間、中に閉じ込められとった成分と酵素が混ざり合って、辛味物質が一気に大爆発する仕組みなの。じゃあ何で先端だけが激辛なのか。実は大根のしっぽって、土の中でどんどん伸びていく一番大事な急所じゃんね！そこを土の中の虫に食べられたら一大事だもんで、先端に防衛用の辛味成分をギュッと集中させて「食えるもんなら食ってみりん！」って虫を撃退しとるわけ。植物の防衛システム、本気すぎてビビるよね！しかも、おろしてから5分後が辛さのピークで、30分経つと揮発して半分くらいマイルドになるんだって。昔から「大根おろしは怒りっぽい奴におろさせろ」なんて言うけど、力任せにガシガシ擦ると細胞が粉々になって激辛になるから、科学的にも大正解らしいよ。甘くしたいときは首のほうを優しくまあるくすりおろりんね！",
       "source_ids": [
-        5,
-        6,
-        7,
-        8
+        9,
+        11
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHf9HvCU5HxSEfFcX_zsr7yA-DSsYURwFDiUJ2-S169YQSUw_mXuDdMFYgkn3-pWgU_rxWBVElqdB7r0MF8guHfr2zx8TsUXr52LV2J-6FtRbTXhP655xyTWBmyfpyIDQ0pWTcak45kL7FCt9L1e_8vADx5FjJt97C-qA==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHS2xSWXthDqGW0-6jKvlNzgLOOjL9-mDN_lxGBs8KljIxo6JRHn6Yy3eaMNM5xSQ90zYqFYKoC8rlcMvJ_oZUIRMtw6P-sVmiE39T7Z5lTr3Hfx3WO_h8Wn-yWCsU-C8q2RqsyEuPGPAs=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSsmlgkd1aaEn1qLBxZjr2FXJxKtTpFZdvyzJLym9-a_-soYlKfEaxSm1ajyj5MXVwgWVg_P58q6n91mbk3Bl8p4djWhSnHRl6jeYXvJwlZawDYPoDyh0eIPUKcl6xcw==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHta0ut66P_MnM2sKbWbw4KnuQHkY-sodMUNgqupHKB2QCpNob9vkmKOrJFZn3HtL8viYKD2y-05s1LtyiA5vH2cwG3pIeQH4UI-vACqCnX7trWt1dfW0OrJujcgRyd0ljhwkgx7Pw="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3DqQPJ9Ib_SqGkm4hXi32IoKXqmJMFQLWxH-LQwMmprIFuc0FP-PU6xFQTVv8v8dQqmouxzYFl42bT6a3uI3p-G6cSLCQhTo7cZ860ZnPOGTHHkYVcgsYuOVK_kGO00ojqmfDZQI2Ug==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEsriB8OMvP-O6_aPsBbA18aRiS9kSP7tST_Bsy3jFqqABGazL-JlxonaoPtuUwI9TJpO84e7oRPIUafNVBwVN-_QWUH2cL9JREe4iuKRDtmmJ8xJ3rMbxpWJnTYHHqo6SQxQ0ZQ=="
       ]
     },
     {
-      "topic": "真冬の12月23日に達成！？安城七夕まつりが掴んだ「願いごと世界一」の秘密",
-      "text": "歴史といえば、実は今日、12月23日にも安城の歴史に刻まれたすごい記念日があるって知っとった？安城の夏の風物詩といえば、約2キロの竹飾りが揺れる安城七夕まつりじゃんね！昭和29年に駅前の商店街振興から始まった手作りのお祭りなんだけど、実は『願いごとの数』でギネス世界記録を持っとるの！1本の竹に短冊をどれだけ掛けられるかって記録で、その数なんと1万3809枚！1万3千超えって、安城市民の欲…じゃなくて純粋な夢が詰まりすぎだら！でもね、本当に驚くのはここから。この世界記録が正式に認定された日付、いつだと思う？…そう、今日！12月23日の真冬なんだに！えっ、七夕なのに真冬に達成！？って二度見したわ！実は夏に集めた短冊を1本の竹に結びつけて、10分間まっすぐ立て続けるっていう超ハードな審査に挑んだのが、2013年の12月23日だったんだって！寒風吹きすさぶ真冬に、巨大な竹が倒れんようにみんなで見守る10分間…想像しただけで胃が痛くなる緊張感じゃんね！夏のお祭りの熱い願いを、真冬の寒さの中で世界一の栄光に変えちゃう情熱、たまらんよね！今日、職場や家族に『実は七夕の世界記録って12月23日にできたんだぜ』ってドヤ顔で話してみてりん！",
+      "topic": "冬の夜空が一番きれいな理由！密集する7つの一等星",
+      "text": "そういえば、夜にお買い物から帰るとき、ふと見上げる星空がやたらとピカピカ輝いとるのに気づいた人おらん？冬の星空って、なんであんなに吸い込まれそうに綺麗なんだろうって不思議になるじゃんね。空気が澄んどるからでしょ、って思ったあなた、半分正解だけどそれだけじゃないんだに！実は天文学的に、冬の空はとんでもないオールスター感謝祭状態なんです。地球全体から見える星の中で、特にギラギラ明るい「一等星」って、全天でたった21個しかないの。その21個のうち、なんと3分の1にあたる「7個」の一等星が、冬の空のひとつのエリアに大集合しとるんだって！夏の大三角の一等星が3個なのを考えると、冬の空は主役級のスターが倍以上もひしめき合っとる過密ダイヤなわけ。そりゃあ眩しいはずだよね！しかも、冬の星がチカチカ瞬いて見えるのは、上空を吹き荒れるものすごいジェット気流で光が激しく揺れとるからなの。星の光が風にもみくちゃにされて、まるで天然のイルミネーションみたいにキラキラまたたいとるんだって。寒くて縮こまっちゃう夜だけど、ちょっとだけ上を見上げて、空の大スターたちを贅沢に数えてみてりん！",
       "source_ids": [
-        4,
-        19,
-        21,
-        22
+        18,
+        20
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEigWpkFExd11HXQdMWDi-_8QIckpHhOrrZO575i66m2q7BlN4vGb7szfbh2n90lsA3FzwIm2dVeYvwrvJkK-GVSgSIyzQclcd1LIfh0oJ6KTniFVdHbMfMh7Hdgt4eGb9CcSvOwk5RK8luhQ==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEycfz5jxb5PrubOWYvw5N4RvQwTj0sJrPUh31tN9Go3IlsJHGM-i3krW0SB0ePupe4tKHffA4mIj5S4Cr2IIIwHUTF-el62RLYCeXW1iXrKpBdHIo-T4t1tQ==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHz7WrxOvqgdHARpUFyg-7q2KVQ1Ku_iGBVe_ZDvvRLYhBJmX7K7Ls8nvLFBHbbQ_HfTkMNp6Tl0VywYBgqRBgvWdZ-G92MJ0VyctMx5RRILc2SSG8trRZDXdVxKb6bD70NgvD94Jf6sKI=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF85Na-uBzHvKtEGEu_yxatLzYzsIC52J4X7yq-mBkh15Kcyi5exlDzoXBlycfyr_gaBC_29Z4WOmwwTa-CPa7UkDRkdbGzxCOQaoFZvUyAH5wq9M8mH7YF3Y-VFA71yneTRytDpWTFmzo="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXRYhLjhh_8Hqq3c1rDg-pJhsvmoIFwunCnfSmSxZ1bFsFpuyAD2c0_xj9tf0guGmomNR__1jyA7VKkSNSdRh4D4J5BqoU-l1npTXogk3eeieeSxgZAZdzPq1Ycd9FirRlML3M4djLtrEWHP_lTgnaQg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3kwbecn1pJqvUe6b_g_nHg3ekE-TSVrBqcyytMuHNXCvRUIjjFmdgKbsiTiMqtqhfy5WY2s3M1CsVCg4UY_bHddMjxIao41IZGPxN8Mcau2aPrz48bTKLkC-MaT2CGEtv"
       ]
     }
   ],
-  "research": "愛知県安城市和泉町の地域ラジオ向けに、思わず誰かに話したくなる「地元の歴史・まちの発見」に関する調査メモを作成しました。地元・和泉町ゆかりの人物から西三河の名所まで、公的機関や学術資料で裏付けが取れる事実をまとめています。\n\n---\n\n# ラジオ放送用調査メモ：西三河・安城の「へえ、そうだったのか！」歴史とまちの発見\n\n---\n\n### ①【安城市和泉町】庭園の「ししおどし」や煎茶の祖・石川丈山は、実は超武闘派の反逆児だった！？\n* **疑問のフック**：和泉町にある名庭園「丈山苑」でおなじみの石川丈山。風流な詩人・作庭家として有名ですが、なぜ武士の身分を捨てて京都で隠棲したのでしょうか？\n* **理由**：若き日は徳川家康の親衛隊（近習）として仕えるバリバリの武士でしたが、大坂夏の陣で軍令違反を犯して処分（蟄居）されたことが転機となり、武士を捨てて儒学や文芸の世界へ舵を切ったためです。\n* **具体的な数字と事実**：天正11年（1583年）に三河国碧海郡泉郷（現在の安城市和泉町）に生まれ、16歳で家康に仕えました。33歳の大坂夏の陣ののちに武士を辞め、59歳で京都一乗寺に詩仙堂を建て、当時としては極めて長寿の90歳で天寿を全うしました。\n* **意外な点**：日本庭園でおなじみの「ししおどし（添水）」を風流として庭園に取り入れ、さらに「日本の煎茶の開祖」とも称される風雅の達人ですが、もとは「抜け駆けの一番乗り」をしてしまうほどの血気盛んな熱血武将でした。\n* **歴史の裏話**：大坂夏の陣の際、「抜け駆け（先頭争い）の禁止」という厳命が出ていたにもかかわらず、手柄を焦って一番乗りを果たしてしまい、家康の怒りを買ってしまいました。晩年に建てた詩仙堂を再現したのが、生誕地である現在の「丈山苑」です。\n* **【根拠・引用元】**：安城市公式ウェブサイト「丈山苑」、丈山苑公式ウェブサイト「丈山苑について」、安城市観光協会「丈山苑（石川丈山邸址）」。\n\n---\n\n### ②【安城市和泉町】不毛の大地を救った明治用水の父・都築弥厚！命がけの「深夜ゲリラ測量」とは？\n* **疑問のフック**：かつて水不足に苦しんだ碧海台地を潤し、安城が農業先進地となる基盤を作った「明治用水」。その計画を最初に立てた和泉町の偉人・都築弥厚（つづき やこう）は、なぜ命がけで夜中に測量をしていたのでしょうか？\n* **理由**：下流の農民たちが「上流に用水路を作られたら水害が起きる」「自分たちの水や入会地が奪われる」と誤解し、計画に猛反発して妨害したため、人目を避けて夜間に隠れて測量を行わなければならなかったからです。\n* **具体的な数字と事実**：弥厚が描いた計画は、矢作川から水を引いて約4,200ヘクタール（4,200町歩）の新田を開き、5万石を収穫するという壮大なものでした。測量には5年の歳月を費やし、私財をすべて投げ打って現在の貨幣価値で約50億円（2万5千両）ともいわれる借金を背負いました。\n* **意外な点**：測量の目印に木杭を打つと農民に引き抜かれてしまうため、暗闇のなか提灯や火縄のわずかな明かりを頼りに、目印として「綿や蕎麦の種」を蒔き、その芽の並びを頼りに高低差を測るという知恵を絞りました。\n* **歴史の裏話**：当時の農民からは「弥厚キツネにだまされて川は掘っても水はコンコン」と悪口の歌を囃し立てられ、竹やりで襲われそうになるほどの激しい抵抗に遭いました。天保4年（1833年）に幕府から一部許可が下りた直後に69歳で病没し、完成を見られませんでしたが、その志を継いだ人々によって明治13年（1880年）に通水が実現しました。和泉町には今も弥厚公園や墓所（本龍寺）が残されています。\n* **【根拠・引用元】**：農林水産省「明治用水の祖 都築弥厚」、「明治用水（愛知県）」、水土の礎「世紀の大用水」、水土里ネット明治用水「明治用水eラーニング」。\n\n---\n\n### ③【西三河・矢作川】江戸時代「日本一長い橋」は矢作川にあった！有名な秀吉伝説のウソ！？\n* **疑問のフック**：安城市と岡崎市の境を流れる矢作川。東海道五十三次にも描かれた「矢作橋」は、江戸時代に日本一の長さを誇っていましたが、よく知られる豊臣秀吉の逸話には大きな矛盾があるのをご存知ですか？\n* **理由**：江戸幕府は防衛上の理由から大きな川への架橋を厳しく制限していましたが、東海道の重要拠点である矢作川には幕府直轄（天下請負）で巨大な橋を架けました。しかし、秀吉と蜂須賀小六が矢作橋で出会ったという逸話は、橋が存在しなかった時代の創作だからです。\n* **具体的な数字と事実**：江戸時代の矢作橋は長さ「208間」（約374m〜380m）に達し、現代の矢作橋（橋長300m）よりも長い規模でした。当時の「大日本国橋見立相撲」番付では、錦帯橋などを抑えて「東の大関（最高位）」に位置づけられた日本最長の木橋でした。\n* **意外な点**：歌舞伎や講談、鉄道唱歌でも有名な「少年時代の日吉丸（秀吉）が矢作橋の上で寝ていたところ、野武士の蜂須賀小六に頭を蹴られて睨み返し、度胸を買われて家来になった」というドラマチックな出会いの伝説は、完全なフィクションです。矢作川に初めて橋が架けられたのは慶長6年（1601年）であり、秀吉が亡くなった（1598年）後でした。\n* **歴史の裏話**：歌川広重の有名な浮世絵『東海道五拾三次 岡崎』では、この208間という圧倒的な長さを強調するため、川を横断する橋がぐっとダイナミックに湾曲して描かれ、橋の向こうには家康生誕の地である岡崎城の白壁がそびえています。\n* **【根拠・引用元】**：文化庁「文化遺産オンライン（東海道五拾三次之内 岡崎 矢矧之橋）」、愛知大学綜合郷土研究所ブックレット30『近世の矢作橋～日本一長い橋～』、岡崎市「矢作橋」歴史資料。\n\n---\n\n### ④【安城市】「日本三大七夕」にとどまらない！1万3809枚で打ち立てた「願いごと世界一」の秘密\n* **疑問のフック**：安城の夏の代名詞「安城七夕まつり」。かつては仙台・平塚と並ぶ日本三大七夕としてアピールしていましたが、実は「願いごとの数」でギネス世界記録を持っていることを覚えていますか？\n* **理由**：2009年に「日本三大」という枠を超えて「願いごと、日本一。」へとコンセプトを大きく転換し、来場者が参加して願いを託すイベントに特化していった結果、文字通り世界記録の樹立へと発展したためです。\n* **具体的な数字と事実**：安城七夕まつりは約2kmに及ぶ竹飾りのストリートが日本一の長さを誇ると言われます。さらに2013年には、「一本の竹にかけられた最も多い短冊の数（Most tanabata wish cards on a bamboo in Japan）」で公式認定され、その数は実に「13,809枚」に達しました。\n* **意外な点**：七夕のイベントでありながら、この短冊ギネス世界記録が正式に達成・認定されたのは夏ではなく「12月23日（真冬）」でした。夏に集めた短冊を1本の竹に結びつけ、10分間垂直に立て続けるという厳しい審査条件をクリアして冬に世界一を掴み取りました。\n* **歴史の裏話**：まつりの起源は昭和29年（1954年）に安城駅前の商店街振興として始まった手作りの行事でした。公式マスコットキャラクターの「きーぼー」は、市民の願いごとから生まれた精霊で、普段は安城七夕神社の森に棲んでいるという地域に根ざした設定を持っています。\n* **【根拠・引用元】**：安城市公式サイト「安城の旬！フォトレポート（安城の願いごとが世界一に 12月23日）」、安城七夕まつり公式サイト「『日本三大』から『願いごと日本一』へ」、日本記録認定機関公式記録。\n\n---\n\n## 3択リスナークイズ（石川丈山編）\n\n**問題：**\n安城市和泉町で生まれ、日本庭園でおなじみの「ししおどし」を広めたり「煎茶の開祖」とも呼ばれる風流人・石川丈山。もとは徳川家康に仕える武士でしたが、彼が武士を辞めて学問や風雅の道へ進むきっかけとなった「大坂夏の陣での大失敗（軍令違反）」とは何だったでしょう？\n\n* **第1問**：戦の前夜にお酒を飲みすぎて、朝寝坊してしまった\n* **第2問**：「抜け駆け禁止」の命令を破り、敵陣へ勝手に一番乗りしてしまった\n* **第3問**：戦の最中に風流な茶会を開いてしまい、味方を見失った\n\n**正解：**\n**第2問：「抜け駆け禁止」の命令を破り、敵陣へ勝手に一番乗りしてしまった**\n\n* **解説**：\n石川丈山は手柄を立てようと張り切り、大坂夏の陣で家康から出されていた「抜け駆け（命令前の突撃）の禁止」を無視して一番乗りを果たしてしまいました。武功を挙げたものの軍令違反を厳しく問われて蟄居（謹慎）処分となり、これがきっかけとなって武士を引退し、文人へと転身することになりました。",
+  "research": "愛知県安城市和泉町の地域ラジオ放送に向けて、家族や友人に話したくなる「科学・自然のなぜ」をテーマにした調査メモを作成しました。地元・西三河の海にまつわるトピックをはじめ、冬の食卓や季節の風景から4件を厳選しています。\n\n---\n\n### 1. 【三河湾の自然】三河湾にも暮らす小型イルカ「スナメリ」には、なぜ背びれがないのか？\n\n* **科学的な理由**  \n  三河湾や伊勢湾の沿岸に生息するスナメリ（ネズミイルカ科）は、イルカの象徴ともいえる「背びれ」が完全に消失しています。外洋で高速遊泳やジャンプを行う一般的なイルカと異なり、スナメリは水深の浅い内湾、干潟、藻場などに適応した生態を持ちます。浅瀬の海底や砂地に潜む小魚やエビ・イカなどをゆったりと探して捕食するため、高速直進時に船の竜骨（キール）のように横揺れを防ぐ背びれを必要とせず、浅瀬で小回りを利かせるために退化させたと考えられています。\n* **具体的な数字や比較**  \n  体長は約1.5〜2m、体重は50〜70kgほどで、水族館でよく見られるバンドウイルカ（体長約3m、体重数百kg）と比べて半分以下の「世界最小級のクジラ類」です。外洋にはほとんど出ず、生息域は海岸から2km以内に集中しており、岸から6km離れると生息密度は10分の1に激減します。\n* **意外な点**  \n  背びれがない代わりに、背中の正中線に沿って「キール」と呼ばれる神経が密集した細長い隆起があり、仲間同士で体をこすり合わせてコミュニケーションを取る感覚器官として機能していると考えられています。さらに、一般的なイルカは頸椎（首の骨）が癒合していて首を曲げられませんが、スナメリは首の骨が分かれているため首を左右に約40度も動かすことができ、海底の獲物を器用に探し回ることができます。\n* **ちょっとした歴史の裏話**  \n  古くは『和名類聚抄』などの文献にも「スメロ」や「スナメリクジラ」として記録が残っています。海底の砂地にいる獲物を追う際、泥や砂を滑るように泳ぐ様子、あるいは「砂を舐める」ような姿から「砂滑（スナメリ）」と名付けられたと言い伝えられています。\n* **根拠・主な出典**  \n  環境省 せとうちネット「スナメリ」、三重大学大学院生物資源学研究科（伊勢湾・三河湾におけるスナメリの生態調査報告）\n\n---\n\n#### 【番組用 3択クイズ（スナメリ編）】\n* **問題**：三河湾や伊勢湾の沿岸にも群れで暮らしている、世界最小級のイルカ「スナメリ」。水族館の人気者の一般的なイルカと比べたとき、スナメリの体にみられる「意外な特徴」は次のうちどれでしょう？  \n  * ① イルカの象徴である「背びれ」がまったくない  \n  * ② 人間と同じように「エラ」で呼吸している  \n  * ③ 体の表面が魚のようにウロコで覆われている  \n* **正解**：**① イルカの象徴である「背びれ」がまったくない**  \n* **解説ひとこと**：スナメリは背びれがなく、背中がツルンとしています。浅い三河湾の底にいるエビや小魚を捕まえるため、小回りが利くように進化したと考えられています。さらにイルカの仲間では珍しく、首を左右に40度も曲げられる特技も持っています。\n\n---\n\n### 2. 【台所の植物学】大根おろしは「先端」と「葉元」でなぜ劇的に辛さが違うのか？\n\n* **科学的な理由**  \n  そのままの大根をかじっても強い辛味はありません。大根の辛味成分「イソチオシアネート」は、辛味のもとである「グルコシノレート（配糖体）」と、分解酵素である「ミロシナーゼ」が混ざることで発生します。植物の細胞内ではこの2つは別々の区画に隔離されていますが、すりおろして細胞壁が破壊された瞬間に2つが出会い、化学反応を起こして辛味物質が一気に生み出されます。\n* **具体的な数字や比較**  \n  大根は部位によって成分の濃度が大きく異なり、葉に近い上部（首側）に比べ、土深くに伸びる下部（先端側）はイソチオシアネートの生成量が数倍多くなります。また、おろしてから約5分後に辛さのピークを迎え、揮発性であるため30分ほど放置すると辛味成分が約半分に抜けてマイルドになります。\n* **意外な点**  \n  なぜ先端ほど辛いのかというと、先端部分は土の中で分裂を繰り返して伸びていく、植物にとって最も大切な「成長点」だからです。地中の害虫や微生物から急所を守るため、自衛用の化学兵器成分を先端に集中させています。また、すりおろす際に「円を描いて優しく」おろすと細胞があまり壊れず甘くなり、「直線的に力任せに」おろすと細胞が徹底的に壊れて激辛になるという物理的な違いも生じます。\n* **ちょっとした歴史の裏話**  \n  江戸時代から料理の知恵として「大根おろしは怒りっぽい奴におろさせろ（気性の荒い人が力任せにおろすと辛くなる）」という言い回しがありますが、現代の植物生理学でも「力を込めて高速往復させると細胞破壊が進み、酵素反応が最大化する」ことが実証されており、昔の言い伝えは科学的に正しかったことがわかっています。\n* **根拠・主な出典**  \n  日本植物生理学会「みんなのひろば（ダイコンの辛さ）」、農林水産省「消費者の部屋（大根の辛味について）」、農研機構 野菜茶業研究部門資料\n\n---\n\n### 3. 【冬の天文学】冬の夜空はなぜ星が一番きれいに見えるのか？〜全季節で最多「7つの一等星」の秘密〜\n\n* **科学的な理由**  \n  冬の星空が格別に美しく見えるのは、気象条件と天文学的な配置の両方に理由があります。気象面では、冬型の気圧配置によって日本列島上空の空気が乾燥し、光を散乱させる水蒸気やチリが極めて少なくなります。そして天文学的には、夜空の恒星の中で特に明るい「1等星」が、冬の夜空に圧倒的な過密状態で集まっているためです。\n* **具体的な数字や比較**  \n  全天（地球全体で見られる空）にある星の中で、1等星と呼ばれる恒星は全部で「21個」しかありません。そのうち、なんと3分の1にあたる「7個」の一等星（シリウス、プロキオン、ポルックス、カペラ、アルデバラン、リゲル、ベテルギウス）が、冬のひとつの空域（冬のダイヤモンドと冬の大三角）に密集しています。有名な「夏の大三角」の一等星が3個であることを考えると、冬の星空は倍以上の明るい主役たちがひしめき合っていることになります。\n* **意外な点**  \n  冬の星が「チカチカと激しく瞬（またた）く」のは、空気が澄んでいるからではありません。上空数千〜1万メートル付近を吹き荒れる強い偏西風（ジェット気流）によって大気が激しく波打ち、星の細い光が細かく屈折して揺らいでいるためです。天体望遠鏡による精密観測にとっては大敵の現象ですが、人間の肉眼には宝石がきらめくように見えるという自然の演出になっています。\n* **ちょっとした歴史の裏話**  \n  1等星から6等星という星の明るさの等級システムを最初に作ったのは、紀元前2世紀の古代ギリシャの天文学者ヒッパルコスです。肉眼で見える最も明るい星たちを「1等」、かすかに見える限界の星を「6等」と定めました。19世紀になってイギリスのノーマン・ポグソンが「1等級の差は明るさ約2.512倍、5等級差でちょうど100倍」と厳密に数値定義しましたが、現代天文学でもヒッパルコスの肉眼の感覚がそのまま基礎規格として受け継がれています。\n* **根拠・主な出典**  \n  国立天文台（NAOJ）「ほしぞら情報 / 東京の星空」、群馬県立ぐんま天文台「冬のダイヤモンドと冬の大三角」\n\n---\n\n### 4. 【冬の地学現象】「霜柱」は氷なのに、なぜ地面の下から“生えて”くるのか？\n\n* **科学的な理由**  \n  冬の朝に見られる「霜柱」は、名前に「霜」と付きますが、空気中の水蒸気が物に触れて凍る「霜」とは全く成因が異なります。霜柱は「土の中の液体の水」が地表に吸い上げられて凍る現象です。地表の温度が氷点下で、地中の温度が0度以上という条件のとき、土の粒の微細な隙間を液体が重力に逆らって這い上がる「毛細管現象」が働きます。地表に到達した水が凍ると、すぐ下から次の水が補給され、先にできた氷を根元からグイグイと上へ押し上げながら柱状に成長します。\n* **具体的な数字や比較**  \n  一晩で数センチ、条件が良い土壌では「10センチメートル以上」の高さまで成長することがあります。水が凍って体積が約9〜10%膨張する力と毛細管の押し上げ圧力が組み合わさるため非常に力持ちで、頭の上に土の塊だけでなく小石や敷石まで持ち上げてしまいます。\n* **意外な点**  \n  氷点下の寒さがあればどこでもできるわけではありません。砂ばかりの土や硬く締まった粘土では毛細管現象がうまく起きず、適度な隙間と水分を保持できる柔らかい火山灰土壌（関東ローム層など）が最もできやすいとされています。そのため、雪で地面が覆われて冷え込まない豪雪地帯（北陸など）よりも、太平洋側の乾燥してよく晴れる地域の方がはるかに霜柱に出会いやすいという逆転現象が起きます。\n* **ちょっとした歴史の裏話**  \n  土木工学では、霜柱のように土中の水が凍って地盤を隆起させる現象を「凍上（とうじょう）」と呼びます。近代以前から、冬になると道路の舗装を割ったり、鉄道の線路を持ち上げて狂わせたりする厄介な自然現象として技術者を悩ませてきました。また、農作業の「麦踏み（むぎふみ）」は、霜柱によって浮き上がって根が切れてしまう幼苗を、上から足で踏んで土に密着させて守るために生まれた先人の知恵です。\n* **根拠・主な出典**  \n  気象庁「はれるんライブラリー（霜柱はどうやってできるの？）」、一般財団法人 日本気象協会「冬の風物詩『霜柱』はどうやってできる？」",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%AE%89%E5%9F%8E%E4%B8%83%E5%A4%95%E3%81%BE%E3%81%A4%E3%82%8A+%E7%9F%AD%E5%86%8A+%E3%82%AE%E3%83%8D%E3%82%B9%E8%A8%98%E9%8C%B2+%E7%AB%B9%E9%A3%BE%E3%82%8A+%E5%AE%89%E5%9F%8E%E5%B8%82&client=app-vertex-grounding&safesearch=active\">安城七夕まつり 短冊 ギネス記録 竹飾り 安城市</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%98%8E%E6%B2%BB%E7%94%A8%E6%B0%B4+%E9%83%BD%E7%AF%89%E5%BC%A5%E5%8E%9A+%E7%A2%A7%E6%B5%B7%E5%8F%B0%E5%9C%B0+%E5%AE%89%E5%9F%8E%E3%81%8C%E5%8E%9F&client=app-vertex-grounding&safesearch=active\">明治用水 都築弥厚 碧海台地 安城が原</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%9F%B3%E5%B7%9D%E4%B8%88%E5%B1%B1+%E6%B7%BB%E6%B0%B4+%E3%81%97%E3%81%97%E3%81%8A%E3%81%A9%E3%81%97+%E5%AE%89%E5%9F%8E%E5%B8%82+%E4%B8%88%E5%B1%B1%E8%8B%91&client=app-vertex-grounding&safesearch=active\">石川丈山 添水 ししおどし 安城市 丈山苑</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%9F%A2%E4%BD%9C%E6%A9%8B+%E6%97%A5%E6%9C%AC%E4%B8%80+%E9%95%B7%E3%81%95+%E5%B2%A1%E5%B4%8E+%E6%9D%B1%E6%B5%B7%E9%81%93+208%E9%96%93&client=app-vertex-grounding&safesearch=active\">矢作橋 日本一 長さ 岡崎 東海道 208間</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%9C%9C%E6%9F%B1+%E3%81%AA%E3%81%9C%E3%81%A7%E3%81%8D%E3%82%8B+%E6%AF%9B%E7%B4%B0%E7%AE%A1%E7%8F%BE%E8%B1%A1+%E5%9B%BD%E7%AB%8B%E7%A7%91%E5%AD%A6%E5%8D%9A%E7%89%A9%E9%A4%A8+OR+%E6%B0%97%E8%B1%A1%E5%BA%81&client=app-vertex-grounding&safesearch=active\">霜柱 なぜできる 毛細管現象 国立科学博物館 OR 気象庁</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%83%80%E3%82%A4%E3%82%B3%E3%83%B3+%E8%BE%9B%E3%81%95+%E5%85%88%E7%AB%AF+%E9%83%A8%E4%BD%8D+%E3%82%A4%E3%82%BD%E3%83%81%E3%82%AA%E3%82%B7%E3%82%A2%E3%83%8D%E3%83%BC%E3%83%88+%E8%BE%B2%E7%A0%94%E6%A9%9F%E6%A7%8B+OR+%E8%BE%B2%E6%9E%97%E6%B0%B4%E7%94%A3%E7%9C%81&client=app-vertex-grounding&safesearch=active\">ダイコン 辛さ 先端 部位 イソチオシアネート 農研機構 OR 農林水産省</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E4%B8%89%E6%B2%B3%E6%B9%BE+%E3%82%B9%E3%83%8A%E3%83%A1%E3%83%AA+%E8%83%8C%E3%81%B3%E3%82%8C+%E3%81%8C%E3%81%AA%E3%81%84+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">三河湾 スナメリ 背びれ がない 理由</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%86%AC+%E6%98%9F%E7%A9%BA+%E4%B8%80%E7%AD%89%E6%98%9F+%E5%86%AC%E3%81%AE%E3%83%80%E3%82%A4%E3%83%A4%E3%83%A2%E3%83%B3%E3%83%89+%E5%9B%BD%E7%AB%8B%E5%A4%A9%E6%96%87%E5%8F%B0&client=app-vertex-grounding&safesearch=active\">冬 星空 一等星 冬のダイヤモンド 国立天文台</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCxVcVI06VmdIX-JsO0rHjyss5t4btwXYiqjZ2VoG6P-FW7f_s4IKIVHlASfw0cbpylkei7-5Tdfz01P4cr0POYaauPjY1D60mS5z4PP7S",
-          "title": "jozanen.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEG366eR0XqAahE9uiyIQ1f9PzEU98KDu1mrJE-x1Yy36rPEiN7HCvqUSEwJGjps7pqlqxwjybG59DU4Ae5TVznR_NGXRNuMLFm0JCLj2HfSqHBWpcnTjeZ_U8V0M23lJsZ-Xf5QG92-A-oEiRTRakfN0hJIF_Wl47SsHCwSRaN6A==",
-          "title": "city.anjo.aichi.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEigWpkFExd11HXQdMWDi-_8QIckpHhOrrZO575i66m2q7BlN4vGb7szfbh2n90lsA3FzwIm2dVeYvwrvJkK-GVSgSIyzQclcd1LIfh0oJ6KTniFVdHbMfMh7Hdgt4eGb9CcSvOwk5RK8luhQ==",
-          "title": "anjo-tanabata.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHf9HvCU5HxSEfFcX_zsr7yA-DSsYURwFDiUJ2-S169YQSUw_mXuDdMFYgkn3-pWgU_rxWBVElqdB7r0MF8guHfr2zx8TsUXr52LV2J-6FtRbTXhP655xyTWBmyfpyIDQ0pWTcak45kL7FCt9L1e_8vADx5FjJt97C-qA==",
-          "title": "maff.go.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHS2xSWXthDqGW0-6jKvlNzgLOOjL9-mDN_lxGBs8KljIxo6JRHn6Yy3eaMNM5xSQ90zYqFYKoC8rlcMvJ_oZUIRMtw6P-sVmiE39T7Z5lTr3Hfx3WO_h8Wn-yWCsU-C8q2RqsyEuPGPAs=",
-          "title": "midorinet-meiji.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSsmlgkd1aaEn1qLBxZjr2FXJxKtTpFZdvyzJLym9-a_-soYlKfEaxSm1ajyj5MXVwgWVg_P58q6n91mbk3Bl8p4djWhSnHRl6jeYXvJwlZawDYPoDyh0eIPUKcl6xcw==",
-          "title": "suido-ishizue.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHta0ut66P_MnM2sKbWbw4KnuQHkY-sodMUNgqupHKB2QCpNob9vkmKOrJFZn3HtL8viYKD2y-05s1LtyiA5vH2cwG3pIeQH4UI-vACqCnX7trWt1dfW0OrJujcgRyd0ljhwkgx7Pw=",
-          "title": "suido-ishizue.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEscCTbd9VYzJ-CB8YM5wlwAsyrLTuYbZMoPwE-u69bwfY9N98nAzdcmabnVyz-Yzf8uFeqVtGDBfYNB70bJHgnrJcAqifvVICa_CSbvMpsqnGCpcbVsdTIo6TQbW2jct4WqECS",
-          "title": "maff.go.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6sjoDmZ_LFUdWouh1PfmkOggmqdf0BbCZW_eKG3FvCtmQpVqHxJtS0b2p2mfUzW9rqRPl6Nt9PNYwttzKQkzZCOxR8jPfvls0OHyZk1XaQRXop7DI-izBhSDHFgid718Ri5AN5vsL36b71KftpZxZacV4CuyIo8ZZZjXxnR-VqVHrGUQ=",
-          "title": "aichi-c.ed.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiIBR0eWWEHCHE2jYhoBMfdwRxMLaXtWctOgqus4hIATUbR5_j2SobHw62mZcOPoDdIdUpS-x20aKFF7QaXWnprCtqmkgsgBH07cDU08vI4_lM__LxCbZ4mYdAxSyD5KRTPKAoKeb-jg==",
-          "title": "bunka.go.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3PbGzXvTbmRr4zswXorUNIZn1ZnOvfdGYrdikm-ki09gB2Cnn4oLm5KNsWwB9QnGzWr6yqSWItF9x9mLrqY9tGmGKXc4N6J8qtS9HyH_i5c3KkBY1iBRdaeonGzausnktToNY_g==",
-          "title": "aichi-u.ac.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHn0-SSAGwoDqadO7xOGRYdulnvMMd7-pEtRQffgChetZ92NPVTffdiQZQCm1MV2RPW0MCO8u4tm_PSy0E4p9Pw4d4wdSmWsbYBxpQ47ZXS2Dj0hCHIhLGLHv49SEdFB-q_4cS5ab4Sj3v2leRVhj4=",
-          "title": "wikipedia.org"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGe2PjU9XTH9wTeLxayFfrDqvWACOjN5Lui5P2hPY7Is5m2AQ_MFspyXsPRzZ-3xLrl0-nrJtpLlDaNQeW35NSj331OgDrBqpxmxx47rcagwhjfsxRiZ6ftF4H2cA==",
-          "title": "chisoku.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-SXNrb1RvP0RSDLD-f5hOlH1AGJ7xCMAyrEKnaLOw032ZXX1jYvtF6HMOUTk38IEjD-wTYaDzkgIQJs_XHAB6fVF1DjZOTwg7NZrViuvOnONihy8TTFocpvu8vSzYWKFySQZfSMSm4w==",
-          "title": "go2senkyo.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_n-UyedfgYB_uZvXbT2JBiRwUbBSXABbwrgZZpIAHiPbTwfmeQ9msqls25ae4ivnDZ8sRldwckqfCDwzDd7JGpXhqPGdoE2xnK5JRyok9J5TgwctL7b3NTeodpFQPdJoj",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHD59AIx2HeQrj5WS5h5VyuSdsEl8F7C2HxaOZroBgmOXuT16MYKAEDg9B2zYDdyEyQaflmCLY16T4X0kbCClox_ypU9GdZgun7j-JbwkAKqpakqWgzv2ZQI8-eRtUVVSQwLg==",
           "title": "note.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGT1E2D5imwQr-yFaROohAySYwP85B83ieHasMwD4c6mRfYaN_ODZBeiP32aIJRrnM-VL6k89W_UyVxdJmMaFTkefFElv-DTKYB8-Kk8zkUmdrc_qvM2jJpPwHp700iMdQ-ny0sHCVUrHueoy44KJXOD0Qpro8tdD34m9R9pBA=",
-          "title": "tv-asahi.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7gnsc0e1dBxjLaiA6etYGphFtrWIOU3y53H8NEg7igemvhhQWA3FGR7rXBOs8qvgFKlEo7L0TJOA30J7PtrkOWhZ3caE6tS3r1p6zSlV0jbLitiGCTimT1TbwUd-JYY0ft7TSPaGcsIhbqtJaxYGg81YsE65Ims9ZQFBIS_gb3spvDmAgf7KfyM69Azz4vj2ns7vjSQ8e4QUh6MsaLXF_lKDF0oVKye6gKIsQHnxjB5OSfICdl23q5726w1w=",
+          "title": "google.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuqCTRNlii6R_aa8JhKTxZosQaaFzEa1bmaK2rzD3anWTr4W_pkBSkOJA0Prl8MgoIwtnr1uGYG4pUXAt8dk61686-46mrHQZ71ShwoIN_4NHdLYsa_dN34fHH4WVg7-edCgbDpVy0KqxW4mR1FuG11fdidpqCeDoCbtrIYaOcMyMoluX4bLh4UmfxJmpQXNZ6oKY=",
-          "title": "wikipedia.org"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRCAzt7M3K1rXkn4xFoLExrgibNPvoAjkCKOvz11v36jcU-r-cWOHCAlCbGI4zE4ey9ysI4Ru0bT4lWIVtkssOCa519NAdeLISwkUySaW46FZye2KvAVWGDUx_GcEqdVG3kX4bFklFs_4k_GBhNFGtekCePefUZVFymSTDdCAlXvgzZ3wgRmlwu3hsyvv0zkPjiK4Veg==",
+          "title": "env.go.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEycfz5jxb5PrubOWYvw5N4RvQwTj0sJrPUh31tN9Go3IlsJHGM-i3krW0SB0ePupe4tKHffA4mIj5S4Cr2IIIwHUTF-el62RLYCeXW1iXrKpBdHIo-T4t1tQ==",
-          "title": "anjo-tanabata.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3i6zSsofoY3HTa2qGPNIUVY5udi2XxJA_6-no02u5zE6tozVn_l2tQmpPCZ-wzG9dnWs9cz7TTZuzauqwJZpOHVrjBNI0HUXONi1hhJhGpHHzWc5GKhdKu-1nOU_XlQ==",
+          "title": "youtube.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNcNm5Z72P-ZOTAgJSpCL-Zrg3GavotHK5Sp8xIxhpYPuKONmyovH8XmortPmZvy8U2GvCMYDR98iOsyEraY6a-2p2Ag21U6pw6n-C9q5-kTDv9w==",
-          "title": "anjo-tanabata.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhlAtV3AfNHagR1NzGFIMhmljuaZjJOh9Z8AtqunSoX1CQ_MjzBOar3wxvufU_GdW7qTxLMGLXhbEDqzOCtpjncOCLA5NUb8rcWPAICQsajpSgy7aDAQeV7cz6-DO_GDY=",
+          "title": "youtube.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHz7WrxOvqgdHARpUFyg-7q2KVQ1Ku_iGBVe_ZDvvRLYhBJmX7K7Ls8nvLFBHbbQ_HfTkMNp6Tl0VywYBgqRBgvWdZ-G92MJ0VyctMx5RRILc2SSG8trRZDXdVxKb6bD70NgvD94Jf6sKI=",
-          "title": "city.anjo.aichi.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELo0c2GmEMNVHHTux0SXXcCO7NxzVeq6Np68y2BEZ0iqCoPuRsqH5HyWmOyT7w7klmQ3mZbN4nk8mwt4XNMRh59A6GpMcR8MWw-s8XmD2JJOw25Kq-yY7GTt7OV9pVwbuIrg==",
+          "title": "marine-world.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF85Na-uBzHvKtEGEu_yxatLzYzsIC52J4X7yq-mBkh15Kcyi5exlDzoXBlycfyr_gaBC_29Z4WOmwwTa-CPa7UkDRkdbGzxCOQaoFZvUyAH5wq9M8mH7YF3Y-VFA71yneTRytDpWTFmzo=",
-          "title": "japaneserecords.org"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENEGfyfLCqCC8VLcBTqJZiwSdmTB98sNFy3AWNfOz00XyeuiH-lCNHB_caEeXihXH49B0SS_W-U9aqEUdAbxbpxxKEn20jIojKLGnXREuYvi1IhJL7Su-Go1zJYHyKJ_TPzcEwZUueLswYB5mpfHY=",
+          "title": "mie-u.ac.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHcs_WaNkKF17Q7l-OYkAGswlDdGRv00u0RrEpYtxvDvTi4BV95hBD6FDCFz8qogcBGdslEK6bUvE-_O_oU9tr9kUXKXXzfDW0sbYmI2PKhoLAbBf3sp9a9UYsDc5DeoxTcQ==",
-          "title": "sandai-japan.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3DqQPJ9Ib_SqGkm4hXi32IoKXqmJMFQLWxH-LQwMmprIFuc0FP-PU6xFQTVv8v8dQqmouxzYFl42bT6a3uI3p-G6cSLCQhTo7cZ860ZnPOGTHHkYVcgsYuOVK_kGO00ojqmfDZQI2Ug==",
+          "title": "jspp.org"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESTIRd7ydNQkWBNI7Fyswvzh7KOJQ22bmTrN5ANl-MEGpS_6FjORwP-Ndrj-pDiUsr-7ey8jeF0WZTMrvNHmSBMzLjPOv37rZi15Zk9iTaEW0QcEgt3jQASMOZRerYlIZWQlUuyH_EI_JgDg2kEnAJKXctRhYHJO0wd-BQtiaPEInsp95uA9BZUrB1o3d6JLQ0Q0hTdUnx1r7Bi91CqnoEH7BsUbELPUhUOsEkjWeZLg-uSYk14yULZ8QbTtWObDNEhFr_iZe-ah3s5qoMU0QDSav9HzGi2B276OC22TFO7Q2feas828UJGcH18z2B-vYJWjUSircsOA==",
-          "title": "fuji-carbon.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQw6bdjyEdeazs3FeVAq2qe5vHgQeDPr972lT9nU_hBmqG_qBiTUvB2Bzmh51_y4BbHsLaR4lxQ21vtTEogpxQc96aPzreIHWxzjWTO8Urplp_6cs3vRVC2ZJEH-vMvc0fItIgIx9ovWSMrA==",
+          "title": "japan-ishokudougen.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEsriB8OMvP-O6_aPsBbA18aRiS9kSP7tST_Bsy3jFqqABGazL-JlxonaoPtuUwI9TJpO84e7oRPIUafNVBwVN-_QWUH2cL9JREe4iuKRDtmmJ8xJ3rMbxpWJnTYHHqo6SQxQ0ZQ==",
+          "title": "maff.go.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESvYDZ9EjiN3Q1o5yBCNGZeQTT8jL1slzlGZ055gB1jPuRF9qOJSRWi-yD0nlRWJ2_KUwi3EbiKPCSkgauTaqHKEB0a2yMgIZ9X9V00sdDfS350B0e6wHWimke5p5Ul7K_5VcqIS0OE56jPTNcOmAMgRE=",
+          "title": "alic.go.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ_wC_COIhOPE9DOEAkhUkdazdCErby5nSnBJiJBOo3bS-9kbyMfFY_Y17RAQrajFiY7-b2FfGAfe2rrxNDN9wurr9LxOPe1jOYXTiU6uI-kV8LPK05bcCocq2nS-ydAwz4wr-8gWUTLjYVOE6u3zo",
+          "title": "hyponex.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFin2FDO0GQsWtoRg0WtPecUvsTHZ2YtJG6Megr4-wXaUgBR4oUKST7JT-6u75rJBN95kCjd2pjydfrj_1YatUo8zNER_n8J_A7y8FBc9avoh9sfREMBtNibo_86Xk4ci5LlA==",
+          "title": "medicalherb.or.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2ZFGaG3R7efxLhGOgX8FpcPd53a-NwUSO0w2mqGh2yvJth-LIz8CAjWC8dZzwJJym-_EcxB2Ss31MFSH18p0K0RRnZ5RTEzOdInVqYl8axT6jvR0Enb3bFGQqiMrpoW8=",
+          "title": "jsac.or.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJBGHqtZjdNrDC4pN__EhhUynqHr74AVL74-WzU1TWdCzdaux-mIZfhgGIfALSYg-a1scwPC-r-yCA66AH-yAKzSeqNIxiLiCQpTM-nyuC6J-D8sKX9KpGqLAtzuUxxgDyjEM=",
+          "title": "weathernews.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGr7GOjzF5O1rmh5Dc5oU7Uphl4VoHYrMB8utenyaOqOJfPm7sxS2ZBbvrBH6f5duwWvbtvjObez9faX3A1Y3w3FCrwmBf0EIs30BwsDDealaBGQVNBqj_rBNm3-I0hDztKlc-Jd2pT",
+          "title": "hoshinofurusato.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXRYhLjhh_8Hqq3c1rDg-pJhsvmoIFwunCnfSmSxZ1bFsFpuyAD2c0_xj9tf0guGmomNR__1jyA7VKkSNSdRh4D4J5BqoU-l1npTXogk3eeieeSxgZAZdzPq1Ycd9FirRlML3M4djLtrEWHP_lTgnaQg==",
+          "title": "pref.gunma.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHim2BOVDKZqoG5AN1ycOBVMW2qbxgykPIHR6NTF6_nlawrWge9kDvpoyAg3wO5QZIt7I-bioGdTUoGKfng0aeJdNT73CVZaay5OwDsTMfAy01FqtyFny27fSAKdV-73OMyt39xehxVMd-aJx_HZgVDmD_X",
+          "title": "sorae.info"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3kwbecn1pJqvUe6b_g_nHg3ekE-TSVrBqcyytMuHNXCvRUIjjFmdgKbsiTiMqtqhfy5WY2s3M1CsVCg4UY_bHddMjxIao41IZGPxN8Mcau2aPrz48bTKLkC-MaT2CGEtv",
+          "title": "nao.ac.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrAqcBXxp9hF5F1jEza2ejPrtKdXIQH6d01mn7N8SPhU-U8xGkf2ykWENlKHpB5ZMx17K2TjQviU3UgwFSndjOkDPCEMxjer7MAyHuOv0U-1HQfFaM1eaRn1vwe6Ch_6gEcoU=",
+          "title": "weathernews.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMgMT4n2Q5xC6VNgIWlApF5aCdYNMcklF0vNZxxy17Qp7k0uloMcB6EQu9UTE_cz-cFEgzeNoTkOkgFGpczwxFCa9Pm-PFqvxOcgTQ13ZGAvnEtqCGcYzglv584xF-E44WR3nwW5I=",
+          "title": "note.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQXiomMqzgrzLciS6P2B8bPfoPtaECxz3bGyJ5WcyBQ0C9xjv6thmcTIZG-J5SCU9OAPDhNE0kRBo6aS-laTGC-4RjOEydmc6iudUD6zres5k5Z1ZunZaRJWft7j609kCNULpvTeTS",
+          "title": "jma.go.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG9rtk9CfVvOS75ZLSsJAhz2mU4qgS6lNG-eBxepW6bAfqfBI-2Go63UgANay9EQwC1H1gSi3BNd9cSgJ6ZfIQa8EqcyoTg4Bj_0K5xVHl9mXeX4Ml5JOf7fnqveDkfpBXvDRHXpyd1TqYWniCMYXItEdB",
+          "title": "jst.go.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESyoP-s93728JuT6ILMlF6UymRy1JHwKVgxm8EXwQZtGd3JT-nkviHUhLnhUM_M6KaiDGW3FKO_eLxC-SNr0D37mMWC1kgxavgUz7lSShDdDsJhhHBBLdLvOV87z1N0VHbtKwtYw==",
+          "title": "air-mag.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4APBCepYk2JS6kq4mSAxqdROkFa7EHhbOYiZfa2qoOaywFKVSguLehUD-kFiXAsTkvmV6nB7QTa3mIPFW3HfqrX2SfC3BemXLcN62GKz0Ne-hRCToeeNcF5OjVGYi5C3mnGk-ZP3rrUrz2B6wOKrUQrTg3auuoGhf9QNvcQij",
+          "title": "lenrinokinoshitade.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHR6rTfiZsha1sScMfEUJNQeBz6rBfoKklTGTyj4RQiasJ5L3YhLtFYrdhHmvMtBA2IqlIsbaBjrOtHBLT42060ADhfsDFaJZI48y8Veq5nX9tVwZzKjK_8InkbuzGV5KmSkaiDbxS_rg==",
+          "title": "tenki.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGmZduGt_iRl0JdFGOUSandCZsqHly-kxnAw7vwS1hiqrKLQLYNNSeHvGg_3AdAe7Eddo38aCCoMY8w7fgcIVu35PAJNA3KUFNYrojp52TwGhOYxWDfgb5S91-vn6QoPDxGZFty_vaRGx06EKohN8koLI0GPCT",
+          "title": "adeac.jp"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 843,
-          "endIndex": 1126,
-          "text": "**理由**：若き日は徳川家康の親衛隊（近習）として仕えるバリバリの武士でしたが、大坂夏の陣で軍令違反を犯して処分（蟄居）されたことが転機となり、武士を捨てて儒学や文芸の世界へ舵を切ったためです"
+          "startIndex": 844,
+          "endIndex": 1144,
+          "text": "浅瀬の海底や砂地に潜む小魚やエビ・イカなどをゆったりと探して捕食するため、高速直進時に船の竜骨（キール）のように横揺れを防ぐ背びれを必要とせず、浅瀬で小回りを利かせるために退化させたと考えられています"
         },
         "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1132,
-          "endIndex": 1297,
-          "text": "**具体的な数字と事実**：天正11年（1583年）に三河国碧海郡泉郷（現在の安城市和泉町）に生まれ、16歳で家康に仕えました"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1300,
-          "endIndex": 1471,
-          "text": "33歳の大坂夏の陣ののちに武士を辞め、59歳で京都一乗寺に詩仙堂を建て、当時としては極めて長寿の90歳で天寿を全うしました"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1477,
-          "endIndex": 1790,
-          "text": "**意外な点**：日本庭園でおなじみの「ししおどし（添水）」を風流として庭園に取り入れ、さらに「日本の煎茶の開祖」とも称される風雅の達人ですが、もとは「抜け駆けの一番乗り」をしてしまうほどの血気盛んな熱血武将でした"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1796,
-          "endIndex": 2043,
-          "text": "**歴史の裏話**：大坂夏の陣の際、「抜け駆け（先頭争い）の禁止」という厳命が出ていたにもかかわらず、手柄を焦って一番乗りを果たしてしまい、家康の怒りを買ってしまいました"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2046,
-          "endIndex": 2145,
-          "text": "晩年に建てた詩仙堂を再現したのが、生誕地である現在の「丈山苑」です"
-        },
-        "groundingChunkIndices": [
+          0,
           1,
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1186,
+          "endIndex": 1393,
+          "text": "体長は約1.5〜2m、体重は50〜70kgほどで、水族館でよく見られるバンドウイルカ（体長約3m、体重数百kg）と比べて半分以下の「世界最小級のクジラ類」です"
+        },
+        "groundingChunkIndices": [
+          3,
           0
         ]
       },
       {
         "segment": {
-          "startIndex": 2151,
-          "endIndex": 2230,
-          "text": "**【根拠・引用元】**：安城市公式ウェブサイト「丈山苑」"
-        },
-        "groundingChunkIndices": [
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2151,
-          "endIndex": 2293,
-          "text": "**【根拠・引用元】**：安城市公式ウェブサイト「丈山苑」、丈山苑公式ウェブサイト「丈山苑について」"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2151,
-          "endIndex": 2356,
-          "text": "**【根拠・引用元】**：安城市公式ウェブサイト「丈山苑」、丈山苑公式ウェブサイト「丈山苑について」、安城市観光協会「丈山苑（石川丈山邸址）」"
+          "startIndex": 1396,
+          "endIndex": 1552,
+          "text": "外洋にはほとんど出ず、生息域は海岸から2km以内に集中しており、岸から6km離れると生息密度は10分の1に激減します"
         },
         "groundingChunkIndices": [
           2
@@ -314,135 +272,105 @@
       },
       {
         "segment": {
-          "startIndex": 2834,
-          "endIndex": 3135,
-          "text": "**理由**：下流の農民たちが「上流に用水路を作られたら水害が起きる」「自分たちの水や入会地が奪われる」と誤解し、計画に猛反発して妨害したため、人目を避けて夜間に隠れて測量を行わなければならなかったからです"
+          "startIndex": 1579,
+          "endIndex": 1864,
+          "text": "背びれがない代わりに、背中の正中線に沿って「キール」と呼ばれる神経が密集した細長い隆起があり、仲間同士で体をこすり合わせてコミュニケーションを取る感覚器官として機能していると考えられています"
         },
         "groundingChunkIndices": [
-          3,
-          4,
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3141,
-          "endIndex": 3351,
-          "text": "**具体的な数字と事実**：弥厚が描いた計画は、矢作川から水を引いて約4,200ヘクタール（4,200町歩）の新田を開き、5万石を収穫するという壮大なものでした"
-        },
-        "groundingChunkIndices": [
-          6,
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3354,
-          "endIndex": 3524,
-          "text": "測量には5年の歳月を費やし、私財をすべて投げ打って現在の貨幣価値で約50億円（2万5千両）ともいわれる借金を背負いました"
-        },
-        "groundingChunkIndices": [
-          3,
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3530,
-          "endIndex": 3831,
-          "text": "**意外な点**：測量の目印に木杭を打つと農民に引き抜かれてしまうため、暗闇のなか提灯や火縄のわずかな明かりを頼りに、目印として「綿や蕎麦の種」を蒔き、その芽の並びを頼りに高低差を測るという知恵を絞りました"
-        },
-        "groundingChunkIndices": [
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3837,
-          "endIndex": 4075,
-          "text": "**歴史の裏話**：当時の農民からは「弥厚キツネにだまされて川は掘っても水はコンコン」と悪口の歌を囃し立てられ、竹やりで襲われそうになるほどの激しい抵抗に遭いました"
-        },
-        "groundingChunkIndices": [
-          4,
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4078,
-          "endIndex": 4166,
-          "text": "天保4年（1833年）に幕府から一部許可が下りた直後に69歳で病没し"
-        },
-        "groundingChunkIndices": [
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4078,
-          "endIndex": 4304,
-          "text": "天保4年（1833年）に幕府から一部許可が下りた直後に69歳で病没し、完成を見られませんでしたが、その志を継いだ人々によって明治13年（1880年）に通水が実現しました"
-        },
-        "groundingChunkIndices": [
-          3,
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4307,
-          "endIndex": 4388,
-          "text": "和泉町には今も弥厚公園や墓所（本龍寺）が残されています"
-        },
-        "groundingChunkIndices": [
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4394,
-          "endIndex": 4477,
-          "text": "**【根拠・引用元】**：農林水産省「明治用水の祖 都築弥厚」"
-        },
-        "groundingChunkIndices": [
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4394,
-          "endIndex": 4513,
-          "text": "**【根拠・引用元】**：農林水産省「明治用水の祖 都築弥厚」、「明治用水（愛知県）」"
-        },
-        "groundingChunkIndices": [
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4394,
-          "endIndex": 4552,
-          "text": "**【根拠・引用元】**：農林水産省「明治用水の祖 都築弥厚」、「明治用水（愛知県）」、水土の礎「世紀の大用水」"
-        },
-        "groundingChunkIndices": [
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4394,
-          "endIndex": 4619,
-          "text": "**【根拠・引用元】**：農林水産省「明治用水の祖 都築弥厚」、「明治用水（愛知県）」、水土の礎「世紀の大用水」、水土里ネット明治用水「明治用水eラーニング」"
-        },
-        "groundingChunkIndices": [
+          2,
           4
         ]
       },
       {
         "segment": {
-          "startIndex": 5063,
-          "endIndex": 5292,
-          "text": "**理由**：江戸幕府は防衛上の理由から大きな川への架橋を厳しく制限していましたが、東海道の重要拠点である矢作川には幕府直轄（天下請負）で巨大な橋を架けました"
+          "startIndex": 1867,
+          "endIndex": 2142,
+          "text": "さらに、一般的なイルカは頸椎（首の骨）が癒合していて首を曲げられませんが、スナメリは首の骨が分かれているため首を左右に約40度も動かすことができ、海底の獲物を器用に探し回ることができます"
+        },
+        "groundingChunkIndices": [
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2325,
+          "endIndex": 2547,
+          "text": "海底の砂地にいる獲物を追う際、泥や砂を滑るように泳ぐ様子、あるいは「砂を舐める」ような姿から「砂滑（スナメリ）」と名付けられたと言い伝えられています"
+        },
+        "groundingChunkIndices": [
+          5,
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2583,
+          "endIndex": 2632,
+          "text": "環境省 せとうちネット「スナメリ」"
+        },
+        "groundingChunkIndices": [
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2583,
+          "endIndex": 2752,
+          "text": "環境省 せとうちネット「スナメリ」、三重大学大学院生物資源学研究科（伊勢湾・三河湾におけるスナメリの生態調査報告）"
+        },
+        "groundingChunkIndices": [
+          6,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3407,
+          "endIndex": 3504,
+          "text": "**解説ひとこと**：スナメリは背びれがなく、背中がツルンとしています"
+        },
+        "groundingChunkIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3645,
+          "endIndex": 3755,
+          "text": "さらにイルカの仲間では珍しく、首を左右に40度も曲げられる特技も持っています"
+        },
+        "groundingChunkIndices": [
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3986,
+          "endIndex": 4202,
+          "text": "大根の辛味成分「イソチオシアネート」は、辛味のもとである「グルコシノレート（配糖体）」と、分解酵素である「ミロシナーゼ」が混ざることで発生します"
+        },
+        "groundingChunkIndices": [
+          7,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4205,
+          "endIndex": 4435,
+          "text": "植物の細胞内ではこの2つは別々の区画に隔離されていますが、すりおろして細胞壁が破壊された瞬間に2つが出会い、化学反応を起こして辛味物質が一気に生み出されます"
+        },
+        "groundingChunkIndices": [
+          7,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4477,
+          "endIndex": 4696,
+          "text": "大根は部位によって成分の濃度が大きく異なり、葉に近い上部（首側）に比べ、土深くに伸びる下部（先端側）はイソチオシアネートの生成量が数倍多くなります"
         },
         "groundingChunkIndices": [
           9,
@@ -451,82 +379,72 @@
       },
       {
         "segment": {
-          "startIndex": 5295,
-          "endIndex": 5436,
-          "text": "しかし、秀吉と蜂須賀小六が矢作橋で出会ったという逸話は、橋が存在しなかった時代の創作だからです"
+          "startIndex": 4699,
+          "endIndex": 4882,
+          "text": "また、おろしてから約5分後に辛さのピークを迎え、揮発性であるため30分ほど放置すると辛味成分が約半分に抜けてマイルドになります"
         },
         "groundingChunkIndices": [
+          8,
           11
         ]
       },
       {
         "segment": {
-          "startIndex": 5442,
-          "endIndex": 5550,
-          "text": "**具体的な数字と事実**：江戸時代の矢作橋は長さ「208間」（約374m〜380m）に達し"
+          "startIndex": 4909,
+          "endIndex": 5086,
+          "text": "なぜ先端ほど辛いのかというと、先端部分は土の中で分裂を繰り返して伸びていく、植物にとって最も大切な「成長点」だからです"
         },
         "groundingChunkIndices": [
-          12,
-          13,
-          14
+          12
         ]
       },
       {
         "segment": {
-          "startIndex": 5442,
-          "endIndex": 5617,
-          "text": "**具体的な数字と事実**：江戸時代の矢作橋は長さ「208間」（約374m〜380m）に達し、現代の矢作橋（橋長300m）よりも長い規模でした"
+          "startIndex": 5089,
+          "endIndex": 5212,
+          "text": "地中の害虫や微生物から急所を守るため、自衛用の化学兵器成分を先端に集中させています"
         },
         "groundingChunkIndices": [
-          11
+          12
         ]
       },
       {
         "segment": {
-          "startIndex": 5620,
-          "endIndex": 5791,
-          "text": "当時の「大日本国橋見立相撲」番付では、錦帯橋などを抑えて「東の大関（最高位）」に位置づけられた日本最長の木橋でした"
+          "startIndex": 5215,
+          "endIndex": 5458,
+          "text": "また、すりおろす際に「円を描いて優しく」おろすと細胞があまり壊れず甘くなり、「直線的に力任せに」おろすと細胞が徹底的に壊れて激辛になるという物理的な違いも生じます"
         },
         "groundingChunkIndices": [
-          13
+          10,
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 5797,
-          "endIndex": 6140,
-          "text": "**意外な点**：歌舞伎や講談、鉄道唱歌でも有名な「少年時代の日吉丸（秀吉）が矢作橋の上で寝ていたところ、野武士の蜂須賀小六に頭を蹴られて睨み返し、度胸を買われて家来になった」というドラマチックな出会いの伝説は、完全なフィクションです"
+          "startIndex": 5506,
+          "endIndex": 5953,
+          "text": "江戸時代から料理の知恵として「大根おろしは怒りっぽい奴におろさせろ（気性の荒い人が力任せにおろすと辛くなる）」という言い回しがありますが、現代の植物生理学でも「力を込めて高速往復させると細胞破壊が進み、酵素反応が最大化する」ことが実証されており、昔の言い伝えは科学的に正しかったことがわかっています"
         },
         "groundingChunkIndices": [
-          11
+          10,
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 6143,
-          "endIndex": 6275,
-          "text": "矢作川に初めて橋が架けられたのは慶長6年（1601年）であり、秀吉が亡くなった（1598年）後でした"
+          "startIndex": 5989,
+          "endIndex": 6067,
+          "text": "日本植物生理学会「みんなのひろば（ダイコンの辛さ）」"
         },
         "groundingChunkIndices": [
-          11
+          7
         ]
       },
       {
         "segment": {
-          "startIndex": 6281,
-          "endIndex": 6610,
-          "text": "**歴史の裏話**：歌川広重の有名な浮世絵『東海道五拾三次 岡崎』では、この208間という圧倒的な長さを強調するため、川を横断する橋がぐっとダイナミックに湾曲して描かれ、橋の向こうには家康生誕の地である岡崎城の白壁がそびえています"
-        },
-        "groundingChunkIndices": [
-          12,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6616,
-          "endIndex": 6742,
-          "text": "**【根拠・引用元】**：文化庁「文化遺産オンライン（東海道五拾三次之内 岡崎 矢矧之橋）」"
+          "startIndex": 5989,
+          "endIndex": 6142,
+          "text": "日本植物生理学会「みんなのひろば（ダイコンの辛さ）」、農林水産省「消費者の部屋（大根の辛味について）」"
         },
         "groundingChunkIndices": [
           9
@@ -534,40 +452,62 @@
       },
       {
         "segment": {
-          "startIndex": 6616,
-          "endIndex": 6846,
-          "text": "**【根拠・引用元】**：文化庁「文化遺産オンライン（東海道五拾三次之内 岡崎 矢矧之橋）」、愛知大学綜合郷土研究所ブックレット30『近世の矢作橋～日本一長い橋～』"
+          "startIndex": 5989,
+          "endIndex": 6188,
+          "text": "日本植物生理学会「みんなのひろば（ダイコンの辛さ）」、農林水産省「消費者の部屋（大根の辛味について）」、農研機構 野菜茶業研究部門資料"
         },
         "groundingChunkIndices": [
-          10
+          13
         ]
       },
       {
         "segment": {
-          "startIndex": 6616,
-          "endIndex": 6885,
-          "text": "**【根拠・引用元】**：文化庁「文化遺産オンライン（東海道五拾三次之内 岡崎 矢矧之橋）」、愛知大学綜合郷土研究所ブックレット30『近世の矢作橋～日本一長い橋～』、岡崎市「矢作橋」歴史資料"
+          "startIndex": 6663,
+          "endIndex": 6823,
+          "text": "そして天文学的には、夜空の恒星の中で特に明るい「1等星」が、冬の夜空に圧倒的な過密状態で集まっているためです"
         },
         "groundingChunkIndices": [
-          11
+          14,
+          15
         ]
       },
       {
         "segment": {
-          "startIndex": 7417,
-          "endIndex": 7609,
-          "text": "へとコンセプトを大きく転換し、来場者が参加して願いを託すイベントに特化していった結果、文字通り世界記録の樹立へと発展したためです"
+          "startIndex": 7006,
+          "endIndex": 7294,
+          "text": "そのうち、なんと3分の1にあたる「7個」の一等星（シリウス、プロキオン、ポルックス、カペラ、アルデバラン、リゲル、ベテルギウス）が、冬のひとつの空域（冬のダイヤモンドと冬の大三角）に密集しています"
         },
         "groundingChunkIndices": [
           16,
+          14,
+          15
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7297,
+          "endIndex": 7478,
+          "text": "有名な「夏の大三角」の一等星が3個であることを考えると、冬の星空は倍以上の明るい主役たちがひしめき合っていることになります"
+        },
+        "groundingChunkIndices": [
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7839,
+          "endIndex": 8022,
+          "text": "天体望遠鏡による精密観測にとっては大敵の現象ですが、人間の肉眼には宝石がきらめくように見えるという自然の演出になっています"
+        },
+        "groundingChunkIndices": [
           17
         ]
       },
       {
         "segment": {
-          "startIndex": 7615,
-          "endIndex": 7763,
-          "text": "**具体的な数字と事実**：安城七夕まつりは約2kmに及ぶ竹飾りのストリートが日本一の長さを誇ると言われます"
+          "startIndex": 8708,
+          "endIndex": 8775,
+          "text": "国立天文台（NAOJ）「ほしぞら情報 / 東京の星空」"
         },
         "groundingChunkIndices": [
           18
@@ -575,9 +515,19 @@
       },
       {
         "segment": {
-          "startIndex": 7766,
-          "endIndex": 7977,
-          "text": "さらに2013年には、「一本の竹にかけられた最も多い短冊の数（Most tanabata wish cards on a bamboo in Japan）」で公式認定され、その数は実に「13,809枚」に達しました"
+          "startIndex": 8708,
+          "endIndex": 8856,
+          "text": "国立天文台（NAOJ）「ほしぞら情報 / 東京の星空」、群馬県立ぐんま天文台「冬のダイヤモンドと冬の大三角」"
+        },
+        "groundingChunkIndices": [
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9009,
+          "endIndex": 9180,
+          "text": "冬の朝に見られる「霜柱」は、名前に「霜」と付きますが、空気中の水蒸気が物に触れて凍る「霜」とは全く成因が異なります"
         },
         "groundingChunkIndices": [
           19,
@@ -586,20 +536,67 @@
       },
       {
         "segment": {
-          "startIndex": 7983,
-          "endIndex": 8171,
-          "text": "**意外な点**：七夕のイベントでありながら、この短冊ギネス世界記録が正式に達成・認定されたのは夏ではなく「12月23日（真冬）」でした"
+          "startIndex": 9183,
+          "endIndex": 9273,
+          "text": "霜柱は「土の中の液体の水」が地表に吸い上げられて凍る現象です"
         },
         "groundingChunkIndices": [
-          19,
+          21,
           20
         ]
       },
       {
         "segment": {
-          "startIndex": 8174,
-          "endIndex": 8345,
-          "text": "夏に集めた短冊を1本の竹に結びつけ、10分間垂直に立て続けるという厳しい審査条件をクリアして冬に世界一を掴み取りました"
+          "startIndex": 9276,
+          "endIndex": 9475,
+          "text": "地表の温度が氷点下で、地中の温度が0度以上という条件のとき、土の粒の微細な隙間を液体が重力に逆らって這い上がる「毛細管現象」が働きます"
+        },
+        "groundingChunkIndices": [
+          22,
+          19,
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9478,
+          "endIndex": 9658,
+          "text": "地表に到達した水が凍ると、すぐ下から次の水が補給され、先にできた氷を根元からグイグイと上へ押し上げながら柱状に成長します"
+        },
+        "groundingChunkIndices": [
+          24,
+          25
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9700,
+          "endIndex": 9834,
+          "text": "一晩で数センチ、条件が良い土壌では「10センチメートル以上」の高さまで成長することがあります"
+        },
+        "groundingChunkIndices": [
+          21,
+          25,
+          20
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9837,
+          "endIndex": 10057,
+          "text": "水が凍って体積が約9〜10%膨張する力と毛細管の押し上げ圧力が組み合わさるため非常に力持ちで、頭の上に土の塊だけでなく小石や敷石まで持ち上げてしまいます"
+        },
+        "groundingChunkIndices": [
+          25,
+          20,
+          26
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10084,
+          "endIndex": 10162,
+          "text": "氷点下の寒さがあればどこでもできるわけではありません"
         },
         "groundingChunkIndices": [
           19
@@ -607,82 +604,62 @@
       },
       {
         "segment": {
-          "startIndex": 8351,
-          "endIndex": 8499,
-          "text": "**歴史の裏話**：まつりの起源は昭和29年（1954年）に安城駅前の商店街振興として始まった手作りの行事でした"
+          "startIndex": 10165,
+          "endIndex": 10399,
+          "text": "砂ばかりの土や硬く締まった粘土では毛細管現象がうまく起きず、適度な隙間と水分を保持できる柔らかい火山灰土壌（関東ローム層など）が最もできやすいとされています"
         },
         "groundingChunkIndices": [
-          16,
+          19,
+          20,
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10402,
+          "endIndex": 10636,
+          "text": "そのため、雪で地面が覆われて冷え込まない豪雪地帯（北陸など）よりも、太平洋側の乾燥してよく晴れる地域の方がはるかに霜柱に出会いやすいという逆転現象が起きます"
+        },
+        "groundingChunkIndices": [
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10684,
+          "endIndex": 10828,
+          "text": "土木工学では、霜柱のように土中の水が凍って地盤を隆起させる現象を「凍上（とうじょう）」と呼びます"
+        },
+        "groundingChunkIndices": [
+          26
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11284,
+          "endIndex": 11374,
+          "text": "気象庁「はれるんライブラリー（霜柱はどうやってできるの？）」"
+        },
+        "groundingChunkIndices": [
           21
         ]
       },
       {
         "segment": {
-          "startIndex": 8502,
-          "endIndex": 8727,
-          "text": "公式マスコットキャラクターの「きーぼー」は、市民の願いごとから生まれた精霊で、普段は安城七夕神社の森に棲んでいるという地域に根ざした設定を持っています"
+          "startIndex": 11284,
+          "endIndex": 11477,
+          "text": "気象庁「はれるんライブラリー（霜柱はどうやってできるの？）」、一般財団法人 日本気象協会「冬の風物詩『霜柱』はどうやってできる？」"
         },
         "groundingChunkIndices": [
-          21,
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8806,
-          "endIndex": 8883,
-          "text": "フォトレポート（安城の願いごとが世界一に 12月23日）」"
-        },
-        "groundingChunkIndices": [
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8806,
-          "endIndex": 8982,
-          "text": "フォトレポート（安城の願いごとが世界一に 12月23日）」、安城七夕まつり公式サイト「『日本三大』から『願いごと日本一』へ」"
-        },
-        "groundingChunkIndices": [
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8806,
-          "endIndex": 9021,
-          "text": "フォトレポート（安城の願いごとが世界一に 12月23日）」、安城七夕まつり公式サイト「『日本三大』から『願いごと日本一』へ」、日本記録認定機関公式記録"
-        },
-        "groundingChunkIndices": [
-          20
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9910,
-          "endIndex": 10123,
-          "text": "石川丈山は手柄を立てようと張り切り、大坂夏の陣で家康から出されていた「抜け駆け（命令前の突撃）の禁止」を無視して一番乗りを果たしてしまいました"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10126,
-          "endIndex": 10327,
-          "text": "武功を挙げたものの軍令違反を厳しく問われて蟄居（謹慎）処分となり、これがきっかけとなって武士を引退し、文人へと転身することになりました"
-        },
-        "groundingChunkIndices": [
-          0
+          25
         ]
       }
     ],
     "webSearchQueries": [
-      "安城七夕まつり 短冊 ギネス記録 竹飾り 安城市",
-      "明治用水 都築弥厚 碧海台地 安城が原",
-      "石川丈山 添水 ししおどし 安城市 丈山苑",
-      "矢作橋 日本一 長さ 岡崎 東海道 208間"
+      "霜柱 なぜできる 毛細管現象 国立科学博物館 OR 気象庁",
+      "ダイコン 辛さ 先端 部位 イソチオシアネート 農研機構 OR 農林水産省",
+      "三河湾 スナメリ 背びれ がない 理由",
+      "冬 星空 一等星 冬のダイヤモンド 国立天文台"
     ]
   }
 }
