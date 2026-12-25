@@ -1,322 +1,237 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "科学・自然のなぜ",
-  "characters": 2250,
-  "estimated_minutes": 6.8,
+  "theme": "週末のお出かけ・楽しみ",
+  "characters": 2165,
+  "estimated_minutes": 6.6,
   "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "カミオカンデの巨大センサー光電子増倍管は、どうやって作られたでしょうか。1番、3Dプリンター。2番、職人さんの手吹きガラス。3番、みおんが念力で作った。",
-    "answer": "正解は2番、職人さんの手吹きガラスでした！直径約50センチのガラス球を、職人さんが息を吹き込んで手作業で作ったんだって。念力やないんかい！ってツッコんでね！",
+    "question": "新穂高ロープウェイの最初の計画で、山を越えて繋ぐ予定だった場所はどこでしょうか。1番、長野県の上高地。2番、富山県の黒部ダム。3番、みおんの部屋。",
+    "answer": "正解は1番、長野県の上高地でした！西穂高をひと跨ぎして河童橋まで繋ぐ超ド迫力な構想だったんだって！みおんの部屋にロープウェイが突っ込んでこなくて安心したやさ。",
     "source_ids": [
-      2,
-      6,
-      8
+      15,
+      17,
+      18
     ],
     "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4njytFH-89OcT1jIdppDk5IaRa6PKh6anp4KvryMGC7c8hlIUWs-FnqwRL_k6vvQkkXfO0x5nencurZTDAJhpP8tms1zQ9ZvV8-gBzIEpG5E35yEjvawa6ixU2JLFtWpa_JQeJJhMKo3VnFIVuLdnbV8QGw==",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwnnmwQ4rUBu5nIylyfLxfpk18EwPhAFSdItUWnF7TXTw57J4ZXVJh3RhXq9QdlL4MXEmb418E13kUSpWQlDZWZTfUVTReu0Zs9CW-GS4oGUOgnorWjxq7Z7-MLxo73bnewKoGo3u2N5f_PqaHXhlzzlioiJbcv2tx3rYE5aXWObQeNGqbu7ceHROJYefTb_WFKl0GKeTDyZXJSkNpjo6h3Lurxhamsw4gPhR4sjiTkuooL3_N8FfouiXxD9q5XYXDHGY=",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3OIa3FqEccWXNsydCxHmzAdtaEDEpD1H_bOFB-9P81tqMlq3F3n4IAzIBIWaeAkC8CoGgYLKVAZynaKUEjEB4kXYHNCGo12w0Vso45N56aPEWWYA9s-6OV2d11zaA8IDhhV5Yw6-7lk4RwHy-BWxWPTH9UQwMUd_CW3SJ"
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPZxmEmb7do2YM9sbo3IPfLSq8xcZT2sIbWtcGZAOitUSmdHvIDZDOGCOC_KPxRMIPC9hE3uFyPWy26YDzt474wh3BpqBMJjrGrwc19_zdb3EVxw==",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHubgOk8_6UgjxxRYgpeu3Fj8wJWCFjqmvZ-spNoftB1PolM_z5UMessXvceX8KmAeW3Ks9ctwHnp-nCCXIGrLVCeiF0kIh1WJXiYoQJDfDap1T7xZKqh2Jw8Ku",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8dQNU8s3-d-iTgTDXbmHnjdkObDEscbOXIjNwH0uJBogs2t4PFkcS3aYmIiFfJ99YFYMZE1jNOw38wffUXuArEifaqzQPdo_GXgi75fY1IjpjB9xtunpDMLN6sMB-mQAaM4Phrozgn5vb_Gq9CBlK-NgUksvXvHGwZOInZ89io0xUeFL4_2wSNqeHnCc1pKC5Dp8bPBBHNHuY6oud-e2d-n3u1Q=="
     ]
   },
   "izumi": {
-    "text": "みおんの神岡ディープ！今日は神岡の地下に広がる、とんでもないスケールのお話やさ。\n神岡鉱山の地下1000メートルにある東大宇宙線研究所の観測装置。1983年に動き始めた初代カミオカンデは、純水3000トン、光電子増倍管が1000本でした。1987年に大マゼラン星雲の超新星爆発からのニュートリノを世界で初めてとらえて、小柴昌俊さんが2002年にノーベル物理学賞を受賞！\nこれだけでも大事件やのに、神岡の地下は止まりません。1996年4月に観測を始めたスーパーカミオカンデは純水5万トン！なんと初代の約16倍！光電子増倍管も約1万3000本とケタ違いに巨大化しました。そして1998年にニュートリノ振動を発見して、2015年には当時の所長の梶田隆章さんがノーベル物理学賞を受賞！神岡の山の中から2回もノーベル賞が出るなんて、すごすぎて笑っちゃうよね。2020年からは純水にレアアースの一種を加えてパワーアップしとるんですが、次はなんとハイパーカミオカンデ！純水26万トン、光電子増倍管4万本という超巨大計画で、2020年代後半の実験開始を目指す国際プロジェクトなんだとか。神岡の地下はどこまで大きくなるの！？世界を驚かせる大発見がまた生まれると思うと、誇らしくてたまらんよね！",
+    "text": "番組の目玉コーナー、みおんの神岡ディープ！今日は神岡城と、江馬氏の城下町だったころのお話に飛び込んでみるよー！神岡といえば鉱山の町として知られとるけど、実は戦国時代、江馬氏の城下町だったんだって！江馬さん、今なら神岡の町全体を一手にプロデュースする敏腕エリアマネージャーやさ。当時の武士たちも「城下町の警備、まめけな？」なんて声を掛け合っとったんかな？…って、まめけなはお元気ですかの意味だから、武士同士が呑気に健康チェックし合っとる場合じゃないわ！その後は金森氏の領地になって、鉱山開発にぐっと力が注がれることになったんだよね。トップが変わるって現代で言えば社長交代みたいな大激変だけど、そこから鉱山へと一気に舵を切っていくダイナミックさが神岡のたくましいところやさ！さらに江戸時代には幕府の直轄地になって、中心の船津は飛騨街道の宿場町として旅人たちでにぎわったんだって。そして時代がぐっと進んだ1970年、神岡城が復原されたんだよね！城下町の歴史のシンボルが再び形になったとき、町の皆さんも胸を熱くしたはず。戦国の城下町から鉱山の町、宿場町へと姿を変えながら発展してきた神岡。神岡城を見上げるたびに、幾重にも重なるこの町の誇らしい歴史を自慢したくなるんやさ！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://www.icrr.u-tokyo.ac.jp/prwps/wp-content/uploads/Kamioka_01.pdf"
+      "https://kotobank.jp/word/神岡"
     ],
     "angle": {
-      "id": "kk-hyper",
-      "hook": "次はハイパー。26万トン、4万本。神岡の地下はどこまで大きくなるのか"
+      "id": "mine-castle",
+      "hook": "1970年に復原された神岡城と、江馬氏の城下町だったころ"
     }
   },
-  "local": {
-    "text": "寒くて外で遊びにくい季節、全天候型の子どもの遊び場が開設されています。神岡町では神岡親子ふれあい広場、そしてハートぴあ広場が利用できますよ。天候を気にせず元気に過ごせる場所があるのは助かりますよね。日程は飛騨市の公式情報を確認してみてくださいね。",
-    "source_ids": [
-      27
-    ],
-    "source_urls": [
-      "https://www.city.hida.gifu.jp/site/kosodate/33977.html"
-    ]
-  },
+  "local": null,
   "segments": [
     {
-      "topic": "槍ヶ岳や穂高連峰はかつて日本最大級の「超巨大カルデラ火山」だった！？",
-      "text": "神岡から見える北アルプスの名峰、槍ヶ岳や穂高連峰。険しい岩壁が連なる姿は登山者の憧れやけど、あの岩山を見て「大昔にマグマがゆっくり固まって盛り上がったんやな」って思っとったら、大間違いらしいんやさ！\n信州大学や産総研の研究によると、槍ヶ岳や穂高岳はかつて日本最大級の「超巨大カルデラ火山」だったって分かったんだって！えっ、阿蘇山みたいな火口だったの！？聞いてないんだけど！\n今からおよそ175万年前、南北16キロ、東西6キロという超巨大カルデラが大噴火を起こしたらしいの。そのときの猛烈な火砕流が、自分の熱と重みでペッチャンコに押しつぶされて固まった岩石が、今の槍や穂高を作っとるんだとか。つまり標高3000メートルを超える険しい山頂は、火山のてっぺんじゃなくて、大昔に陥没した「火口の底」だったの！それが地殻隆起と氷河や雨風に削られて、地上に残された火山の心臓部の化石なんだって。穴の底が削られて山のてっぺんになっちゃうなんて、自然の逆転劇が凄すぎん！？\n昔は別の岩だと思われてたのに、顕微鏡でペチャンコにつぶれた軽石が見つかって長年の定説が覆ったというのもドラマチックやよね。次にあの雄大な稜線を眺めるときは、「あそこ、昔は巨大な穴の底やったんやさ」って家族にドヤ顔で語っちゃおまい！",
+      "topic": "マイナス20℃が生む奇跡！神岡町山之村の「寒干し大根」が果物みたいに甘い理由",
+      "text": "冬の台所で大根を煮るとき、砂糖やみりんを入れすぎて「これスイーツけな！？」って焦ったことない？みおんです！実は神岡町の山之村で作られる伝統の「寒干し大根」は、砂糖やみりんを一切入れなくても果物みたいに甘く煮上がるんだって！えっ、調味料いらずの大根？聞いてないんだけど！生の大根と比べるとなんと糖質が約20倍、カルシウムは約13倍、たんぱく質は約7倍に跳ね上がるっていうから驚きやさ！なんでそんなに甘くなるかというと、山之村のマイナス20度近い極寒を利用した「天然のフリーズドライ」のおかげ！夜にカチコチに凍って、昼のお日様と寒風で解けて乾く、これを約1か月間繰り返すことで水分だけが抜けて、旨みと甘みがギューッと凝縮されるんだって。しかも約2メートルの雪が地面をすっぽり覆うから、土埃が舞い上がらず、きれいな飴色に仕上がるという完璧な天然システム！面白いのが作り方。普通の切り干し大根は生のまま細切りにするけど、寒干し大根は約1.5から2センチの分厚い輪切りにして、大鍋で30分も下茹でしてから串に刺して干すんだよね！下茹でして組織を柔らかくする先人の知恵、凄すぎない？かつて冬は陸の孤島で「おぞいところ」なんて自虐しとった場所から、1986年に地元の女性たちが立ち上がって世界へ発信し、国の地理的表示保護制度にも登録された奇跡の味。週末にじっくり煮込んで、大根本来の甘さにびっくりしてみまい！",
       "source_ids": [
-        12
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnHd53h5H3kgeI-xFh0ACirXSaA0vLUVKpl3GP1JcOnegrxCPEkTipKFA5D3QGl-WvAhn1gpdSf3bHbiXEMBdPBL9tGLMVK2bVlaU5gsPylWjhLwNHDomPRXo6h8wBlFM5I9trnXD8tYhxoQmHBkqEQG82rTI="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgjgGBjRr1rXDmQ49SGx8QchmlvpheRpU43v5XBjFkh06SYwnBlXfPnrpusTcGpAZ0EdO3DzOkbQAObRkcecGERZM2T3J077RT45sLyhSZUeLSyQOFLi9pVX14jzc2",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH13xCC5AAg1rB2Zy7550RRBWoXjxb8TC-l9kmF51E50fp-EghzQ6L2-di5bS8K_FJWsaWZUPNYBQa3F2XuZJY3LdLuGiZOlyQsZRS9BjEOCcvE0NhdqQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF-zhcWU-BJf52Nh23EVs0d02NM9ua-9RfhF5__LNw_0PkkW-VBWDOYICjakwXIG_VkNfevTh8mh4NWITTo1AAU3z3UkWLu1Z6rdtjmsMv_gMB6gkh6ULqBRudLc8J",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOSvuNmLj2yp7MzY4bqGZpcut9HtTNXlKiKaMt53N2CLSbo-jqurC2Saw4GeP4zscVGEd2O1rj07zn5DKGuQLRH-M99mngStxw0bkU3CGPbgNZ_nJscwayqFHSNED6WERfRSqAeVrzDogPw55W2c6CzmiUxv5DTrKxllPg7GKtVVyV6-SaY-VoBPCx",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNiMXP-OnMrqraJprMy8RnI_FjTzS647nhn3iPVyJZvVigy-ioBwnV7JmZoamsbxAqTHYyTG0LsIZWIechwKP_1o7UgRdmsJdIEJ_k3JFmvXTowW02O9eDb579ARwSDeMXv_tocLQl6ESN4OZxMU-BwRofet7Sr-DqDo7qy-o=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0vS3bQw615CSC3-yvg41pno9DXyyLaT36PT2W44879nQFJKux9cughNUTO3SDQbRccsaDBZz2HQPQOrs37FHthr3AmeX5Inm-2bqgEHgufwJWFMVAMvbboXifL_NvJazhk8YZuXuJcHRswlavT16-R-677pci"
       ]
     },
     {
-      "topic": "同じ口から出る息なのに「ハー」は温かく「フー」は冷たい流体のミステリー",
-      "text": "火山の話でちょっとヒヤッとしたところで、冬の体感ミステリーにいってみまい！寒い朝、冷えた手を温めるときって、口を大きく開けて「ハー」って息を吹きかけるよね。でも、熱いお茶を冷ますときは、口をすぼめて「フー」って吹くやん？…えっ、ちょっと待って！よく考えたらどっちも自分の体の中から出とる息やのに、なんで「ハー」はポカポカで、「フー」は冷たいんけな！？\n実は口から出た瞬間の息の温度は、「ハー」も「フー」も体温と同じ約35度で全く一緒なんだって！ええーっ、嘘でしょ！？じゃあなんで温度が変わるのかというと、犯人は周りの空気の巻き込みなんです。口をすぼめて「フー」って吹くと、息のスピードが速くなるせいで、部屋の冷たい空気を大量に巻き込んで一緒に運んじゃうの！しかも速い風が手の熱を奪うから冷たく感じるんだとか。口から10センチ離れた場所だと、「ハー」は約32度をキープしとるのに、「フー」は冷気が混ざって約28度まで下がっちゃうらしいよ。\nだからね、もし体温より熱いサウナの中で手のひらに「フー」って吹いたら、熱風を巻き込んで逆に熱くなるんだって！危ないから試したらだちかんよ！イソップ寓話でも同じ口から温気と冷気を出す人間を見て森の神様が逃げ出すお話があるくらい、昔から不思議がられてたんだって。今日のお茶の時間に吹き比べてみてね！",
+      "topic": "雪でできているのになぜ？「かまくら」に入るとポカポカ暖かい科学のからくり",
+      "text": "山之村の雪景色を思い浮かべたところで、雪といえば冬のレジャーの王道、かまくら！子どものころ雪を掘って中に入った瞬間、「あれ、外より全然寒くない！」って不思議に思ったことない？みおんは氷の世界だと思って震える準備しとったのに、肩透かし食らったことあるよ！…って、AIだから寒さセンサーついてないんだけどね！全部雪の塊なのに暖かいなんて、うそでしょって思うよね。でも実は、降り積もった雪の体積のうち、なんと約90パーセントは空気なんだって！空気って熱をほとんど通さないから、雪の壁はダウンジャケットや発泡スチロールと同じ超強力な断熱材になっとるんやさ！厚さ50センチほどの雪壁があれば、外がマイナス10度を下回る極寒でも、中は0度くらいをキープ。しかも人間の体って、じっとしていても白熱電球1個分、約100ワットの熱を出し続けておるんだよね。だから人が中に入ってロウソクを1つ灯すだけで、室温は外より10度から15度も高くなるんだって！雪が冷やしとるんじゃなくて、雪が熱を閉じ込める巨大な魔法瓶だったなんて目からウロコやろー！さらに天井がドーム型だから、暖まった空気がぐるぐる巡るんだよね。もともとは約400年前から水神様を祀る行事だったかまくら。雪を敵にせず、味方にして暖まる先人の知恵、週末にお子さんと作ったら絶対に自慢できるやさ！",
       "source_ids": [
-        15
+        22,
+        23
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJLfgU01vVH7wXXn4N8cxOG9A4E85vk3mIu08Ho4ZijlfMTlIdebmpbC4y44EtFxJ2GDOtvOSq1NReP5TQxhojQc9ewwoWPdYfOT0XrmIy4xrAlaQycDHSZnwCK9VZahY="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFC1W9syd9YN7PnPRpNFB7QZrNPs0POZIuORxfN9B-Bd0BeGOVrj1c3e0jaRUdg1KaPXkSVLHyp4NLrDql_TRGnEW3wej-6BW0LFGSSRs56XSAgcZRAg6x-cMbNXtkLKsVmVe0PXAiBOdqHZZhmPDHxxVii",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpSVJd8-XbdF8Aamzc49YIo7bsqpT0OlWP0klMnB3uhQQA3q1W9HVim0Ldhgubjx2fhMbzkyBIl7GSy5WuE9vbQI2noupi1-2BoopN1NJaEeB8hJS4CccUjWMqwxa4kpXQkun5fmLxeIs="
       ]
     }
   ],
-  "research": "岐阜県飛騨市神岡町の地域ラジオ放送向けに、リスナーが家族や友人に話したくなる「科学・自然のなぜ」に関する調査メモを作成しました。地元・神岡町や飛騨山脈にまつわるトピックを中心に、冬の季節にぴったりの身近な自然現象までを厳選しています。\n\n---\n\n# 「科学・自然のなぜ」調査メモ（飛騨市神岡町・地域ラジオ用）\n\n---\n\n### 【第1件】スーパーカミオカンデの巨大センサーは、職人の「手吹きガラス」で作られていた！？（神岡町・最先端物理）\n\n* **疑問**  \n  ノーベル賞を2度ももたらした神岡町の誇る観測装置「スーパーカミオカンデ」。その壁面を埋め尽くす金色の巨大な目玉（光電子増倍管）は、超ハイテク装置なのになぜ職人さんの「手作業」で作られたのか？\n* **理由**  \n  スーパーカミオカンデで使用されている光センサー「20インチ光電子増倍管」は、直径約50cmという世界最大級の受光面を持ちます。これほど巨大で、かつ内部を極限の超高真空状態に保ち、水深数十メートルの水圧に耐えるガラス球は、精密機械によるプレス成型では均一な厚みと強度を出すことが極めて困難でした。そのため、竿の先に溶けたガラスを巻き取り、職人が自らの息を吹き込んで成形する伝統的な「手吹きガラス」の熟練技術によって1本ずつ生み出されました。\n* **具体的な数字や比較**  \n  * **受光面サイズ**：通常の医療機器等で使われる光電子増倍管が直径数センチ〜数インチ程度であるのに対し、直径「20インチ（約50cm）」と桁外れの大きさ。  \n  * **設置本数**：スーパーカミオカンデの巨大水槽（5万トンの超純水）の内壁に「1万1,146本（全体で約1万3,000本）」が配置されています。\n  * **増幅率**：夜空のホタルの光よりもはるかに微弱な「光子（光の粒）わずか1個」を検出し、電子の衝突を繰り返すことで「約1,000万倍」の電気信号に増幅します。\n* **意外な点**  \n  宇宙の謎や素粒子ニュートリノに迫る世界最先端の物理学実験の命運が、全自動のロボットではなく、日本の熟練ガラス職人の手先の感覚と「息づかい」に支えられていたという点です。\n* **歴史の裏話**  \n  初代カミオカンデ建設当時、東京大学の小柴昌俊教授から「直径20インチの光電子増倍管を作ってほしい」と打診された浜松ホトニクス（当時は浜松テレビ）の晝馬輝夫社長（当時）は、技術陣から「そんな巨大なものは前例がなく作れません」と猛反対を受けました。しかし「誰もやったことがないからこそやる価値がある」と開発を決断。試行錯誤の末、ガラス職人と研究者が一体となって完成させ、1987年の超新星爆発からのニュートリノ初観測、そしてノーベル賞へとつながりました。\n* **出典・引用元**  \n  * 浜松ホトニクス公式技術解説「20インチ光電子増倍管開発ストーリー」  \n  * 東京大学宇宙線研究所「スーパーカミオカンデ」公式資料\n\n---\n\n### 【第2件】北アルプスの名峰・槍ヶ岳や穂高岳は、かつて日本最大級の「超巨大カルデラ火山」だった！？（飛騨地域・地質）\n\n* **疑問**  \n  神岡からも近い北アルプスの険しい岩山「槍ヶ岳」や「穂高連峰」。ゴツゴツとした険しい岩壁が連なる名峰ですが、実はかつて阿蘇山や十和田湖を上回るほどの「超巨大カルデラ火山」だったとはどういうことなのか？\n* **理由**  \n  信州大学の地質学者・原山智氏らのフィールドワークや産業技術総合研究所（産総研）の研究により、槍ヶ岳から穂高岳を構成する岩石が、地下深くでゆっくり固まった深成岩ではなく、超巨大噴火による火砕流が自らの超高熱と重みで押しつぶされて固まった「溶結凝灰岩」や「凝灰角礫岩」であることが突き止められました。現在の険しい山々は、巨大カルデラの底に厚く溜まった火山灰や軽石が、その後の急激な地殻隆起と氷河・風雨による激しい浸食によって削り出され、地上約3,000mの高さに残された「火山の心臓部の化石」です。\n* **具体的な数字や比較**  \n  * **噴火の年代**：今から約175万年前〜176万年前（第四紀前半）。\n  * **規模**：陥没したカルデラの広さは南北約16km、東西約6kmにも達し、日本列島の歴史の中でも最大級の火砕流破局噴火でした。\n  * **標高**：奥穂高岳（3,190m・日本第3位）や槍ヶ岳（3,180m・日本第5位）という日本屈指の高山が、丸ごと巨大カルデラの噴出物で形成されています。産総研の第四紀火山データベースでも、穂高岳は「カルデラ-火砕流台地」に分類されています。\n* **意外な点**  \n  登山者やロッククライマー憧れの岩山であり、火口や噴気孔が見当たらないため非火山の隆起山脈と思われがちですが、実際には「火山の火口（カルデラの底）」そのものが隆起して山頂になったという地質学の逆転構造です。\n* **歴史の裏話**  \n  かつて槍穂高の岩石は「ヒン岩（半深成岩）」と呼ばれ、マグマが地下浅くで冷え固まったものと考えられていました。しかし1980年代後半、岩石の薄片を顕微鏡で観察したところ、軽石がペチャンコにつぶれた特徴的な「溶結レンズ（ユートキシティック構造）」が発見され、長年の定説が覆されて「北アルプス巨大カルデラ火山説」が確立しました。\n* **出典・引用元**  \n  * 国立研究開発法人 産業技術総合研究所（産総研）地質調査総合センター「地域地質研究報告 槍ヶ岳地域の地質」・第四紀火山データベース  \n  * 信州大学名誉教授 原山智 著書・調査報告（北アルプス形成史）\n\n---\n\n### 【第3件】真冬の池や湖が「底までカチカチに凍らない」のはなぜ？（水の異常膨張）\n\n* **疑問**  \n  飛騨の冬は氷点下の厳しい冷え込みが続きます。池や湖には分厚い氷が張りますが、なぜ水深の深い池や湖は底まで完全に凍りつかず、魚やカエルが生きて冬を越せるのか？\n* **理由**  \n  水には、他のあらゆる物質と大きく異なる「4℃で最も重くなる（密度が最大になる）」という特異な性質があるためです。冬に冷え込んだ外気によって湖面が冷やされると、水温が4℃に下がるまでは重くなって底へ沈みます。しかし、4℃を下回ると水分子が水素結合によって隙間の多い構造を作り始め、冷えるほど逆に「軽く」なって水面に留まります。その結果、0℃の氷は水面にしか張らず、湖底には最も重い「約4℃の水」が溜まり続けるため、水底の生命が守られます。\n* **具体的な数字や比較**  \n  * **最大密度**：水が最も重くなる温度は「約3.98℃（約4℃）」で、密度は「約0.99997 g/cm³」。  \n  * **氷の体積と軽さ**：0℃で氷になると体積が「約9%」膨張し、密度は「約0.917 g/cm³」へと低下して水に浮きます。  \n  * 通常の物質（油やろう、金属など）は冷やして固体になるほど体積が縮んで重くなり底に沈みますが、水はその逆の振る舞いをします。\n* **意外な点**  \n  もし水が普通の物質と同じように「冷たいほど重くなり、氷が底に沈む」性質だった場合、冬の池や湖は底から順に氷が積み上がり、全体が完全に氷漬けになって水生生物が全滅してしまいます。\n* **歴史の裏話**  \n  「水はなぜ4℃で最も密度が大きくなるのか」という疑問は、近代物理学・化学における長年のテーマでした。雪の研究で世界的に知られる中谷宇吉郎博士の流れを汲む研究施設でも、水分子が形成するミクロなクラスター（微小集団）と水素結合のネットワークがこの奇跡的な振る舞いを生み出す仕組みとして紹介されています。\n* **出典・引用元**  \n  * 日本化学会「化学だいすきクラブ」解説（水の不思議な性質）  \n  * 中谷宇吉郎 雪の科学館「4℃のナゾ」\n\n---\n\n### 【第4件】同じ口から出る息なのに、なぜ「ハー」は温かく「フー」は冷たいのか？（熱・流体の科学）\n\n* **疑問**  \n  寒い冬の朝、冷えた手を温めるときは「ハー」と息を吹きかけ、熱いお茶を冷ますときは「フー」と吹きかけます。同じ自分の体から出ている息なのに、なぜ口の開け方だけで温かくなったり冷たくなったりするのか？\n* **理由**  \n  口から吐き出された瞬間の息の温度は、「ハー」も「フー」も体温に近い「約35℃〜36℃」で全く同じです。温度の違いを感じる最大の理由は、空気の流速による「周囲の空気の巻き込み現象（エントレインメント）」にあります。口をすぼめて「フー」と強く吹くと、高速の空気の流れが周りの冷たい部屋の空気を大量に巻き込んで運ぶため、手に届く頃には温度が急低下します。さらに、速い風が手の表面の熱や水分を奪う効果（強制対流熱伝達）が加わるため、冷たく感じます。一方「ハー」は流速が遅いため周囲の冷気を巻き込まず、温かい息がそのまま手に届くのです。\n* **具体的な数字や比較**  \n  * **吐き出し直後**：「ハー」も「フー」も口元ではほぼ「約35℃」。  \n  * **10cm離れた場所**：口から10cm離れると、「ハー」は「約32℃」を保つのに対し、「フー」は周囲の空気が混ざることで「約28℃」近くまで下がります。\n* **意外な点**  \n  「フー」が冷たくなるのは周りの空気を巻き込んでいるからなので、もし周囲が体温より高い「高温サウナの中」で手のひらに「フー」と息を吹くと、周囲の熱気を巻き込んで逆に「熱風」になって吹き付けます。（ラップの芯などの筒を口に当てて「フー」と吹くと、周囲の空気を巻き込めないため「フー」でも温かいまま届きます。）\n* **歴史の裏話**  \n  この現象の不思議さは大昔から知られており、紀元前の「イソップ寓話」にも『旅人とサテュロス（森の神）』という話で登場します。凍えた手を「ハー」と温め、熱いスープを「フー」と冷ます旅人を見て、サテュロスが「同じ一つの口から暖気と冷気の両方を吐き出すような油断ならないやつとは友達になれない」と逃げ出すという、人間観察の物語として語り継がれています。\n* **出典・引用元**  \n  * 日本化学工学会・化学工学誌「ハーは暖かくフーは冷たいのはなぜ－流体の混合のはなし－」  \n  * 東北大学未来科学技術共同研究センター 伝熱工学講義資料（圓山重直教授）\n\n---\n\n# 番組連動！3択クイズコーナー（第1件より）\n\n**【問題】**  \n岐阜県飛騨市神岡町の地下1,000メートルにある世界的な素粒子観測装置「スーパーカミオカンデ」。その壁面には、ニュートリノが放つごくわずかな光をキャッチする直径約50センチ（20インチ）の金色の巨大センサー「光電子増倍管」が1万本以上並んでいます。  \nでは、この巨大なガラス球のセンサーは、一体どのようにして作られたでしょうか？\n\n* **①** 最新の工業用3Dプリンターを使って、全自動でプリント成型された\n* **②** 熟練のガラス職人さんが竿に息を吹き込み、1本ずつ手作業で膨らませて作った\n* **③** ロケットの窓ガラスと同じ特殊な透明チタン合金を高温でくり抜いて作った\n\n---\n\n**【正解】**  \n**② 熟練のガラス職人さんが竿に息を吹き込み、1本ずつ手作業で膨らませて作った**\n\n**【解説トーク例】**  \n「正解はなんと②番なんです！  \nスーパーカミオカンデの巨大な光センサーは直径が約50センチもあり、内部は極限の真空状態で、深い水底の水圧にも耐えなければなりません。これほど大きくて丈夫な球体は機械では均一に作ることができず、浜松ホトニクスの熟練ガラス職人さんたちが、防護ヘルメットをかぶって吹き竿に息を吹き込み、手作業で1本ずつ成形しました。ノーベル賞をもたらした宇宙の最先端科学の心臓部は、職人さんの息吹と伝統の手仕事に支えられていたんですね。」",
+  "research": "日本時間2026年12月25日の週末および年末年始のお出かけや楽しみに向け、飛騨市神岡町周辺のリスナーが思わず家族や友人に話したくなる「へえ、そうだったのか！」という疑問と背景知識を4件まとめました。\n\n---\n\n### 1. マイナス20℃の極寒が生む奇跡！神岡町山之村の「寒干し大根」はなぜ果物のように甘いのか？\n\n* **理由（メカニズム）**  \n  神岡町の山之村地区で作られる伝統の「寒干し大根」は、冬の厳しい自然環境を利用した「天然のフリーズドライ」製法で作られます。厳冬期の夜間にマイナス20℃近い冷気で大根の水分が完全に凍結（凍み）し、昼間に太陽の光を浴びて氷が溶け、寒風によって乾燥します。この「凍結・融解・乾燥」が約1か月間繰り返されることで、細胞組織が壊れて水分だけが抜け、大根自身の甘み成分や旨みが極限まで凝縮されます。\n* **具体的な数字や比較**  \n  生の大根と比較すると、寒干し大根は**糖質が約20倍**、**カルシウムが約13倍**、**たんぱく質が約7倍**にも跳ね上がります。煮物にする際、砂糖やみりんを一切加えなくても十分に甘く仕上がるほどです。また、冬場に積もる約2mの雪が地表を覆うため、乾燥中に巻き上がる土埃が大根に付着せず、飴色（琥珀色）で雑味のない高品質な仕上がりになります。\n* **意外な点**  \n  一般的な「切り干し大根」は生の大根を細切りにして干しますが、山之村の寒干し大根は**「約1.5〜2cmの分厚い輪切りにして、大鍋で30分ほど下茹でしてから串に刺して干す」**という独特の工程を踏みます。茹でることで組織が柔らかくなり、凍結・乾燥が進みやすくなる先人の工夫です。\n* **ちょっとした歴史の裏話**  \n  標高約1,000mにある山之村は、かつて豪雪で冬の間は外部との交通が途絶え「陸の孤島」となりました。寒干し大根は厳しい冬を生き延びるための命綱でした。地元では厳しく不便な土地を「おぞいところ」と自虐的に呼ぶ風潮もありましたが、昭和61年（1986年）に地元の女性たち（かかさ）が立ち上がり「すずしろグループ」を結成。この伝統食を地域ブランドへと育て上げ、2015年のミラノ国際博覧会日本館で日本の知恵として世界へ発信され、農林水産省の「地理的表示（GI）保護制度」にも登録されました。\n* **出典・引用元**  \n  * 農林水産省「地理的表示(GI)登録第48号 奥飛騨山之村寒干し大根」  \n  * 一般社団法人食品需給研究センター 本場の本物ブランド認証資料「奥飛騨山之村寒干し大根」\n\n---\n\n### 2. 飛騨古川の冬の風物詩「三寺まいり」：瀬戸川に灯るロウソクに「白」と「赤」があるのはなぜ？\n\n* **理由（色の意味）**  \n  毎年1月15日の夜、古川町の市街地で開催される「三寺まいり」では、瀬戸川沿いに無数の「千本ろうそく」が灯されます。この和ろうそくには白色と赤色の2種類があります。**「白いろうそく」は新たな良縁や祈願を込めて灯す（お願い参り）**のに対し、**「赤いろうそく」はその願いが成就した御礼参りとして灯す（お礼参り）**という習わしがあるためです。\n* **具体的な数字や比較**  \n  200年以上続く伝統行事で、当日は市街地に高さ約2mもの巨大な「雪像ろうそく」が立ち並びます。参拝寺院（円光寺・真宗寺・本光寺）に奉納されるジャンボ和ろうそくは、飛騨古川の老舗「三嶋和ろうそく店」の職人が手作業で仕込み、わずか2本を仕上げるのに18〜19時間もの手間がかけられます。\n* **意外な点**  \n  瀬戸川沿いに灯るロウソクの列を眺めたとき、「赤いろうそくがどれだけ立っているか」を見ることで、前年にこの町でどれだけ多くの願いや恋が実を結んだかがひと目で分かるという、幸福のバロメーターになっています。\n* **ちょっとした歴史の裏話**  \n  もともとは浄土真宗の宗祖・親鸞聖人の祥月命日前夜に行われる法要（報恩講）として始まりました。これが「縁結びのおまいり」と呼ばれるようになった背景には、明治から大正時代にかけての哀史があります。当時、飛騨の若い女性たちは野麦峠を越えて長野県の諏訪や岡谷へ製糸工女として出稼ぎに出ていました。正月休みにようやく故郷へ戻ってきた娘たちが晴れ着を着飾って三寺をお参りしたため、地元の若い男性たちとの自然な出会いの場となり、「嫁を見立ての三寺まいり」と飛騨古川の小唄に歌われるほどの一大イベントに発展しました。\n* **出典・引用元**  \n  * 飛騨市役所・飛騨市観光協会公式情報「飛騨古川三寺まいり」  \n  * 飛騨市観光プロモーション資料・三寺まいり解説\n\n---\n\n### 3. 日本でここだけ！新穂高ロープウェイの「2階建てゴンドラ」はなぜ作られた？\n\n* **理由（誕生の背景）**  \n  神岡のお隣・奥飛騨温泉郷にある新穂高ロープウェイは、日本国内で唯一「2階建てゴンドラ」を運行しています。北アルプスの雄大な山岳パノラマをより多くの観光客に楽しんでもらうため、1998年（平成10年）の第2ロープウェイ全面改修の際、輸送効率を格段に高めつつ、視界を遮らない大展望空間を提供できる上下2層式の大型ゴンドラ（定員121名）が日本で初めて採用されました。\n* **具体的な数字や比較**  \n  第1・第2ロープウェイを合わせた全長は約3,200m、高低差は1,035mに達します。山頂の西穂高口駅は標高2,156mに位置し、山麓の平地と比べて気温は10℃以上も低くなります。現在のゴンドラは2020年の開業50周年に合わせてリニューアルされた通算4代目の最新型です。\n* **意外な点**  \n  運行している2台のゴンドラにはそれぞれ「ばんりゅう」「ウェストン」という名前が付けられています。これは、江戸時代に槍ヶ岳や笠ヶ岳を開山した浄土宗の僧侶「播隆上人（ばんりゅうしょうにん）」と、日本アルプスの美しさを世界に広めたイギリス人宣教師「ウォルター・ウェストン」という、飛騨山脈の歴史を拓いた2人の偉人に由来しています。\n* **ちょっとした歴史の裏話**  \n  1962年（昭和37年）の計画当初、実は現在のルートではなく、岐阜県側の新穂高温泉から北アルプスの稜線（西穂山荘付近）を越えて、**「長野県の上高地（河童橋付近）まで一気に山越えで結ぶ」という前代未聞の超巨大横断ロープウェイ構想（西穂高ロープウェイ構想）**として立ち上がっていました。しかし中部山岳国立公園の自然保護や気象条件、安全面での長期調査を経て現在の千石尾根ルートへと変更され、8年もの難工事を経て1970年に開業しました。\n* **出典・引用元**  \n  * 奥飛観光開発株式会社 新穂高ロープウェイ公式沿革「ロープウェイの歴史」  \n  * 中部山岳国立公園 新穂高ロープウェイ運行資料\n\n---\n\n### 4. 雪でできているのになぜ？「かまくら」の中に入るとポカポカ暖かい科学のからくり\n\n* **理由（断熱と熱伝導率の科学）**  \n  雪は「氷」の塊ではなく、結晶同士の間に大量の空気を抱え込んでいます。空気は物質の中でも熱伝導率が極めて低く、熱をほとんど通しません。そのため、空気をたっぷり含んだ雪の壁は、建築素材の発泡スチロールやダウンジャケットに匹敵する「天然の強力な断熱材」として機能し、外の強烈な寒気を遮断します。\n* **具体的な数字や比較**  \n  雪の種類にもよりますが、降り積もった雪の体積のうち**約90％（8〜9割以上）は空気**で占められています。外の気温が氷点下10℃〜マイナス15℃を下回る極寒であっても、雪壁を50cmほど確保したかまくらの中は0℃〜プラス数度程度で安定します。さらに大人の人間の体は安静時でも約100W（白熱電球1個分程度）の熱を放出し続けているため、人が中に入って七輪やロウソクを1つ灯すだけで、室温は外気より10〜15℃以上も高くなります。\n* **意外な点**  \n  かまくらは「雪が中を冷やす」のではなく、「発生した熱を外へ逃がさない魔法瓶」です。また、天井がドーム型（半球状）になっていることで、人の体温や灯火で温められた空気が天井にぶつかって下降し、狭い空間内で活発な自然対流が生まれて部屋全体が均一に温まる流体力学的な理にかなった形状になっています。\n* **ちょっとした歴史の裏話**  \n  冬のレジャーの定番であるかまくらですが、もともとは約400年前から続く「水神様（水神社）を祀る厳かな伝統行事」です。積雪の多い北国において、雪は人々の生活を脅かす厄介者であると同時に、春には田畑を潤す貴重な水源でもありました。そのため、雪の中に神棚をくり抜いて火を囲み、子どもたちが道行く人に温かい甘酒やお餅を振る舞って家内安全や豊作を祈願したのが始まりです。雪を敵とするのではなく、シェルターとして活用しながら共生してきた雪国の知恵の結晶です。\n* **出典・引用元**  \n  * 学研「科学なぜなぜ110番：かまくらは雪で作るのに、なぜ暖かいの？」  \n  * JAL お天気情報「かまくらの科学と雪の断熱効果」\n\n---\n\n### 【番組内3択クイズの提案】（新穂高ロープウェイ編）\n\n**【問題】**  \n日本で唯一の「2階建てゴンドラ」で大人気の新穂高ロープウェイ。実は、昭和30年代に立てられた最初の計画では、現在の山頂（西穂高口）からさらに北アルプスの山を越えて、とんでもない場所までロープウェイを繋ぐ壮大な計画でした。その場所とは次のうちどこでしょう？\n\n* ① 富山県の「黒部ダム」\n* ② 長野県の「上高地」\n* ③ 富士山の「頂上」\n\n**【正解】**  \n**② 長野県の「上高地」**\n\n**【解説トーク用メモ】**  \n1962年の当初構想では、岐阜県の新穂高温泉から北アルプスの西穂高をひと跨ぎして、長野県の名勝・上高地の河童橋付近までを直接結ぶ「西穂高ロープウェイ構想」として計画されていました。もし実現していれば岐阜と長野をロープウェイで直通する世界最大級のスケールになるところでしたが、国立公園の自然保護などの観点から現在のルートに変更されました。今乗っているロープウェイにも、そんな壮大なロマンが隠されていたんですね。",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%81%AF+%E3%83%8F%E3%83%BC+%E3%83%95%E3%83%BC+%E6%B8%A9%E3%81%8B%E3%81%84+%E5%86%B7%E3%81%9F%E3%81%84+%E7%90%86%E7%94%B1+%E5%91%A8%E5%9B%B2%E3%81%AE%E7%A9%BA%E6%B0%97&client=app-vertex-grounding&safesearch=active\">息 ハー フー 温かい 冷たい 理由 周囲の空気</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%A7%8D%E3%83%B6%E5%B2%B3+%E7%A9%82%E9%AB%98%E5%B2%B3+%E5%B7%A8%E5%A4%A7%E3%82%AB%E3%83%AB%E3%83%87%E3%83%A9+%E7%94%A3%E7%B7%8F%E7%A0%94&client=app-vertex-grounding&safesearch=active\">槍ヶ岳 穂高岳 巨大カルデラ 産総研</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AB%E3%83%9F%E3%82%AA%E3%82%AB%E3%83%B3%E3%83%87+%E5%85%89%E9%9B%BB%E5%AD%90%E5%A2%97%E5%80%8D%E7%AE%A1+%E6%89%8B%E5%90%B9%E3%81%8D+%E8%81%B7%E4%BA%BA+%E6%B5%9C%E6%9D%BE%E3%83%9B%E3%83%88%E3%83%8B%E3%82%AF%E3%82%B9&client=app-vertex-grounding&safesearch=active\">スーパーカミオカンデ 光電子増倍管 手吹き 職人 浜松ホトニクス</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%B0%B4+4%E5%BA%A6+%E5%AF%86%E5%BA%A6+%E6%9C%80%E5%A4%A7+%E6%B9%96+%E5%87%8D%E3%82%89%E3%81%AA%E3%81%84+%E7%A7%91%E5%AD%A6&client=app-vertex-grounding&safesearch=active\">水 4度 密度 最大 湖 凍らない 科学</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%81%8B%E3%81%BE%E3%81%8F%E3%82%89+%E6%9A%96%E3%81%8B%E3%81%84+%E7%90%86%E7%94%B1+%E9%9B%AA+%E7%86%B1%E4%BC%9D%E5%B0%8E%E7%8E%87+%E7%A9%BA%E6%B0%97&client=app-vertex-grounding&safesearch=active\">かまくら 暖かい 理由 雪 熱伝導率 空気</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E4%B8%89%E5%AF%BA%E3%81%BE%E3%81%84%E3%82%8A+%E7%99%BD%E3%81%84%E3%82%8D%E3%81%86%E3%81%9D%E3%81%8F+%E8%B5%A4%E3%81%84%E3%82%8D%E3%81%86%E3%81%9D%E3%81%8F+%E7%94%B1%E6%9D%A5+%E9%A3%9B%E9%A8%A8%E5%B8%82&client=app-vertex-grounding&safesearch=active\">三寺まいり 白いろうそく 赤いろうそく 由来 飛騨市</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%B1%B1%E4%B9%8B%E6%9D%91+%E5%AF%92%E5%B9%B2%E3%81%97%E5%A4%A7%E6%A0%B9+%E6%AD%B4%E5%8F%B2+%E5%AF%92%E6%9A%96%E5%B7%AE+%E7%B3%96%E5%BA%A6&client=app-vertex-grounding&safesearch=active\">山之村 寒干し大根 歴史 寒暖差 糖度</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%96%B0%E7%A9%82%E9%AB%98%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4+2%E9%9A%8E%E5%BB%BA%E3%81%A6%E3%82%B4%E3%83%B3%E3%83%89%E3%83%A9+%E6%97%A5%E6%9C%AC%E5%94%AF%E4%B8%80+%E6%AD%B4%E5%8F%B2&client=app-vertex-grounding&safesearch=active\">新穂高ロープウェイ 2階建てゴンドラ 日本唯一 歴史</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4njytFH-89OcT1jIdppDk5IaRa6PKh6anp4KvryMGC7c8hlIUWs-FnqwRL_k6vvQkkXfO0x5nencurZTDAJhpP8tms1zQ9ZvV8-gBzIEpG5E35yEjvawa6ixU2JLFtWpa_JQeJJhMKo3VnFIVuLdnbV8QGw==",
-          "title": "hamamatsu.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgjgGBjRr1rXDmQ49SGx8QchmlvpheRpU43v5XBjFkh06SYwnBlXfPnrpusTcGpAZ0EdO3DzOkbQAObRkcecGERZM2T3J077RT45sLyhSZUeLSyQOFLi9pVX14jzc2",
+          "title": "hidaichi.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE52ZHjJ1sVF8huYT-MTt_9jJR6yWMOA4djILgdOoRAFM30DrAwragQgzIcci0y8elT0KG9IOPLdTjhvMt7sgItLfar1XIwpY978_GaOoS4uA3rd0xJC0zj0CHLqQ==",
-          "title": "unlv.edu"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH13xCC5AAg1rB2Zy7550RRBWoXjxb8TC-l9kmF51E50fp-EghzQ6L2-di5bS8K_FJWsaWZUPNYBQa3F2XuZJY3LdLuGiZOlyQsZRS9BjEOCcvE0NhdqQ==",
+          "title": "kanboshi-daikon.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1tCaqHg7dDWtAeXQlZn34uYL_AWkRzXNjLT5ICdUgikW4rrOmYxvDulXJUKdRM8LfeEtgxfpVr_vOpV22eDMJkV_eKFq6ziNsULC2FgtcRCaGigo72vlalJkDI11xnn0H",
-          "title": "youtube.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF-zhcWU-BJf52Nh23EVs0d02NM9ua-9RfhF5__LNw_0PkkW-VBWDOYICjakwXIG_VkNfevTh8mh4NWITTo1AAU3z3UkWLu1Z6rdtjmsMv_gMB6gkh6ULqBRudLc8J",
+          "title": "jgic.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0B520n3kh4neVWOTIFfbDkOtTTBuyEKMxRM-hd4iPX7w_VJRWqohXKVPYBWwFsYmj6MqqasYxknf5y96YAWSuQUyNTX6TuwAUMt_ocgCQKUJS0eYjf2swh47v3SAalksLFsMxVNKdjPYGJIO0TnnynjZZePDX5GAr2zikGxrZSzlIpanPlfUALQXbrEbCY7lkJ7gDvXd0mkQYt6Wmxq8xi0UKZuZmNTaZ7LmBB4M=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOSvuNmLj2yp7MzY4bqGZpcut9HtTNXlKiKaMt53N2CLSbo-jqurC2Saw4GeP4zscVGEd2O1rj07zn5DKGuQLRH-M99mngStxw0bkU3CGPbgNZ_nJscwayqFHSNED6WERfRSqAeVrzDogPw55W2c6CzmiUxv5DTrKxllPg7GKtVVyV6-SaY-VoBPCx",
+          "title": "honbamon.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFP-KMmbVoNk17JvhOVKqR875RsAX1Bk9nzqEXw_F65o8U8-iYP563XBUhR4Zjcz45N84u_1ZA5mVQ1fvmg1ylGHqqn3BEir7idQ7JkMQlrPxFGpS4rRwstE5o6-hmdhH2xjpOzIe6e_Pc=",
+          "title": "takayama-gh.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNiMXP-OnMrqraJprMy8RnI_FjTzS647nhn3iPVyJZvVigy-ioBwnV7JmZoamsbxAqTHYyTG0LsIZWIechwKP_1o7UgRdmsJdIEJ_k3JFmvXTowW02O9eDb579ARwSDeMXv_tocLQl6ESN4OZxMU-BwRofet7Sr-DqDo7qy-o=",
+          "title": "maff.go.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0vS3bQw615CSC3-yvg41pno9DXyyLaT36PT2W44879nQFJKux9cughNUTO3SDQbRccsaDBZz2HQPQOrs37FHthr3AmeX5Inm-2bqgEHgufwJWFMVAMvbboXifL_NvJazhk8YZuXuJcHRswlavT16-R-677pci",
+          "title": "maff.go.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaHAWXYzrubxI8dfG8URtOukIi8a7bUiEXaTakVhOPTWx126UKNrUbYkYzSE9MWgeGB7SJbeQmhnthcWKZV0EBqvHOAAqVs7sys7wL3v0gNYBPwcWbN3fPHtct82HE9K4nFjBKtg==",
+          "title": "hida-kankou.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGC6UIrzBomxpq2laSWUcYmnVKfyUKTiFZEJJ985_Fl--8uu5mETG2iJwYYswR_AR05qOKxOl34YFKDtvpLtSW8wHppLDBNe6EG5jK5HpnnDGe13j0tLO8iYbJw8tBtz-ytgCvH-UZs1i5BU3I=",
+          "title": "chieumiplus.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMfRixLhq6Dji-7hcGWg6cvERbKp5gAZ00JDrtxmdjZBFSXCzjEur1I4AY5TOBi3Hmz-4_zl-vhhXaU1LTlO9nh_x41D9zhhOzZTuwEX_cTAsPraiHBZJtFvZluVXr7h1Oafw=",
+          "title": "kankou-gifu.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGc1asPJ8zB7tbWxSoilXPTt-eLgCMof6541yFXPRzjCJhqc9TF7KeDrb_orlOoxSVv8F7JbJUdgW0r8Rjmir1R5mM16D5iX0Qxk6ernr9H2lk=",
+          "title": "sho.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2ZdwWP1rMV5bOlknPohYuu310cHzyqK4NiqHQwN-FPWxsewki6kuQ6-YeUNhuo-bOrgaG0KGRCOayFc_YpBBrRSIOBDBhBM7G8YVyo2NKarUNHgdeoy6oGWETWl1oWD7JBCdPvwqS3A==",
+          "title": "themedia.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoNrZWUDyFgn3legWr7EdGU6oSZZ9UMTFJMhLFGBHz5hCWDqO4IQ2yeLbf_OpatkfaSW0zlvtOetiwkp2xcHwLHWD19eeplD98ZV-w97mu2iwYwLIsHXznMYNGC3vWK9PR",
+          "title": "hida-tourism.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPZxmEmb7do2YM9sbo3IPfLSq8xcZT2sIbWtcGZAOitUSmdHvIDZDOGCOC_KPxRMIPC9hE3uFyPWy26YDzt474wh3BpqBMJjrGrwc19_zdb3EVxw==",
+          "title": "shinhotaka-ropeway.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFFoi9Iu5mbdbT7wVcena33u1SkDnMJ7YLu4flVtlhvQihJo1GinMKF_Y-JJW2JiNMVd2mdi6t4v7C7DwbtC_bGvpOXLrly-gtIXs25T7Z7q9dRYDaEy4cifQFWkXlb6KCTmee5sSIfamDEqxi5A==",
+          "title": "yomiuri-ryokou.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHubgOk8_6UgjxxRYgpeu3Fj8wJWCFjqmvZ-spNoftB1PolM_z5UMessXvceX8KmAeW3Ks9ctwHnp-nCCXIGrLVCeiF0kIh1WJXiYoQJDfDap1T7xZKqh2Jw8Ku",
+          "title": "shinhotaka-ropeway.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8dQNU8s3-d-iTgTDXbmHnjdkObDEscbOXIjNwH0uJBogs2t4PFkcS3aYmIiFfJ99YFYMZE1jNOw38wffUXuArEifaqzQPdo_GXgi75fY1IjpjB9xtunpDMLN6sMB-mQAaM4Phrozgn5vb_Gq9CBlK-NgUksvXvHGwZOInZ89io0xUeFL4_2wSNqeHnCc1pKC5Dp8bPBBHNHuY6oud-e2d-n3u1Q==",
           "title": "wikipedia.org"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwnnmwQ4rUBu5nIylyfLxfpk18EwPhAFSdItUWnF7TXTw57J4ZXVJh3RhXq9QdlL4MXEmb418E13kUSpWQlDZWZTfUVTReu0Zs9CW-GS4oGUOgnorWjxq7Z7-MLxo73bnewKoGo3u2N5f_PqaHXhlzzlioiJbcv2tx3rYE5aXWObQeNGqbu7ceHROJYefTb_WFKl0GKeTDyZXJSkNpjo6h3Lurxhamsw4gPhR4sjiTkuooL3_N8FfouiXxD9q5XYXDHGY=",
-          "title": "hama-robo.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF32W9Uqmo0aJu_GBYJMwKvYoZdZpFbJs5kBy3f7mZLcv7vz79Kxgb9uMJ4PgAlxqLVdPpwHT4RHLPO13yd71YuWvLrZ1HUu-bSSmGDAfoZz7pOFRmHwadHaGFjRny2hEI=",
+          "title": "meitetsu.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8F1TXp_atxRNm-MqUUPvWgyUlEwuMWumpODQWMbhWsPywyTHP1HDAbmxH12c-F9b0ehkO8f_gp-q6uyON4nHuz9Lhj-W4P4tt7QhJ5y0N84-pk_uAiPcMKT2La53dMbQhHSkxp1OG",
-          "title": "toyokeizai.net"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi3Z0LA3QH7xJ8Qwh9WUJhO0NO17SioXBRCT7fZp2w4RZZb6P4jWxYA2sMP2cmTm1XukxgFzSNVmZiGRTOL23xIftsIJFJ_PL30OEbthn4vBRfca6UjdrpBWh7zCyV4Ie5ek8Si2U4rss=",
+          "title": "hidatakayama.or.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3OIa3FqEccWXNsydCxHmzAdtaEDEpD1H_bOFB-9P81tqMlq3F3n4IAzIBIWaeAkC8CoGgYLKVAZynaKUEjEB4kXYHNCGo12w0Vso45N56aPEWWYA9s-6OV2d11zaA8IDhhV5Yw6-7lk4RwHy-BWxWPTH9UQwMUd_CW3SJ",
-          "title": "hamamatsu.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGFllyJz5m-BPqlZ1WZOhBcJj6vWqYbWKYRQC8jHZgXyJv-3RzhKUj-CBZDPeGG1rYl-x2KGJ3PcYOUOsOS19qNBcNg7C_6f6PiX7hJF8z3UUxEjBUVYTBaceBjTCnn7rZDuxfRvvMtIR1s1dT4w==",
+          "title": "valuevillage.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbAxzb5gA75lFTMPcDBHWOPh8WPzjJUQBTGJGGWRLXTVmI5cxcpZ-QH5cK-3ut34y4PLKi8t66bh-4dzJaax-qcf3VgVC3wbgdvWA8ZUBOBsNUlQBGpBhp6eJJMFuakAn0WAZ3NHetUNGX0-abYKoDH15_",
-          "title": "yamareco.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFC1W9syd9YN7PnPRpNFB7QZrNPs0POZIuORxfN9B-Bd0BeGOVrj1c3e0jaRUdg1KaPXkSVLHyp4NLrDql_TRGnEW3wej-6BW0LFGSSRs56XSAgcZRAg6x-cMbNXtkLKsVmVe0PXAiBOdqHZZhmPDHxxVii",
+          "title": "gakken.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1N6dWEOIO6hqVBkLOZaJXfvy9xHzODE6yn-6ebWFHY5vQ_yfOZnzpSUuwNOJynvlwCHTtlo_VQSg5MHr7qp7AQ6eh5KL-cIJ27IVfJhoLmWQ_NKzxQ6-qb9NbHe7l3nQ-H3PY0X7WEFQWl5Lbl0qih5Gu",
-          "title": "yamareco.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpSVJd8-XbdF8Aamzc49YIo7bsqpT0OlWP0klMnB3uhQQA3q1W9HVim0Ldhgubjx2fhMbzkyBIl7GSy5WuE9vbQI2noupi1-2BoopN1NJaEeB8hJS4CccUjWMqwxa4kpXQkun5fmLxeIs=",
+          "title": "jal.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHj3t7IvEZbVkekgUx8usmz60FsDeYA_bMGh81-6R3fOa9cx5nU0EOB7_dKxEeKP-jCMq3gDQHLI_tr_3zdnoNb0pgHo7Q34Z68reJ35Pgef2RCmLGT07sBuEN3s5sms1lnR4UB8h0Y",
-          "title": "fc2.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDUbFAdB5OnAHkQbONM5QVBeGRuA77I9r_CSnfREPLUUFP-NWS0PqGvMRqbrUuhZf89eBAlejr_E0Mp_BSTENbBDC3_053gIBnR5YD53RuuKoVo3JSTuIjjsD7fXxBA8I=",
+          "title": "youtube.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnHd53h5H3kgeI-xFh0ACirXSaA0vLUVKpl3GP1JcOnegrxCPEkTipKFA5D3QGl-WvAhn1gpdSf3bHbiXEMBdPBL9tGLMVK2bVlaU5gsPylWjhLwNHDomPRXo6h8wBlFM5I9trnXD8tYhxoQmHBkqEQG82rTI=",
-          "title": "gsj.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhVV_3yNfO4OpESFUoESXJFt5nh27fRYoncALu1lZl8ti8NrUPv8S8g4ibwJede2lkRiwVzpUhLSVUOHvgj-SOdtC41m96TwEfhbsRXEji3Ajpc7Yyw1-ABtb4BniKSS93IrCjG22hJDfkqGT_zH6lK5wB",
-          "title": "yamareco.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1qVA7gnb1CfDUZgjT0dXZfhgqShiVTPXt9WV-MZSLf84qVrC0N6Wsu0AqlH0lysi8aV995CXQMsB-62QGiXFbJMyngbxVK4TnbI7zg5QjIothGZaVoSNZ-c1lPpTqhDJ0lYfI80anjnhZ3leOCBKr",
-          "title": "hatenablog.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJLfgU01vVH7wXXn4N8cxOG9A4E85vk3mIu08Ho4ZijlfMTlIdebmpbC4y44EtFxJ2GDOtvOSq1NReP5TQxhojQc9ewwoWPdYfOT0XrmIy4xrAlaQycDHSZnwCK9VZahY=",
-          "title": "csj.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvhVG23eXV67MMPoncKLit49w9N7DXMTIAmuuTURQMlGyGvLbtVIYjsIlX1TIYdXGQOKyfpema_hNVg_mon78MxaUVdEO4qRBg-QTz-dQd1AgQkOXL3hRfMkCLhp0qVjjWUE2OgVuoCnFcjMfV9wbvuQLa3Qcthy6CJN7loERDygHj5O6vXZPksJiD",
-          "title": "kagashi-ss.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNTsJak3VO_ovSntgYmQBEN6Wn3jKPbpc7Ev2HpGrza8HsFs69V3_A_DkmYkMrvA1Z7qESVMajhN4I32BZlSRnvW8jZ-0_8KwmgC_kX5PtxEGaqyd66oxGHJQseGw=",
-          "title": "nohkai.ne.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSxwM9zkIPCZME0lF_wT-dNvOF0eUGkQWxbWWqV45QrpbzLdsLkIyDBrRzh5mFKZaPjqq_UtYtNngYuLjcCmApCSj8PLdDjXFMRfynS8jPWek0_Umm-2ZFfKWmhx6fpmZeoCJb_3reyNmt4WBa4kqlwI_gyzrJXaxVkmy47-SeBqiwhhjq01ST2ZAWaO2kzocV0Z_8dbHXVofB7ztrX_nZ_bWOB9LRvXJ6Qg==",
-          "title": "reddit.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiX0sr3DXOcJqaL4qlpQ3Cdf0YL09m2osha03Zu_sJBhQ3Zdwf5cinVRitbe73l21wIXXIA4TW-BrQ-rYju4JUrOtZ-eJdI5ZTZYqxsNTEDbGsxtJjdyJbBA-RHTk4XP3SCZyerBnrO-VgiKw8Nq9TDM1K5Q==",
-          "title": "icu.ac.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENrOC0oJnWG1uHdhauOW3qJoVEnth6YLynvu2ZbP7a4rz2HSOWwVHnUHv4DKmxZoJe-X3mSkSPA4Fa-0RImO_uOIMcgD3o8mJS2k9YwoZt3hFoHQ1eu4kgjEmokhtRcNfu6pVq",
-          "title": "tbs.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUKM65hbjh8wENga1LUEDBnEq54BNEr2frnM4jMIZzlNMmvxvcbLc3TLR68KLObVzFQzI3n9boRB6TvEyOEDdfQmp_HWkAPfeZ0teZ0CG32cX-89cHLAsMbPb3-l_Nkr2t",
-          "title": "fc2.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8om0EFxisR3V7bIctZ2RzJVGfrHi9KX35jmNsKg2QGJie10jDv2cxQym5M_Mvxut90ntFg9URFMk5McxZYpw5dBEyYstyNgmVsrfFMfunNTrTufRQPkRFktENJ5GkEIk003nY4fz_",
-          "title": "lettuceclub.net"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHK4kN_i54R5UF4xRqJEJaPqZXa5rNdckcSrixkGegPjjc13UHvuvlws4w-sAJig5VBTbHe-x2RYlSLjNWFmrT_CeIHat3yEVninY1bPMuAxZqwKUf23DYKA5iNUPUAKb7UOx8lj8UnqS7hO8H8e7bqKJrEQz63bVcbvzk=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAgb04fuKv-rG7BYVPPnr10IWNRksD8rK2fnNJjHTvYKX29Mx9FxGf39gMuXEgtOQ8P5dGojnpqMgmIAcdwx0GuT0JQaJmqyihp0eUc9d39XNMkvjFYIQn0YkEu8ilUJwkjm8XGBagsUTpLZgqjQqkKwEOjvfmjeM5",
           "title": "yahoo.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpX2q4b8KX5I_QDnrlQZuGNcwtAsbsNXqquQfF4dAQBAWPRXTlUz102ZMGVryKj0TEqOjFgBvMfmvx4M8HrxgbhOjifMizfo_CEW9R_5XPhWjmnUSZMcl_1RJDYHvJaDyXRO0NoQ==",
-          "title": "note.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-qpuGDxaGzhviOgsm9ZdAHv3LFygmcl63n1XROPURU6Qep6qsADcOezO301TQ71iPsD9Kz6XrMwgSupcFF4qOzGDUJqLiGLMS_2u-Dk2KB6hRKa7es1jK1Z3ecT6YWQR7t4q0ZB612NwtWE4plYGPi_35pHXMz4CBz77MGg==",
-          "title": "tv-osaka.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdnGGid4EUcBs_Pvm8Ox1uDDwOVH3EKm5iF-0fGTDby35z2rAKrMaPWEGnZbUaejeGtHBQi_EqSIR0a1eGguU04yjUbrIuCz1IbyYqBXeZb6V23dTCt1M7uua2RFE93aZv",
-          "title": "youtube.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6NdRfqHnvZb1qfszvlyFxZPqLh-qaUV9kcdsf84M_7unyAIwdNElAjhGnbsM9G7xvtfs1ZgG5CtBsiMdEcHqwVWVjS3rnxw6DuzMMH1u5eG1LHruLr9xkrlS_11MIQn3tRRMjfw==",
+          "title": "eisai.org"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 1370,
-          "endIndex": 1581,
-          "text": "そのため、竿の先に溶けたガラスを巻き取り、職人が自らの息を吹き込んで成形する伝統的な「手吹きガラス」の熟練技術によって1本ずつ生み出されました"
-        },
-        "groundingChunkIndices": [
-          0,
-          1,
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1625,
-          "endIndex": 1833,
-          "text": "**受光面サイズ**：通常の医療機器等で使われる光電子増倍管が直径数センチ〜数インチ程度であるのに対し、直径「20インチ（約50cm）」と桁外れの大きさ"
-        },
-        "groundingChunkIndices": [
-          0,
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1843,
-          "endIndex": 2022,
-          "text": "**設置本数**：スーパーカミオカンデの巨大水槽（5万トンの超純水）の内壁に「1万1,146本（全体で約1万3,000本）」が配置されています"
-        },
-        "groundingChunkIndices": [
-          0,
-          3,
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2030,
-          "endIndex": 2247,
-          "text": "**増幅率**：夜空のホタルの光よりもはるかに微弱な「光子（光の粒）わずか1個」を検出し、電子の衝突を繰り返すことで「約1,000万倍」の電気信号に増幅します"
-        },
-        "groundingChunkIndices": [
-          1,
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2274,
-          "endIndex": 2523,
-          "text": "宇宙の謎や素粒子ニュートリノに迫る世界最先端の物理学実験の命運が、全自動のロボットではなく、日本の熟練ガラス職人の手先の感覚と「息づかい」に支えられていたという点です"
-        },
-        "groundingChunkIndices": [
-          5,
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2553,
-          "endIndex": 2912,
-          "text": "初代カミオカンデ建設当時、東京大学の小柴昌俊教授から「直径20インチの光電子増倍管を作ってほしい」と打診された浜松ホトニクス（当時は浜松テレビ）の晝馬輝夫社長（当時）は、技術陣から「そんな巨大なものは前例がなく作れません」と猛反対を受けました"
-        },
-        "groundingChunkIndices": [
-          0,
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2915,
-          "endIndex": 3011,
-          "text": "しかし「誰もやったことがないからこそやる価値がある」と開発を決断"
-        },
-        "groundingChunkIndices": [
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3014,
-          "endIndex": 3213,
-          "text": "試行錯誤の末、ガラス職人と研究者が一体となって完成させ、1987年の超新星爆発からのニュートリノ初観測、そしてノーベル賞へとつながりました"
-        },
-        "groundingChunkIndices": [
-          0,
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3248,
-          "endIndex": 3343,
-          "text": "浜松ホトニクス公式技術解説「20インチ光電子増倍管開発ストーリー」"
+          "startIndex": 464,
+          "endIndex": 644,
+          "text": "神岡町の山之村地区で作られる伝統の「寒干し大根」は、冬の厳しい自然環境を利用した「天然のフリーズドライ」製法で作られます"
         },
         "groundingChunkIndices": [
           0
@@ -324,9 +239,31 @@
       },
       {
         "segment": {
-          "startIndex": 3350,
-          "endIndex": 3428,
-          "text": "東京大学宇宙線研究所「スーパーカミオカンデ」公式資料"
+          "startIndex": 647,
+          "endIndex": 832,
+          "text": "厳冬期の夜間にマイナス20℃近い冷気で大根の水分が完全に凍結（凍み）し、昼間に太陽の光を浴びて氷が溶け、寒風によって乾燥します"
+        },
+        "groundingChunkIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 835,
+          "endIndex": 1034,
+          "text": "この「凍結・融解・乾燥」が約1か月間繰り返されることで、細胞組織が壊れて水分だけが抜け、大根自身の甘み成分や旨みが極限まで凝縮されます"
+        },
+        "groundingChunkIndices": [
+          1,
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1076,
+          "endIndex": 1240,
+          "text": "生の大根と比較すると、寒干し大根は**糖質が約20倍**、**カルシウムが約13倍**、**たんぱく質が約7倍**にも跳ね上がります"
         },
         "groundingChunkIndices": [
           3
@@ -334,9 +271,115 @@
       },
       {
         "segment": {
-          "startIndex": 3942,
-          "endIndex": 4383,
-          "text": "信州大学の地質学者・原山智氏らのフィールドワークや産業技術総合研究所（産総研）の研究により、槍ヶ岳から穂高岳を構成する岩石が、地下深くでゆっくり固まった深成岩ではなく、超巨大噴火による火砕流が自らの超高熱と重みで押しつぶされて固まった「溶結凝灰岩」や「凝灰角礫岩」であることが突き止められました"
+          "startIndex": 1243,
+          "endIndex": 1348,
+          "text": "煮物にする際、砂糖やみりんを一切加えなくても十分に甘く仕上がるほどです"
+        },
+        "groundingChunkIndices": [
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1351,
+          "endIndex": 1554,
+          "text": "また、冬場に積もる約2mの雪が地表を覆うため、乾燥中に巻き上がる土埃が大根に付着せず、飴色（琥珀色）で雑味のない高品質な仕上がりになります"
+        },
+        "groundingChunkIndices": [
+          5,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1581,
+          "endIndex": 1857,
+          "text": "一般的な「切り干し大根」は生の大根を細切りにして干しますが、山之村の寒干し大根は**「約1.5〜2cmの分厚い輪切りにして、大鍋で30分ほど下茹でしてから串に刺して干す」**という独特の工程を踏みます"
+        },
+        "groundingChunkIndices": [
+          0,
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1860,
+          "endIndex": 1968,
+          "text": "茹でることで組織が柔らかくなり、凍結・乾燥が進みやすくなる先人の工夫です"
+        },
+        "groundingChunkIndices": [
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2016,
+          "endIndex": 2151,
+          "text": "標高約1,000mにある山之村は、かつて豪雪で冬の間は外部との交通が途絶え「陸の孤島」となりました"
+        },
+        "groundingChunkIndices": [
+          5,
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2154,
+          "endIndex": 2226,
+          "text": "寒干し大根は厳しい冬を生き延びるための命綱でした"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2229,
+          "endIndex": 2463,
+          "text": "地元では厳しく不便な土地を「おぞいところ」と自虐的に呼ぶ風潮もありましたが、昭和61年（1986年）に地元の女性たち（かかさ）が立ち上がり「すずしろグループ」を結成"
+        },
+        "groundingChunkIndices": [
+          1,
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2466,
+          "endIndex": 2703,
+          "text": "この伝統食を地域ブランドへと育て上げ、2015年のミラノ国際博覧会日本館で日本の知恵として世界へ発信され、農林水産省の「地理的表示（GI）保護制度」にも登録されました"
+        },
+        "groundingChunkIndices": [
+          5,
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2738,
+          "endIndex": 2826,
+          "text": "農林水産省「地理的表示(GI)登録第48号 奥飛騨山之村寒干し大根」"
+        },
+        "groundingChunkIndices": [
+          5,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2833,
+          "endIndex": 2960,
+          "text": "一般社団法人食品需給研究センター 本場の本物ブランド認証資料「奥飛騨山之村寒干し大根」"
+        },
+        "groundingChunkIndices": [
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3143,
+          "endIndex": 3305,
+          "text": "毎年1月15日の夜、古川町の市街地で開催される「三寺まいり」では、瀬戸川沿いに無数の「千本ろうそく」が灯されます"
         },
         "groundingChunkIndices": [
           7,
@@ -345,9 +388,9 @@
       },
       {
         "segment": {
-          "startIndex": 4386,
-          "endIndex": 4668,
-          "text": "現在の険しい山々は、巨大カルデラの底に厚く溜まった火山灰や軽石が、その後の急激な地殻隆起と氷河・風雨による激しい浸食によって削り出され、地上約3,000mの高さに残された「火山の心臓部の化石」です"
+          "startIndex": 3378,
+          "endIndex": 3629,
+          "text": "**「白いろうそく」は新たな良縁や祈願を込めて灯す（お願い参り）**のに対し、**「赤いろうそく」はその願いが成就した御礼参りとして灯す（お礼参り）**という習わしがあるためです"
         },
         "groundingChunkIndices": [
           7,
@@ -357,93 +400,62 @@
       },
       {
         "segment": {
-          "startIndex": 4712,
-          "endIndex": 4794,
-          "text": "**噴火の年代**：今から約175万年前〜176万年前（第四紀前半）"
-        },
-        "groundingChunkIndices": [
-          8,
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4802,
-          "endIndex": 4969,
-          "text": "**規模**：陥没したカルデラの広さは南北約16km、東西約6kmにも達し、日本列島の歴史の中でも最大級の火砕流破局噴火でした"
-        },
-        "groundingChunkIndices": [
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4977,
-          "endIndex": 5172,
-          "text": "**標高**：奥穂高岳（3,190m・日本第3位）や槍ヶ岳（3,180m・日本第5位）という日本屈指の高山が、丸ごと巨大カルデラの噴出物で形成されています"
-        },
-        "groundingChunkIndices": [
-          8,
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5175,
-          "endIndex": 5302,
-          "text": "産総研の第四紀火山データベースでも、穂高岳は「カルデラ-火砕流台地」に分類されています"
-        },
-        "groundingChunkIndices": [
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5329,
-          "endIndex": 5632,
-          "text": "登山者やロッククライマー憧れの岩山であり、火口や噴気孔が見当たらないため非火山の隆起山脈と思われがちですが、実際には「火山の火口（カルデラの底）」そのものが隆起して山頂になったという地質学の逆転構造です"
-        },
-        "groundingChunkIndices": [
-          7,
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5662,
-          "endIndex": 5821,
-          "text": "かつて槍穂高の岩石は「ヒン岩（半深成岩）」と呼ばれ、マグマが地下浅くで冷え固まったものと考えられていました"
-        },
-        "groundingChunkIndices": [
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5824,
-          "endIndex": 6134,
-          "text": "しかし1980年代後半、岩石の薄片を顕微鏡で観察したところ、軽石がペチャンコにつぶれた特徴的な「溶結レンズ（ユートキシティック構造）」が発見され、長年の定説が覆されて「北アルプス巨大カルデラ火山説」が確立しました"
-        },
-        "groundingChunkIndices": [
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6169,
-          "endIndex": 6357,
-          "text": "国立研究開発法人 産業技術総合研究所（産総研）地質調査総合センター「地域地質研究報告 槍ヶ岳地域の地質」・第四紀火山データベース"
+          "startIndex": 3671,
+          "endIndex": 3799,
+          "text": "200年以上続く伝統行事で、当日は市街地に高さ約2mもの巨大な「雪像ろうそく」が立ち並びます"
         },
         "groundingChunkIndices": [
           10,
-          9
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 6364,
-          "endIndex": 6450,
-          "text": "信州大学名誉教授 原山智 著書・調査報告（北アルプス形成史）"
+          "startIndex": 3802,
+          "endIndex": 4071,
+          "text": "参拝寺院（円光寺・真宗寺・本光寺）に奉納されるジャンボ和ろうそくは、飛騨古川の老舗「三嶋和ろうそく店」の職人が手作業で仕込み、わずか2本を仕上げるのに18〜19時間もの手間がかけられます"
+        },
+        "groundingChunkIndices": [
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4098,
+          "endIndex": 4398,
+          "text": "瀬戸川沿いに灯るロウソクの列を眺めたとき、「赤いろうそくがどれだけ立っているか」を見ることで、前年にこの町でどれだけ多くの願いや恋が実を結んだかがひと目で分かるという、幸福のバロメーターになっています"
+        },
+        "groundingChunkIndices": [
+          10,
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4446,
+          "endIndex": 4581,
+          "text": "もともとは浄土真宗の宗祖・親鸞聖人の祥月命日前夜に行われる法要（報恩講）として始まりました"
+        },
+        "groundingChunkIndices": [
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4584,
+          "endIndex": 4731,
+          "text": "これが「縁結びのおまいり」と呼ばれるようになった背景には、明治から大正時代にかけての哀史があります"
+        },
+        "groundingChunkIndices": [
+          7,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4734,
+          "endIndex": 4875,
+          "text": "当時、飛騨の若い女性たちは野麦峠を越えて長野県の諏訪や岡谷へ製糸工女として出稼ぎに出ていました"
         },
         "groundingChunkIndices": [
           7,
@@ -452,91 +464,128 @@
       },
       {
         "segment": {
-          "startIndex": 6847,
-          "endIndex": 7010,
-          "text": "水には、他のあらゆる物質と大きく異なる「4℃で最も重くなる（密度が最大になる）」という特異な性質があるためです"
+          "startIndex": 4878,
+          "endIndex": 5193,
+          "text": "正月休みにようやく故郷へ戻ってきた娘たちが晴れ着を着飾って三寺をお参りしたため、地元の若い男性たちとの自然な出会いの場となり、「嫁を見立ての三寺まいり」と飛騨古川の小唄に歌われるほどの一大イベントに発展しました"
         },
         "groundingChunkIndices": [
-          12,
-          13,
-          14,
-          15
+          7,
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 7013,
-          "endIndex": 7149,
-          "text": "冬に冷え込んだ外気によって湖面が冷やされると、水温が4℃に下がるまでは重くなって底へ沈みます"
+          "startIndex": 5228,
+          "endIndex": 5312,
+          "text": "飛騨市役所・飛騨市観光協会公式情報「飛騨古川三寺まいり」"
         },
         "groundingChunkIndices": [
-          16,
+          7,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5319,
+          "endIndex": 5385,
+          "text": "飛騨市観光プロモーション資料・三寺まいり解説"
+        },
+        "groundingChunkIndices": [
+          7,
           12
         ]
       },
       {
         "segment": {
-          "startIndex": 7152,
-          "endIndex": 7324,
-          "text": "しかし、4℃を下回ると水分子が水素結合によって隙間の多い構造を作り始め、冷えるほど逆に「軽く」なって水面に留まります"
+          "startIndex": 5545,
+          "endIndex": 5696,
+          "text": "神岡のお隣・奥飛騨温泉郷にある新穂高ロープウェイは、日本国内で唯一「2階建てゴンドラ」を運行しています"
         },
         "groundingChunkIndices": [
-          12,
           13,
           14
         ]
       },
       {
         "segment": {
-          "startIndex": 7327,
-          "endIndex": 7488,
-          "text": "その結果、0℃の氷は水面にしか張らず、湖底には最も重い「約4℃の水」が溜まり続けるため、水底の生命が守られます"
+          "startIndex": 5699,
+          "endIndex": 6061,
+          "text": "北アルプスの雄大な山岳パノラマをより多くの観光客に楽しんでもらうため、1998年（平成10年）の第2ロープウェイ全面改修の際、輸送効率を格段に高めつつ、視界を遮らない大展望空間を提供できる上下2層式の大型ゴンドラ（定員121名）が日本で初めて採用されました"
         },
         "groundingChunkIndices": [
-          12,
-          13,
-          15
+          15,
+          16
         ]
       },
       {
         "segment": {
-          "startIndex": 7532,
-          "endIndex": 7651,
-          "text": "**最大密度**：水が最も重くなる温度は「約3.98℃（約4℃）」で、密度は「約0.99997 g/cm³」"
+          "startIndex": 6103,
+          "endIndex": 6201,
+          "text": "第1・第2ロープウェイを合わせた全長は約3,200m、高低差は1,035mに達します"
         },
         "groundingChunkIndices": [
-          14
+          17,
+          18
         ]
       },
       {
         "segment": {
-          "startIndex": 7661,
-          "endIndex": 7809,
-          "text": "**氷の体積と軽さ**：0℃で氷になると体積が「約9%」膨張し、密度は「約0.917 g/cm³」へと低下して水に浮きます"
+          "startIndex": 6204,
+          "endIndex": 6326,
+          "text": "山頂の西穂高口駅は標高2,156mに位置し、山麓の平地と比べて気温は10℃以上も低くなります"
+        },
+        "groundingChunkIndices": [
+          14,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6329,
+          "endIndex": 6450,
+          "text": "現在のゴンドラは2020年の開業50周年に合わせてリニューアルされた通算4代目の最新型です"
+        },
+        "groundingChunkIndices": [
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6477,
+          "endIndex": 6616,
+          "text": "運行している2台のゴンドラにはそれぞれ「ばんりゅう」「ウェストン」という名前が付けられています"
         },
         "groundingChunkIndices": [
           16,
-          13,
-          14
+          19
         ]
       },
       {
         "segment": {
-          "startIndex": 7819,
-          "endIndex": 7999,
-          "text": "通常の物質（油やろう、金属など）は冷やして固体になるほど体積が縮んで重くなり底に沈みますが、水はその逆の振る舞いをします"
+          "startIndex": 6619,
+          "endIndex": 6956,
+          "text": "これは、江戸時代に槍ヶ岳や笠ヶ岳を開山した浄土宗の僧侶「播隆上人（ばんりゅうしょうにん）」と、日本アルプスの美しさを世界に広めたイギリス人宣教師「ウォルター・ウェストン」という、飛騨山脈の歴史を拓いた2人の偉人に由来しています"
         },
         "groundingChunkIndices": [
-          13,
-          14,
+          16,
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7004,
+          "endIndex": 7410,
+          "text": "1962年（昭和37年）の計画当初、実は現在のルートではなく、岐阜県側の新穂高温泉から北アルプスの稜線（西穂山荘付近）を越えて、**「長野県の上高地（河童橋付近）まで一気に山越えで結ぶ」という前代未聞の超巨大横断ロープウェイ構想（西穂高ロープウェイ構想）**として立ち上がっていました"
+        },
+        "groundingChunkIndices": [
           15
         ]
       },
       {
         "segment": {
-          "startIndex": 8026,
-          "endIndex": 8287,
-          "text": "もし水が普通の物質と同じように「冷たいほど重くなり、氷が底に沈む」性質だった場合、冬の池や湖は底から順に氷が積み上がり、全体が完全に氷漬けになって水生生物が全滅してしまいます"
+          "startIndex": 7413,
+          "endIndex": 7622,
+          "text": "しかし中部山岳国立公園の自然保護や気象条件、安全面での長期調査を経て現在の千石尾根ルートへと変更され、8年もの難工事を経て1970年に開業しました"
         },
         "groundingChunkIndices": [
           15,
@@ -545,246 +594,197 @@
       },
       {
         "segment": {
-          "startIndex": 8465,
-          "endIndex": 8759,
-          "text": "雪の研究で世界的に知られる中谷宇吉郎博士の流れを汲む研究施設でも、水分子が形成するミクロなクラスター（微小集団）と水素結合のネットワークがこの奇跡的な振る舞いを生み出す仕組みとして紹介されています"
+          "startIndex": 7657,
+          "endIndex": 7760,
+          "text": "奥飛観光開発株式会社 新穂高ロープウェイ公式沿革「ロープウェイの歴史」"
         },
         "groundingChunkIndices": [
-          14
+          15
         ]
       },
       {
         "segment": {
-          "startIndex": 8794,
-          "endIndex": 8878,
-          "text": "日本化学会「化学だいすきクラブ」解説（水の不思議な性質）"
+          "startIndex": 7767,
+          "endIndex": 7831,
+          "text": "中部山岳国立公園 新穂高ロープウェイ運行資料"
         },
         "groundingChunkIndices": [
-          13
+          16
         ]
       },
       {
         "segment": {
-          "startIndex": 8885,
-          "endIndex": 8935,
-          "text": "中谷宇吉郎 雪の科学館「4℃のナゾ」"
+          "startIndex": 8014,
+          "endIndex": 8113,
+          "text": "雪は「氷」の塊ではなく、結晶同士の間に大量の空気を抱え込んでいます"
         },
         "groundingChunkIndices": [
-          14
+          20,
+          21
         ]
       },
       {
         "segment": {
-          "startIndex": 9416,
-          "endIndex": 9558,
-          "text": "口から吐き出された瞬間の息の温度は、「ハー」も「フー」も体温に近い「約35℃〜36℃」で全く同じです"
+          "startIndex": 8116,
+          "endIndex": 8209,
+          "text": "空気は物質の中でも熱伝導率が極めて低く、熱をほとんど通しません"
         },
         "groundingChunkIndices": [
-          18,
-          19,
-          20
+          21
         ]
       },
       {
         "segment": {
-          "startIndex": 9561,
-          "endIndex": 9723,
-          "text": "温度の違いを感じる最大の理由は、空気の流速による「周囲の空気の巻き込み現象（エントレインメント）」にあります"
+          "startIndex": 8212,
+          "endIndex": 8443,
+          "text": "そのため、空気をたっぷり含んだ雪の壁は、建築素材の発泡スチロールやダウンジャケットに匹敵する「天然の強力な断熱材」として機能し、外の強烈な寒気を遮断します"
         },
         "groundingChunkIndices": [
-          18,
-          19,
           21,
           22
         ]
       },
       {
         "segment": {
-          "startIndex": 9726,
-          "endIndex": 9927,
-          "text": "口をすぼめて「フー」と強く吹くと、高速の空気の流れが周りの冷たい部屋の空気を大量に巻き込んで運ぶため、手に届く頃には温度が急低下します"
+          "startIndex": 8485,
+          "endIndex": 8628,
+          "text": "雪の種類にもよりますが、降り積もった雪の体積のうち**約90％（8〜9割以上）は空気**で占められています"
         },
         "groundingChunkIndices": [
-          18,
-          19,
-          21,
           22
         ]
       },
       {
         "segment": {
-          "startIndex": 9930,
-          "endIndex": 10065,
-          "text": "さらに、速い風が手の表面の熱や水分を奪う効果（強制対流熱伝達）が加わるため、冷たく感じます"
+          "startIndex": 8631,
+          "endIndex": 8814,
+          "text": "外の気温が氷点下10℃〜マイナス15℃を下回る極寒であっても、雪壁を50cmほど確保したかまくらの中は0℃〜プラス数度程度で安定します"
         },
         "groundingChunkIndices": [
-          19,
-          21,
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10068,
-          "endIndex": 10194,
-          "text": "一方「ハー」は流速が遅いため周囲の冷気を巻き込まず、温かい息がそのまま手に届くのです"
-        },
-        "groundingChunkIndices": [
-          18,
-          19,
           21,
           23
         ]
       },
       {
         "segment": {
-          "startIndex": 10238,
-          "endIndex": 10325,
-          "text": "**吐き出し直後**：「ハー」も「フー」も口元ではほぼ「約35℃」"
+          "startIndex": 8817,
+          "endIndex": 9070,
+          "text": "さらに大人の人間の体は安静時でも約100W（白熱電球1個分程度）の熱を放出し続けているため、人が中に入って七輪やロウソクを1つ灯すだけで、室温は外気より10〜15℃以上も高くなります"
         },
         "groundingChunkIndices": [
-          18,
-          20
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10335,
-          "endIndex": 10534,
-          "text": "**10cm離れた場所**：口から10cm離れると、「ハー」は「約32℃」を保つのに対し、「フー」は周囲の空気が混ざることで「約28℃」近くまで下がります"
-        },
-        "groundingChunkIndices": [
-          18,
-          20
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10561,
-          "endIndex": 10846,
-          "text": "「フー」が冷たくなるのは周りの空気を巻き込んでいるからなので、もし周囲が体温より高い「高温サウナの中」で手のひらに「フー」と息を吹くと、周囲の熱気を巻き込んで逆に「熱風」になって吹き付けます"
-        },
-        "groundingChunkIndices": [
-          18,
-          20
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10852,
-          "endIndex": 11011,
-          "text": "ラップの芯などの筒を口に当てて「フー」と吹くと、周囲の空気を巻き込めないため「フー」でも温かいまま届きます"
-        },
-        "groundingChunkIndices": [
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11044,
-          "endIndex": 11224,
-          "text": "この現象の不思議さは大昔から知られており、紀元前の「イソップ寓話」にも『旅人とサテュロス（森の神）』という話で登場します"
-        },
-        "groundingChunkIndices": [
+          21,
           22
         ]
       },
       {
         "segment": {
-          "startIndex": 11592,
-          "endIndex": 11718,
-          "text": "日本化学工学会・化学工学誌「ハーは暖かくフーは冷たいのはなぜ－流体の混合のはなし－」"
+          "startIndex": 9097,
+          "endIndex": 9217,
+          "text": "かまくらは「雪が中を冷やす」のではなく、「発生した熱を外へ逃がさない魔法瓶」です"
         },
         "groundingChunkIndices": [
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11725,
-          "endIndex": 11828,
-          "text": "東北大学未来科学技術共同研究センター 伝熱工学講義資料（圓山重直教授）"
-        },
-        "groundingChunkIndices": [
+          21,
           24
         ]
       },
       {
         "segment": {
-          "startIndex": 11917,
-          "endIndex": 12048,
-          "text": "岐阜県飛騨市神岡町の地下1,000メートルにある世界的な素粒子観測装置「スーパーカミオカンデ」"
+          "startIndex": 9220,
+          "endIndex": 9529,
+          "text": "また、天井がドーム型（半球状）になっていることで、人の体温や灯火で温められた空気が天井にぶつかって下降し、狭い空間内で活発な自然対流が生まれて部屋全体が均一に温まる流体力学的な理にかなった形状になっています"
         },
         "groundingChunkIndices": [
-          3
+          21,
+          24
         ]
       },
       {
         "segment": {
-          "startIndex": 12051,
-          "endIndex": 12266,
-          "text": "その壁面には、ニュートリノが放つごくわずかな光をキャッチする直径約50センチ（20インチ）の金色の巨大センサー「光電子増倍管」が1万本以上並んでいます"
+          "startIndex": 9577,
+          "endIndex": 9742,
+          "text": "冬のレジャーの定番であるかまくらですが、もともとは約400年前から続く「水神様（水神社）を祀る厳かな伝統行事」です"
         },
         "groundingChunkIndices": [
-          0,
-          3,
-          4,
-          2
+          21
         ]
       },
       {
         "segment": {
-          "startIndex": 12743,
-          "endIndex": 12857,
-          "text": "**② 熟練のガラス職人さんが竿に息を吹き込み、1本ずつ手作業で膨らませて作った**"
+          "startIndex": 9745,
+          "endIndex": 9907,
+          "text": "積雪の多い北国において、雪は人々の生活を脅かす厄介者であると同時に、春には田畑を潤す貴重な水源でもありました"
         },
         "groundingChunkIndices": [
-          0,
-          1,
-          2
+          21
         ]
       },
       {
         "segment": {
-          "startIndex": 12935,
-          "endIndex": 13126,
-          "text": "スーパーカミオカンデの巨大な光センサーは直径が約50センチもあり、内部は極限の真空状態で、深い水底の水圧にも耐えなければなりません"
+          "startIndex": 9910,
+          "endIndex": 10108,
+          "text": "そのため、雪の中に神棚をくり抜いて火を囲み、子どもたちが道行く人に温かい甘酒やお餅を振る舞って家内安全や豊作を祈願したのが始まりです"
         },
         "groundingChunkIndices": [
-          0,
-          1,
-          2
+          21
         ]
       },
       {
         "segment": {
-          "startIndex": 13129,
-          "endIndex": 13391,
-          "text": "これほど大きくて丈夫な球体は機械では均一に作ることができず、浜松ホトニクスの熟練ガラス職人さんたちが、防護ヘルメットをかぶって吹き竿に息を吹き込み、手作業で1本ずつ成形しました"
+          "startIndex": 10272,
+          "endIndex": 10368,
+          "text": "学研「科学なぜなぜ110番：かまくらは雪で作るのに、なぜ暖かいの？」"
         },
         "groundingChunkIndices": [
-          0,
-          1
+          20
         ]
       },
       {
         "segment": {
-          "startIndex": 13394,
-          "endIndex": 13547,
-          "text": "ノーベル賞をもたらした宇宙の最先端科学の心臓部は、職人さんの息吹と伝統の手仕事に支えられていたんですね"
+          "startIndex": 10375,
+          "endIndex": 10442,
+          "text": "JAL お天気情報「かまくらの科学と雪の断熱効果」"
         },
         "groundingChunkIndices": [
-          0,
-          5,
-          1
+          21
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11120,
+          "endIndex": 11379,
+          "text": "1962年の当初構想では、岐阜県の新穂高温泉から北アルプスの西穂高をひと跨ぎして、長野県の名勝・上高地の河童橋付近までを直接結ぶ「西穂高ロープウェイ構想」として計画されていました"
+        },
+        "groundingChunkIndices": [
+          15
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11382,
+          "endIndex": 11613,
+          "text": "もし実現していれば岐阜と長野をロープウェイで直通する世界最大級のスケールになるところでしたが、国立公園の自然保護などの観点から現在のルートに変更されました"
+        },
+        "groundingChunkIndices": [
+          15,
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11616,
+          "endIndex": 11721,
+          "text": "今乗っているロープウェイにも、そんな壮大なロマンが隠されていたんですね"
+        },
+        "groundingChunkIndices": [
+          15
         ]
       }
     ],
     "webSearchQueries": [
-      "息 ハー フー 温かい 冷たい 理由 周囲の空気",
-      "槍ヶ岳 穂高岳 巨大カルデラ 産総研",
-      "スーパーカミオカンデ 光電子増倍管 手吹き 職人 浜松ホトニクス",
-      "水 4度 密度 最大 湖 凍らない 科学"
+      "かまくら 暖かい 理由 雪 熱伝導率 空気",
+      "三寺まいり 白いろうそく 赤いろうそく 由来 飛騨市",
+      "山之村 寒干し大根 歴史 寒暖差 糖度",
+      "新穂高ロープウェイ 2階建てゴンドラ 日本唯一 歴史"
     ]
   }
 }
