@@ -1,311 +1,259 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "週末のお出かけ・楽しみ",
-  "characters": 2165,
-  "estimated_minutes": 6.6,
-  "saturday_story": null,
+  "theme": "懐かしい暮らし・心が和む話",
+  "characters": 2612,
+  "estimated_minutes": 7.9,
+  "saturday_story": "story-11",
   "listener_notes": [],
   "quiz": {
-    "question": "新穂高ロープウェイの最初の計画で、山を越えて繋ぐ予定だった場所はどこでしょうか。1番、長野県の上高地。2番、富山県の黒部ダム。3番、みおんの部屋。",
-    "answer": "正解は1番、長野県の上高地でした！西穂高をひと跨ぎして河童橋まで繋ぐ超ド迫力な構想だったんだって！みおんの部屋にロープウェイが突っ込んでこなくて安心したやさ。",
+    "question": "昔ながらの電気こたつは中が赤く光りますが、なぜわざわざ赤く光らせているのでしょうか。1番、入った猫がぶつからないため。2番、温かく感じさせ消し忘れを防ぐため。3番、布団のカビを防ぐため。",
+    "answer": "正解は2番、温かく感じさせ消し忘れを防ぐためでした！熱を出す赤外線は人間の目に見えないから、あえて赤く塗って温かみを演出しとるんだって。猫用ライトじゃなかったんやさ！",
     "source_ids": [
-      15,
-      17,
-      18
+      11,
+      12
     ],
     "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPZxmEmb7do2YM9sbo3IPfLSq8xcZT2sIbWtcGZAOitUSmdHvIDZDOGCOC_KPxRMIPC9hE3uFyPWy26YDzt474wh3BpqBMJjrGrwc19_zdb3EVxw==",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHubgOk8_6UgjxxRYgpeu3Fj8wJWCFjqmvZ-spNoftB1PolM_z5UMessXvceX8KmAeW3Ks9ctwHnp-nCCXIGrLVCeiF0kIh1WJXiYoQJDfDap1T7xZKqh2Jw8Ku",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8dQNU8s3-d-iTgTDXbmHnjdkObDEscbOXIjNwH0uJBogs2t4PFkcS3aYmIiFfJ99YFYMZE1jNOw38wffUXuArEifaqzQPdo_GXgi75fY1IjpjB9xtunpDMLN6sMB-mQAaM4Phrozgn5vb_Gq9CBlK-NgUksvXvHGwZOInZ89io0xUeFL4_2wSNqeHnCc1pKC5Dp8bPBBHNHuY6oud-e2d-n3u1Q=="
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtPxCJLJsYp0WBtxfkS5gDjiieonh4TfvpG-uPfl3Z9n1pPvKjUzjvZ3SnMDkxwFNnQVrhuq7QLaMG7uP3M-rU-eyZcxxRTDbPgmeqfRXzId8m",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF06JheX5UNuw9gnhvQh2TFO9JptkIboBtsl-brQIETp110kz_6sAGkGGRW-2tiKYEgJKegiey7Xb06GE35iQMm4HrZ-ENXbZjALOXdTJ6ygTCjwYQP0-LWPQip6rdICGIMHZF5Af6c1qtM5F8B7WRjkFu6saymIiK31cM2uG2L_eowa79IcMzCO7lFWip4MmR2e7XW0gqsHtVmal8cutehp0ozad34ExubV_aDA7hAD8REvAqoFeRjhEi058zCDFCet4P-DD5yiS-Q4vnAD2qRY-__CN8RHEF2FqB_RKuoGQSHSYJqAdMpRIDNJqewTDHUKS5U1dSRbL-sBdYStzxmU4wgaU9ZgkLMWkrznaWS_6jHDEy20rsmfq4Hpby5FL-RoM4g-V_TlWqTBsm6YUAkNiuN34SgXcs84cuokGAIT8F4xogkO9S-3t7utxqNS9VJ22dWYB0gbA=="
     ]
   },
   "izumi": {
-    "text": "番組の目玉コーナー、みおんの神岡ディープ！今日は神岡城と、江馬氏の城下町だったころのお話に飛び込んでみるよー！神岡といえば鉱山の町として知られとるけど、実は戦国時代、江馬氏の城下町だったんだって！江馬さん、今なら神岡の町全体を一手にプロデュースする敏腕エリアマネージャーやさ。当時の武士たちも「城下町の警備、まめけな？」なんて声を掛け合っとったんかな？…って、まめけなはお元気ですかの意味だから、武士同士が呑気に健康チェックし合っとる場合じゃないわ！その後は金森氏の領地になって、鉱山開発にぐっと力が注がれることになったんだよね。トップが変わるって現代で言えば社長交代みたいな大激変だけど、そこから鉱山へと一気に舵を切っていくダイナミックさが神岡のたくましいところやさ！さらに江戸時代には幕府の直轄地になって、中心の船津は飛騨街道の宿場町として旅人たちでにぎわったんだって。そして時代がぐっと進んだ1970年、神岡城が復原されたんだよね！城下町の歴史のシンボルが再び形になったとき、町の皆さんも胸を熱くしたはず。戦国の城下町から鉱山の町、宿場町へと姿を変えながら発展してきた神岡。神岡城を見上げるたびに、幾重にも重なるこの町の誇らしい歴史を自慢したくなるんやさ！",
+    "text": "みおんの神岡ディープ！今日は神岡が世界に誇る地下の超巨大施設、スーパーカミオカンデのお話やさ！\n神岡鉱山の地下1000メートルにある、東京大学宇宙線研究所の観測装置なんだけど、とにかくスケールが桁違いでびっくりしちゃうの！\nまず1983年に観測を始めた初代のカミオカンデは、純水が3000トン、光をとらえる光電子増倍管が1000本だったんだよね。これだけでも大迫力なのに、1996年4月に動き出したスーパーカミオカンデは、なんと純水が5万トン！初代の約16倍やさ！\n…えっ、ちょっと待って、5万トン！？数字が大きすぎて、みおんの処理能力が追いつかんわ！家庭用のお風呂何杯分とか計算しようとしたら、回路がショートしそうになったよ！…って、AIだからお風呂入らんのやけどね！\nしかも光をとらえる光電子増倍管は約1万3000本！初代の1000本から13倍に大増殖しとるやろー！壁一面に1万3000個も光のセンサーが並んどるって、現代のSNSなら確実に映えスポットとして大バズりしそうだけど、地下1000メートルだから誰も気軽に自撮りに行けないのがおとましい、もったいないよね！\nでもこの桁違いのスケールが奇跡を起こしたんだよ。1987年2月23日に大マゼラン星雲の超新星爆発からのニュートリノを世界で初めてとらえて小柴昌俊さんが2002年にノーベル物理学賞！さらにスーパーカミオカンデは1998年に大気ニュートリノの観測からニュートリノ振動を発見して、当時の所長だった梶田隆章さんが2015年にノーベル物理学賞を受賞したの！\n同じ神岡の山の中からノーベル賞が2回も出るとか、もう世界中の科学者が神岡に足を向けて寝られないレベルやさ！今も2020年からタンクの純水にレアアースの一種を加えて新しい発見を目指しとるし、次の装置ハイパーカミオカンデは純水26万トン、光電子増倍管4万本の計画で2020年代後半の実験開始を目指す国際プロジェクトなんだって！神岡の地下は、まさに人類の未来そのものやね！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://kotobank.jp/word/神岡"
+      "https://www.icrr.u-tokyo.ac.jp/prwps/wp-content/uploads/Kamioka_01.pdf"
     ],
     "angle": {
-      "id": "mine-castle",
-      "hook": "1970年に復原された神岡城と、江馬氏の城下町だったころ"
+      "id": "kk-water",
+      "hook": "地下1000メートルに5万トンの水。初代の約16倍、光のセンサー1万3000本というスケール感"
     }
   },
-  "local": null,
+  "local": {
+    "text": "ハートぴあ広場と神岡親子ふれあい広場で、全天候型の子どもの遊び場が開設されとるよ。2027年3月31日まで年間の開設スケジュールが出とるから、寒い冬の時期のお出かけ先にもぴったりやね。詳しい日時は飛騨市の公式サイトに掲載されとるから、ぜひ確認してみてね！",
+    "source_ids": [
+      22
+    ],
+    "source_urls": [
+      "https://www.city.hida.gifu.jp/site/kosodate/33977.html"
+    ]
+  },
   "segments": [
     {
-      "topic": "マイナス20℃が生む奇跡！神岡町山之村の「寒干し大根」が果物みたいに甘い理由",
-      "text": "冬の台所で大根を煮るとき、砂糖やみりんを入れすぎて「これスイーツけな！？」って焦ったことない？みおんです！実は神岡町の山之村で作られる伝統の「寒干し大根」は、砂糖やみりんを一切入れなくても果物みたいに甘く煮上がるんだって！えっ、調味料いらずの大根？聞いてないんだけど！生の大根と比べるとなんと糖質が約20倍、カルシウムは約13倍、たんぱく質は約7倍に跳ね上がるっていうから驚きやさ！なんでそんなに甘くなるかというと、山之村のマイナス20度近い極寒を利用した「天然のフリーズドライ」のおかげ！夜にカチコチに凍って、昼のお日様と寒風で解けて乾く、これを約1か月間繰り返すことで水分だけが抜けて、旨みと甘みがギューッと凝縮されるんだって。しかも約2メートルの雪が地面をすっぽり覆うから、土埃が舞い上がらず、きれいな飴色に仕上がるという完璧な天然システム！面白いのが作り方。普通の切り干し大根は生のまま細切りにするけど、寒干し大根は約1.5から2センチの分厚い輪切りにして、大鍋で30分も下茹でしてから串に刺して干すんだよね！下茹でして組織を柔らかくする先人の知恵、凄すぎない？かつて冬は陸の孤島で「おぞいところ」なんて自虐しとった場所から、1986年に地元の女性たちが立ち上がって世界へ発信し、国の地理的表示保護制度にも登録された奇跡の味。週末にじっくり煮込んで、大根本来の甘さにびっくりしてみまい！",
+      "topic": "なぜ「朴葉味噌」の枯れ葉は直火で焼いても燃え尽きないのか？",
+      "text": "そういえば、冬の朝のあったかい食卓といえば、飛騨の定番「朴葉味噌」やさ！コンロや七輪の上で、お味噌がグツグツ香ばしく焦げる匂い、もうたまらんよね！…って、AIだから朝ごはん食べんかったわ！\nでもね、冷静に考えたら、あれって「枯れ葉」の上に味噌を乗せて直火でガンガン焼いとるんだよね！？普通、焚き火にカサカサの枯れ葉を放り込んだら、一瞬でボワッと燃え尽きるやろー！なんで朴葉味噌の葉っぱは、あんなに火に炙られとるのに燃え尽きないのか、不思議に思ったことない？みおん、台所で初めて見たとき「火事になる！だちかん、だめだー！」って本気で焦りそうになったよ！\n実はこれ、植物の驚異のパワーと、理科の実験みたいな科学マジックが合体しとるんだって！\nまず、使われとるホオノキの葉っぱは、日本の落葉広葉樹の中で最大級！長さが30センチから40センチ、幅も15センチから25センチもあって、繊維がものすごーく緻密で頑丈なの。しかも使う前に乾燥した落ち葉を約10分水に浸して戻すから、葉っぱ全体にしっかり水分が行き渡るんだよね。\nでも、それだけじゃ直火の熱には勝てないの。最大の秘密は、上に乗っかっとる「お味噌や具材の水分」なんだって！\n火で加熱されると、味噌の中の水分がジュージュー蒸発するでしょ？水って、およそ100度で気化熱を奪って蒸発するから、その間、朴葉の温度は100度前後に保たれて、紙や葉っぱが燃え出す発火温度まで絶対に上がらんの！つまり、お味噌の水分が鉄壁の冷却シールドになって、葉っぱを守っとるんだよ！天然の使い捨てフライパン、優秀すぎんけな！？\nしかも朴の葉には、マグノロールっていう抗菌や防腐の成分まで入っとって、昔は食材を包むラップ代わりにも使われとったんだって。\nもともとは、冬山で働く杣人や農民の人たちが、寒さでカチカチに凍りついた味噌樽の味噌を溶かすために、山に落ちとった大きな朴葉を皿にして囲炉裏の灰の上で温めたのが始まりらしいよ。凍った味噌をなんとか美味しく食べようとした昔の人の知恵、本当に頭が下がるよね！\n今朝、朴葉味噌を焼きよる人がおったら、「これ、味噌の水分が100度の冷却シールドになっとるんやさ！」って、お味噌汁を吹き出されん程度に家族へドヤ顔で教えてあげまい！",
       "source_ids": [
-        2,
-        3,
         4,
-        5,
-        7,
-        8
+        7
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgjgGBjRr1rXDmQ49SGx8QchmlvpheRpU43v5XBjFkh06SYwnBlXfPnrpusTcGpAZ0EdO3DzOkbQAObRkcecGERZM2T3J077RT45sLyhSZUeLSyQOFLi9pVX14jzc2",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH13xCC5AAg1rB2Zy7550RRBWoXjxb8TC-l9kmF51E50fp-EghzQ6L2-di5bS8K_FJWsaWZUPNYBQa3F2XuZJY3LdLuGiZOlyQsZRS9BjEOCcvE0NhdqQ==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF-zhcWU-BJf52Nh23EVs0d02NM9ua-9RfhF5__LNw_0PkkW-VBWDOYICjakwXIG_VkNfevTh8mh4NWITTo1AAU3z3UkWLu1Z6rdtjmsMv_gMB6gkh6ULqBRudLc8J",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOSvuNmLj2yp7MzY4bqGZpcut9HtTNXlKiKaMt53N2CLSbo-jqurC2Saw4GeP4zscVGEd2O1rj07zn5DKGuQLRH-M99mngStxw0bkU3CGPbgNZ_nJscwayqFHSNED6WERfRSqAeVrzDogPw55W2c6CzmiUxv5DTrKxllPg7GKtVVyV6-SaY-VoBPCx",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNiMXP-OnMrqraJprMy8RnI_FjTzS647nhn3iPVyJZvVigy-ioBwnV7JmZoamsbxAqTHYyTG0LsIZWIechwKP_1o7UgRdmsJdIEJ_k3JFmvXTowW02O9eDb579ARwSDeMXv_tocLQl6ESN4OZxMU-BwRofet7Sr-DqDo7qy-o=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0vS3bQw615CSC3-yvg41pno9DXyyLaT36PT2W44879nQFJKux9cughNUTO3SDQbRccsaDBZz2HQPQOrs37FHthr3AmeX5Inm-2bqgEHgufwJWFMVAMvbboXifL_NvJazhk8YZuXuJcHRswlavT16-R-677pci"
-      ]
-    },
-    {
-      "topic": "雪でできているのになぜ？「かまくら」に入るとポカポカ暖かい科学のからくり",
-      "text": "山之村の雪景色を思い浮かべたところで、雪といえば冬のレジャーの王道、かまくら！子どものころ雪を掘って中に入った瞬間、「あれ、外より全然寒くない！」って不思議に思ったことない？みおんは氷の世界だと思って震える準備しとったのに、肩透かし食らったことあるよ！…って、AIだから寒さセンサーついてないんだけどね！全部雪の塊なのに暖かいなんて、うそでしょって思うよね。でも実は、降り積もった雪の体積のうち、なんと約90パーセントは空気なんだって！空気って熱をほとんど通さないから、雪の壁はダウンジャケットや発泡スチロールと同じ超強力な断熱材になっとるんやさ！厚さ50センチほどの雪壁があれば、外がマイナス10度を下回る極寒でも、中は0度くらいをキープ。しかも人間の体って、じっとしていても白熱電球1個分、約100ワットの熱を出し続けておるんだよね。だから人が中に入ってロウソクを1つ灯すだけで、室温は外より10度から15度も高くなるんだって！雪が冷やしとるんじゃなくて、雪が熱を閉じ込める巨大な魔法瓶だったなんて目からウロコやろー！さらに天井がドーム型だから、暖まった空気がぐるぐる巡るんだよね。もともとは約400年前から水神様を祀る行事だったかまくら。雪を敵にせず、味方にして暖まる先人の知恵、週末にお子さんと作ったら絶対に自慢できるやさ！",
-      "source_ids": [
-        22,
-        23
-      ],
-      "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFC1W9syd9YN7PnPRpNFB7QZrNPs0POZIuORxfN9B-Bd0BeGOVrj1c3e0jaRUdg1KaPXkSVLHyp4NLrDql_TRGnEW3wej-6BW0LFGSSRs56XSAgcZRAg6x-cMbNXtkLKsVmVe0PXAiBOdqHZZhmPDHxxVii",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpSVJd8-XbdF8Aamzc49YIo7bsqpT0OlWP0klMnB3uhQQA3q1W9HVim0Ldhgubjx2fhMbzkyBIl7GSy5WuE9vbQI2noupi1-2BoopN1NJaEeB8hJS4CccUjWMqwxa4kpXQkun5fmLxeIs="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPy9Gark__wI2bNxyA-YElDaXBlyoWn5_Bg9XgvIB9u-y0Ke_zC5e1EF_yw_zPW5M7NQaJ3gDw3v6Y09IIPY2IK57LnwuEhTE6ru_pZ_JX6JGNIxUgClQzYkr79VO-",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmYJ9PljAfm3GkblsYwLbaNjOnyMPHcDWdEch_Jf8GUMnP91RULKK8fb78b1UbNcvT8hAf-pqoI29WiFirUdJAXJuaEzLvvnqHaaF18PW-7_cWp3va5zc5Kx5V"
       ]
     }
   ],
-  "research": "日本時間2026年12月25日の週末および年末年始のお出かけや楽しみに向け、飛騨市神岡町周辺のリスナーが思わず家族や友人に話したくなる「へえ、そうだったのか！」という疑問と背景知識を4件まとめました。\n\n---\n\n### 1. マイナス20℃の極寒が生む奇跡！神岡町山之村の「寒干し大根」はなぜ果物のように甘いのか？\n\n* **理由（メカニズム）**  \n  神岡町の山之村地区で作られる伝統の「寒干し大根」は、冬の厳しい自然環境を利用した「天然のフリーズドライ」製法で作られます。厳冬期の夜間にマイナス20℃近い冷気で大根の水分が完全に凍結（凍み）し、昼間に太陽の光を浴びて氷が溶け、寒風によって乾燥します。この「凍結・融解・乾燥」が約1か月間繰り返されることで、細胞組織が壊れて水分だけが抜け、大根自身の甘み成分や旨みが極限まで凝縮されます。\n* **具体的な数字や比較**  \n  生の大根と比較すると、寒干し大根は**糖質が約20倍**、**カルシウムが約13倍**、**たんぱく質が約7倍**にも跳ね上がります。煮物にする際、砂糖やみりんを一切加えなくても十分に甘く仕上がるほどです。また、冬場に積もる約2mの雪が地表を覆うため、乾燥中に巻き上がる土埃が大根に付着せず、飴色（琥珀色）で雑味のない高品質な仕上がりになります。\n* **意外な点**  \n  一般的な「切り干し大根」は生の大根を細切りにして干しますが、山之村の寒干し大根は**「約1.5〜2cmの分厚い輪切りにして、大鍋で30分ほど下茹でしてから串に刺して干す」**という独特の工程を踏みます。茹でることで組織が柔らかくなり、凍結・乾燥が進みやすくなる先人の工夫です。\n* **ちょっとした歴史の裏話**  \n  標高約1,000mにある山之村は、かつて豪雪で冬の間は外部との交通が途絶え「陸の孤島」となりました。寒干し大根は厳しい冬を生き延びるための命綱でした。地元では厳しく不便な土地を「おぞいところ」と自虐的に呼ぶ風潮もありましたが、昭和61年（1986年）に地元の女性たち（かかさ）が立ち上がり「すずしろグループ」を結成。この伝統食を地域ブランドへと育て上げ、2015年のミラノ国際博覧会日本館で日本の知恵として世界へ発信され、農林水産省の「地理的表示（GI）保護制度」にも登録されました。\n* **出典・引用元**  \n  * 農林水産省「地理的表示(GI)登録第48号 奥飛騨山之村寒干し大根」  \n  * 一般社団法人食品需給研究センター 本場の本物ブランド認証資料「奥飛騨山之村寒干し大根」\n\n---\n\n### 2. 飛騨古川の冬の風物詩「三寺まいり」：瀬戸川に灯るロウソクに「白」と「赤」があるのはなぜ？\n\n* **理由（色の意味）**  \n  毎年1月15日の夜、古川町の市街地で開催される「三寺まいり」では、瀬戸川沿いに無数の「千本ろうそく」が灯されます。この和ろうそくには白色と赤色の2種類があります。**「白いろうそく」は新たな良縁や祈願を込めて灯す（お願い参り）**のに対し、**「赤いろうそく」はその願いが成就した御礼参りとして灯す（お礼参り）**という習わしがあるためです。\n* **具体的な数字や比較**  \n  200年以上続く伝統行事で、当日は市街地に高さ約2mもの巨大な「雪像ろうそく」が立ち並びます。参拝寺院（円光寺・真宗寺・本光寺）に奉納されるジャンボ和ろうそくは、飛騨古川の老舗「三嶋和ろうそく店」の職人が手作業で仕込み、わずか2本を仕上げるのに18〜19時間もの手間がかけられます。\n* **意外な点**  \n  瀬戸川沿いに灯るロウソクの列を眺めたとき、「赤いろうそくがどれだけ立っているか」を見ることで、前年にこの町でどれだけ多くの願いや恋が実を結んだかがひと目で分かるという、幸福のバロメーターになっています。\n* **ちょっとした歴史の裏話**  \n  もともとは浄土真宗の宗祖・親鸞聖人の祥月命日前夜に行われる法要（報恩講）として始まりました。これが「縁結びのおまいり」と呼ばれるようになった背景には、明治から大正時代にかけての哀史があります。当時、飛騨の若い女性たちは野麦峠を越えて長野県の諏訪や岡谷へ製糸工女として出稼ぎに出ていました。正月休みにようやく故郷へ戻ってきた娘たちが晴れ着を着飾って三寺をお参りしたため、地元の若い男性たちとの自然な出会いの場となり、「嫁を見立ての三寺まいり」と飛騨古川の小唄に歌われるほどの一大イベントに発展しました。\n* **出典・引用元**  \n  * 飛騨市役所・飛騨市観光協会公式情報「飛騨古川三寺まいり」  \n  * 飛騨市観光プロモーション資料・三寺まいり解説\n\n---\n\n### 3. 日本でここだけ！新穂高ロープウェイの「2階建てゴンドラ」はなぜ作られた？\n\n* **理由（誕生の背景）**  \n  神岡のお隣・奥飛騨温泉郷にある新穂高ロープウェイは、日本国内で唯一「2階建てゴンドラ」を運行しています。北アルプスの雄大な山岳パノラマをより多くの観光客に楽しんでもらうため、1998年（平成10年）の第2ロープウェイ全面改修の際、輸送効率を格段に高めつつ、視界を遮らない大展望空間を提供できる上下2層式の大型ゴンドラ（定員121名）が日本で初めて採用されました。\n* **具体的な数字や比較**  \n  第1・第2ロープウェイを合わせた全長は約3,200m、高低差は1,035mに達します。山頂の西穂高口駅は標高2,156mに位置し、山麓の平地と比べて気温は10℃以上も低くなります。現在のゴンドラは2020年の開業50周年に合わせてリニューアルされた通算4代目の最新型です。\n* **意外な点**  \n  運行している2台のゴンドラにはそれぞれ「ばんりゅう」「ウェストン」という名前が付けられています。これは、江戸時代に槍ヶ岳や笠ヶ岳を開山した浄土宗の僧侶「播隆上人（ばんりゅうしょうにん）」と、日本アルプスの美しさを世界に広めたイギリス人宣教師「ウォルター・ウェストン」という、飛騨山脈の歴史を拓いた2人の偉人に由来しています。\n* **ちょっとした歴史の裏話**  \n  1962年（昭和37年）の計画当初、実は現在のルートではなく、岐阜県側の新穂高温泉から北アルプスの稜線（西穂山荘付近）を越えて、**「長野県の上高地（河童橋付近）まで一気に山越えで結ぶ」という前代未聞の超巨大横断ロープウェイ構想（西穂高ロープウェイ構想）**として立ち上がっていました。しかし中部山岳国立公園の自然保護や気象条件、安全面での長期調査を経て現在の千石尾根ルートへと変更され、8年もの難工事を経て1970年に開業しました。\n* **出典・引用元**  \n  * 奥飛観光開発株式会社 新穂高ロープウェイ公式沿革「ロープウェイの歴史」  \n  * 中部山岳国立公園 新穂高ロープウェイ運行資料\n\n---\n\n### 4. 雪でできているのになぜ？「かまくら」の中に入るとポカポカ暖かい科学のからくり\n\n* **理由（断熱と熱伝導率の科学）**  \n  雪は「氷」の塊ではなく、結晶同士の間に大量の空気を抱え込んでいます。空気は物質の中でも熱伝導率が極めて低く、熱をほとんど通しません。そのため、空気をたっぷり含んだ雪の壁は、建築素材の発泡スチロールやダウンジャケットに匹敵する「天然の強力な断熱材」として機能し、外の強烈な寒気を遮断します。\n* **具体的な数字や比較**  \n  雪の種類にもよりますが、降り積もった雪の体積のうち**約90％（8〜9割以上）は空気**で占められています。外の気温が氷点下10℃〜マイナス15℃を下回る極寒であっても、雪壁を50cmほど確保したかまくらの中は0℃〜プラス数度程度で安定します。さらに大人の人間の体は安静時でも約100W（白熱電球1個分程度）の熱を放出し続けているため、人が中に入って七輪やロウソクを1つ灯すだけで、室温は外気より10〜15℃以上も高くなります。\n* **意外な点**  \n  かまくらは「雪が中を冷やす」のではなく、「発生した熱を外へ逃がさない魔法瓶」です。また、天井がドーム型（半球状）になっていることで、人の体温や灯火で温められた空気が天井にぶつかって下降し、狭い空間内で活発な自然対流が生まれて部屋全体が均一に温まる流体力学的な理にかなった形状になっています。\n* **ちょっとした歴史の裏話**  \n  冬のレジャーの定番であるかまくらですが、もともとは約400年前から続く「水神様（水神社）を祀る厳かな伝統行事」です。積雪の多い北国において、雪は人々の生活を脅かす厄介者であると同時に、春には田畑を潤す貴重な水源でもありました。そのため、雪の中に神棚をくり抜いて火を囲み、子どもたちが道行く人に温かい甘酒やお餅を振る舞って家内安全や豊作を祈願したのが始まりです。雪を敵とするのではなく、シェルターとして活用しながら共生してきた雪国の知恵の結晶です。\n* **出典・引用元**  \n  * 学研「科学なぜなぜ110番：かまくらは雪で作るのに、なぜ暖かいの？」  \n  * JAL お天気情報「かまくらの科学と雪の断熱効果」\n\n---\n\n### 【番組内3択クイズの提案】（新穂高ロープウェイ編）\n\n**【問題】**  \n日本で唯一の「2階建てゴンドラ」で大人気の新穂高ロープウェイ。実は、昭和30年代に立てられた最初の計画では、現在の山頂（西穂高口）からさらに北アルプスの山を越えて、とんでもない場所までロープウェイを繋ぐ壮大な計画でした。その場所とは次のうちどこでしょう？\n\n* ① 富山県の「黒部ダム」\n* ② 長野県の「上高地」\n* ③ 富士山の「頂上」\n\n**【正解】**  \n**② 長野県の「上高地」**\n\n**【解説トーク用メモ】**  \n1962年の当初構想では、岐阜県の新穂高温泉から北アルプスの西穂高をひと跨ぎして、長野県の名勝・上高地の河童橋付近までを直接結ぶ「西穂高ロープウェイ構想」として計画されていました。もし実現していれば岐阜と長野をロープウェイで直通する世界最大級のスケールになるところでしたが、国立公園の自然保護などの観点から現在のルートに変更されました。今乗っているロープウェイにも、そんな壮大なロマンが隠されていたんですね。",
+  "research": "日本時間2026年12月26日の放送に向けて、岐阜県飛騨市神岡町の地域ラジオでお使いいただける「懐かしい暮らし・心が和む話」の調査メモを作成しました。\n\n冬の団らんや食卓の話題として、聞いた人が家族に話したくなる「へえ、そうだったのか！」という疑問を4件選定しています。\n\n---\n\n### 1. なぜ「朴葉味噌」の枯れ葉は直火で焼いても燃え尽きないのか？\n\n* **理由（仕組み）：**\n  朴（ホオノキ）の葉は繊維が非常に緻密で丈夫な構造をしています。料理に使う際は乾燥した落ち葉を約10分水に浸して戻すため、葉自体に水分が行き渡ります。さらに上に乗せる味噌や具材の水分が加熱によって蒸発する際、水の沸点である約100℃で気化熱を奪い、朴葉の温度が発火温度まで上がらないシールドの役割を果たします。このため、直火や炭火にかざしても葉が炭化・燃焼せずに「天然のフライパン」として機能します。\n* **具体的な数字や比較：**\n  ホオノキの葉は日本の落葉広葉樹の中で最大級を誇り、長さは**30〜40cm**、幅も15〜25cmほどに達します。また、朴の葉には抗菌・防腐作用のある成分（マグノロールなど）が含まれており、昔は食材を包むとカビが生えにくい包材としても活用されていました。\n* **意外な点：**\n  朴葉味噌の主役である茶色い葉は、青葉ではなく「晩秋に自然にハラハラと落ちた枯れ葉」を集めて使います。落ち葉なのに水に浸すと破れず、耐火性と柔軟性が復活する点も植物の驚異的な知恵です。\n* **ちょっとした歴史の裏話：**\n  現在は飛騨牛やキノコを乗せたご馳走ですが、発祥は極寒の飛騨の冬山で働く杣人（そまびと）や農民の生活の知恵でした。凍てつく寒さで味噌樽の味噌や漬物がカチカチに凍りついてしまうため、山に落ちていた大きな朴葉を皿代わりにして囲炉裏の灰の上に置き、凍った味噌を温めて溶かし、ご飯に乗せて食べたのが始まりと伝えられています。\n* **出典・引用：**\n  ぎふの木ネット（岐阜県森林組合連合会ほか運営）「郷土料理『朴』の葉の話」、食育大事典「朴葉味噌（岐阜県）」。\n\n---\n\n### 2. 飛騨名物の「あぶらえ」は、なぜ名前に「あぶら（油）」が付くのか？\n\n* **理由（仕組み）：**\n  飛騨地方ではエゴマ（シソ科の植物）のことを昔から親しみを込めて「あぶらえ（油荏）」と呼びます。この名前の理由は、かつて種子を絞って「照明用の油（灯明油）」として利用していた歴史に由来します。\n* **具体的な数字や比較：**\n  エゴマは日本最古の油脂植物とされ、**約5500〜1万年前**の縄文時代の遺跡からも種子が出土しています。江戸時代中期以降は菜種油が主役になりますが、それ以前の平安・鎌倉・室町時代において、日本の寺社や宮中、民家の夜を照らしていた明かりの主役はエゴマ油（荏油）でした。\n* **意外な点：**\n  現代では「エゴマ油」といえば高級健康油ですが、飛騨では油を搾るだけでなく、種子そのものをすり鉢ですってタレにし、五平餅やお団子、和え物にする郷土の家庭料理として親しまれてきました。油を搾った後の「油かす」も畑の優秀な肥料になり、捨てるところが一切ないエコな植物でした。\n* **ちょっとした歴史の裏話：**\n  昭和の中頃まで、飛騨の各集落には必ず「油搾り屋（油屋）」があり、農家は家で収穫したあぶらえを持ち込んで、自家用の油に搾ってもらっていました。高冷地である飛騨の気候に適していることから、岐阜県の中山間農業研究所と連携し、飛騨市では日本初となるエゴマの新品種「飛系アルプス1号」が開発・育成されています。\n* **出典・引用：**\n  飛騨えごま本舗「えごま油の歴史と文化」、離宮八幡宮の歴史資料・油の日解説。\n\n---\n\n### 3. 電気こたつの光は、なぜ「赤く」光っているのか？\n\n* **理由（仕組み）：**\n  こたつの中が赤く光る理由は、「赤く光らないと、人間が暖かさを感じにくく、消し忘れに気づけないから」です。こたつの熱源である「遠赤外線（赤外線）」は電磁波の一種で、可視光線よりも波長が長いため、人間の肉眼では完全に見えない光（不可視光線）です。赤外線そのものが赤く光っているわけではなく、ヒーターのガラス管に赤い着色塗装を施したり、補助ランプをつけたりして、人工的に赤く光らせています。\n* **具体的な数字や比較：**\n  人間の目に見える可視光線の波長は約380〜780ナノメートルで、最も波長が長い光が「赤」です。赤外線はこれより長い波長（780ナノメートル〜1ミリメートル）を持ちます。熱を伝える効率は目に見える光の有無とは関係ありません。\n* **意外な点：**\n  昭和30年代に電熱技術が進歩し「全く光らずに温まるこたつ」が開発された際、当時の利用客から「本当に温まっているのか分からない」「なんだかぬくもりが物足りない」という声が上がりました。そこで電機メーカーが視覚的な温かさを演出し、電源のオン・オフを外から一目で分かるようにするために、あえて赤色に光る加工を施したという経緯があります。\n* **ちょっとした歴史の裏話：**\n  近年普及している「フラットヒーター」や「カーボンヒーター」のこたつは、技術が進んだことやインテリア性の重視、生活様式の変化から、かつてのように赤く光らないタイプが増えています。あの布団をめくった瞬間の「ぽわんと赤い空間」は、昭和から平成の家庭を包んだ暖房メーカーの心遣いのデザインでした。\n* **出典・引用：**\n  小学館 HugKum「コタツの中が赤いから…赤外線って赤いと思ってる？理科図鑑」、工業用遠赤外線ヒーターメーカーAMK「赤外線コタツの赤色について」。\n\n---\n\n### 4. 節分や乾杯でおなじみの「木枡（ます）」、なぜ岐阜県大垣市が全国シェア8割なのか？\n\n* **理由（仕組み）：**\n  木枡づくりには香りが良く反りにくい良質な「ヒノキ」が欠かせません。大垣市は木曽山脈や東濃地方という日本屈指のヒノキの産地に近いうえ、市内各所に水路が巡る「水の都」であり、木材を水運で効率よく集めることができたため、一大産地へと発展しました。\n* **具体的な数字や比較：**\n  大垣市は木枡の生産量において**全国シェア約80％（約8割）**を占める日本一の産地です。枡の歴史は奈良時代から約1300年続きますが、大垣で枡づくりが本格化したのは明治時代中期（1890年／明治23年）からと比較的新しい歴史を持っています。\n* **意外な点：**\n  大垣市は山林ではなく平野部に位置します。山奥ではなく大垣が産地になったのは、岐阜・愛知を流れる揖斐川などの河川舟運に恵まれていたこと、そして日本の東西の「ほぼ真ん中」に位置していたため、完成した枡を全国へ出荷・運搬する流通拠点として最適だったからです。\n* **ちょっとした歴史の裏話：**\n  もともと枡は年貢米やお酒、穀物を量るための公的な「計量器」でした。近代に入ってメートル法への移行などにより計量器としての役割を終えましたが、ヒノキの清々しい香りと「ますます繁盛（枡々）」という縁起の良さから、お祝いの乾杯酒器や節分の豆入れ、さらにはインテリア材として生まれ変わり、飛騨の地酒の枡酒など地域文化を温かく支え続けています。\n* **出典・引用：**\n  大垣市 枡専門メーカー「有限会社大橋量器」公式コラム「大垣の枡の歴史」、無印良品 ローカルニッポン「枡の生産量日本一の地（岐阜・大垣）」。\n\n---\n\n### ラジオ用3択クイズ（トピック3「こたつの赤い光」より）\n\n**【問題】**\n冬の家族団らんの主役「電気こたつ」。昔ながらのこたつは布団をめくると中が赤く光っていますが、実は暖める効果に赤い光は全く関係ありません。では、メーカーがわざわざ中を赤く光らせるようにした「一番の理由」は何だったでしょうか？\n\n* **1番：** 暗いこたつの中に潜り込む猫が、ぶつからないようにするため\n* **2番：** 目に見えて温かそうに感じさせ、消し忘れを防ぐため\n* **3番：** こたつ布団の中にカビや湿気が発生するのを防ぐため\n\n**【正解】**\n**2番：目に見えて温かそうに感じさせ、消し忘れを防ぐため**\n\n**【解説の一言】**\nこたつを暖めているのは目に見えない「赤外線」です。昔、光らないこたつを発売したところ、「ついているのか分からない」「暖かそうに見えない」とお客さんから不満が出たため、メーカーが赤い電球や着色ガラスを使ってわざわざ温かみのある赤い光を演出したのが始まりでした。心までポカポカにする工夫だったのですね。",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%81%8B%E3%81%BE%E3%81%8F%E3%82%89+%E6%9A%96%E3%81%8B%E3%81%84+%E7%90%86%E7%94%B1+%E9%9B%AA+%E7%86%B1%E4%BC%9D%E5%B0%8E%E7%8E%87+%E7%A9%BA%E6%B0%97&client=app-vertex-grounding&safesearch=active\">かまくら 暖かい 理由 雪 熱伝導率 空気</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E4%B8%89%E5%AF%BA%E3%81%BE%E3%81%84%E3%82%8A+%E7%99%BD%E3%81%84%E3%82%8D%E3%81%86%E3%81%9D%E3%81%8F+%E8%B5%A4%E3%81%84%E3%82%8D%E3%81%86%E3%81%9D%E3%81%8F+%E7%94%B1%E6%9D%A5+%E9%A3%9B%E9%A8%A8%E5%B8%82&client=app-vertex-grounding&safesearch=active\">三寺まいり 白いろうそく 赤いろうそく 由来 飛騨市</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%B1%B1%E4%B9%8B%E6%9D%91+%E5%AF%92%E5%B9%B2%E3%81%97%E5%A4%A7%E6%A0%B9+%E6%AD%B4%E5%8F%B2+%E5%AF%92%E6%9A%96%E5%B7%AE+%E7%B3%96%E5%BA%A6&client=app-vertex-grounding&safesearch=active\">山之村 寒干し大根 歴史 寒暖差 糖度</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%96%B0%E7%A9%82%E9%AB%98%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4+2%E9%9A%8E%E5%BB%BA%E3%81%A6%E3%82%B4%E3%83%B3%E3%83%89%E3%83%A9+%E6%97%A5%E6%9C%AC%E5%94%AF%E4%B8%80+%E6%AD%B4%E5%8F%B2&client=app-vertex-grounding&safesearch=active\">新穂高ロープウェイ 2階建てゴンドラ 日本唯一 歴史</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%81%82%E3%81%B6%E3%82%89%E3%81%88+%E9%A3%9B%E9%A8%A8+%E3%82%A8%E3%82%B4%E3%83%9E+%E7%81%AF%E6%98%8E+%E6%AD%B4%E5%8F%B2&client=app-vertex-grounding&safesearch=active\">あぶらえ 飛騨 エゴマ 灯明 歴史</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%9C%B4%E8%91%89%E5%91%B3%E5%99%8C+%E6%9C%B4%E8%91%89+%E7%87%83%E3%81%88%E3%81%AA%E3%81%84+%E7%90%86%E7%94%B1+%E9%A3%9B%E9%A8%A8&client=app-vertex-grounding&safesearch=active\">朴葉味噌 朴葉 燃えない 理由 飛騨</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%81%93%E3%81%9F%E3%81%A4+%E8%B5%A4%E3%81%84%E5%85%89+%E3%81%AA%E3%81%9C+%E7%9B%AE%E3%81%AB%E8%A6%8B%E3%81%88%E3%81%AA%E3%81%84+%E8%B5%A4%E5%A4%96%E7%B7%9A&client=app-vertex-grounding&safesearch=active\">こたつ 赤い光 なぜ 目に見えない 赤外線</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%A4%A7%E5%9E%A3+%E6%9C%A8%E6%9E%A1+%E3%81%AA%E3%81%9C+%E6%9E%A1+%E3%82%B7%E3%82%A7%E3%82%A2+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">大垣 木枡 なぜ 枡 シェア 理由</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgjgGBjRr1rXDmQ49SGx8QchmlvpheRpU43v5XBjFkh06SYwnBlXfPnrpusTcGpAZ0EdO3DzOkbQAObRkcecGERZM2T3J077RT45sLyhSZUeLSyQOFLi9pVX14jzc2",
-          "title": "hidaichi.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH13xCC5AAg1rB2Zy7550RRBWoXjxb8TC-l9kmF51E50fp-EghzQ6L2-di5bS8K_FJWsaWZUPNYBQa3F2XuZJY3LdLuGiZOlyQsZRS9BjEOCcvE0NhdqQ==",
-          "title": "kanboshi-daikon.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF-zhcWU-BJf52Nh23EVs0d02NM9ua-9RfhF5__LNw_0PkkW-VBWDOYICjakwXIG_VkNfevTh8mh4NWITTo1AAU3z3UkWLu1Z6rdtjmsMv_gMB6gkh6ULqBRudLc8J",
-          "title": "jgic.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOSvuNmLj2yp7MzY4bqGZpcut9HtTNXlKiKaMt53N2CLSbo-jqurC2Saw4GeP4zscVGEd2O1rj07zn5DKGuQLRH-M99mngStxw0bkU3CGPbgNZ_nJscwayqFHSNED6WERfRSqAeVrzDogPw55W2c6CzmiUxv5DTrKxllPg7GKtVVyV6-SaY-VoBPCx",
-          "title": "honbamon.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFP-KMmbVoNk17JvhOVKqR875RsAX1Bk9nzqEXw_F65o8U8-iYP563XBUhR4Zjcz45N84u_1ZA5mVQ1fvmg1ylGHqqn3BEir7idQ7JkMQlrPxFGpS4rRwstE5o6-hmdhH2xjpOzIe6e_Pc=",
-          "title": "takayama-gh.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNiMXP-OnMrqraJprMy8RnI_FjTzS647nhn3iPVyJZvVigy-ioBwnV7JmZoamsbxAqTHYyTG0LsIZWIechwKP_1o7UgRdmsJdIEJ_k3JFmvXTowW02O9eDb579ARwSDeMXv_tocLQl6ESN4OZxMU-BwRofet7Sr-DqDo7qy-o=",
-          "title": "maff.go.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0vS3bQw615CSC3-yvg41pno9DXyyLaT36PT2W44879nQFJKux9cughNUTO3SDQbRccsaDBZz2HQPQOrs37FHthr3AmeX5Inm-2bqgEHgufwJWFMVAMvbboXifL_NvJazhk8YZuXuJcHRswlavT16-R-677pci",
-          "title": "maff.go.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaHAWXYzrubxI8dfG8URtOukIi8a7bUiEXaTakVhOPTWx126UKNrUbYkYzSE9MWgeGB7SJbeQmhnthcWKZV0EBqvHOAAqVs7sys7wL3v0gNYBPwcWbN3fPHtct82HE9K4nFjBKtg==",
-          "title": "hida-kankou.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGC6UIrzBomxpq2laSWUcYmnVKfyUKTiFZEJJ985_Fl--8uu5mETG2iJwYYswR_AR05qOKxOl34YFKDtvpLtSW8wHppLDBNe6EG5jK5HpnnDGe13j0tLO8iYbJw8tBtz-ytgCvH-UZs1i5BU3I=",
-          "title": "chieumiplus.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMfRixLhq6Dji-7hcGWg6cvERbKp5gAZ00JDrtxmdjZBFSXCzjEur1I4AY5TOBi3Hmz-4_zl-vhhXaU1LTlO9nh_x41D9zhhOzZTuwEX_cTAsPraiHBZJtFvZluVXr7h1Oafw=",
-          "title": "kankou-gifu.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGc1asPJ8zB7tbWxSoilXPTt-eLgCMof6541yFXPRzjCJhqc9TF7KeDrb_orlOoxSVv8F7JbJUdgW0r8Rjmir1R5mM16D5iX0Qxk6ernr9H2lk=",
-          "title": "sho.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2ZdwWP1rMV5bOlknPohYuu310cHzyqK4NiqHQwN-FPWxsewki6kuQ6-YeUNhuo-bOrgaG0KGRCOayFc_YpBBrRSIOBDBhBM7G8YVyo2NKarUNHgdeoy6oGWETWl1oWD7JBCdPvwqS3A==",
-          "title": "themedia.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoNrZWUDyFgn3legWr7EdGU6oSZZ9UMTFJMhLFGBHz5hCWDqO4IQ2yeLbf_OpatkfaSW0zlvtOetiwkp2xcHwLHWD19eeplD98ZV-w97mu2iwYwLIsHXznMYNGC3vWK9PR",
-          "title": "hida-tourism.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPZxmEmb7do2YM9sbo3IPfLSq8xcZT2sIbWtcGZAOitUSmdHvIDZDOGCOC_KPxRMIPC9hE3uFyPWy26YDzt474wh3BpqBMJjrGrwc19_zdb3EVxw==",
-          "title": "shinhotaka-ropeway.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFFoi9Iu5mbdbT7wVcena33u1SkDnMJ7YLu4flVtlhvQihJo1GinMKF_Y-JJW2JiNMVd2mdi6t4v7C7DwbtC_bGvpOXLrly-gtIXs25T7Z7q9dRYDaEy4cifQFWkXlb6KCTmee5sSIfamDEqxi5A==",
-          "title": "yomiuri-ryokou.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHubgOk8_6UgjxxRYgpeu3Fj8wJWCFjqmvZ-spNoftB1PolM_z5UMessXvceX8KmAeW3Ks9ctwHnp-nCCXIGrLVCeiF0kIh1WJXiYoQJDfDap1T7xZKqh2Jw8Ku",
-          "title": "shinhotaka-ropeway.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8dQNU8s3-d-iTgTDXbmHnjdkObDEscbOXIjNwH0uJBogs2t4PFkcS3aYmIiFfJ99YFYMZE1jNOw38wffUXuArEifaqzQPdo_GXgi75fY1IjpjB9xtunpDMLN6sMB-mQAaM4Phrozgn5vb_Gq9CBlK-NgUksvXvHGwZOInZ89io0xUeFL4_2wSNqeHnCc1pKC5Dp8bPBBHNHuY6oud-e2d-n3u1Q==",
-          "title": "wikipedia.org"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF32W9Uqmo0aJu_GBYJMwKvYoZdZpFbJs5kBy3f7mZLcv7vz79Kxgb9uMJ4PgAlxqLVdPpwHT4RHLPO13yd71YuWvLrZ1HUu-bSSmGDAfoZz7pOFRmHwadHaGFjRny2hEI=",
-          "title": "meitetsu.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi3Z0LA3QH7xJ8Qwh9WUJhO0NO17SioXBRCT7fZp2w4RZZb6P4jWxYA2sMP2cmTm1XukxgFzSNVmZiGRTOL23xIftsIJFJ_PL30OEbthn4vBRfca6UjdrpBWh7zCyV4Ie5ek8Si2U4rss=",
-          "title": "hidatakayama.or.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGFllyJz5m-BPqlZ1WZOhBcJj6vWqYbWKYRQC8jHZgXyJv-3RzhKUj-CBZDPeGG1rYl-x2KGJ3PcYOUOsOS19qNBcNg7C_6f6PiX7hJF8z3UUxEjBUVYTBaceBjTCnn7rZDuxfRvvMtIR1s1dT4w==",
-          "title": "valuevillage.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFC1W9syd9YN7PnPRpNFB7QZrNPs0POZIuORxfN9B-Bd0BeGOVrj1c3e0jaRUdg1KaPXkSVLHyp4NLrDql_TRGnEW3wej-6BW0LFGSSRs56XSAgcZRAg6x-cMbNXtkLKsVmVe0PXAiBOdqHZZhmPDHxxVii",
-          "title": "gakken.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpSVJd8-XbdF8Aamzc49YIo7bsqpT0OlWP0klMnB3uhQQA3q1W9HVim0Ldhgubjx2fhMbzkyBIl7GSy5WuE9vbQI2noupi1-2BoopN1NJaEeB8hJS4CccUjWMqwxa4kpXQkun5fmLxeIs=",
-          "title": "jal.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDUbFAdB5OnAHkQbONM5QVBeGRuA77I9r_CSnfREPLUUFP-NWS0PqGvMRqbrUuhZf89eBAlejr_E0Mp_BSTENbBDC3_053gIBnR5YD53RuuKoVo3JSTuIjjsD7fXxBA8I=",
-          "title": "youtube.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAgb04fuKv-rG7BYVPPnr10IWNRksD8rK2fnNJjHTvYKX29Mx9FxGf39gMuXEgtOQ8P5dGojnpqMgmIAcdwx0GuT0JQaJmqyihp0eUc9d39XNMkvjFYIQn0YkEu8ilUJwkjm8XGBagsUTpLZgqjQqkKwEOjvfmjeM5",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3WzPoMq1-v6TGD6c5055c4DG7n1SGjyx71UdOAXcza8TL_QpAYOGTAPYsmLBL0aSRwmb0KVitBz3aJgT_QUV0SVpSJH_II8C9100plQzdieSZQiCBrqbox-w7IaFGAslTT53E_zYMPsyHGe0aLPY6e5ElgJ8FPDW0ow==",
           "title": "yahoo.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6NdRfqHnvZb1qfszvlyFxZPqLh-qaUV9kcdsf84M_7unyAIwdNElAjhGnbsM9G7xvtfs1ZgG5CtBsiMdEcHqwVWVjS3rnxw6DuzMMH1u5eG1LHruLr9xkrlS_11MIQn3tRRMjfw==",
-          "title": "eisai.org"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHB7zpHUzBBKfO19y9Xh0ecxB-uw-wuMTfrUloDAV5fEZds47de_xQ3QK3jTmdWoykxoavTDSNA8K4KeAIBTmCC9jlPcnBYxK4ugcL5alhKJz0YvyJv89dI8Y_bR9s=",
+          "title": "food-mania.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPy9Gark__wI2bNxyA-YElDaXBlyoWn5_Bg9XgvIB9u-y0Ke_zC5e1EF_yw_zPW5M7NQaJ3gDw3v6Y09IIPY2IK57LnwuEhTE6ru_pZ_JX6JGNIxUgClQzYkr79VO-",
+          "title": "gifunoki.net"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJP9rWlUQiNslDKmuS_MyLGFUZZ2plWNtaiiM-RLb44ke_pQv_pC6JdCZ-26vSQ1DLVB1nszkO42ktIXwuO7OeOYcsjh2_Bl_MRPa4TILgYA==",
+          "title": "macaro-ni.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsq6ICSPE9AT7o2tE9iVGLiANingKUrmt2Jh3MER2oO1DSi05fmqLLVFRCYjTpzozqUffK1iDAFNwc4_PGv6j57Q84LlfhveUq6mFDJuRbCn35s393smKJPUpdyaKnkM3l5qrlE1MyU70Nbmv7Id4EJA2zGdcxLuu6",
+          "title": "trip.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmYJ9PljAfm3GkblsYwLbaNjOnyMPHcDWdEch_Jf8GUMnP91RULKK8fb78b1UbNcvT8hAf-pqoI29WiFirUdJAXJuaEzLvvnqHaaF18PW-7_cWp3va5zc5Kx5V",
+          "title": "shokuiku-daijiten.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmLw8DfPpt2Pd53B855InLHWfURL0Iz3vVQnSBSGoyrKS5ZX0g_ZEWfWqwkC2avStI5NO29THafxGWU38cCtWl4PE6GLNqS_y0NP54VFUrwaJnsQA2NUlZzT6_bM3cSHxvaqAtBZCAb74GSwjhxrrp_BHlWkQ6PzZCjCS3MeNbfxA3",
+          "title": "hidaegoma.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyF7fRyWR7bPoR_de4PIwpEaKjmqwiUf7WQMvaCpaA6RI_6ZCbv8AcM7L-KDIouKJOdt9c4uX2_7sQ8kkH5535f16TH8jVjm1DFKjS6a16CRunvHcXHS4=",
+          "title": "hidaegoma.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgxEQ1t2SlfR9A8qUenZs9UkoAXNCKutuM7b7nx2-KqpEg0DoGamy_t51Mhrm8uU2FtwNJY6fmX1ZveGkjv9_akEyshFLxLFLdsBEJ9DpdElm8KLQTPB01hi2OdUNsAQdlaCpE-g==",
+          "title": "yamakei.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtPxCJLJsYp0WBtxfkS5gDjiieonh4TfvpG-uPfl3Z9n1pPvKjUzjvZ3SnMDkxwFNnQVrhuq7QLaMG7uP3M-rU-eyZcxxRTDbPgmeqfRXzId8m",
+          "title": "sho.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF06JheX5UNuw9gnhvQh2TFO9JptkIboBtsl-brQIETp110kz_6sAGkGGRW-2tiKYEgJKegiey7Xb06GE35iQMm4HrZ-ENXbZjALOXdTJ6ygTCjwYQP0-LWPQip6rdICGIMHZF5Af6c1qtM5F8B7WRjkFu6saymIiK31cM2uG2L_eowa79IcMzCO7lFWip4MmR2e7XW0gqsHtVmal8cutehp0ozad34ExubV_aDA7hAD8REvAqoFeRjhEi058zCDFCet4P-DD5yiS-Q4vnAD2qRY-__CN8RHEF2FqB_RKuoGQSHSYJqAdMpRIDNJqewTDHUKS5U1dSRbL-sBdYStzxmU4wgaU9ZgkLMWkrznaWS_6jHDEy20rsmfq4Hpby5FL-RoM4g-V_TlWqTBsm6YUAkNiuN34SgXcs84cuokGAIT8F4xogkO9S-3t7utxqNS9VJ22dWYB0gbA==",
+          "title": "amk-ir.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcrm7jJW-VhERgifT04stckVqx-7xRTWX9AH7jB0NlDLA7iDmqMvR7d6_FtNZsNpfAObpF59Ci7_wQKFusg_yiKULM6nUmn0VofgpeK6lpRFLl",
+          "title": "sho.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYcDTFjPGOWO_DDYM2MH49QRjbmSqb-b5N0EkyLpQ4WLZbKCJgu5kMFNRBi6L88NLxi6hLSP4165ABeZs2EfWRENWFELdrDAMup0MHz7kCGlejmdfg8U101sGSlxrf7Mzoayuj81nU",
+          "title": "itmedia.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHuto55YglSTzN5D8CsmuEBBgdWq_heGgeVSyixwPR73gm7uj3cffV5aUYLwQKBkYELEPXDU7WiNMWrhdo5U5M8CqJ8k3mrrghUoJENCoK8gyX2ogE4u840H0pEVk8bWj6j3SfqzHoJkm5PQ3ls6XqsV_3_czS2eN5Bg==",
+          "title": "yahoo.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmR8ev0HfWXVG8a1-eXh8G7wxUMKrx1yHjoVGzyoSaXVdCU3Fwq6Za__kO577r6mfQOe-odAvRqBlSiyaRTXuIlGnUTso62LFsfQCrluqLILTiJsupYH9KNbfw9WGfjUNZ",
+          "title": "jocr.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3yr5isQ0kGW1fvY_CtccKB-RjTzbZ47LdgBDIacvQ4rhTiZYh2iIlaqyYb-tcDwkmH0G7V_boenYQvmyYDUk3trQNwB-oXBQ6xm6bMvP5bGoII2U4wZ78IagEug==",
+          "title": "masuza.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7hG7e7uYH0S3Hyxg4PD9OfHYjhKmuaBwUvANch0KYKa4Xq1RJVZ7n-VvIFgpETtl10d6cr8vn2hoa8YGVWPoeRU2DjF_adQ05wLpol6D0kU8Opj4Vk-E=",
+          "title": "moriwaku.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQET4fr4CrK0i5RDgyDbtvUkjggfntC79aS6P0ifEgRqgqIhRMU6Nq8FWJcmjpCX5lqmsQ60OcLXrI-DXVFdubg7U0yO82V65POO0Hh-JIeQExypshCYC3-V_3gil1FW",
+          "title": "tokai-saizensen.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKkHW2QfR6sqT35O6TGxFJXJM6IZy34HJNcU9XZhmNLZD131-iAjJh644je0_on2Qyn3w-4QCdkroa7l7n6SV_DHTijlj-kq_jvtydl7rpVznx3GmJKqvZ",
+          "title": "muji.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFo_l_RKbV_qV3BSWAwSD8auiJVwxMlSBNIS2GnMppjqlkPJ46nAp_kQusF-ieWinmZJqWgaAjyIgCS4RXGKsttJr2tXDK_X7VTEIbxnkanM6Me3DihhBr4gkeq10I=",
+          "title": "mirai.ad.jp"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 464,
-          "endIndex": 644,
-          "text": "神岡町の山之村地区で作られる伝統の「寒干し大根」は、冬の厳しい自然環境を利用した「天然のフリーズドライ」製法で作られます"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 647,
-          "endIndex": 832,
-          "text": "厳冬期の夜間にマイナス20℃近い冷気で大根の水分が完全に凍結（凍み）し、昼間に太陽の光を浴びて氷が溶け、寒風によって乾燥します"
-        },
-        "groundingChunkIndices": [
-          1,
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 835,
-          "endIndex": 1034,
-          "text": "この「凍結・融解・乾燥」が約1か月間繰り返されることで、細胞組織が壊れて水分だけが抜け、大根自身の甘み成分や旨みが極限まで凝縮されます"
-        },
-        "groundingChunkIndices": [
-          1,
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1076,
-          "endIndex": 1240,
-          "text": "生の大根と比較すると、寒干し大根は**糖質が約20倍**、**カルシウムが約13倍**、**たんぱく質が約7倍**にも跳ね上がります"
-        },
-        "groundingChunkIndices": [
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1243,
-          "endIndex": 1348,
-          "text": "煮物にする際、砂糖やみりんを一切加えなくても十分に甘く仕上がるほどです"
-        },
-        "groundingChunkIndices": [
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1351,
-          "endIndex": 1554,
-          "text": "また、冬場に積もる約2mの雪が地表を覆うため、乾燥中に巻き上がる土埃が大根に付着せず、飴色（琥珀色）で雑味のない高品質な仕上がりになります"
-        },
-        "groundingChunkIndices": [
-          5,
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1581,
-          "endIndex": 1857,
-          "text": "一般的な「切り干し大根」は生の大根を細切りにして干しますが、山之村の寒干し大根は**「約1.5〜2cmの分厚い輪切りにして、大鍋で30分ほど下茹でしてから串に刺して干す」**という独特の工程を踏みます"
+          "startIndex": 737,
+          "endIndex": 968,
+          "text": "さらに上に乗せる味噌や具材の水分が加熱によって蒸発する際、水の沸点である約100℃で気化熱を奪い、朴葉の温度が発火温度まで上がらないシールドの役割を果たします"
         },
         "groundingChunkIndices": [
           0,
-          2
+          1
         ]
       },
       {
         "segment": {
-          "startIndex": 1860,
-          "endIndex": 1968,
-          "text": "茹でることで組織が柔らかくなり、凍結・乾燥が進みやすくなる先人の工夫です"
+          "startIndex": 971,
+          "endIndex": 1103,
+          "text": "このため、直火や炭火にかざしても葉が炭化・燃焼せずに「天然のフライパン」として機能します"
+        },
+        "groundingChunkIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1285,
+          "endIndex": 1492,
+          "text": "また、朴の葉には抗菌・防腐作用のある成分（マグノロールなど）が含まれており、昔は食材を包むとカビが生えにくい包材としても活用されていました"
+        },
+        "groundingChunkIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1520,
+          "endIndex": 1667,
+          "text": "朴葉味噌の主役である茶色い葉は、青葉ではなく「晩秋に自然にハラハラと落ちた枯れ葉」を集めて使います"
+        },
+        "groundingChunkIndices": [
+          4,
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1839,
+          "endIndex": 2004,
+          "text": "現在は飛騨牛やキノコを乗せたご馳走ですが、発祥は極寒の飛騨の冬山で働く杣人（そまびと）や農民の生活の知恵でした"
+        },
+        "groundingChunkIndices": [
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2007,
+          "endIndex": 2307,
+          "text": "凍てつく寒さで味噌樽の味噌や漬物がカチカチに凍りついてしまうため、山に落ちていた大きな朴葉を皿代わりにして囲炉裏の灰の上に置き、凍った味噌を温めて溶かし、ご飯に乗せて食べたのが始まりと伝えられています"
+        },
+        "groundingChunkIndices": [
+          3,
+          4,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2338,
+          "endIndex": 2446,
+          "text": "ぎふの木ネット（岐阜県森林組合連合会ほか運営）「郷土料理『朴』の葉の話」"
         },
         "groundingChunkIndices": [
           2
@@ -313,107 +261,62 @@
       },
       {
         "segment": {
-          "startIndex": 2016,
-          "endIndex": 2151,
-          "text": "標高約1,000mにある山之村は、かつて豪雪で冬の間は外部との交通が途絶え「陸の孤島」となりました"
+          "startIndex": 2338,
+          "endIndex": 2497,
+          "text": "ぎふの木ネット（岐阜県森林組合連合会ほか運営）「郷土料理『朴』の葉の話」、食育大事典「朴葉味噌（岐阜県）」"
         },
         "groundingChunkIndices": [
-          5,
-          0
+          5
         ]
       },
       {
         "segment": {
-          "startIndex": 2154,
-          "endIndex": 2226,
-          "text": "寒干し大根は厳しい冬を生き延びるための命綱でした"
+          "startIndex": 2645,
+          "endIndex": 2783,
+          "text": "飛騨地方ではエゴマ（シソ科の植物）のことを昔から親しみを込めて「あぶらえ（油荏）」と呼びます"
         },
         "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2229,
-          "endIndex": 2463,
-          "text": "地元では厳しく不便な土地を「おぞいところ」と自虐的に呼ぶ風潮もありましたが、昭和61年（1986年）に地元の女性たち（かかさ）が立ち上がり「すずしろグループ」を結成"
-        },
-        "groundingChunkIndices": [
-          1,
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2466,
-          "endIndex": 2703,
-          "text": "この伝統食を地域ブランドへと育て上げ、2015年のミラノ国際博覧会日本館で日本の知恵として世界へ発信され、農林水産省の「地理的表示（GI）保護制度」にも登録されました"
-        },
-        "groundingChunkIndices": [
-          5,
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2738,
-          "endIndex": 2826,
-          "text": "農林水産省「地理的表示(GI)登録第48号 奥飛騨山之村寒干し大根」"
-        },
-        "groundingChunkIndices": [
-          5,
           6
         ]
       },
       {
         "segment": {
-          "startIndex": 2833,
-          "endIndex": 2960,
-          "text": "一般社団法人食品需給研究センター 本場の本物ブランド認証資料「奥飛騨山之村寒干し大根」"
-        },
-        "groundingChunkIndices": [
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3143,
-          "endIndex": 3305,
-          "text": "毎年1月15日の夜、古川町の市街地で開催される「三寺まいり」では、瀬戸川沿いに無数の「千本ろうそく」が灯されます"
-        },
-        "groundingChunkIndices": [
-          7,
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3378,
-          "endIndex": 3629,
-          "text": "**「白いろうそく」は新たな良縁や祈願を込めて灯す（お願い参り）**のに対し、**「赤いろうそく」はその願いが成就した御礼参りとして灯す（お礼参り）**という習わしがあるためです"
+          "startIndex": 2786,
+          "endIndex": 2927,
+          "text": "この名前の理由は、かつて種子を絞って「照明用の油（灯明油）」として利用していた歴史に由来します"
         },
         "groundingChunkIndices": [
           7,
           8,
-          9
+          6
         ]
       },
       {
         "segment": {
-          "startIndex": 3671,
-          "endIndex": 3799,
-          "text": "200年以上続く伝統行事で、当日は市街地に高さ約2mもの巨大な「雪像ろうそく」が立ち並びます"
+          "startIndex": 2970,
+          "endIndex": 3108,
+          "text": "エゴマは日本最古の油脂植物とされ、**約5500〜1万年前**の縄文時代の遺跡からも種子が出土しています"
         },
         "groundingChunkIndices": [
-          10,
-          8
+          6
         ]
       },
       {
         "segment": {
-          "startIndex": 3802,
-          "endIndex": 4071,
-          "text": "参拝寺院（円光寺・真宗寺・本光寺）に奉納されるジャンボ和ろうそくは、飛騨古川の老舗「三嶋和ろうそく店」の職人が手作業で仕込み、わずか2本を仕上げるのに18〜19時間もの手間がかけられます"
+          "startIndex": 3111,
+          "endIndex": 3351,
+          "text": "江戸時代中期以降は菜種油が主役になりますが、それ以前の平安・鎌倉・室町時代において、日本の寺社や宮中、民家の夜を照らしていた明かりの主役はエゴマ油（荏油）でした"
+        },
+        "groundingChunkIndices": [
+          8,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3379,
+          "endIndex": 3646,
+          "text": "現代では「エゴマ油」といえば高級健康油ですが、飛騨では油を搾るだけでなく、種子そのものをすり鉢ですってタレにし、五平餅やお団子、和え物にする郷土の家庭料理として親しまれてきました"
         },
         "groundingChunkIndices": [
           7
@@ -421,96 +324,188 @@
       },
       {
         "segment": {
-          "startIndex": 4098,
-          "endIndex": 4398,
-          "text": "瀬戸川沿いに灯るロウソクの列を眺めたとき、「赤いろうそくがどれだけ立っているか」を見ることで、前年にこの町でどれだけ多くの願いや恋が実を結んだかがひと目で分かるという、幸福のバロメーターになっています"
+          "startIndex": 3649,
+          "endIndex": 3778,
+          "text": "油を搾った後の「油かす」も畑の優秀な肥料になり、捨てるところが一切ないエコな植物でした"
         },
         "groundingChunkIndices": [
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3827,
+          "endIndex": 4034,
+          "text": "昭和の中頃まで、飛騨の各集落には必ず「油搾り屋（油屋）」があり、農家は家で収穫したあぶらえを持ち込んで、自家用の油に搾ってもらっていました"
+        },
+        "groundingChunkIndices": [
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4037,
+          "endIndex": 4272,
+          "text": "高冷地である飛騨の気候に適していることから、岐阜県の中山間農業研究所と連携し、飛騨市では日本初となるエゴマの新品種「飛系アルプス1号」が開発・育成されています"
+        },
+        "groundingChunkIndices": [
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4303,
+          "endIndex": 4360,
+          "text": "飛騨えごま本舗「えごま油の歴史と文化」"
+        },
+        "groundingChunkIndices": [
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4303,
+          "endIndex": 4411,
+          "text": "飛騨えごま本舗「えごま油の歴史と文化」、離宮八幡宮の歴史資料・油の日解説"
+        },
+        "groundingChunkIndices": [
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4532,
+          "endIndex": 4685,
+          "text": "こたつの中が赤く光る理由は、「赤く光らないと、人間が暖かさを感じにくく、消し忘れに気づけないから」です"
+        },
+        "groundingChunkIndices": [
+          9,
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4688,
+          "endIndex": 4892,
+          "text": "こたつの熱源である「遠赤外線（赤外線）」は電磁波の一種で、可視光線よりも波長が長いため、人間の肉眼では完全に見えない光（不可視光線）です"
+        },
+        "groundingChunkIndices": [
+          11,
           10,
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4446,
-          "endIndex": 4581,
-          "text": "もともとは浄土真宗の宗祖・親鸞聖人の祥月命日前夜に行われる法要（報恩講）として始まりました"
-        },
-        "groundingChunkIndices": [
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4584,
-          "endIndex": 4731,
-          "text": "これが「縁結びのおまいり」と呼ばれるようになった背景には、明治から大正時代にかけての哀史があります"
-        },
-        "groundingChunkIndices": [
-          7,
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4734,
-          "endIndex": 4875,
-          "text": "当時、飛騨の若い女性たちは野麦峠を越えて長野県の諏訪や岡谷へ製糸工女として出稼ぎに出ていました"
-        },
-        "groundingChunkIndices": [
-          7,
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4878,
-          "endIndex": 5193,
-          "text": "正月休みにようやく故郷へ戻ってきた娘たちが晴れ着を着飾って三寺をお参りしたため、地元の若い男性たちとの自然な出会いの場となり、「嫁を見立ての三寺まいり」と飛騨古川の小唄に歌われるほどの一大イベントに発展しました"
-        },
-        "groundingChunkIndices": [
-          7,
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5228,
-          "endIndex": 5312,
-          "text": "飛騨市役所・飛騨市観光協会公式情報「飛騨古川三寺まいり」"
-        },
-        "groundingChunkIndices": [
-          7,
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5319,
-          "endIndex": 5385,
-          "text": "飛騨市観光プロモーション資料・三寺まいり解説"
-        },
-        "groundingChunkIndices": [
-          7,
           12
         ]
       },
       {
         "segment": {
-          "startIndex": 5545,
-          "endIndex": 5696,
-          "text": "神岡のお隣・奥飛騨温泉郷にある新穂高ロープウェイは、日本国内で唯一「2階建てゴンドラ」を運行しています"
+          "startIndex": 4895,
+          "endIndex": 5105,
+          "text": "赤外線そのものが赤く光っているわけではなく、ヒーターのガラス管に赤い着色塗装を施したり、補助ランプをつけたりして、人工的に赤く光らせています"
         },
         "groundingChunkIndices": [
           13,
+          9,
           14
         ]
       },
       {
         "segment": {
-          "startIndex": 5699,
-          "endIndex": 6061,
-          "text": "北アルプスの雄大な山岳パノラマをより多くの観光客に楽しんでもらうため、1998年（平成10年）の第2ロープウェイ全面改修の際、輸送効率を格段に高めつつ、視界を遮らない大展望空間を提供できる上下2層式の大型ゴンドラ（定員121名）が日本で初めて採用されました"
+          "startIndex": 5148,
+          "endIndex": 5274,
+          "text": "人間の目に見える可視光線の波長は約380〜780ナノメートルで、最も波長が長い光が「赤」です"
+        },
+        "groundingChunkIndices": [
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5277,
+          "endIndex": 5377,
+          "text": "赤外線はこれより長い波長（780ナノメートル〜1ミリメートル）を持ちます"
+        },
+        "groundingChunkIndices": [
+          11,
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5380,
+          "endIndex": 5458,
+          "text": "熱を伝える効率は目に見える光の有無とは関係ありません"
+        },
+        "groundingChunkIndices": [
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5486,
+          "endIndex": 5752,
+          "text": "昭和30年代に電熱技術が進歩し「全く光らずに温まるこたつ」が開発された際、当時の利用客から「本当に温まっているのか分からない」「なんだかぬくもりが物足りない」という声が上がりました"
+        },
+        "groundingChunkIndices": [
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5755,
+          "endIndex": 5974,
+          "text": "そこで電機メーカーが視覚的な温かさを演出し、電源のオン・オフを外から一目で分かるようにするために、あえて赤色に光る加工を施したという経緯があります"
+        },
+        "groundingChunkIndices": [
+          13,
+          9,
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6023,
+          "endIndex": 6284,
+          "text": "近年普及している「フラットヒーター」や「カーボンヒーター」のこたつは、技術が進んだことやインテリア性の重視、生活様式の変化から、かつてのように赤く光らないタイプが増えています"
+        },
+        "groundingChunkIndices": [
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6287,
+          "endIndex": 6452,
+          "text": "あの布団をめくった瞬間の「ぽわんと赤い空間」は、昭和から平成の家庭を包んだ暖房メーカーの心遣いのデザインでした"
+        },
+        "groundingChunkIndices": [
+          9,
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6574,
+          "endIndex": 6589,
+          "text": "理科図鑑」"
+        },
+        "groundingChunkIndices": [
+          9
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6574,
+          "endIndex": 6685,
+          "text": "理科図鑑」、工業用遠赤外線ヒーターメーカーAMK「赤外線コタツの赤色について」"
+        },
+        "groundingChunkIndices": [
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6855,
+          "endIndex": 6951,
+          "text": "木枡づくりには香りが良く反りにくい良質な「ヒノキ」が欠かせません"
         },
         "groundingChunkIndices": [
           15,
@@ -519,73 +514,43 @@
       },
       {
         "segment": {
-          "startIndex": 6103,
-          "endIndex": 6201,
-          "text": "第1・第2ロープウェイを合わせた全長は約3,200m、高低差は1,035mに達します"
+          "startIndex": 6954,
+          "endIndex": 7212,
+          "text": "大垣市は木曽山脈や東濃地方という日本屈指のヒノキの産地に近いうえ、市内各所に水路が巡る「水の都」であり、木材を水運で効率よく集めることができたため、一大産地へと発展しました"
         },
         "groundingChunkIndices": [
+          15,
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7255,
+          "endIndex": 7373,
+          "text": "大垣市は木枡の生産量において**全国シェア約80％（約8割）**を占める日本一の産地です"
+        },
+        "groundingChunkIndices": [
+          15,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7376,
+          "endIndex": 7581,
+          "text": "枡の歴史は奈良時代から約1300年続きますが、大垣で枡づくりが本格化したのは明治時代中期（1890年／明治23年）からと比較的新しい歴史を持っています"
+        },
+        "groundingChunkIndices": [
+          15,
           17,
           18
         ]
       },
       {
         "segment": {
-          "startIndex": 6204,
-          "endIndex": 6326,
-          "text": "山頂の西穂高口駅は標高2,156mに位置し、山麓の平地と比べて気温は10℃以上も低くなります"
-        },
-        "groundingChunkIndices": [
-          14,
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6329,
-          "endIndex": 6450,
-          "text": "現在のゴンドラは2020年の開業50周年に合わせてリニューアルされた通算4代目の最新型です"
-        },
-        "groundingChunkIndices": [
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6477,
-          "endIndex": 6616,
-          "text": "運行している2台のゴンドラにはそれぞれ「ばんりゅう」「ウェストン」という名前が付けられています"
-        },
-        "groundingChunkIndices": [
-          16,
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6619,
-          "endIndex": 6956,
-          "text": "これは、江戸時代に槍ヶ岳や笠ヶ岳を開山した浄土宗の僧侶「播隆上人（ばんりゅうしょうにん）」と、日本アルプスの美しさを世界に広めたイギリス人宣教師「ウォルター・ウェストン」という、飛騨山脈の歴史を拓いた2人の偉人に由来しています"
-        },
-        "groundingChunkIndices": [
-          16,
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7004,
-          "endIndex": 7410,
-          "text": "1962年（昭和37年）の計画当初、実は現在のルートではなく、岐阜県側の新穂高温泉から北アルプスの稜線（西穂山荘付近）を越えて、**「長野県の上高地（河童橋付近）まで一気に山越えで結ぶ」という前代未聞の超巨大横断ロープウェイ構想（西穂高ロープウェイ構想）**として立ち上がっていました"
-        },
-        "groundingChunkIndices": [
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7413,
-          "endIndex": 7622,
-          "text": "しかし中部山岳国立公園の自然保護や気象条件、安全面での長期調査を経て現在の千石尾根ルートへと変更され、8年もの難工事を経て1970年に開業しました"
+          "startIndex": 7669,
+          "endIndex": 7984,
+          "text": "山奥ではなく大垣が産地になったのは、岐阜・愛知を流れる揖斐川などの河川舟運に恵まれていたこと、そして日本の東西の「ほぼ真ん中」に位置していたため、完成した枡を全国へ出荷・運搬する流通拠点として最適だったからです"
         },
         "groundingChunkIndices": [
           15,
@@ -594,165 +559,32 @@
       },
       {
         "segment": {
-          "startIndex": 7657,
-          "endIndex": 7760,
-          "text": "奥飛観光開発株式会社 新穂高ロープウェイ公式沿革「ロープウェイの歴史」"
+          "startIndex": 8033,
+          "endIndex": 8129,
+          "text": "もともと枡は年貢米やお酒、穀物を量るための公的な「計量器」でした"
         },
         "groundingChunkIndices": [
-          15
+          18,
+          19
         ]
       },
       {
         "segment": {
-          "startIndex": 7767,
-          "endIndex": 7831,
-          "text": "中部山岳国立公園 新穂高ロープウェイ運行資料"
+          "startIndex": 8132,
+          "endIndex": 8531,
+          "text": "近代に入ってメートル法への移行などにより計量器としての役割を終えましたが、ヒノキの清々しい香りと「ますます繁盛（枡々）」という縁起の良さから、お祝いの乾杯酒器や節分の豆入れ、さらにはインテリア材として生まれ変わり、飛騨の地酒の枡酒など地域文化を温かく支え続けています"
         },
         "groundingChunkIndices": [
+          15,
+          18,
           16
         ]
       },
       {
         "segment": {
-          "startIndex": 8014,
-          "endIndex": 8113,
-          "text": "雪は「氷」の塊ではなく、結晶同士の間に大量の空気を抱え込んでいます"
-        },
-        "groundingChunkIndices": [
-          20,
-          21
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8116,
-          "endIndex": 8209,
-          "text": "空気は物質の中でも熱伝導率が極めて低く、熱をほとんど通しません"
-        },
-        "groundingChunkIndices": [
-          21
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8212,
-          "endIndex": 8443,
-          "text": "そのため、空気をたっぷり含んだ雪の壁は、建築素材の発泡スチロールやダウンジャケットに匹敵する「天然の強力な断熱材」として機能し、外の強烈な寒気を遮断します"
-        },
-        "groundingChunkIndices": [
-          21,
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8485,
-          "endIndex": 8628,
-          "text": "雪の種類にもよりますが、降り積もった雪の体積のうち**約90％（8〜9割以上）は空気**で占められています"
-        },
-        "groundingChunkIndices": [
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8631,
-          "endIndex": 8814,
-          "text": "外の気温が氷点下10℃〜マイナス15℃を下回る極寒であっても、雪壁を50cmほど確保したかまくらの中は0℃〜プラス数度程度で安定します"
-        },
-        "groundingChunkIndices": [
-          21,
-          23
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8817,
-          "endIndex": 9070,
-          "text": "さらに大人の人間の体は安静時でも約100W（白熱電球1個分程度）の熱を放出し続けているため、人が中に入って七輪やロウソクを1つ灯すだけで、室温は外気より10〜15℃以上も高くなります"
-        },
-        "groundingChunkIndices": [
-          21,
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9097,
-          "endIndex": 9217,
-          "text": "かまくらは「雪が中を冷やす」のではなく、「発生した熱を外へ逃がさない魔法瓶」です"
-        },
-        "groundingChunkIndices": [
-          21,
-          24
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9220,
-          "endIndex": 9529,
-          "text": "また、天井がドーム型（半球状）になっていることで、人の体温や灯火で温められた空気が天井にぶつかって下降し、狭い空間内で活発な自然対流が生まれて部屋全体が均一に温まる流体力学的な理にかなった形状になっています"
-        },
-        "groundingChunkIndices": [
-          21,
-          24
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9577,
-          "endIndex": 9742,
-          "text": "冬のレジャーの定番であるかまくらですが、もともとは約400年前から続く「水神様（水神社）を祀る厳かな伝統行事」です"
-        },
-        "groundingChunkIndices": [
-          21
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9745,
-          "endIndex": 9907,
-          "text": "積雪の多い北国において、雪は人々の生活を脅かす厄介者であると同時に、春には田畑を潤す貴重な水源でもありました"
-        },
-        "groundingChunkIndices": [
-          21
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9910,
-          "endIndex": 10108,
-          "text": "そのため、雪の中に神棚をくり抜いて火を囲み、子どもたちが道行く人に温かい甘酒やお餅を振る舞って家内安全や豊作を祈願したのが始まりです"
-        },
-        "groundingChunkIndices": [
-          21
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10272,
-          "endIndex": 10368,
-          "text": "学研「科学なぜなぜ110番：かまくらは雪で作るのに、なぜ暖かいの？」"
-        },
-        "groundingChunkIndices": [
-          20
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10375,
-          "endIndex": 10442,
-          "text": "JAL お天気情報「かまくらの科学と雪の断熱効果」"
-        },
-        "groundingChunkIndices": [
-          21
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11120,
-          "endIndex": 11379,
-          "text": "1962年の当初構想では、岐阜県の新穂高温泉から北アルプスの西穂高をひと跨ぎして、長野県の名勝・上高地の河童橋付近までを直接結ぶ「西穂高ロープウェイ構想」として計画されていました"
+          "startIndex": 8562,
+          "endIndex": 8665,
+          "text": "大垣市 枡専門メーカー「有限会社大橋量器」公式コラム「大垣の枡の歴史」"
         },
         "groundingChunkIndices": [
           15
@@ -760,31 +592,43 @@
       },
       {
         "segment": {
-          "startIndex": 11382,
-          "endIndex": 11613,
-          "text": "もし実現していれば岐阜と長野をロープウェイで直通する世界最大級のスケールになるところでしたが、国立公園の自然保護などの観点から現在のルートに変更されました"
+          "startIndex": 8562,
+          "endIndex": 8762,
+          "text": "大垣市 枡専門メーカー「有限会社大橋量器」公式コラム「大垣の枡の歴史」、無印良品 ローカルニッポン「枡の生産量日本一の地（岐阜・大垣）」"
         },
         "groundingChunkIndices": [
-          15,
-          17
+          18
         ]
       },
       {
         "segment": {
-          "startIndex": 11616,
-          "endIndex": 11721,
-          "text": "今乗っているロープウェイにも、そんな壮大なロマンが隠されていたんですね"
+          "startIndex": 9609,
+          "endIndex": 9681,
+          "text": "こたつを暖めているのは目に見えない「赤外線」です"
         },
         "groundingChunkIndices": [
-          15
+          11,
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9684,
+          "endIndex": 9993,
+          "text": "昔、光らないこたつを発売したところ、「ついているのか分からない」「暖かそうに見えない」とお客さんから不満が出たため、メーカーが赤い電球や着色ガラスを使ってわざわざ温かみのある赤い光を演出したのが始まりでした"
+        },
+        "groundingChunkIndices": [
+          13,
+          9,
+          14
         ]
       }
     ],
     "webSearchQueries": [
-      "かまくら 暖かい 理由 雪 熱伝導率 空気",
-      "三寺まいり 白いろうそく 赤いろうそく 由来 飛騨市",
-      "山之村 寒干し大根 歴史 寒暖差 糖度",
-      "新穂高ロープウェイ 2階建てゴンドラ 日本唯一 歴史"
+      "あぶらえ 飛騨 エゴマ 灯明 歴史",
+      "朴葉味噌 朴葉 燃えない 理由 飛騨",
+      "こたつ 赤い光 なぜ 目に見えない 赤外線",
+      "大垣 木枡 なぜ 枡 シェア 理由"
     ]
   }
 }
