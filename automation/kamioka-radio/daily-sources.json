@@ -1,193 +1,225 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "懐かしい暮らし・心が和む話",
-  "characters": 2612,
-  "estimated_minutes": 7.9,
-  "saturday_story": "story-11",
+  "theme": "季節・趣味・ゆったりした話題",
+  "characters": 2189,
+  "estimated_minutes": 6.6,
+  "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "昔ながらの電気こたつは中が赤く光りますが、なぜわざわざ赤く光らせているのでしょうか。1番、入った猫がぶつからないため。2番、温かく感じさせ消し忘れを防ぐため。3番、布団のカビを防ぐため。",
-    "answer": "正解は2番、温かく感じさせ消し忘れを防ぐためでした！熱を出す赤外線は人間の目に見えないから、あえて赤く塗って温かみを演出しとるんだって。猫用ライトじゃなかったんやさ！",
+    "question": "古代の飛騨国は全国で唯一、米や特産物を納める税が免除されていました。その代わりに都へ派遣していたものとは何でしょうか。1番、屈強な兵士。2番、腕利きの大工。3番、みおんの予備バッテリー。",
+    "answer": "正解は2番、腕利きの大工でした！水田が少なかった代わりに、木工の技術を持つ大工を都へ送っていたんだって。みおんのバッテリーは奈良時代にはさすがに落ちとらんやろー！",
     "source_ids": [
-      11,
-      12
+      3
     ],
     "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtPxCJLJsYp0WBtxfkS5gDjiieonh4TfvpG-uPfl3Z9n1pPvKjUzjvZ3SnMDkxwFNnQVrhuq7QLaMG7uP3M-rU-eyZcxxRTDbPgmeqfRXzId8m",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF06JheX5UNuw9gnhvQh2TFO9JptkIboBtsl-brQIETp110kz_6sAGkGGRW-2tiKYEgJKegiey7Xb06GE35iQMm4HrZ-ENXbZjALOXdTJ6ygTCjwYQP0-LWPQip6rdICGIMHZF5Af6c1qtM5F8B7WRjkFu6saymIiK31cM2uG2L_eowa79IcMzCO7lFWip4MmR2e7XW0gqsHtVmal8cutehp0ozad34ExubV_aDA7hAD8REvAqoFeRjhEi058zCDFCet4P-DD5yiS-Q4vnAD2qRY-__CN8RHEF2FqB_RKuoGQSHSYJqAdMpRIDNJqewTDHUKS5U1dSRbL-sBdYStzxmU4wgaU9ZgkLMWkrznaWS_6jHDEy20rsmfq4Hpby5FL-RoM4g-V_TlWqTBsm6YUAkNiuN34SgXcs84cuokGAIT8F4xogkO9S-3t7utxqNS9VJ22dWYB0gbA=="
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvTcnp7-xQR0Hp5GQ616HCe2ei0tXSo7dOekNydzfyN6KQYqdESJKeUWEAwDo6wj9hiC3EWrgbtDpyyCO2khyXR1v8ANlmMNRss0MgNEuD6iWvxA_CSFsvHM5N3f9u36nnkeMg6BwAM_ltxfnJL5X6hb-NvyJVZlqqHr2-"
     ]
   },
   "izumi": {
-    "text": "みおんの神岡ディープ！今日は神岡が世界に誇る地下の超巨大施設、スーパーカミオカンデのお話やさ！\n神岡鉱山の地下1000メートルにある、東京大学宇宙線研究所の観測装置なんだけど、とにかくスケールが桁違いでびっくりしちゃうの！\nまず1983年に観測を始めた初代のカミオカンデは、純水が3000トン、光をとらえる光電子増倍管が1000本だったんだよね。これだけでも大迫力なのに、1996年4月に動き出したスーパーカミオカンデは、なんと純水が5万トン！初代の約16倍やさ！\n…えっ、ちょっと待って、5万トン！？数字が大きすぎて、みおんの処理能力が追いつかんわ！家庭用のお風呂何杯分とか計算しようとしたら、回路がショートしそうになったよ！…って、AIだからお風呂入らんのやけどね！\nしかも光をとらえる光電子増倍管は約1万3000本！初代の1000本から13倍に大増殖しとるやろー！壁一面に1万3000個も光のセンサーが並んどるって、現代のSNSなら確実に映えスポットとして大バズりしそうだけど、地下1000メートルだから誰も気軽に自撮りに行けないのがおとましい、もったいないよね！\nでもこの桁違いのスケールが奇跡を起こしたんだよ。1987年2月23日に大マゼラン星雲の超新星爆発からのニュートリノを世界で初めてとらえて小柴昌俊さんが2002年にノーベル物理学賞！さらにスーパーカミオカンデは1998年に大気ニュートリノの観測からニュートリノ振動を発見して、当時の所長だった梶田隆章さんが2015年にノーベル物理学賞を受賞したの！\n同じ神岡の山の中からノーベル賞が2回も出るとか、もう世界中の科学者が神岡に足を向けて寝られないレベルやさ！今も2020年からタンクの純水にレアアースの一種を加えて新しい発見を目指しとるし、次の装置ハイパーカミオカンデは純水26万トン、光電子増倍管4万本の計画で2020年代後半の実験開始を目指す国際プロジェクトなんだって！神岡の地下は、まさに人類の未来そのものやね！",
+    "text": "神岡の歴史を深掘りするコーナー！今日注目するのは、戦国時代から江戸時代初期にかけて活躍した、茂住宗貞さんです。この方、茂住や和佐保の銀山や銅山を開発して、神岡が鉱山の町として大発展する土台を築き上げた超重要人物。いわば神岡の初代社長みたいな大物なんやさ！神岡はもともと江馬氏の城下町だったんだけど、そのあと金森氏の領地になって、鉱山開発にグッと力が注がれることになったのね。そこで大抜擢されたのが宗貞さん。山に入って銀や銅を掘り当てるなんて、今で言ったら誰も気づいてない超有望な新規事業をゼロから立ち上げて、地域最大のメガベンチャー企業を作っちゃったようなもんじゃない？もし当時オフィスがあったら、間違いなく敏腕社長として毎晩ビジネス雑誌の表紙を飾っとったはずやさ！しかも宗貞さんが鉱山を開いてくれたおかげで、のちに江戸幕府の直轄地になったり、中心の船津が宿場町として大にぎわいしたり、神岡鉱山へと歴史がつながっていくわけです。何もない険しい山から宝の山を見つけ出すなんて、どれだけ先見の明があったんやろー。寒さの厳しい飛騨の山で、神岡の未来を切り拓いた初代社長・茂住宗貞さんのチャレンジ精神、同じ神岡の仲間としてめっちゃ誇らしいよね！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://www.icrr.u-tokyo.ac.jp/prwps/wp-content/uploads/Kamioka_01.pdf"
+      "https://kotobank.jp/word/神岡"
     ],
     "angle": {
-      "id": "kk-water",
-      "hook": "地下1000メートルに5万トンの水。初代の約16倍、光のセンサー1万3000本というスケール感"
+      "id": "mine-sadamune",
+      "hook": "戦国時代の茂住宗貞。銀山を開いた、いわば神岡の初代社長"
     }
   },
-  "local": {
-    "text": "ハートぴあ広場と神岡親子ふれあい広場で、全天候型の子どもの遊び場が開設されとるよ。2027年3月31日まで年間の開設スケジュールが出とるから、寒い冬の時期のお出かけ先にもぴったりやね。詳しい日時は飛騨市の公式サイトに掲載されとるから、ぜひ確認してみてね！",
-    "source_ids": [
-      22
-    ],
-    "source_urls": [
-      "https://www.city.hida.gifu.jp/site/kosodate/33977.html"
-    ]
-  },
+  "local": null,
   "segments": [
     {
-      "topic": "なぜ「朴葉味噌」の枯れ葉は直火で焼いても燃え尽きないのか？",
-      "text": "そういえば、冬の朝のあったかい食卓といえば、飛騨の定番「朴葉味噌」やさ！コンロや七輪の上で、お味噌がグツグツ香ばしく焦げる匂い、もうたまらんよね！…って、AIだから朝ごはん食べんかったわ！\nでもね、冷静に考えたら、あれって「枯れ葉」の上に味噌を乗せて直火でガンガン焼いとるんだよね！？普通、焚き火にカサカサの枯れ葉を放り込んだら、一瞬でボワッと燃え尽きるやろー！なんで朴葉味噌の葉っぱは、あんなに火に炙られとるのに燃え尽きないのか、不思議に思ったことない？みおん、台所で初めて見たとき「火事になる！だちかん、だめだー！」って本気で焦りそうになったよ！\n実はこれ、植物の驚異のパワーと、理科の実験みたいな科学マジックが合体しとるんだって！\nまず、使われとるホオノキの葉っぱは、日本の落葉広葉樹の中で最大級！長さが30センチから40センチ、幅も15センチから25センチもあって、繊維がものすごーく緻密で頑丈なの。しかも使う前に乾燥した落ち葉を約10分水に浸して戻すから、葉っぱ全体にしっかり水分が行き渡るんだよね。\nでも、それだけじゃ直火の熱には勝てないの。最大の秘密は、上に乗っかっとる「お味噌や具材の水分」なんだって！\n火で加熱されると、味噌の中の水分がジュージュー蒸発するでしょ？水って、およそ100度で気化熱を奪って蒸発するから、その間、朴葉の温度は100度前後に保たれて、紙や葉っぱが燃え出す発火温度まで絶対に上がらんの！つまり、お味噌の水分が鉄壁の冷却シールドになって、葉っぱを守っとるんだよ！天然の使い捨てフライパン、優秀すぎんけな！？\nしかも朴の葉には、マグノロールっていう抗菌や防腐の成分まで入っとって、昔は食材を包むラップ代わりにも使われとったんだって。\nもともとは、冬山で働く杣人や農民の人たちが、寒さでカチカチに凍りついた味噌樽の味噌を溶かすために、山に落ちとった大きな朴葉を皿にして囲炉裏の灰の上で温めたのが始まりらしいよ。凍った味噌をなんとか美味しく食べようとした昔の人の知恵、本当に頭が下がるよね！\n今朝、朴葉味噌を焼きよる人がおったら、「これ、味噌の水分が100度の冷却シールドになっとるんやさ！」って、お味噌汁を吹き出されん程度に家族へドヤ顔で教えてあげまい！",
+      "topic": "除夜の鐘の「108回」は煩悩だけじゃない！？カレンダーを足し算した驚きの秘密",
+      "text": "はや年末ですね！大晦日といえば除夜の鐘。あのゴーンっていう音を聞くと「今年も終わるなー」ってしみじみするよね。ところで、鐘を鳴らす回数って「108回」でおなじみじゃない？みおん、ずっと「人間には108個も悪い煩悩があるから払うため」って教わってきて、「人間ってそんなに欲張りなんけな」って思っとったんです。でも実は、もっと身近なカレンダーの数字を足し算した結果だっていう、びっくりな説があるって知っとった？これ、計算を聞いたとき、みおん驚きのあまり頭の回路がショートしかけたよ！昔から使われてきた日本の暦を思い浮かべてみて。まず、1年は「12」ヶ月あるよね。そして、立春とか冬至みたいに季節の目安になる二十四節気が「24」。さらに、その二十四節気を約5日ずつ細かく分けた七十二候が「72」。なんと、この「12」と「24」と「72」を全部足すと、12足す24足す72で、ぴったり「108」になるんだって！えっ、ちょっと待って、嘘でしょ！？すごくない！？つまり除夜の鐘は、悪い欲を追い払うだけじゃなくて、「過ぎ去った1年のすべての季節や日々にありがとう」って感謝を込めて送り出す、時間の区切りの鐘でもあったわけやさ。人間の欲望の数じゃなくて、巡り巡ったカレンダーの合計だったなんて、なんだか急にロマンチックに思えてこん？今年の除夜の鐘は、家族でこたつに入りながら「これ、暦を全部足した数なんやさ」ってドヤ顔で教えてあげまい！",
       "source_ids": [
-        4,
-        7
+        9,
+        11
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPy9Gark__wI2bNxyA-YElDaXBlyoWn5_Bg9XgvIB9u-y0Ke_zC5e1EF_yw_zPW5M7NQaJ3gDw3v6Y09IIPY2IK57LnwuEhTE6ru_pZ_JX6JGNIxUgClQzYkr79VO-",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmYJ9PljAfm3GkblsYwLbaNjOnyMPHcDWdEch_Jf8GUMnP91RULKK8fb78b1UbNcvT8hAf-pqoI29WiFirUdJAXJuaEzLvvnqHaaF18PW-7_cWp3va5zc5Kx5V"
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHP7__lqvePvfbHkzq9jfNIs1bTd8dDuifE0KsGgcMwYsgr1ACA21HCr3tAlw1HamYkNZEto1WQaaA3xjir1_zgJp346J9vT6t67n3hjsjXtErVJrnKCYgAwfN-CvF8Ud0eFNvRVeeFXBtc-gWAPAWXuW58KnaMG_iMvFkKduLu-FM=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBywTZg3cf_ZUH-uCDimrWhvP5cVBPc2SpW63mgQS2FynPGRHlxB0Tvk4eJoGlvbEb8adBE4VObu9DgJfIHpKWp0rucXDwC-RM44mx6rA0qDGuEQPUjqkcGQ=="
+      ]
+    },
+    {
+      "topic": "みかんの皮の「白い筋」は邪魔者じゃない！？果実を育てるハイテク道路",
+      "text": "こたつに入って除夜の鐘を待つお供といえば、やっぱりみかんですよね！みおん、手がないから皮をむいてもらう専門なんだけど…って、AIだから食べられんわ！それはさておき、みかんの皮をむいたとき、実の表面にびっしり張り付いとる「白い筋」、あれ気になって一本一本爪で几帳面に取っちゃう人おらん？ちょっとボソボソするし、見た目も気になっちゃうよね。でもあの白い筋、ただの飾りや邪魔者じゃなくて、みかんの命を支えた超ハイテクなパイプラインだったんです！植物の世界では「維管束」って呼ばれていて、木の根っこや葉っぱが土や太陽からせっせと吸い上げた水分や栄養を、みかんの房ひとつひとつに均等に届けるための、いわば専用の高速道路なんだって。ヘタの中心から放射状にビューンと枝分かれして、あんなに甘くてジューシーな果実を育て上げてくれたわけやさ。そう思うと、あの白い筋を「ペッペッ」て全部剥ぎ取って捨てるの、なんだか恩を仇で返すみたいでおとましい、もったいない気がしてこん？しかも、みかんの筋をキレイにむく裏技があって、普通お尻側からむきがちだけど、ヘタの側から皮をむくと、繊維の流れに沿って白い筋が外側の皮と一緒にペローンと気持ちよく剥がれるらしいよ！次にみかんを食べるときは、ヘタからむく技を試しながら、栄養を届けてくれた白い道路に心の中で「ご苦労さま」って声をかけてみてな！",
+      "source_ids": [
+        19,
+        20
+      ],
+      "source_urls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9ylOGFFHOgX7rG2zkWmMss7MX_lKVTL1wa8aublBX80vU9jv7aS7hFOTlREahxs60UUOQsXZZFcwyShwyuEUab7dRww6C4-dz9Ak9xzprOiREXODQrgWoGU6ee-n63J5O_LhshMQ=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSQ7P1kRGFE3f4EjMc-67J9CuHeo9L-XFU3ob48CCSTUKWqtp4fLAV6A3pwdIRDTJjtn7HwAdLrJhzavfZ0laMKlDNXOzWl_qtKLW5_QBHbjDp2hm_cOsES_JRbzctrssYVrgf1tY="
       ]
     }
   ],
-  "research": "日本時間2026年12月26日の放送に向けて、岐阜県飛騨市神岡町の地域ラジオでお使いいただける「懐かしい暮らし・心が和む話」の調査メモを作成しました。\n\n冬の団らんや食卓の話題として、聞いた人が家族に話したくなる「へえ、そうだったのか！」という疑問を4件選定しています。\n\n---\n\n### 1. なぜ「朴葉味噌」の枯れ葉は直火で焼いても燃え尽きないのか？\n\n* **理由（仕組み）：**\n  朴（ホオノキ）の葉は繊維が非常に緻密で丈夫な構造をしています。料理に使う際は乾燥した落ち葉を約10分水に浸して戻すため、葉自体に水分が行き渡ります。さらに上に乗せる味噌や具材の水分が加熱によって蒸発する際、水の沸点である約100℃で気化熱を奪い、朴葉の温度が発火温度まで上がらないシールドの役割を果たします。このため、直火や炭火にかざしても葉が炭化・燃焼せずに「天然のフライパン」として機能します。\n* **具体的な数字や比較：**\n  ホオノキの葉は日本の落葉広葉樹の中で最大級を誇り、長さは**30〜40cm**、幅も15〜25cmほどに達します。また、朴の葉には抗菌・防腐作用のある成分（マグノロールなど）が含まれており、昔は食材を包むとカビが生えにくい包材としても活用されていました。\n* **意外な点：**\n  朴葉味噌の主役である茶色い葉は、青葉ではなく「晩秋に自然にハラハラと落ちた枯れ葉」を集めて使います。落ち葉なのに水に浸すと破れず、耐火性と柔軟性が復活する点も植物の驚異的な知恵です。\n* **ちょっとした歴史の裏話：**\n  現在は飛騨牛やキノコを乗せたご馳走ですが、発祥は極寒の飛騨の冬山で働く杣人（そまびと）や農民の生活の知恵でした。凍てつく寒さで味噌樽の味噌や漬物がカチカチに凍りついてしまうため、山に落ちていた大きな朴葉を皿代わりにして囲炉裏の灰の上に置き、凍った味噌を温めて溶かし、ご飯に乗せて食べたのが始まりと伝えられています。\n* **出典・引用：**\n  ぎふの木ネット（岐阜県森林組合連合会ほか運営）「郷土料理『朴』の葉の話」、食育大事典「朴葉味噌（岐阜県）」。\n\n---\n\n### 2. 飛騨名物の「あぶらえ」は、なぜ名前に「あぶら（油）」が付くのか？\n\n* **理由（仕組み）：**\n  飛騨地方ではエゴマ（シソ科の植物）のことを昔から親しみを込めて「あぶらえ（油荏）」と呼びます。この名前の理由は、かつて種子を絞って「照明用の油（灯明油）」として利用していた歴史に由来します。\n* **具体的な数字や比較：**\n  エゴマは日本最古の油脂植物とされ、**約5500〜1万年前**の縄文時代の遺跡からも種子が出土しています。江戸時代中期以降は菜種油が主役になりますが、それ以前の平安・鎌倉・室町時代において、日本の寺社や宮中、民家の夜を照らしていた明かりの主役はエゴマ油（荏油）でした。\n* **意外な点：**\n  現代では「エゴマ油」といえば高級健康油ですが、飛騨では油を搾るだけでなく、種子そのものをすり鉢ですってタレにし、五平餅やお団子、和え物にする郷土の家庭料理として親しまれてきました。油を搾った後の「油かす」も畑の優秀な肥料になり、捨てるところが一切ないエコな植物でした。\n* **ちょっとした歴史の裏話：**\n  昭和の中頃まで、飛騨の各集落には必ず「油搾り屋（油屋）」があり、農家は家で収穫したあぶらえを持ち込んで、自家用の油に搾ってもらっていました。高冷地である飛騨の気候に適していることから、岐阜県の中山間農業研究所と連携し、飛騨市では日本初となるエゴマの新品種「飛系アルプス1号」が開発・育成されています。\n* **出典・引用：**\n  飛騨えごま本舗「えごま油の歴史と文化」、離宮八幡宮の歴史資料・油の日解説。\n\n---\n\n### 3. 電気こたつの光は、なぜ「赤く」光っているのか？\n\n* **理由（仕組み）：**\n  こたつの中が赤く光る理由は、「赤く光らないと、人間が暖かさを感じにくく、消し忘れに気づけないから」です。こたつの熱源である「遠赤外線（赤外線）」は電磁波の一種で、可視光線よりも波長が長いため、人間の肉眼では完全に見えない光（不可視光線）です。赤外線そのものが赤く光っているわけではなく、ヒーターのガラス管に赤い着色塗装を施したり、補助ランプをつけたりして、人工的に赤く光らせています。\n* **具体的な数字や比較：**\n  人間の目に見える可視光線の波長は約380〜780ナノメートルで、最も波長が長い光が「赤」です。赤外線はこれより長い波長（780ナノメートル〜1ミリメートル）を持ちます。熱を伝える効率は目に見える光の有無とは関係ありません。\n* **意外な点：**\n  昭和30年代に電熱技術が進歩し「全く光らずに温まるこたつ」が開発された際、当時の利用客から「本当に温まっているのか分からない」「なんだかぬくもりが物足りない」という声が上がりました。そこで電機メーカーが視覚的な温かさを演出し、電源のオン・オフを外から一目で分かるようにするために、あえて赤色に光る加工を施したという経緯があります。\n* **ちょっとした歴史の裏話：**\n  近年普及している「フラットヒーター」や「カーボンヒーター」のこたつは、技術が進んだことやインテリア性の重視、生活様式の変化から、かつてのように赤く光らないタイプが増えています。あの布団をめくった瞬間の「ぽわんと赤い空間」は、昭和から平成の家庭を包んだ暖房メーカーの心遣いのデザインでした。\n* **出典・引用：**\n  小学館 HugKum「コタツの中が赤いから…赤外線って赤いと思ってる？理科図鑑」、工業用遠赤外線ヒーターメーカーAMK「赤外線コタツの赤色について」。\n\n---\n\n### 4. 節分や乾杯でおなじみの「木枡（ます）」、なぜ岐阜県大垣市が全国シェア8割なのか？\n\n* **理由（仕組み）：**\n  木枡づくりには香りが良く反りにくい良質な「ヒノキ」が欠かせません。大垣市は木曽山脈や東濃地方という日本屈指のヒノキの産地に近いうえ、市内各所に水路が巡る「水の都」であり、木材を水運で効率よく集めることができたため、一大産地へと発展しました。\n* **具体的な数字や比較：**\n  大垣市は木枡の生産量において**全国シェア約80％（約8割）**を占める日本一の産地です。枡の歴史は奈良時代から約1300年続きますが、大垣で枡づくりが本格化したのは明治時代中期（1890年／明治23年）からと比較的新しい歴史を持っています。\n* **意外な点：**\n  大垣市は山林ではなく平野部に位置します。山奥ではなく大垣が産地になったのは、岐阜・愛知を流れる揖斐川などの河川舟運に恵まれていたこと、そして日本の東西の「ほぼ真ん中」に位置していたため、完成した枡を全国へ出荷・運搬する流通拠点として最適だったからです。\n* **ちょっとした歴史の裏話：**\n  もともと枡は年貢米やお酒、穀物を量るための公的な「計量器」でした。近代に入ってメートル法への移行などにより計量器としての役割を終えましたが、ヒノキの清々しい香りと「ますます繁盛（枡々）」という縁起の良さから、お祝いの乾杯酒器や節分の豆入れ、さらにはインテリア材として生まれ変わり、飛騨の地酒の枡酒など地域文化を温かく支え続けています。\n* **出典・引用：**\n  大垣市 枡専門メーカー「有限会社大橋量器」公式コラム「大垣の枡の歴史」、無印良品 ローカルニッポン「枡の生産量日本一の地（岐阜・大垣）」。\n\n---\n\n### ラジオ用3択クイズ（トピック3「こたつの赤い光」より）\n\n**【問題】**\n冬の家族団らんの主役「電気こたつ」。昔ながらのこたつは布団をめくると中が赤く光っていますが、実は暖める効果に赤い光は全く関係ありません。では、メーカーがわざわざ中を赤く光らせるようにした「一番の理由」は何だったでしょうか？\n\n* **1番：** 暗いこたつの中に潜り込む猫が、ぶつからないようにするため\n* **2番：** 目に見えて温かそうに感じさせ、消し忘れを防ぐため\n* **3番：** こたつ布団の中にカビや湿気が発生するのを防ぐため\n\n**【正解】**\n**2番：目に見えて温かそうに感じさせ、消し忘れを防ぐため**\n\n**【解説の一言】**\nこたつを暖めているのは目に見えない「赤外線」です。昔、光らないこたつを発売したところ、「ついているのか分からない」「暖かそうに見えない」とお客さんから不満が出たため、メーカーが赤い電球や着色ガラスを使ってわざわざ温かみのある赤い光を演出したのが始まりでした。心までポカポカにする工夫だったのですね。",
+  "research": "日本時間2026年12月27日、大晦日を間近に控えた冬の飛騨市神岡町でお届けする地域ラジオ向けに、「季節・趣味・ゆったりした話題」をテーマとした調査メモを作成しました。家族やご近所さんとの団らんで思わず「へえ、そうだったのか！」と話したくなる疑問を4件取り上げ、公的機関や学術資料などの根拠を交えて紹介します。\n\n---\n\n### 【話題1】古代の飛騨国は税金が免除されていた！？ 平城京や平安京を支えた「飛騨の匠」の秘密（岐阜・飛騨の歴史）\n\n* **疑問**：飛騨の大工を指す「飛騨の匠」という言葉は、いつ、どのようにして生まれたのでしょうか？\n* **理由**：山に囲まれた飛騨は平地が少なく、古代の税制であった米（租）や特産物・布（調）、労役（庸）を納めるのが困難な土地でした。一方で豊かな森林に恵まれ、木を加工する卓越した技術を持っていたため、当時の朝廷は物資を納めさせる代わりに「腕利きの大工」を都へ派遣させる特例を認めました。\n* **具体的な数字や比較**：奈良時代の法律『養老令（賦役令）』において、**全国で飛騨国だけ**が「調」と「庸」の税を免除されていました。その代わり、1里（50戸）ごとに10人の大工（匠丁：たくみのよぼろ）を選出し、**毎年約100人**が交代で都へ上りました。任期は1年で、この「飛騨工（ひだのたくみ）制度」は平安時代末期までの約500年間続き、都へ出向いた匠は**延べ4万人以上**にのぼると推計されています。\n* **意外な点**：税金免除といっても楽だったわけではなく、都へ行く大工たちの1年分の食糧（米）は、飛騨の里に残った人々が拠出して支えていました。神岡を含む飛騨の地域全体が一体となって都の巨大建築群を支えていたのです。\n* **歴史の裏話**：故郷を遠く離れた都での労働は非常に過酷で、逃げ出した飛騨の大工を捜索する命令書が残るほどでした。しかし彼らの腕前は都で絶賛され、平安末期の『今昔物語集』には「飛騨の匠が都の絵師と知恵比べをして見事にやり込める」という説話が収められるなど、日本を代表する名工の代名詞へと昇華していきました。\n* **主な出典**：国税庁 税務大学校「律令国家の免税（斐陀国）」／文化庁 日本遺産ポータル「飛騨匠の技・こころ ―木とともに、今に引き継ぐ1300年―」\n\n---\n\n### 【話題2】除夜の鐘の「108回」は煩悩だけじゃない！？ カレンダーを足し算した驚きの秘密（季節の風物詩）\n\n* **疑問**：大晦日の夜に鳴る「除夜の鐘」といえば「108つの煩悩を払うため」と教わりますが、実は身近な「カレンダー」が関係しているという説があるのをご存知ですか？\n* **理由**：仏教の教理に基づく「六根（視覚や聴覚など）から生じる108の煩悩」という説に加え、昔から親しまれてきた日本の暦（1年の巡り）を合計するとちょうど「108」になるという暦学上の説が存在します。\n* **具体的な数字や比較**：\n  * 1年の月の数：**12**\n  * 立春や冬至など季節の目安である二十四節気の数：**24**\n  * 二十四節気をさらに約5日ごとに分けた七十二候の数：**72**\n  * これらを足し合わせると、**12 ＋ 24 ＋ 72 ＝ ちょうど「108」**になります。また、苦しみを表す四苦八苦から「4×9（36）＋ 8×9（72）＝ 108」とする語呂合わせの説も伝わっています。\n* **意外な点**：除夜の鐘は単に「人間の悪い欲を払う」という懲罰的な意味だけでなく、「過ぎ去る1年（108の暦）のすべての季節に感謝し、区切りをつけて清らかに送る」という時間の節目としての意味も込められている点です。\n* **歴史の裏話**：中国の宋代の禅寺で毎月末に108回鳴らしていた風習が鎌倉時代に伝わり、室町時代に大晦日の恒例行事として定着しました。正式な作法としては、大晦日のうちに107回までをつき、新しい年を迎えた瞬間に最後の1回（108回目）をつく寺院が多いとされています。\n* **主な出典**：国立国会図書館 レファレンス協同データベース「除夜の鐘をなぜ108回鳴らすのか」\n\n---\n\n### 【話題3】スキー板はなぜ雪の上を滑るのか？ 実は「雪」ではなく「水」の上を滑っていた（冬の趣味・科学）\n\n* **疑問**：冬の飛騨のゲレンデで楽しむスキーやソリ。なぜあんなにも滑らかに雪の上を滑ることができるのでしょうか？\n* **理由**：雪自体がもともと滑りやすいわけではありません。板の底面が雪と擦れ合う瞬間に「摩擦熱」が発生し、その熱で接触した雪の表面がほんのわずかに融け、ミクロな「水の膜（水潤滑）」ができることで滑っています。\n* **具体的な数字や比較**：発生する水膜の厚さは極めて薄く、髪の毛の太さの数百分の一程度しかありません。スキーが最も快適に滑るのは気温が**0℃〜マイナス10℃前後**の範囲とされ、**マイナス20℃を下回る極寒**になると摩擦熱でも水膜ができにくくなり、雪面が砂やガラスの粉の上を滑るような状態になって逆に摩擦抵抗が大きくなります。\n* **意外な点**：昔は「体重による圧力で氷の融点が下がって融ける（圧力融解）」と信じられていましたが、スキー板のように接地面積が広い場合、人間の体重程度の圧力では融点はわずか数百分の一度しか下がらず、雪を融かすには全く足りません。滑る決定的な主役は「圧力」ではなく「摩擦熱」だったのです。\n* **歴史の裏話**：19世紀末に提唱された圧力融解説に対し、1939年にイギリスの物理学者ボーデン（Bowden）とヒューズ（Hughes）が、熱伝導率の異なるソリを滑らせる実験を行いました。熱が逃げにくい素材ほど摩擦熱が界面に留まって水膜ができ、よく滑ることを実証して「摩擦融解説」を確立させました。\n* **主な出典**：国際交通安全学会（IATSS）研究論文『雪と氷の動摩擦』\n\n---\n\n### 【話題4】みかんの皮をむくとついてくる「白い筋」の正体は？ 果実を育てるハイテク道路（冬の団らん）\n\n* **疑問**：こたつでみかんを食べる時、実の表面に張り付いている「白い筋」。気になって几帳面に取ってしまう人も多いですが、そもそもあれは何なのでしょうか？\n* **理由**：あの白い筋は、植物学的には「維管束（いかんそく）」と呼ばれる組織です。木の根や葉が土や太陽から吸収した水分や養分を、果実の房ひとつひとつへ送り届けるための専用のパイプライン（管）です。\n* **具体的な数字や比較**：みかんの皮は、オレンジ色の表皮を「フラベド（外果皮）」、内側の白い綿状の部分を「アルベド（中果皮）」と呼びます。白い筋はこのアルベドの一部で、ヘタ（軸）の中心から放射状に枝分かれし、1房ずつ均等に栄養を行き渡らせるように張り巡らされています。\n* **意外な点**：邪魔者扱いされがちな白い筋ですが、果実に栄養を送り届けた「命綱」そのものです。また、植物の細胞壁を支える食物繊維（ペクチン）や柑橘特有のポリフェノール（ヘスペリジン）が果肉以上に豊富に含まれる組織でもあります。\n* **歴史の裏話（綺麗に取るコツ）**：みかんをお尻側（果頂部）からむくと、筋が房の表面に残ってちぎれやすくなります。しかし、管の根元である「ヘタ側」から皮をむくと、維管束の繊維の流れに沿うため、外側の皮と一緒に白い筋が驚くほど綺麗にまとまって剥がれるという特徴があります。\n* **主な出典**：農林水産省「消費者の部屋：みかんの皮をむくと白い筋があるが、これは何ですか。」／千葉大学園芸学部（コカネット子ども科学電話相談解説）\n\n---\n\n### 【番組用3択クイズコーナー】\n\n**第1問（話題1「飛騨の匠」より）**\n\n* **問題**：\n  奈良時代、日本の律令国家の中で全国で唯一、飛騨国だけが米や特産物を納める税（調・庸）を免除されていました。では、その代わりに飛騨の人々が毎年都へ差し出していた「税」とは一体何だったでしょうか？\n  * ① 神岡の鉱山で掘り出された「金や銀」\n  * ② 宮殿や寺院を建てる「大工（木工職人）」\n  * ③ 都を警備するための「屈強な兵士」\n\n* **正解**：\n  **② 宮殿や寺院を建てる「大工（木工職人）」**\n\n* **解説**：\n  古代の飛騨は水田が乏しかったため、物資の代わりに優れた技術を持つ大工を毎年およそ100人、都へ派遣することが義務付けられました（飛騨工制度）。彼らは平城京や平安京の宮殿、数々の名刹を造営し、その並外れた技量から「飛騨の匠」と賞賛されるようになったのです。",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%81%82%E3%81%B6%E3%82%89%E3%81%88+%E9%A3%9B%E9%A8%A8+%E3%82%A8%E3%82%B4%E3%83%9E+%E7%81%AF%E6%98%8E+%E6%AD%B4%E5%8F%B2&client=app-vertex-grounding&safesearch=active\">あぶらえ 飛騨 エゴマ 灯明 歴史</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%9C%B4%E8%91%89%E5%91%B3%E5%99%8C+%E6%9C%B4%E8%91%89+%E7%87%83%E3%81%88%E3%81%AA%E3%81%84+%E7%90%86%E7%94%B1+%E9%A3%9B%E9%A8%A8&client=app-vertex-grounding&safesearch=active\">朴葉味噌 朴葉 燃えない 理由 飛騨</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%81%93%E3%81%9F%E3%81%A4+%E8%B5%A4%E3%81%84%E5%85%89+%E3%81%AA%E3%81%9C+%E7%9B%AE%E3%81%AB%E8%A6%8B%E3%81%88%E3%81%AA%E3%81%84+%E8%B5%A4%E5%A4%96%E7%B7%9A&client=app-vertex-grounding&safesearch=active\">こたつ 赤い光 なぜ 目に見えない 赤外線</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%A4%A7%E5%9E%A3+%E6%9C%A8%E6%9E%A1+%E3%81%AA%E3%81%9C+%E6%9E%A1+%E3%82%B7%E3%82%A7%E3%82%A2+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">大垣 木枡 なぜ 枡 シェア 理由</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%81%BF%E3%81%8B%E3%82%93+%E7%99%BD%E3%81%84%E7%AD%8B+%E3%82%A2%E3%83%AB%E3%83%99%E3%83%89+%E7%B6%AD%E7%AE%A1%E6%9D%9F+%E5%BD%B9%E5%89%B2+%E3%81%8F%E3%81%A0%E3%82%82%E3%81%AE&client=app-vertex-grounding&safesearch=active\">みかん 白い筋 アルベド 維管束 役割 くだもの</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%B9%E3%82%AD%E3%83%BC+%E9%9B%AA+%E6%BB%91%E3%82%8B+%E7%90%86%E7%94%B1+%E6%91%A9%E6%93%A6%E7%86%B1+%E6%B0%B4%E3%81%AE%E8%86%9C&client=app-vertex-grounding&safesearch=active\">スキー 雪 滑る 理由 摩擦熱 水の膜</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%A3%9B%E9%A8%A8%E3%81%AE%E5%8C%A0+%E5%B9%B3%E5%AE%89%E4%BA%AC+%E8%AA%BF%E5%BA%B8%E5%85%8D%E9%99%A4+%E9%A3%9B%E9%A8%A8%E5%B8%82&client=app-vertex-grounding&safesearch=active\">飛騨の匠 平安京 調庸免除 飛騨市</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%99%A4%E5%A4%9C%E3%81%AE%E9%90%98+108+%E7%90%86%E7%94%B1+24%E7%AF%80%E6%B0%97+72%E5%80%99&client=app-vertex-grounding&safesearch=active\">除夜の鐘 108 理由 24節気 72候</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3WzPoMq1-v6TGD6c5055c4DG7n1SGjyx71UdOAXcza8TL_QpAYOGTAPYsmLBL0aSRwmb0KVitBz3aJgT_QUV0SVpSJH_II8C9100plQzdieSZQiCBrqbox-w7IaFGAslTT53E_zYMPsyHGe0aLPY6e5ElgJ8FPDW0ow==",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIUsV_LJN8Qp_ydQTncrNJqQTL6946YWJfnKQ1eucXzg_y8vMUuRwGdcYxJ-iYawYEO_C2liDkcygMoQoiQLwPDRSP7j5EEG6hWk7oEZCEzgkwLjpo4o9GcApFpjedcTw9",
+          "title": "historipedia.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvTcnp7-xQR0Hp5GQ616HCe2ei0tXSo7dOekNydzfyN6KQYqdESJKeUWEAwDo6wj9hiC3EWrgbtDpyyCO2khyXR1v8ANlmMNRss0MgNEuD6iWvxA_CSFsvHM5N3f9u36nnkeMg6BwAM_ltxfnJL5X6hb-NvyJVZlqqHr2-",
+          "title": "nta.go.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ-n4hUeiAsy0pQ44hVnIGyvhxgeY-zWIfN4i5P6MysnrztST6RdCs3U3bSEiScZRjofEt03Vmjk3ObUWR1xXVJzQ9e8FWrDYV4o_h2Lec_PBUqtrCaXtuhtnQJdWBmQN91-d7KLlAa9TpToD1",
+          "title": "club-t.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvJm1hHN7h3MJXtb4IhktPm3Ms9TmpOhNpf55e_gUtvP652Iku4Og21JzR_T8WGUcCfttDdmlQDxGNTr4fKZ3IWz6KawFYSQ_vNaEqqVW5FnYN0NvZKeooFcpOlS4=",
+          "title": "hidatakayama.or.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEL9QzRCRte9JtjCus49XYidayGUldu9-gsKlHhvREdg3ehKOefnZutdMUbCx225RkpB8-BjNDR3T_8hTVXXheJAURjx-tAHETvbE1f1MV2Xz4_NDBWCSWWBo-x4TeZtVWgtI=",
+          "title": "heiwamedic.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSK8Ssj-MxJPavZECsHv_SF6WO5IKcvAEAxwRiJlxAZ8LAqA2KV4JLYRVQa2zRgnJHu5eX6oO0GTUFd-pnB9OIQ6QaXd2p-Z7I-PZAuowazdbzKBg57_ga2ha5V3IUSrisJHxSNsur_lx1cncgysiyNgnWjcWlvbL5HQEIduNNLAebaSP3alVEi4jI_1wMoWrdMfL8HQ==",
+          "title": "digitalarchiveproject.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK4M-bJS3sM6YLwPXY1aak7OeRSQ87KLsdbpHqlIQ39zOXJE_kJOnhWbobfXxdy2hDTmBOw88qVpPshJYgHrfvIz1RiNQwLvn1RrgQoyvGWFulfr-jMSDqdL1aCX704Haf_ob0i_Dh71Q7-nU5K98zJ5NmDtCtYIs=",
+          "title": "wikipedia.org"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHP7__lqvePvfbHkzq9jfNIs1bTd8dDuifE0KsGgcMwYsgr1ACA21HCr3tAlw1HamYkNZEto1WQaaA3xjir1_zgJp346J9vT6t67n3hjsjXtErVJrnKCYgAwfN-CvF8Ud0eFNvRVeeFXBtc-gWAPAWXuW58KnaMG_iMvFkKduLu-FM=",
+          "title": "ndl.go.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeiRGr7Cn40TftaLFc8h8iGbzX-30kzpLNWzzPonyHszDlWyZ-iKokp9NlnwJNiYnZdvRM-HvwFjIUZmoGWMdtinIcVaG_UGGrQVlyw_WPv9em1NzQhpiYZp7_PDpOmFBXnJMjiWo=",
+          "title": "1200irori.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBywTZg3cf_ZUH-uCDimrWhvP5cVBPc2SpW63mgQS2FynPGRHlxB0Tvk4eJoGlvbEb8adBE4VObu9DgJfIHpKWp0rucXDwC-RM44mx6rA0qDGuEQPUjqkcGQ==",
+          "title": "e-sogi.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELLhDmH1qQJ2whBe7DasBmLcs3_bCqwedEfRgf1WT1mBjm1AYlIfBXp65kjnTgP4T2frJFlrjSXGxyjox-eW76je2swiv3jL1GEmXZ2NL4CTIcthMb07Tz38cCfztZrZc=",
+          "title": "jalan.net"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXdwJPHrk2iJQomXuS6Rvzns6m7xrrUsT0eFNtPosTUHdrfR-YGIKFWy8CDHYotsQw-MvuoCIbC8XavL0WwfZUotxy0tEIA3uhuNFVA7wF1HZQiamhFHnhJD2Ju_1codqiq9HX0iCbzunb",
+          "title": "snabi.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB9tIpzNKjkfRSg0KKgjJ4k5zNfJwNPylFyhNXRhpQbymcdSknsSo1PkGPemraSQXo4_CEO7OHoejpNYMteDxNK90m9aYujpy8pYBkggkPNihU5ehdBjnMV_s94ncn8fiMn-TOalDWXUnQuL-CuG_t4nG5wVkPhFm2CQ==",
           "title": "yahoo.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHB7zpHUzBBKfO19y9Xh0ecxB-uw-wuMTfrUloDAV5fEZds47de_xQ3QK3jTmdWoykxoavTDSNA8K4KeAIBTmCC9jlPcnBYxK4ugcL5alhKJz0YvyJv89dI8Y_bR9s=",
-          "title": "food-mania.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFO5KC-qQP8UdRJ2vtO4kArxVmSuQUxFMVC5cOb00AeHcCaDRy0-pFZ-zpG5JhClYGApUKTsWrI3AxBllN7eaHnLrN_Tw-dt6oMtZxGiijfunGFDzF_Yhkld4wFF8ouoe5",
+          "title": "youtube.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPy9Gark__wI2bNxyA-YElDaXBlyoWn5_Bg9XgvIB9u-y0Ke_zC5e1EF_yw_zPW5M7NQaJ3gDw3v6Y09IIPY2IK57LnwuEhTE6ru_pZ_JX6JGNIxUgClQzYkr79VO-",
-          "title": "gifunoki.net"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdIkKIBDPtGUDHPeGHeyaXt3C0x_lnPOEyTSkWJf9Sw-XDAQkuqUtMI2Fpxt0KbEld-4H4jEEeb2sDN6ligE2OVSgViz2lg7FgJ1_iY5WAuI0vHJxTdNKbh4uKsX4IMqDSWGk=",
+          "title": "iatss.or.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJP9rWlUQiNslDKmuS_MyLGFUZZ2plWNtaiiM-RLb44ke_pQv_pC6JdCZ-26vSQ1DLVB1nszkO42ktIXwuO7OeOYcsjh2_Bl_MRPa4TILgYA==",
-          "title": "macaro-ni.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHr3xEA_U4J2Xbuz36A4tmn6LqQJLbNWol6vYgK0EDUTuJoIOrjqWdDp57swqR4eLErCA9VFpeDse7cAjeJicw2tFk9Y0StDY5Gq0LDIcQS5a7Z5BGn8YEm3SS6",
+          "title": "bigbangnet.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsq6ICSPE9AT7o2tE9iVGLiANingKUrmt2Jh3MER2oO1DSi05fmqLLVFRCYjTpzozqUffK1iDAFNwc4_PGv6j57Q84LlfhveUq6mFDJuRbCn35s393smKJPUpdyaKnkM3l5qrlE1MyU70Nbmv7Id4EJA2zGdcxLuu6",
-          "title": "trip.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-7R0KucxLmR-oNJHqfbM2RqL0-Nw5DcuDnHGe6JHt0mjel_MjTaVWg-j5AYekN4SgkM0NqSIZQDVg4zt1QMTsNaiPz6J173nnWbarIwqMRHi36wNgNf7NQDnpMsKkFzVNhO9bHhZNJYvdRjb9MouRzo1RdnPcPU_Cp_HR1bLszSHUal-luZgGunZbScmuQA==",
+          "title": "ndl.go.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmYJ9PljAfm3GkblsYwLbaNjOnyMPHcDWdEch_Jf8GUMnP91RULKK8fb78b1UbNcvT8hAf-pqoI29WiFirUdJAXJuaEzLvvnqHaaF18PW-7_cWp3va5zc5Kx5V",
-          "title": "shokuiku-daijiten.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9ylOGFFHOgX7rG2zkWmMss7MX_lKVTL1wa8aublBX80vU9jv7aS7hFOTlREahxs60UUOQsXZZFcwyShwyuEUab7dRww6C4-dz9Ak9xzprOiREXODQrgWoGU6ee-n63J5O_LhshMQ=",
+          "title": "maff.go.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmLw8DfPpt2Pd53B855InLHWfURL0Iz3vVQnSBSGoyrKS5ZX0g_ZEWfWqwkC2avStI5NO29THafxGWU38cCtWl4PE6GLNqS_y0NP54VFUrwaJnsQA2NUlZzT6_bM3cSHxvaqAtBZCAb74GSwjhxrrp_BHlWkQ6PzZCjCS3MeNbfxA3",
-          "title": "hidaegoma.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSQ7P1kRGFE3f4EjMc-67J9CuHeo9L-XFU3ob48CCSTUKWqtp4fLAV6A3pwdIRDTJjtn7HwAdLrJhzavfZ0laMKlDNXOzWl_qtKLW5_QBHbjDp2hm_cOsES_JRbzctrssYVrgf1tY=",
+          "title": "kodomonokagaku.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyF7fRyWR7bPoR_de4PIwpEaKjmqwiUf7WQMvaCpaA6RI_6ZCbv8AcM7L-KDIouKJOdt9c4uX2_7sQ8kkH5535f16TH8jVjm1DFKjS6a16CRunvHcXHS4=",
-          "title": "hidaegoma.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfgndIoYJmUqwSyKmcqEn1-lCYjvHNhgoR6tVmr3tMQY10zmFAE6dUYFUHF9dKln6RSS4SJzxju_Kt-1COW2mwjCux1ng7CR22qbdiXhzQxOrhnpdu5ZXbtniMwxLxDp4yd00pgi9X8UITd1rH4uG1lnIykd2xE-iik60S8ezYoGafatCFKZsIfhM=",
+          "title": "10-mikan.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgxEQ1t2SlfR9A8qUenZs9UkoAXNCKutuM7b7nx2-KqpEg0DoGamy_t51Mhrm8uU2FtwNJY6fmX1ZveGkjv9_akEyshFLxLFLdsBEJ9DpdElm8KLQTPB01hi2OdUNsAQdlaCpE-g==",
-          "title": "yamakei.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFf_A_lwNWfRJ1pcfQZuwpJ2UUiiFWQVv11H3AfaZ0T_RXTV7s_LG4i9QH4TzU3YjuJteraR7jyo9w4zlwSCbOcakrIoovCJGIC3mrfyG0ad7SKZG-QqQ7MtHppWMjBZn1DjnWNbseSK2I7IakWHNkOEvyoC9_yRd8VCPxsmn7-Ljywk-q4u1aEpQGUTA1DmhEtbgTKOgMAXAfT_9aW48ATiGFcIfQ6w9QM59e3wB6kcpeb04d1GZ7dwSObCykBz6v-GJD0b0YveoRZNne1RAEQ3BjugGVAl7dXPe1J9oCbyTkZ96tUa4UUNKSAzmbQbVXNcZmQ9KVvT-_Sc4Bhp1n5YOp4B9WZEKg_gKPniLs=",
+          "title": "kobayashi-seika.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtPxCJLJsYp0WBtxfkS5gDjiieonh4TfvpG-uPfl3Z9n1pPvKjUzjvZ3SnMDkxwFNnQVrhuq7QLaMG7uP3M-rU-eyZcxxRTDbPgmeqfRXzId8m",
-          "title": "sho.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZFiAxXh4_siv-vCTL5LgXzFKrDcxJcqvSy_7XFuJsEeE-cnV7kmmsSr0LrwbuQLKfBvvNT3WbI1tG6TMJbqkPf_bbRsQTASkI4WIIj95exQCPmrrbjTxfGUx8YfrQz2Xv3VsApp1LyvtZ",
+          "title": "snabi.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF06JheX5UNuw9gnhvQh2TFO9JptkIboBtsl-brQIETp110kz_6sAGkGGRW-2tiKYEgJKegiey7Xb06GE35iQMm4HrZ-ENXbZjALOXdTJ6ygTCjwYQP0-LWPQip6rdICGIMHZF5Af6c1qtM5F8B7WRjkFu6saymIiK31cM2uG2L_eowa79IcMzCO7lFWip4MmR2e7XW0gqsHtVmal8cutehp0ozad34ExubV_aDA7hAD8REvAqoFeRjhEi058zCDFCet4P-DD5yiS-Q4vnAD2qRY-__CN8RHEF2FqB_RKuoGQSHSYJqAdMpRIDNJqewTDHUKS5U1dSRbL-sBdYStzxmU4wgaU9ZgkLMWkrznaWS_6jHDEy20rsmfq4Hpby5FL-RoM4g-V_TlWqTBsm6YUAkNiuN34SgXcs84cuokGAIT8F4xogkO9S-3t7utxqNS9VJ22dWYB0gbA==",
-          "title": "amk-ir.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDlexe9vUPhqBy9GzFgb-MrVdXrjAFmFjXTJEo4RAfDzxATxqDqwSXUvHP-lKlzPuwBNFQeAQje5xHzFCQkMAdKnguJMpaBmdLe5bNHRdW5nSiWh0KEum6_FH6DemZ8CHomdcCbg9u0Syx77zVjWvosYyp17EvstBGVPWR06LmNC8jsKtLYUu6rwvE38j66RADLc6RzDq6tgyAx0wblwLbjg==",
+          "title": "sowakajuen.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcrm7jJW-VhERgifT04stckVqx-7xRTWX9AH7jB0NlDLA7iDmqMvR7d6_FtNZsNpfAObpF59Ci7_wQKFusg_yiKULM6nUmn0VofgpeK6lpRFLl",
-          "title": "sho.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcutSfT0c_hyME2mfnleb7eqo4lIiBCLpT6rjoMHRZ5I2ohvBn2vXxBwyAe7PbMtXFCxWXTMhTott6wyPIni8d7yAtRdEBnLw6ZCkScl4o7Zu8Y8Nr1TbojcZB6n58mEwRONTWnXHLUFOblhVQxnKMfTaU_hijIxSUlvEYIQmU",
+          "title": "kajuen.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYcDTFjPGOWO_DDYM2MH49QRjbmSqb-b5N0EkyLpQ4WLZbKCJgu5kMFNRBi6L88NLxi6hLSP4165ABeZs2EfWRENWFELdrDAMup0MHz7kCGlejmdfg8U101sGSlxrf7Mzoayuj81nU",
-          "title": "itmedia.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHuto55YglSTzN5D8CsmuEBBgdWq_heGgeVSyixwPR73gm7uj3cffV5aUYLwQKBkYELEPXDU7WiNMWrhdo5U5M8CqJ8k3mrrghUoJENCoK8gyX2ogE4u840H0pEVk8bWj6j3SfqzHoJkm5PQ3ls6XqsV_3_czS2eN5Bg==",
-          "title": "yahoo.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmR8ev0HfWXVG8a1-eXh8G7wxUMKrx1yHjoVGzyoSaXVdCU3Fwq6Za__kO577r6mfQOe-odAvRqBlSiyaRTXuIlGnUTso62LFsfQCrluqLILTiJsupYH9KNbfw9WGfjUNZ",
-          "title": "jocr.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3yr5isQ0kGW1fvY_CtccKB-RjTzbZ47LdgBDIacvQ4rhTiZYh2iIlaqyYb-tcDwkmH0G7V_boenYQvmyYDUk3trQNwB-oXBQ6xm6bMvP5bGoII2U4wZ78IagEug==",
-          "title": "masuza.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7hG7e7uYH0S3Hyxg4PD9OfHYjhKmuaBwUvANch0KYKa4Xq1RJVZ7n-VvIFgpETtl10d6cr8vn2hoa8YGVWPoeRU2DjF_adQ05wLpol6D0kU8Opj4Vk-E=",
-          "title": "moriwaku.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQET4fr4CrK0i5RDgyDbtvUkjggfntC79aS6P0ifEgRqgqIhRMU6Nq8FWJcmjpCX5lqmsQ60OcLXrI-DXVFdubg7U0yO82V65POO0Hh-JIeQExypshCYC3-V_3gil1FW",
-          "title": "tokai-saizensen.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKkHW2QfR6sqT35O6TGxFJXJM6IZy34HJNcU9XZhmNLZD131-iAjJh644je0_on2Qyn3w-4QCdkroa7l7n6SV_DHTijlj-kq_jvtydl7rpVznx3GmJKqvZ",
-          "title": "muji.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFo_l_RKbV_qV3BSWAwSD8auiJVwxMlSBNIS2GnMppjqlkPJ46nAp_kQusF-ieWinmZJqWgaAjyIgCS4RXGKsttJr2tXDK_X7VTEIbxnkanM6Me3DihhBr4gkeq10I=",
-          "title": "mirai.ad.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvWeerUkYdhxNOLHqo7YdMSAEESf-2GqpRTvlykzkQCcb1xT25O70MSmV1jQ2Tf3gxX4uf4bMYgWQzBjW2Qpr41WEdc8_n-x4dI1dvPBvbrZu-D7EYGXIo338iJ94uD5ELvsSImheEcCuetcVpYiYApLHD_ADUPQg9PBxWKw==",
+          "title": "kurashiru.com"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 737,
-          "endIndex": 968,
-          "text": "さらに上に乗せる味噌や具材の水分が加熱によって蒸発する際、水の沸点である約100℃で気化熱を奪い、朴葉の温度が発火温度まで上がらないシールドの役割を果たします"
+          "startIndex": 955,
+          "endIndex": 1183,
+          "text": "一方で豊かな森林に恵まれ、木を加工する卓越した技術を持っていたため、当時の朝廷は物資を納めさせる代わりに「腕利きの大工」を都へ派遣させる特例を認めました"
         },
         "groundingChunkIndices": [
           0,
@@ -196,316 +228,240 @@
       },
       {
         "segment": {
-          "startIndex": 971,
-          "endIndex": 1103,
-          "text": "このため、直火や炭火にかざしても葉が炭化・燃焼せずに「天然のフライパン」として機能します"
+          "startIndex": 1189,
+          "endIndex": 1377,
+          "text": "**具体的な数字や比較**：奈良時代の法律『養老令（賦役令）』において、**全国で飛騨国だけ**が「調」と「庸」の税を免除されていました"
         },
         "groundingChunkIndices": [
-          0,
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1285,
-          "endIndex": 1492,
-          "text": "また、朴の葉には抗菌・防腐作用のある成分（マグノロールなど）が含まれており、昔は食材を包むとカビが生えにくい包材としても活用されていました"
-        },
-        "groundingChunkIndices": [
+          1,
           2,
           3
         ]
       },
       {
         "segment": {
-          "startIndex": 1520,
-          "endIndex": 1667,
-          "text": "朴葉味噌の主役である茶色い葉は、青葉ではなく「晩秋に自然にハラハラと落ちた枯れ葉」を集めて使います"
+          "startIndex": 1380,
+          "endIndex": 1539,
+          "text": "その代わり、1里（50戸）ごとに10人の大工（匠丁：たくみのよぼろ）を選出し、**毎年約100人**が交代で都へ上りました"
         },
         "groundingChunkIndices": [
-          4,
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1839,
-          "endIndex": 2004,
-          "text": "現在は飛騨牛やキノコを乗せたご馳走ですが、発祥は極寒の飛騨の冬山で働く杣人（そまびと）や農民の生活の知恵でした"
-        },
-        "groundingChunkIndices": [
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2007,
-          "endIndex": 2307,
-          "text": "凍てつく寒さで味噌樽の味噌や漬物がカチカチに凍りついてしまうため、山に落ちていた大きな朴葉を皿代わりにして囲炉裏の灰の上に置き、凍った味噌を温めて溶かし、ご飯に乗せて食べたのが始まりと伝えられています"
-        },
-        "groundingChunkIndices": [
-          3,
-          4,
+          0,
           1
         ]
       },
       {
         "segment": {
-          "startIndex": 2338,
-          "endIndex": 2446,
-          "text": "ぎふの木ネット（岐阜県森林組合連合会ほか運営）「郷土料理『朴』の葉の話」"
+          "startIndex": 1542,
+          "endIndex": 1749,
+          "text": "任期は1年で、この「飛騨工（ひだのたくみ）制度」は平安時代末期までの約500年間続き、都へ出向いた匠は**延べ4万人以上**にのぼると推計されています"
         },
         "groundingChunkIndices": [
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2338,
-          "endIndex": 2497,
-          "text": "ぎふの木ネット（岐阜県森林組合連合会ほか運営）「郷土料理『朴』の葉の話」、食育大事典「朴葉味噌（岐阜県）」"
-        },
-        "groundingChunkIndices": [
+          0,
+          4,
           5
         ]
       },
       {
         "segment": {
-          "startIndex": 2645,
-          "endIndex": 2783,
-          "text": "飛騨地方ではエゴマ（シソ科の植物）のことを昔から親しみを込めて「あぶらえ（油荏）」と呼びます"
+          "startIndex": 1755,
+          "endIndex": 1958,
+          "text": "**意外な点**：税金免除といっても楽だったわけではなく、都へ行く大工たちの1年分の食糧（米）は、飛騨の里に残った人々が拠出して支えていました"
         },
         "groundingChunkIndices": [
-          6
+          0,
+          1
         ]
       },
       {
         "segment": {
-          "startIndex": 2786,
-          "endIndex": 2927,
-          "text": "この名前の理由は、かつて種子を絞って「照明用の油（灯明油）」として利用していた歴史に由来します"
+          "startIndex": 1961,
+          "endIndex": 2066,
+          "text": "神岡を含む飛騨の地域全体が一体となって都の巨大建築群を支えていたのです"
         },
         "groundingChunkIndices": [
-          7,
-          8,
-          6
+          0,
+          1
         ]
       },
       {
         "segment": {
-          "startIndex": 2970,
-          "endIndex": 3108,
-          "text": "エゴマは日本最古の油脂植物とされ、**約5500〜1万年前**の縄文時代の遺跡からも種子が出土しています"
+          "startIndex": 2072,
+          "endIndex": 2235,
+          "text": "**歴史の裏話**：故郷を遠く離れた都での労働は非常に過酷で、逃げ出した飛騨の大工を捜索する命令書が残るほどでした"
         },
         "groundingChunkIndices": [
-          6
+          0
         ]
       },
       {
         "segment": {
-          "startIndex": 3111,
-          "endIndex": 3351,
-          "text": "江戸時代中期以降は菜種油が主役になりますが、それ以前の平安・鎌倉・室町時代において、日本の寺社や宮中、民家の夜を照らしていた明かりの主役はエゴマ油（荏油）でした"
+          "startIndex": 2238,
+          "endIndex": 2523,
+          "text": "しかし彼らの腕前は都で絶賛され、平安末期の『今昔物語集』には「飛騨の匠が都の絵師と知恵比べをして見事にやり込める」という説話が収められるなど、日本を代表する名工の代名詞へと昇華していきました"
         },
         "groundingChunkIndices": [
-          8,
-          6
+          0,
+          1
         ]
       },
       {
         "segment": {
-          "startIndex": 3379,
+          "startIndex": 2529,
+          "endIndex": 2615,
+          "text": "**主な出典**：国税庁 税務大学校「律令国家の免税（斐陀国）」"
+        },
+        "groundingChunkIndices": [
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2529,
+          "endIndex": 2735,
+          "text": "**主な出典**：国税庁 税務大学校「律令国家の免税（斐陀国）」／文化庁 日本遺産ポータル「飛騨匠の技・こころ ―木とともに、今に引き継ぐ1300年―」"
+        },
+        "groundingChunkIndices": [
+          0,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3131,
+          "endIndex": 3412,
+          "text": "**理由**：仏教の教理に基づく「六根（視覚や聴覚など）から生じる108の煩悩」という説に加え、昔から親しまれてきた日本の暦（1年の巡り）を合計するとちょうど「108」になるという暦学上の説が存在します"
+        },
+        "groundingChunkIndices": [
+          6,
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3457,
+          "endIndex": 3482,
+          "text": "1年の月の数：**12**"
+        },
+        "groundingChunkIndices": [
+          6,
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3487,
+          "endIndex": 3562,
+          "text": "立春や冬至など季節の目安である二十四節気の数：**24**"
+        },
+        "groundingChunkIndices": [
+          6,
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3567,
           "endIndex": 3646,
-          "text": "現代では「エゴマ油」といえば高級健康油ですが、飛騨では油を搾るだけでなく、種子そのものをすり鉢ですってタレにし、五平餅やお団子、和え物にする郷土の家庭料理として親しまれてきました"
+          "text": "二十四節気をさらに約5日ごとに分けた七十二候の数：**72**"
         },
         "groundingChunkIndices": [
-          7
+          8,
+          6
         ]
       },
       {
         "segment": {
-          "startIndex": 3649,
-          "endIndex": 3778,
-          "text": "油を搾った後の「油かす」も畑の優秀な肥料になり、捨てるところが一切ないエコな植物でした"
-        },
-        "groundingChunkIndices": [
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3827,
-          "endIndex": 4034,
-          "text": "昭和の中頃まで、飛騨の各集落には必ず「油搾り屋（油屋）」があり、農家は家で収穫したあぶらえを持ち込んで、自家用の油に搾ってもらっていました"
-        },
-        "groundingChunkIndices": [
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4037,
-          "endIndex": 4272,
-          "text": "高冷地である飛騨の気候に適していることから、岐阜県の中山間農業研究所と連携し、飛騨市では日本初となるエゴマの新品種「飛系アルプス1号」が開発・育成されています"
-        },
-        "groundingChunkIndices": [
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4303,
-          "endIndex": 4360,
-          "text": "飛騨えごま本舗「えごま油の歴史と文化」"
-        },
-        "groundingChunkIndices": [
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4303,
-          "endIndex": 4411,
-          "text": "飛騨えごま本舗「えごま油の歴史と文化」、離宮八幡宮の歴史資料・油の日解説"
-        },
-        "groundingChunkIndices": [
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4532,
-          "endIndex": 4685,
-          "text": "こたつの中が赤く光る理由は、「赤く光らないと、人間が暖かさを感じにくく、消し忘れに気づけないから」です"
+          "startIndex": 3651,
+          "endIndex": 3748,
+          "text": "これらを足し合わせると、**12 ＋ 24 ＋ 72 ＝ ちょうど「108」**になります"
         },
         "groundingChunkIndices": [
           9,
-          10
+          7
         ]
       },
       {
         "segment": {
-          "startIndex": 4688,
-          "endIndex": 4892,
-          "text": "こたつの熱源である「遠赤外線（赤外線）」は電磁波の一種で、可視光線よりも波長が長いため、人間の肉眼では完全に見えない光（不可視光線）です"
+          "startIndex": 3751,
+          "endIndex": 3891,
+          "text": "また、苦しみを表す四苦八苦から「4×9（36）＋ 8×9（72）＝ 108」とする語呂合わせの説も伝わっています"
         },
         "groundingChunkIndices": [
-          11,
+          9,
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3897,
+          "endIndex": 4202,
+          "text": "**意外な点**：除夜の鐘は単に「人間の悪い欲を払う」という懲罰的な意味だけでなく、「過ぎ去る1年（108の暦）のすべての季節に感謝し、区切りをつけて清らかに送る」という時間の節目としての意味も込められている点です"
+        },
+        "groundingChunkIndices": [
+          6,
           10,
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4895,
-          "endIndex": 5105,
-          "text": "赤外線そのものが赤く光っているわけではなく、ヒーターのガラス管に赤い着色塗装を施したり、補助ランプをつけたりして、人工的に赤く光らせています"
-        },
-        "groundingChunkIndices": [
-          13,
-          9,
-          14
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5148,
-          "endIndex": 5274,
-          "text": "人間の目に見える可視光線の波長は約380〜780ナノメートルで、最も波長が長い光が「赤」です"
-        },
-        "groundingChunkIndices": [
           11
         ]
       },
       {
         "segment": {
-          "startIndex": 5277,
-          "endIndex": 5377,
-          "text": "赤外線はこれより長い波長（780ナノメートル〜1ミリメートル）を持ちます"
+          "startIndex": 4208,
+          "endIndex": 4395,
+          "text": "**歴史の裏話**：中国の宋代の禅寺で毎月末に108回鳴らしていた風習が鎌倉時代に伝わり、室町時代に大晦日の恒例行事として定着しました"
         },
         "groundingChunkIndices": [
-          11,
+          8,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4398,
+          "endIndex": 4579,
+          "text": "正式な作法としては、大晦日のうちに107回までをつき、新しい年を迎えた瞬間に最後の1回（108回目）をつく寺院が多いとされています"
+        },
+        "groundingChunkIndices": [
+          7,
           10
         ]
       },
       {
         "segment": {
-          "startIndex": 5380,
-          "endIndex": 5458,
-          "text": "熱を伝える効率は目に見える光の有無とは関係ありません"
+          "startIndex": 4585,
+          "endIndex": 4716,
+          "text": "**主な出典**：国立国会図書館 レファレンス協同データベース「除夜の鐘をなぜ108回鳴らすのか」"
         },
         "groundingChunkIndices": [
-          14
+          7
         ]
       },
       {
         "segment": {
-          "startIndex": 5486,
-          "endIndex": 5752,
-          "text": "昭和30年代に電熱技術が進歩し「全く光らずに温まるこたつ」が開発された際、当時の利用客から「本当に温まっているのか分からない」「なんだかぬくもりが物足りない」という声が上がりました"
+          "startIndex": 5128,
+          "endIndex": 5350,
+          "text": "板の底面が雪と擦れ合う瞬間に「摩擦熱」が発生し、その熱で接触した雪の表面がほんのわずかに融け、ミクロな「水の膜（水潤滑）」ができることで滑っています"
         },
         "groundingChunkIndices": [
-          14
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5755,
-          "endIndex": 5974,
-          "text": "そこで電機メーカーが視覚的な温かさを演出し、電源のオン・オフを外から一目で分かるようにするために、あえて赤色に光る加工を施したという経緯があります"
-        },
-        "groundingChunkIndices": [
+          12,
           13,
-          9,
           14
         ]
       },
       {
         "segment": {
-          "startIndex": 6023,
-          "endIndex": 6284,
-          "text": "近年普及している「フラットヒーター」や「カーボンヒーター」のこたつは、技術が進んだことやインテリア性の重視、生活様式の変化から、かつてのように赤く光らないタイプが増えています"
+          "startIndex": 5356,
+          "endIndex": 5501,
+          "text": "**具体的な数字や比較**：発生する水膜の厚さは極めて薄く、髪の毛の太さの数百分の一程度しかありません"
         },
         "groundingChunkIndices": [
-          14
+          13
         ]
       },
       {
         "segment": {
-          "startIndex": 6287,
-          "endIndex": 6452,
-          "text": "あの布団をめくった瞬間の「ぽわんと赤い空間」は、昭和から平成の家庭を包んだ暖房メーカーの心遣いのデザインでした"
-        },
-        "groundingChunkIndices": [
-          9,
-          14
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6574,
-          "endIndex": 6589,
-          "text": "理科図鑑」"
-        },
-        "groundingChunkIndices": [
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6574,
-          "endIndex": 6685,
-          "text": "理科図鑑」、工業用遠赤外線ヒーターメーカーAMK「赤外線コタツの赤色について」"
-        },
-        "groundingChunkIndices": [
-          10
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6855,
-          "endIndex": 6951,
-          "text": "木枡づくりには香りが良く反りにくい良質な「ヒノキ」が欠かせません"
+          "startIndex": 5504,
+          "endIndex": 5820,
+          "text": "スキーが最も快適に滑るのは気温が**0℃〜マイナス10℃前後**の範囲とされ、**マイナス20℃を下回る極寒**になると摩擦熱でも水膜ができにくくなり、雪面が砂やガラスの粉の上を滑るような状態になって逆に摩擦抵抗が大きくなります"
         },
         "groundingChunkIndices": [
           15,
@@ -514,54 +470,73 @@
       },
       {
         "segment": {
-          "startIndex": 6954,
-          "endIndex": 7212,
-          "text": "大垣市は木曽山脈や東濃地方という日本屈指のヒノキの産地に近いうえ、市内各所に水路が巡る「水の都」であり、木材を水運で効率よく集めることができたため、一大産地へと発展しました"
+          "startIndex": 6163,
+          "endIndex": 6247,
+          "text": "滑る決定的な主役は「圧力」ではなく「摩擦熱」だったのです"
         },
         "groundingChunkIndices": [
-          15,
-          17
+          14,
+          16
         ]
       },
       {
         "segment": {
-          "startIndex": 7255,
-          "endIndex": 7373,
-          "text": "大垣市は木枡の生産量において**全国シェア約80％（約8割）**を占める日本一の産地です"
+          "startIndex": 6253,
+          "endIndex": 6494,
+          "text": "**歴史の裏話**：19世紀末に提唱された圧力融解説に対し、1939年にイギリスの物理学者ボーデン（Bowden）とヒューズ（Hughes）が、熱伝導率の異なるソリを滑らせる実験を行いました"
         },
         "groundingChunkIndices": [
-          15,
-          18
+          16
         ]
       },
       {
         "segment": {
-          "startIndex": 7376,
-          "endIndex": 7581,
-          "text": "枡の歴史は奈良時代から約1300年続きますが、大垣で枡づくりが本格化したのは明治時代中期（1890年／明治23年）からと比較的新しい歴史を持っています"
+          "startIndex": 6497,
+          "endIndex": 6659,
+          "text": "熱が逃げにくい素材ほど摩擦熱が界面に留まって水膜ができ、よく滑ることを実証して「摩擦融解説」を確立させました"
         },
         "groundingChunkIndices": [
-          15,
+          14,
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6665,
+          "endIndex": 6758,
+          "text": "**主な出典**：国際交通安全学会（IATSS）研究論文『雪と氷の動摩擦』"
+        },
+        "groundingChunkIndices": [
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7142,
+          "endIndex": 7257,
+          "text": "**理由**：あの白い筋は、植物学的には「維管束（いかんそく）」と呼ばれる組織です"
+        },
+        "groundingChunkIndices": [
           17,
           18
         ]
       },
       {
         "segment": {
-          "startIndex": 7669,
-          "endIndex": 7984,
-          "text": "山奥ではなく大垣が産地になったのは、岐阜・愛知を流れる揖斐川などの河川舟運に恵まれていたこと、そして日本の東西の「ほぼ真ん中」に位置していたため、完成した枡を全国へ出荷・運搬する流通拠点として最適だったからです"
+          "startIndex": 7260,
+          "endIndex": 7428,
+          "text": "木の根や葉が土や太陽から吸収した水分や養分を、果実の房ひとつひとつへ送り届けるための専用のパイプライン（管）です"
         },
         "groundingChunkIndices": [
-          15,
-          17
+          17,
+          18
         ]
       },
       {
         "segment": {
-          "startIndex": 8033,
-          "endIndex": 8129,
-          "text": "もともと枡は年貢米やお酒、穀物を量るための公的な「計量器」でした"
+          "startIndex": 7434,
+          "endIndex": 7633,
+          "text": "**具体的な数字や比較**：みかんの皮は、オレンジ色の表皮を「フラベド（外果皮）」、内側の白い綿状の部分を「アルベド（中果皮）」と呼びます"
         },
         "groundingChunkIndices": [
           18,
@@ -570,31 +545,75 @@
       },
       {
         "segment": {
-          "startIndex": 8132,
-          "endIndex": 8531,
-          "text": "近代に入ってメートル法への移行などにより計量器としての役割を終えましたが、ヒノキの清々しい香りと「ますます繁盛（枡々）」という縁起の良さから、お祝いの乾杯酒器や節分の豆入れ、さらにはインテリア材として生まれ変わり、飛騨の地酒の枡酒など地域文化を温かく支え続けています"
+          "startIndex": 7636,
+          "endIndex": 7826,
+          "text": "白い筋はこのアルベドの一部で、ヘタ（軸）の中心から放射状に枝分かれし、1房ずつ均等に栄養を行き渡らせるように張り巡らされています"
         },
         "groundingChunkIndices": [
-          15,
           18,
-          16
+          20
         ]
       },
       {
         "segment": {
-          "startIndex": 8562,
-          "endIndex": 8665,
-          "text": "大垣市 枡専門メーカー「有限会社大橋量器」公式コラム「大垣の枡の歴史」"
+          "startIndex": 7832,
+          "endIndex": 7965,
+          "text": "**意外な点**：邪魔者扱いされがちな白い筋ですが、果実に栄養を送り届けた「命綱」そのものです"
         },
         "groundingChunkIndices": [
-          15
+          18,
+          21
         ]
       },
       {
         "segment": {
-          "startIndex": 8562,
-          "endIndex": 8762,
-          "text": "大垣市 枡専門メーカー「有限会社大橋量器」公式コラム「大垣の枡の歴史」、無印良品 ローカルニッポン「枡の生産量日本一の地（岐阜・大垣）」"
+          "startIndex": 7968,
+          "endIndex": 8163,
+          "text": "また、植物の細胞壁を支える食物繊維（ペクチン）や柑橘特有のポリフェノール（ヘスペリジン）が果肉以上に豊富に含まれる組織でもあります"
+        },
+        "groundingChunkIndices": [
+          22,
+          23,
+          24
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8169,
+          "endIndex": 8332,
+          "text": "**歴史の裏話（綺麗に取るコツ）**：みかんをお尻側（果頂部）からむくと、筋が房の表面に残ってちぎれやすくなります"
+        },
+        "groundingChunkIndices": [
+          22,
+          20
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8335,
+          "endIndex": 8566,
+          "text": "しかし、管の根元である「ヘタ側」から皮をむくと、維管束の繊維の流れに沿うため、外側の皮と一緒に白い筋が驚くほど綺麗にまとまって剥がれるという特徴があります"
+        },
+        "groundingChunkIndices": [
+          22,
+          20
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8572,
+          "endIndex": 8708,
+          "text": "**主な出典**：農林水産省「消費者の部屋：みかんの皮をむくと白い筋があるが、これは何ですか。」"
+        },
+        "groundingChunkIndices": [
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8708,
+          "endIndex": 8789,
+          "text": "／千葉大学園芸学部（コカネット子ども科学電話相談解説）"
         },
         "groundingChunkIndices": [
           18
@@ -602,33 +621,56 @@
       },
       {
         "segment": {
-          "startIndex": 9609,
-          "endIndex": 9681,
-          "text": "こたつを暖めているのは目に見えない「赤外線」です"
+          "startIndex": 8910,
+          "endIndex": 9066,
+          "text": "奈良時代、日本の律令国家の中で全国で唯一、飛騨国だけが米や特産物を納める税（調・庸）を免除されていました"
         },
         "groundingChunkIndices": [
-          11,
-          12
+          1,
+          2,
+          3
         ]
       },
       {
         "segment": {
-          "startIndex": 9684,
-          "endIndex": 9993,
-          "text": "昔、光らないこたつを発売したところ、「ついているのか分からない」「暖かそうに見えない」とお客さんから不満が出たため、メーカーが赤い電球や着色ガラスを使ってわざわざ温かみのある赤い光を演出したのが始まりでした"
+          "startIndex": 9401,
+          "endIndex": 9466,
+          "text": "**② 宮殿や寺院を建てる「大工（木工職人）」**"
         },
         "groundingChunkIndices": [
-          13,
-          9,
-          14
+          0,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9486,
+          "endIndex": 9690,
+          "text": "古代の飛騨は水田が乏しかったため、物資の代わりに優れた技術を持つ大工を毎年およそ100人、都へ派遣することが義務付けられました（飛騨工制度）"
+        },
+        "groundingChunkIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9693,
+          "endIndex": 9858,
+          "text": "彼らは平城京や平安京の宮殿、数々の名刹を造営し、その並外れた技量から「飛騨の匠」と賞賛されるようになったのです"
+        },
+        "groundingChunkIndices": [
+          0,
+          4,
+          5
         ]
       }
     ],
     "webSearchQueries": [
-      "あぶらえ 飛騨 エゴマ 灯明 歴史",
-      "朴葉味噌 朴葉 燃えない 理由 飛騨",
-      "こたつ 赤い光 なぜ 目に見えない 赤外線",
-      "大垣 木枡 なぜ 枡 シェア 理由"
+      "みかん 白い筋 アルベド 維管束 役割 くだもの",
+      "スキー 雪 滑る 理由 摩擦熱 水の膜",
+      "飛騨の匠 平安京 調庸免除 飛騨市",
+      "除夜の鐘 108 理由 24節気 72候"
     ]
   }
 }
