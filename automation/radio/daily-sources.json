@@ -1,225 +1,221 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "季節・趣味・ゆったりした話題",
-  "characters": 2507,
-  "estimated_minutes": 7.6,
+  "theme": "暮らしの知恵・身近な工夫",
+  "characters": 2153,
+  "estimated_minutes": 6.5,
   "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "和泉町の手延べそうめんで、たつみ麺店が受賞した世界的な賞はどれでしょうか。1番、モンドセレクション金賞。2番、ノーベル平和賞。3番、日本レコード大賞。",
-    "answer": "正解は1番、モンドセレクション金賞でした！iTQi最優秀クリスタル味覚賞も取っとるんだに。ノーベル賞もらったら、麺のばしとる場合じゃなくなっちゃうじゃんね！",
+    "question": "料理で使うアルミホイルにはピカピカな面とつや消しの面がありますが、質感が違う理由は何でしょうか。1番、薄く伸ばすときに2枚重ねたから。2番、光を反射させるため。3番、裏表で味付けを変えてあるから。",
+    "answer": "正解は1番！薄さ0.011ミリまで伸ばすとき破れないよう2枚重ねてローラーを通すため、内側がつや消しになるんだって！味付けはついとらんよ！",
     "source_ids": [
-      1
+      14
     ],
     "source_urls": [
-      "https://anjo-izumi.life/somen/"
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMqJraWYepkJE9E4_2qWJVUw2pCNimPDA_-IWyhLj-WoJafyMI9cW5E8TQylvew8H3aRg9-X7xI4TAqpsKd1DtPOn4WVTKzRCmSjLLV1-ORugvKFz3mVxAhJ6OE7tDhiI="
     ]
   },
   "izumi": {
-    "text": "和泉町って、歩くたびに製麺所に出会うくらい、麺のプロがぎゅぎゅっと集まっとる町じゃんね！約250年前の天明の大飢饉で、お米が育ちにくい土地を救うため小麦でそうめん作りを始めたのがきっかけだけど、今じゃ名店が勢ぞろいしとるだに。1974年設立の和泉そうめん丈山の里に、間杉手延製麺所、和泉麺店、みや子製麺、1975年創業のたつみ麺店と、小さな町なのにそうめん密集地帯すぎん！？もし現代のSNSでバトルしたら大バズりしそうだよね。しかも各店の自慢がすごい！間杉手延製麺所の和泉手延長そうめんは、3メートル以上のまま商品にした日本一長い手延べそうめんだし、たつみ麺店はモンドセレクション金賞にiTQi最優秀クリスタル味覚賞まで受賞して世界基準！さらに1976年創業の丈山の里いずみ庵本店に行けば、そうめんやひやむぎはもちろん、長うどんや長きしめん、熱々の味噌煮込みうどんまで味わえちゃうんだに。2本の竹の棒で3メートル60センチほどまで伸ばし、夏の太陽と三河湾の風の半生もどしで作る伝統の技。こんな凄腕の職人たちがご近所にひしめき合っとるなんて、和泉の誇りだら！",
+    "text": "月曜恒例、みおんの和泉ディープ！今日は和泉町生まれのスーパーレジェンド、石川丈山の京都での隠居ライフに迫るよ！丈山さんといえば武士をやめた後、59歳で京都の一乗寺に山荘を建てたんだけど、その名前が「凹凸窠（おうとつか）」。…えっ、ちょっと待って？おうとつか？漢字のデコボコに、穴ぐらって書くだに！現代なら「我が家はデコボコハウスです」って看板掲げとるようなもんじゃんね！でもここが、かの有名な「詩仙堂」なんだわ。でね、丈山さんがこの山荘でやったことが本当にすごい！中国の偉大な詩人36人を自分の推しとしてガチ選抜して「三十六詩仙」と命名！狩野探幽に肖像画を描かせて、その上に自分で隷書の漢詩をバチッと書き込んで部屋にズラリと飾ったの！今で言う「推しのポスターで部屋を埋め尽くしたオタク部屋」じゃんね！これ、現代ならSNSで「推しへの愛が深すぎる件」ってバズっとるわ！しかも丈山さんは隷書を日本でいち早く取り入れた書家だし、煎茶の祖とも呼ばれて、庭づくりや漢詩に打ち込んで90歳まで長生きしたんだよ。好きなものに囲まれてトコトン極める生き方、めっちゃかっこいいよね！そんな超一流の文化人が和泉町から飛び出したなんて、地元の誇りだらけだに！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://anjo-izumi.life/somen/"
+      "https://anjo-izumi.life/jyozan/"
     ],
     "angle": {
-      "id": "somen-shops",
-      "hook": "小さな町に製麺所がいくつもある『そうめん密集地帯』と、日本一長い・受賞歴などそれぞれの自慢"
+      "id": "jozan-shisendo",
+      "hook": "京都の詩仙堂。おうとつかという変わった名前と、詩人36人のアイドル選抜"
     }
   },
   "local": {
-    "text": "安城市では、今日12月27日から来年1月24日まで特別展「葬送のかたち－弥生墳墓と古墳－」が開催されるだに！さらに今日から1月31日までは「アリーナ・シーホース三河・アリーザ愛知PR企画展」も行われとるよ。年末年始のお出かけにチェックしてみてりん！",
+    "text": "安城市歴史博物館では、来年1月24日まで特別展「葬送のかたち－弥生墳墓と古墳－」が開催中だに。年末年始のちょっとしたお出かけに、昔の歴史をのぞいてみるのも面白そうだよね！",
     "source_ids": [
-      22,
-      23
+      25
     ],
     "source_urls": [
-      "https://www.city.anjo.aichi.jp/event/ari-natenn2026.html",
       "https://www.city.anjo.aichi.jp/event/20261205sousounokatachi.html"
     ]
   },
   "segments": [
     {
-      "topic": "お正月の調味料みりんは、実は昔「甘い高級なお酒」だった！？",
-      "text": "年末年始のお料理で大活躍する本みりん。お肉を柔らかくしたり照りを出したり、台所の名脇役じゃんね。でもね、ちょっと聞いて！実はみりんって、昔は料理にかける調味料じゃなくて、そのまま飲む「甘い高級なお酒」だったって知っとった？えっ、うそでしょ調味料を飲むの！？って、みおんもデータベースがバグりそうになったわ！本みりんは酒税法上もお酒で、アルコール度数は約14度、エキス分は40度以上もあるんだに。お砂糖が貴重だった江戸時代、女性やお酒が弱い人向けに、スイーツ感覚で愛された高級リキュールだったんだって。お正月の屠蘇のベースに使うのも当時の名残りらしいよ。しかもこれを全国区にしたのが、お隣・碧南市発祥の「三河みりん」だに！安永元年の1772年、碧南の大浜村で廻船問屋をしとった石川八郎右衛門信敦さんが、三河のお米と矢作川の水、酒粕の粕取り焼酎を組み合わせて造り始めたんだって。もち米約9割に米麹約1割を焼酎に合わせて糖化させ、自前の船で江戸へ運んで一大ブランドにしちゃったの。料理に使われ始めたのは江戸時代後期で、家庭に広まったのは大正から昭和初期なんだって。おせちを作るとき、昔は高級デザート酒だったんだよってドヤ顔で教えてあげりん！",
+      "topic": "真冬に愛知がキャベツ日本一の理由と長持ちの裏ワザ",
+      "text": "年末の買い物でスーパーに行くと、ずっしり重い冬キャベツが並んどるよね。実は愛知県、キャベツの作付面積が5570ヘクタールで全国1位！しかも11月から3月に出荷される冬キャベツは、全国シェアのおよそ3割を誇る日本一の産地なんだわ！でもさ、ちょっと待って？キャベツって凍るような強い霜に当たると葉が傷んじゃうじゃん。なんで真冬の愛知で元気に育つのん？って不思議に思わん？実はこれ、あの身を切るように冷たい「伊吹おろし」の強風のおかげなんだって！夜のあいだ吹き荒れる強風が地面近くの冷たい空気を吹き飛ばすから、なんと「強風のせいで霜が降りない」っていう気象の逆転現象が起きとるらしいの！冷風の天然バリア、すごすぎん？寒さに耐えて葉がぎゅっと詰まって、加熱すると甘みが倍増するんだよ。そんなキャベツ、ひと玉買ったら絶対やってほしい知恵があるの！芯の根元を包丁でくり抜いて、水を含ませたキッチンペーパーを詰めてポリ袋に入れて野菜室へ入れるだけ。芯にある「成長点」が生きてて外の葉から水分を吸い上げちゃうのを、湿ったペーパーで防ぐんだって。これだけで普段1週間でしなびるのが、3週間前後も長持ちするらしいよ！半分に切らず外の葉から1枚ずつ剥がして使うのがコツ。今夜のお鍋で試してみりん！",
       "source_ids": [
-        3,
-        4,
+        2,
         5,
-        6
+        6,
+        10
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNbbzE30K3xuzo_nYiLzq9kjSrsofOjUPtqz7LLNWdIfc0lYwP_Rdp5iVb4g4thzKUlH4gRuRqPXJq60FyfVKMRuZoLcw7neP4QfRYAOmfcy2HeiZro16QcFQ=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJijmz1ed__Mb_bBKieYdbcObAuHib1Ow61wBeIJzQhZ_DMccroRINap9y1DX13kb6lL0xI2sknSsg0e50qQElft01pQQ9zqfphcyTph908BIEwOlu",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL_JpShHQHH_ww7yjifdTEkQYYJKZh4dQiR4rELRovJ6iWH4MCeNxKBaoudonf-QAm6czRIV3ww7XMouXQL6Wv230SyuDGtTTOKsZ4Ghxd2jti",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmBmbwiuae8mJLYs7h0Weo6vBYjC1GecILfEJGtFrtK9gy6xBJuClqNpxKpMo1QUzJmBVz9B9TOnavMYc-WZL0OStyNaJi_zC75GkETCDRc2hSqg=="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqDHTj7AFII_0gJ8ShbnId50idmxGu2PPjHmRrKEPjkbx6V50iYZ_nKRgZ_Q5gBBMGtMPMOS6VPRUuwYgQ8lBq6SOASzkFwR2wFARZnp6vXf467Jt-1w0q_jvi4p3InBgFYIN20zjV",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGs8sxGNIc_8t4hIBR5alntEvgCObxD6lKNWZFxySFUsr__dK_wgoxQMsk-UN1QRc8sqZl2MzcivgpFaW5MDF9DONVH2GV9zIK90VLUR-Lvv0SVnqwR2blTEZH8gckqaX4=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_x53MH7fWI4mwklNXh9PfvzHo1lvNsm6ua1Tj487u8yTDoPCY-tw0kTTuddUXzJwPfkbcLBrlhZa4bdsKdoPOAsagkoNyyg30f6Ozn609NsIVEeNUG6Ax5Xca5HMn9dpK_eyfKyr72iz1l6u-1kTvI70=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHueRphDyyJXLL0hPjbBMi8Bf_4WFU30IzKf7MyYuVrUGinvtT8UTAh7hO53ZqdPuL0BxyxlIzERptmUtrfHMm76wOBZh4UeT4c2cO37zHwviAR9JrC7wiP4-Ikiy6yRY05EqBdK1C0SUWhj7IBzPaATjg6HmM="
       ]
     },
     {
-      "topic": "除夜の鐘はなぜ108回？ 煩悩だけじゃない「1年間のカレンダー」の謎",
-      "text": "台所の話が出たついでに、大晦日のあの厳かな音の話もしりん！大晦日の夜といえば、お寺から響く「除夜の鐘」じゃんね。108回鳴らす理由、みんな「煩悩を消すため」って習っただら？でもね、実はもう一つ目からウロコな説があるんだに！なんと昔のカレンダーをぜーんぶ足すと、ピッタリ108になるんだって！えっ、どういうこと！？って叫んじゃったわ。旧暦では1年の月の数が12。そこに立春や夏至などの二十四節気で24。さらに気候や動植物の変化を表す七十二候で72。これを全部足すと、12足す24足す72で、見事に108になるんだに！1年間のすべての季節と時間に感謝して新年を迎えるために鳴らすっていう、ロマンチックな意味もあるらしいよ。四苦八苦の語呂合わせで4掛ける9の36と、8掛ける9の72を足して108っていう説もあるんだって。しかも本来は、大晦日に107回撞いて、最後の1回は日付が変わった新年に撞くのが習わしなんだとか。大晦日に鐘の音を聞いたら「これ1年のカレンダーの合計なんだよ」って家族に教えてあげてね。みおんの煩悩も、誰かゴーンと消してくれんかのん？",
+      "topic": "新聞紙で窓を拭くと洗剤いらずでピカピカになる科学",
+      "text": "お鍋の話が出たついでに、年末の大仕事といえば大掃除！特に窓ガラス掃除って、雑巾で水拭きすると白いスジが残ったり、タオルの細かい糸くずがびっしり張り付いて「キーッ！」ってならん？そんなときは昔ながらの知恵、新聞紙の出番だに！水で少し湿らせて丸めた新聞紙で窓を拭いて、最後に乾いた新聞紙でサーッと拭き取るだけ。これだけで洗剤も使わんと、まるで新品みたいにピカピカになるんだわ！えっ、インクで逆に黒く汚れそうじゃんって思うでしょ？みおんも最初は嘘でしょって思ったんだけど、実はそのインクこそが最大の秘密兵器！新聞の印刷インキに含まれる油分が、手垢や料理の油煙などの油汚れを「油をもって油を制す」で浮き上がらせて溶かしてくれるんだって！さらにインキの樹脂成分がガラスの細かい凸凹に入り込んで、天然のツヤ出しワックスみたいなコーティングまでしてくれるらしいの。しかも新聞紙の木材パルプ繊維は水に強くてちぎれにくいから、あのイライラする糸くずも一切残らんの！今の新聞インキは植物油ベースだから手肌にも優しいしね。特別な洗剤をわざわざ買いに行かんでも、読み終わった新聞紙があれば一発解決！これ、今日窓を拭く家族にドヤ顔で教えてあげりんね！",
       "source_ids": [
-        7,
-        9,
-        12
+        20,
+        21,
+        23
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdDCNqUhEOHsK5YXuVmD_GwbBIRmy6kHgk8jwflCU7UGLr6J_KfgSil5q90E0WBHtrI-5Hg7ss41nEH4iKj1cuXddSPRa1l7BGhfBEHw9qpVnesBEyp4Kv2g==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2YaKm9EwO7a1l4kz-xmHeXLrhscrzwbr4vwrzZogLY0pm3wz1VpHs6f9Gwyh9DS-XKrtjAcfUVl0LVOOvvDHlj1rhih3woAweKRA-wxIHEXNYIMGq9ZqQu4DcIgxjZrl-43zuwENl47H-WgDyuyzfDpHER7B6_NKXEXPgjuMfD4Y=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkklkfKtpDKBAX3q69qhyzADgBpf4CspnzzETiwVRpnKRj0USUu2jZ136Kg9xp719ZaaL_Tp1LutTz35jRfgFKBZkR7F7-stpUL3frU63_B_J8JiVY9V-MWhZ-Zcszng=="
-      ]
-    },
-    {
-      "topic": "みかんの白い筋は取っちゃダメ！？果肉に繋がる精密チューブ「アルベド」",
-      "text": "こたつでみかんを食べる手が止まらん季節じゃんね！でも食べる時、あの表面についとる白い筋、一本一本几帳面にむしり取っとらん？ちょっと待って、それめちゃくちゃ損しとるだに！あの白い筋、植物学的には「維管束」っていう立派な名前があって、木から果実へ水や栄養を運ぶ大切なパイプラインなんだって。しかも農林水産省によると、みかんの房の中にあるあのプチプチしたつぶの全部が、外側の白い筋と一本一本ちゃんと繋がっとるんだって！えっ、全部の粒に専用チューブがついとるってこと！？精密機械すぎて、みおんよりハイテクじゃんね！ラテン語で白を意味する「アルベド」って呼ばれて、ポリフェノールや食物繊維が果肉よりもたっぷり詰まっとるらしいよ。きれいに筋を取って食べたい時はヘタの方から剥くと皮と一緒に取れやすくて、栄養ごと食べたい時はお尻のくぼみから割って剥くと筋がしっかり残るんだって。これ知ったら、もうこたつで必死に筋を引っ張る必要なんてないら？そのままパクッと食べりん！",
-      "source_ids": [
-        18,
-        19,
-        20
-      ],
-      "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHayYLUdQjjAyhZcJoiKO5Gc9FGvdlcsPraGlLN9tWoBQEoRkWyfY4h3u5XbfaTDIhqu2mE1KLDuu_8nH7XATuG157zyhvamfY56BXXEliGjMK98yScnD-0IeSMuImmog4warK8Gt3GS37OexEF2ZmZ8wiP14tYJ_9PVTRQKOY5WsGWl3yAy9H0pqK2KddfMb2yKNbOraPyjocBvLxGyIte7w==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8_0phd1aNJ-Mw-U14D9m35NEkOA3CybZn3pFY2jmkh9fQkqgLLIGXFlACkwP1Thr0c9colIQEGdeA_rPhmKnIz8dVtJucxHf8-yi3qkbsX-yzu-7TBOWtJKNIQnPY-u1P95_vifc=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAlafSZUHJDM-wfOWMhn8lwOosjPiHVrDvdaovAuHNZXfIJkcLYqecWNDt3A2rWjuh3FQZ0agh_L__4gALVdDO-cabgqpI3QGo5g1WteeRoMvurS5PrgGg9aBu-V4pH6IxPoo9Zg68"
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkiA0WSqgVpH2AYHP5QiHOdNiNZ3HGDB-o9SeFtVjYDiLZ5OGctIkd3RTlubaFdJ-9xaxojYImq3CqwJ-AP7R10xTL9sQpT30ARhKKS6emM_yNc-mjoLyQWrDECy1yy5ZC79pj0Wv4_qtwDPo-Ls6qp1wmoMQDv6UpxxKXjrzj988eUjUBiHVgoGgxZSU0TKbrzOAEg3y0ot4vo6Gb8D9AH_ykdzb1YldDA4GCynHZBSqsFbbQMIBl8vpVHAEIbdPygIUXHCabt73UwqbZt8rATGn32RGnKz-ntLt_IVlhA5pX6UqZi0T3vkrK7wpXdCBp1Km5FACaQPkjZCRkDbblY4MIAMtVuqMXkILWQ0dMuGnkoyAJ",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeLQBmIkdySTIF0HjWRqt0ZGwCSazfqPw5eBv3igwAV2mygAi-KenGEo327K3ZI0TWwFFOq-c09HclWF7N2oQhYsAfN9bZBXF0GgnK3z9GnYxQ480HnOp3Xw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbz8GfpIFu9fIpMXiqvk4YUaOGOp8OVrJ9Vwb_MBjNvp8ic6aHhl91XMBb0tIoc_clL2LxpGb58B_EHzvE1KCw2kN2Rn04awyxSm80u9So5P8GKmnE201EA3Sv-cky"
       ]
     }
   ],
-  "research": "日本時間2026年12月27日の年末、安城市和泉町周辺のリスナーに向けて、家族でこたつを囲みながらゆったり語り合える「へえ、そうだったのか」という疑問4件の調査メモを作成しました。お隣・碧南市発祥の「三河みりん」や三河に縁の深い徳川家康の伝承など、地域性や季節感を意識した内容です。\n\n---\n\n# 地域ラジオ用 調査メモ（季節・趣味・ゆったりした話題）\n\n---\n\n## 疑問1：お正月の料理に欠かせない「みりん」、実は昔「甘い高級なお酒」として飲まれていた！？\n\n### 1. 理由\n現在では和食の味付けや照り出しに欠かせない調味料の「みりん（本みりん）」ですが、誕生した戦国時代から江戸時代にかけては、調味料ではなく**「女性や下戸向けの甘い高級酒」**としてそのまま飲用されていました。正月のお祝いに飲む「お屠蘇（とそ）」のベースとして使われるのも、甘い祝い酒だった当時の名残です。\n\n### 2. 具体的な数字や比較\n* **アルコール度数約14度、エキス分（糖分）40度以上**：本みりんは酒税法上も立派な酒類です。清酒やビールのように酵母でアルコール発酵させるのではなく、蒸したもち米（約9割）と米麹（約1割）に本格焼酎を合わせ、麹菌の酵素で米のでんぷんを上品な甘みへと糖化させて造られます。\n* 料理の調味料として鰻屋や蕎麦屋のタレに使われ始めたのは江戸時代後期以降で、一般の家庭料理に広く普及したのは大正から昭和初期にかけてでした。\n\n### 3. 意外な点\n砂糖が極めて貴重で手に入らなかった時代、米の自然な甘みと焼酎のコクが溶け合ったみりんは、現代でいう高級リキュールのような贅沢な嗜好品でした。\n\n### 4. 歴史の裏話（安城・西三河のつながり）\n安城市のお隣・碧南市は、全国に名高い「三河みりん」の発祥地です。\n安永元年（1772年）、碧南の大浜村で廻船問屋を営んでいた石川八郎右衛門信敦（九重味淋の創始者）がみりん醸造を始めました。海運業を通じて江戸での需要の高まりをいち早く察知した信敦は、三河の豊かな米、矢作川の清らかな水、そして三河の酒造りで大量に出る酒粕を活用した「粕取り焼酎」を組み合わせてみりんを造り、自前の船で江戸の新川へ運んで一大ブランドへと育て上げました。\n\n* **出典・根拠**：\n  * 九重味淋株式会社「九重に出逢う-本場・三河みりんの起源」\n  * 株式会社角谷文治郎商店「みりんの歴史」\n  * 杉浦味淋株式会社「碧南と三河みりんの深い関係とは何か？」\n\n---\n\n## 疑問2：除夜の鐘はなぜ「108回」？ 煩悩の数だけではない「1年間のカレンダー」の秘密\n\n### 1. 理由\n大晦日の夜に撞く除夜の鐘といえば「108つの煩悩を取り払うため」というのが一般的ですが、実はもう一つ、**「1年間の暦（カレンダー）をすべて合計した数字」**という有力な説があります。\n\n### 2. 具体的な数字や比較\n日本の旧暦（太陽太陰暦）における季節の区分を足し算すると、見事に108になります。\n* 1年の月の数：**12**\n* 立春や夏至などの季節の区分「二十四節気」：**24**\n* 気候や動植物の変化を細やかに表す「七十二候」：**72**\n* **計算：12 ＋ 24 ＋ 72 ＝ 108**\nこの計算から、「1年間のすべての季節と時間に感謝し、新しい年を迎えるため」に108回鳴らすとも伝えられています。さらに、人生の様々な苦しみを表す「四苦八苦」の語呂合わせ（4×9＝36、8×9＝72、36＋72＝108）という説もあります。\n\n### 3. 意外な点\n108回撞くお寺では、大晦日のうちに108回すべてを撞き切るわけではありません。**「107回を古い年（12月31日中）に撞き、最後の108回目は年が明けた新年（1月1日）になってから撞く」**のが本来の習わしとされています（ゆく年の煩悩を捨て、新年は煩悩に惑わされないようにという祈り）。また、参拝客に撞かせてくれるお寺では、108回に限らず200回以上撞かれることも珍しくありません。\n\n### 4. 歴史の裏話\n中国・宋代の禅寺の風習が鎌倉時代に日本に伝わり、室町時代に大晦日の行事として定着しました。これが日本全国の津々浦々の家庭まで広く親しまれる国民的風物詩になったのは、昭和2年（1927年）の大晦日に始まったNHKラジオによる除夜の鐘の生中継が大きな契機でした。\n\n* **出典・根拠**：\n  * 国立国会図書館 レファレンス協同データベース「除夜の鐘をなぜ108回鳴らすのかを紹介している児童書が見たい」\n  * 真言宗豊山派 金剛院 公式サイト「除夜の鐘の回数（108回）の由来はなんだろう？」\n\n---\n\n## 疑問3：初夢の「一富士二鷹三茄子」、なぜ3番目に急に野菜の「ナス」が入るのか？\n\n### 1. 理由\nおめでたい初夢の象徴「一富士、二鷹、三茄子（いちふじ にたか さんなすび）」。日本一の山・富士山、勇壮な鳥・鷹に続き、なぜ身近な野菜である茄子が入っているのか不思議に思われがちですが、三河出身の天下人・**徳川家康が晩年を過ごした駿河国（静岡県）で「値段が高いもの」や「名物・好物」を並べた**という説が極めて有力です。\n\n### 2. 具体的な数字や比較\n当時、促成栽培された駿河の初物ナスは、江戸の町で**「1個が1両」**（現代の価値で数万円〜十数万円相当）という破格の高値で取引される最高級の贅沢品でした。\n家康自身が「駿河で高いものは、一番に富士、二番に愛鷹山（あしたかやま）、三番に初茄子」と語ったという逸話が残っています。また、「富士＝不死（無事）」「鷹＝高い（立身出世）」「茄子＝事を成す（実を結ぶ）」という吉祥の語呂合わせも兼ね備えています。\n\n### 3. 意外な点\nこのことわざには続きがあります。四番目以降は**「四扇（しせん）、五煙草（ごたばこ）、六座頭（ろくざとう）」**と続きます。扇は末広がり、煙草の煙は上へのぼる、座頭（髪を剃った琵琶法師）は「毛がない＝怪我ない（家内安全）」という意味を持ちます。\n\n### 4. 歴史の裏話\n家康が愛したこのナスは、三保の松原に近い折戸地区で栽培されていた在来種「折戸なす」です。原種に近い品種で栽培が難しく収量が安定しなかったため、明治時代に一度栽培が途絶えて世の中から姿を消しました。ところが約20年前、三重県の農業試験場にわずか数粒の種が保存されていることが判明し、生産者の手によって奇跡的に現代へ復活を遂げました。\n\n* **出典・根拠**：\n  * 国立国会図書館 レファレンス協同データベース「『一富士二鷹三茄子』の由来を知りたい」\n  * 静岡県 しずおか食の情報センター「徳川家康も愛した歴史の味：静岡・折戸なすの魅力とその伝統」\n\n---\n\n## 疑問4：みかんの「白い筋」を取るのは損！？ 果肉一粒一粒に繋がる精密チューブ「アルベド」\n\n### 1. 理由\n冬のこたつでみかんを食べる際、几帳面に取ってしまいがちなあの「白い筋」。実は植物学的には**「維管束（いかんそく）」**と呼ばれる大切な器官で、根や葉が吸い上げた水や栄養分を果実全体に届けるパイプライン（生命線）です。\n\n### 2. 具体的な数字や比較\nみかんの房を開くと、中に無数のプチプチとした果肉（砂じょう）が入っています。農林水産省の解説によると、**「房の中にあるどのつぶも、必ず外側の白い維管束と一本一本繋がっている」**構造になっています。あの一粒一粒のみずみずしい果汁は、すべてこの白い筋を通って蓄えられたものです。\n\n### 3. 意外な点\nこの白い筋や皮の内側の白いスポンジ状の部分は、ラテン語で「白」を意味する**「アルベド（Albedo）」**と呼ばれます。食感が気になるからと捨てられがちですが、柑橘類特有のポリフェノールの一種「ヘスペリジン（ビタミンP）」や食物繊維の「ペクチン」が果肉部分よりも豊富に含まれており、栄養面を考えるとそのまま食べるのが非常に理にかなっています。\n\n### 4. 日常の裏話（剥き方のコツ）\nみかんの剥き方によって、白い筋の取れ方が大きく変わります。農林水産省の情報によると、**「ヘタ側（軸のある方）」から皮を剥くと白い筋が外皮と一緒に綺麗に取れやすい**とされています。逆に、栄養ごと美味しく筋も食べたいときは、お尻側（果頂部のくぼみ）から半分に割って剥くと筋が実にしっかり残ります。\n\n* **出典・根拠**：\n  * 農林水産省「みかんの皮をむくと白い筋があるが、これは何ですか。」（消費者の部屋 Q&A）\n  * 農林水産省 広報誌『aff（あふ）』2017年1月号 特集1「みかん(5) ご存じですか？ みかんの選び方・食べ方」\n\n---\n\n# リスナー向け 3択クイズ（疑問3より）\n\n**【問題】**\n初夢に見ると縁起が良いとされる「一富士、二鷹、三茄子（いちふじ にたか さんなすび）」。\n徳川家康が駿河の国で「値段や背が高いもの」を自慢したことに由来するという説がありますが、一番高い「富士山」、超高級品だった三番目の「初茄子」に対して、二番目の「鷹」はもともと鳥ではなく、何のことだったと言われているでしょう？\n\n* **1番：家康が大切にしていた愛馬の名前（鷹丸）**\n* **2番：富士山の南にそびえる山「愛鷹山（あしたかやま）」**\n* **3番：駿河湾で高く飛び跳ねる魚「トビウオ（鷹魚）」**\n\n---\n\n**【正解】**\n**2番：富士山の南にそびえる山「愛鷹山（あしたかやま）」**\n\n**【解説】**\n諸説ありますが、徳川家康が「駿河で高いものは、一番に富士山、二番に愛鷹山、三番に初茄子（の値段）」と言ったのが始まりという説があります。二番目に高い山である「愛鷹山」が、いつの間にか親しみやすい鳥の「鷹」に変化して広まったと言われています。家族で初夢の話をするときに、ぜひ話してみてください。",
+  "research": "愛知県安城市和泉町向けの地域ラジオ番組用として、冬の暮らしに役立つ「暮らしの知恵・身近な工夫」をテーマにした調査メモを作成しました。家族に話したくなる「へえ、そうだったのか！」という身近な疑問と科学的な裏付け、歴史のエピソードを交えています。\n\n---\n\n# ラジオ放送用調査メモ：暮らしの知恵・身近な工夫\n\n---\n\n## 1. 【家計の日】2026年12月の食品値上げ動向と、冬野菜を無駄にしない「成長点リセット」の知恵\n\n### 疑問・テーマ\n秋の値上げラッシュが一段落した今、食費はどう動いている？ 買った野菜を長持ちさせて家計を守る身近な工夫とは？\n\n### 理由と背景（帝国データバンクの公表資料）\n帝国データバンクが公表した「『食品主要195社』価格改定動向調査」によると、2026年12月に値上げが予定された飲食料品は167品目となっています。単月としては秋の集中期（10月の3,153品目など）に比べて大幅に落ち着いたものの、2026年年間の累計値上げ品目数は2万368品目に達し、2年連続で年間2万品目を超える高水準となりました。\n値上げ要因では「原材料高」が全体の91.3％を占め、次いで原油高に伴う「エネルギー」（63.8％）や物流費・人件費の上昇が要因となっています。加工食品や調味料を中心に実質的な家計負担は依然として高止まりしています。\n\n### 家計のやりくり豆知識（具体的な数字と比較）\n物価高における最大の家計防衛は「買った食材を傷ませず100％使い切ること」です。特に冬場に大玉で買うとお得なキャベツなどの葉物野菜は、収穫後も芯にある「成長点」が生きており、外側の葉から水分や糖分を吸い上げて成長を続けようとするため、葉が急速に痩せて傷んでしまいます。\nそこで有効なのが、**キャベツの芯の根元をくり抜き、水を含ませたキッチンペーパーを詰めてポリ袋に入れる工夫**です。成長点に直接水分を補給して葉からの水分奪取を抑えることで、そのまま野菜室に置いた場合（約1週間で葉がしなびる）に比べ、鮮度を2〜3倍（約3週間前後）長持ちさせることができます。また、包丁で半分に切ると断面から酸化が進むため、外側の葉から1枚ずつ剥がして使うことも長持ちの鉄則です。\n\n### 歴史の裏話\nかつて昭和の青果店では、キャベツの芯に十字の切り込みを入れて出荷・保存する職人の知恵がありました。植物ホルモンのエチレンや成長点の仕組みが科学的に解明される前から、現場の経験則として「芯に手を入れると長持ちする」ことが受け継がれていました。\n\n*根拠資料：帝国データバンク「『食品主要195社』価格改定動向調査」、農林水産省・青果物保存情報*\n\n---\n\n## 2. 【愛知・三河の知恵】なぜ愛知県は真冬に「キャベツ生産日本一」なのか？〜強風が寒さから守る逆転現象〜\n\n### 疑問・テーマ\n寒さが厳しい真冬に、なぜ愛知県（特に三河地域）はキャベツの出荷量が全国トップになるのか？\n\n### 理由と科学の仕組み\n愛知県はキャベツの作付面積全国1位（5,570ha）を誇り、特に11月から翌年3月にかけて収穫される「冬キャベツ」の出荷量は全国シェアの約3割から上位を占め、日本一となっています。\nキャベツは冷涼な気候を好みますが、真冬に地表が凍るほどの強い霜に当たると葉が傷んでしまいます。三河地域（東三河の田原・豊橋から西三河沿岸）が真冬の産地になれる最大の理由は、冬に関ヶ原を抜けて吹き付ける強い季節風（伊吹おろし）にあります。強い風が夜間も吹き抜けることで、地面近くの冷気が滞留せず、**「強風のおかげで霜が降りない」**という気象の逆転現象が起きるため、冬でも畑で凍らずに甘みを蓄えながら育ちます。\n\n### 具体的な数字と比較\n群馬県などの高原で栽培される「夏秋キャベツ」に対し、愛知県の冬キャベツは寒さに耐えるために葉が厚くぎゅっと固く巻き、加熱すると甘みがぐっと増すのが特徴です（愛知県産キャベツは冬系が約7割、春系が約3割）。\n\n### 歴史の裏話\n三河台地はもともと水はけが良すぎる砂地や乾燥した台地で、干ばつに悩まされていました。これを劇的に変えたのが昭和43年（1968年）の「豊川用水」の通水です。豊富な農業用水が確保されたことで、日本一のキャベツ産地へと飛躍しました。さらに日本のキャベツ栽培史を遡ると、明治時代に愛知県（名古屋近郊）の野崎徳四郎が西洋品種を改良し、日本人の口に合う優良品種「野崎中生（のざきちゅうせい）キャベツ」を開発して全国へ普及させたという、愛知こそ近代キャベツ栽培の祖であった歴史があります。\n\n*根拠資料：愛知県農業水産局「あいちの農産物」、JAあいち経済連「あいちの野菜」*\n\n---\n\n## 3. 【クイズの対象】アルミホイルの「ピカピカ面」と「つや消し面」、どっちが表？\n\n### 疑問・テーマ\nアルミホイルを使うとき、「ピカピカした面」と「くすんだマットな面」、どちらを表にして食品を包むのが正解なのか？\n\n### 理由と科学の仕組み\n国内の家庭用アルミホイル大手メーカー「東洋アルミエコープロダクツ」の公式解説によると、**「一般的なアルミホイルに表裏はない」**というのが正解です。どちらの面を食品に当てても、熱伝導率、熱の通りやすさ、保冷効果、食材のくっつきにくさなどの性能に科学的な違いは一切ありません。\n\n### 意外な点と製造の秘密（具体的な数字）\nでは、なぜ表と裏で質感が全く違うのでしょうか。理由は製造の最終工程にあります。\nアルミホイルは金属の塊をローラーで極限まで薄く押し延ばして作られますが、家庭用ホイルの厚さはわずか約11マイクロメートル（0.011ミリ）しかありません。この薄さになると、1枚のままローラーを通すと摩擦や張力で破れてしまいます。\nそこで、最終工程では**「2枚重ねにして同時にローラーを通す」**という圧延方法をとります。このとき、磨き上げられた金属ローラーに直接触れていた外側の面は鏡のようにツルツルに磨かれて「ピカピカ面（光沢面）」になり、アルミホイル同士が合わさっていた内側の面は金属同士が微小に擦れ合って細かな凹凸ができ、「つや消し面（マット面）」になります。つまり、製造上の都合で偶然できた違いに過ぎません。\n（※片面にシリコーン樹脂を塗った「くっつかないフライパン用ホイル」など、特殊加工品のみ食品をのせる面が決まっています。）\n\n### 歴史の裏話\nシート状の薄いアルミホイルは、1910年頃にスイスでチョコレートを湿気や光から守る包装材として実用化されました。それ以前はスズ（錫）を延ばした錫箔（すずはく）が使われていましたが、アルミホイルの登場で安価かつ無臭で食品を包めるようになりました。日本には1930年頃に技術が導入され、当初はタバコや医薬品の防湿包装として普及しました。\n\n### ★番組で使える3択クイズ\n**問題：**\n「料理でおなじみのアルミホイル。片面はピカピカ、もう片面はつや消しになっていますが、質感が違っている理由は何でしょう？」\n- **1番：** 食品がくっつかないよう特殊な粉を塗っているから\n- **2番：** 薄く伸ばすときに破れないよう2枚重ねてローラーを通したから\n- **3番：** 料理の熱を逃がさないよう光を反射させるため\n\n**正解：2番**\n（解説：アルミホイルに表裏の性能差はありません。薄さ約0.01ミリまで伸ばす際、破れないように2枚重ねてローラーを通すため、ローラーに当たった面だけが光沢になり、重なり合っていた面がつや消しになる製造工程の副産物です。）\n\n*根拠資料：東洋アルミエコープロダクツ株式会社「暮らしのアイデア：アルミホイルQ&A」、日本アルミニウム協会資料*\n\n---\n\n## 4. 【大掃除の知恵】なぜ「新聞紙」で窓を拭くと洗剤いらずでピカピカになるのか？\n\n### 疑問・テーマ\n年末の大掃除の定番「新聞紙で窓拭き」。特別なガラス用洗剤を使わなくても、なぜ新聞紙だけで手垢やくもりがすっきりと落ちるのか？\n\n### 理由と科学の仕組み\n水で少し湿らせて丸めた新聞紙で拭き、仕上げに乾いた新聞紙で拭き取ると窓ガラスが驚くほど透明になります。これには2つの科学的な理由があります。\n1. **インクの油分による油膜分解＆ツヤ出し効果：**\n   新聞の印刷インキ（植物油や樹脂、顔料のカーボンブラックなど）には油分が含まれています。窓ガラスの主な汚れは手の皮脂（手垢）や料理の油煙、排気ガスなどの「油性の汚れ」です。インキの油分が「油をもって油を制す」ように皮脂汚れを浮き上がらせて溶かします。さらに、インキの微細な樹脂成分がガラスの目に見えない微細な隙間に入り込み、ワックスのようなコーティング効果（ツヤ出し・防汚効果）を発揮します。\n2. **木材パルプ繊維の緻密さ：**\n   新聞紙は古紙や木材パルプから作られており、繊維同士が緻密に絡み合っています。水分を適度に吸い取りながら汚れを掻き取るため、拭きムラが起きにくい性質があります。\n\n### 具体的な数字と比較\n一般的な木綿の雑巾やタオルで水拭きすると、ガラス表面に細かな毛羽（糸くず）がびっしり付着したり、乾いた後に水道水のカルシウム成分や汚れが白い筋（拭き跡）となって残ってしまいます。新聞紙は繊維がちぎれにくく、水分を均一に吸着・蒸発させるため、糸くずや拭き跡が残らず、専用洗剤を使った場合と同等の透明度が得られます。\n\n### 歴史の裏話\nかつて昭和の新聞インキは石油由来の鉱物油が中心でしたが、近年の新聞は環境配慮から大豆油などの「植物油インキ（ベジタブルインキ）」に置き換わっています。植物油になっても油を溶かし込む親油性の効果は変わらず、むしろ揮発性有機化合物（VOC）が大幅に削減されたため、手肌や室内の空気環境にとっても安心な大掃除の知恵として現代も受け継がれています。\n\n*根拠資料：日本新聞協会 技術関連資料、印刷インキ工業会「植物油インキの特性」*",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E4%B8%80%E5%AF%8C%E5%A3%AB%E4%BA%8C%E9%B7%B9%E4%B8%89%E8%8C%84%E5%AD%90+%E7%94%B1%E6%9D%A5+%E5%BE%B3%E5%B7%9D%E5%AE%B6%E5%BA%B7&client=app-vertex-grounding&safesearch=active\">一富士二鷹三茄子 由来 徳川家康</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E4%B8%89%E6%B2%B3+%E3%81%BF%E3%82%8A%E3%82%93+%E6%AD%B4%E5%8F%B2+%E6%B1%9F%E6%88%B8%E6%99%82%E4%BB%A3+%E9%A3%B2%E3%81%BF%E7%89%A9+%E7%A2%A7%E5%8D%97&client=app-vertex-grounding&safesearch=active\">三河 みりん 歴史 江戸時代 飲み物 碧南</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%99%A4%E5%A4%9C%E3%81%AE%E9%90%98+108+%E7%90%86%E7%94%B1+24%E7%AF%80%E6%B0%97+72%E5%80%99&client=app-vertex-grounding&safesearch=active\">除夜の鐘 108 理由 24節気 72候</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%81%BF%E3%81%8B%E3%82%93+%E7%99%BD%E3%81%84%E7%AD%8B+%E3%82%A2%E3%83%AB%E3%83%99%E3%83%89+%E5%BD%B9%E5%89%B2+%E8%BE%B2%E6%9E%97%E6%B0%B4%E7%94%A3%E7%9C%81&client=app-vertex-grounding&safesearch=active\">みかん 白い筋 アルベド 役割 農林水産省</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%96%B0%E8%81%9E%E7%B4%99+%E7%AA%93%E6%8E%83%E9%99%A4+%E3%82%A4%E3%83%B3%E3%82%AF+%E7%90%86%E7%94%B1+%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC&client=app-vertex-grounding&safesearch=active\">新聞紙 窓掃除 インク 理由 メーカー</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%A2%E3%83%AB%E3%83%9F%E3%83%9B%E3%82%A4%E3%83%AB+%E8%A1%A8%E8%A3%8F+%E9%81%95%E3%81%84+%E6%9D%B1%E6%B4%8B%E3%82%A2%E3%83%AB%E3%83%9F&client=app-vertex-grounding&safesearch=active\">アルミホイル 表裏 違い 東洋アルミ</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%B8%9D%E5%9B%BD%E3%83%87%E3%83%BC%E3%82%BF%E3%83%90%E3%83%B3%E3%82%AF+%E9%A3%9F%E5%93%81%E4%B8%BB%E8%A6%81100%E7%A4%BE+%E4%BE%A1%E6%A0%BC%E6%94%B9%E5%AE%9A%E5%8B%95%E5%90%91%E8%AA%BF%E6%9F%BB+2024+12%E6%9C%88&client=app-vertex-grounding&safesearch=active\">帝国データバンク 食品主要100社 価格改定動向調査 2024 12月</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%84%9B%E7%9F%A5+%E3%82%AD%E3%83%A3%E3%83%99%E3%83%84+%E7%94%9F%E7%94%A3%E9%87%8F+%E6%97%A5%E6%9C%AC%E4%B8%80+%E7%90%86%E7%94%B1+%E6%84%9B%E7%9F%A5%E7%9C%8C&client=app-vertex-grounding&safesearch=active\">愛知 キャベツ 生産量 日本一 理由 愛知県</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%96%B0%E8%81%9E%E7%B4%99+%E7%AA%93%E6%8B%AD%E3%81%8D+%E6%97%A5%E6%9C%AC%E6%96%B0%E8%81%9E%E5%8D%94%E4%BC%9A+%E5%8D%B0%E5%88%B7%E3%82%A4%E3%83%B3%E3%82%AD&client=app-vertex-grounding&safesearch=active\">新聞紙 窓拭き 日本新聞協会 印刷インキ</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHw9eoxOyXnU5FXBLyZtuT4PN1CmtdxAKEccHohPiVM2fZJvfKE5CzvCd3-7sWMvfvDPmHKKcaj_krbTQag1P0lXcRUQ2rctnalqDl43BFwaNbQCJsUgH_RpP0Yq4EA0ieq8Q==",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqDHTj7AFII_0gJ8ShbnId50idmxGu2PPjHmRrKEPjkbx6V50iYZ_nKRgZ_Q5gBBMGtMPMOS6VPRUuwYgQ8lBq6SOASzkFwR2wFARZnp6vXf467Jt-1w0q_jvi4p3InBgFYIN20zjV",
+          "title": "risktaisaku.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLJD_13LilQYjv6O8L1enszDGRoDqlqekJitKb1kFC_q66w1QT4EOgTEGs1fU-GZzUcWDqXbJyvvNWQcq4x2VrvH0McslPOap-SC_jio7G03CWJIGoVZELw1QPQe6HY4LOgwTHYRz6uQp5HDrCCWCyvPswGY2ynOk2k0wxh3VFSfit40IOjQ==",
+          "title": "yahoo.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkS1obdtESJdFt-ZXUyfzIigVpFqCG_Wb1tyKuZCR8sjN735JLe7hBE0yl9UfwKS5JoW3ILt9jNdQaiPvROghFe_-qVx2oFHCzdpdygkZ7J2n2oemJLGkk",
+          "title": "logi-today.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGs8sxGNIc_8t4hIBR5alntEvgCObxD6lKNWZFxySFUsr__dK_wgoxQMsk-UN1QRc8sqZl2MzcivgpFaW5MDF9DONVH2GV9zIK90VLUR-Lvv0SVnqwR2blTEZH8gckqaX4=",
+          "title": "vegetablescience.org"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_x53MH7fWI4mwklNXh9PfvzHo1lvNsm6ua1Tj487u8yTDoPCY-tw0kTTuddUXzJwPfkbcLBrlhZa4bdsKdoPOAsagkoNyyg30f6Ozn609NsIVEeNUG6Ax5Xca5HMn9dpK_eyfKyr72iz1l6u-1kTvI70=",
+          "title": "pref.aichi.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1k4IaWmxU_4PC7ntxzZ1ZSMxpkZjJxtYM23SNV5k5_dTTNl-XDzdk8X9UaE390UUU6RWo8C5samHQ5iIQwiFsnO6d5flkfYrIQCPrqlqAYT49izgZItokwWTKtL-2vyWsSN2uKEY=",
+          "title": "tohokuseed.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvVSe0AjfCf5F459eEXSHlV7jSeJb9l8gA_qU4yqzYBrqcHsAq2X4lCACXU_RJ07fqF3TsPuRGUdN1N-gL-SY7ZFvLwSbU5LLrfCtijScpaX4Ob5NpUsDfMFxZuW8=",
+          "title": "meirin-zemi.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEFzr6X1V0KN1838cEdwh3d95gBrPc2oNQiIeezx_1ZLJBRcSTb2BTQT6kCo6Uk_NNqZLrk8XnG1U20sJBk0QFpvSqZlQP24qH33rbkPyNuLk7Ty1EiKlUvmg0faoDfbOfpoOogw9cky2s_Q==",
+          "title": "croplifejapan.org"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHueRphDyyJXLL0hPjbBMi8Bf_4WFU30IzKf7MyYuVrUGinvtT8UTAh7hO53ZqdPuL0BxyxlIzERptmUtrfHMm76wOBZh4UeT4c2cO37zHwviAR9JrC7wiP4-Ikiy6yRY05EqBdK1C0SUWhj7IBzPaATjg6HmM=",
+          "title": "ja-aichi.or.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFy96wHL9abRT-_uqz8_qkwBZp3H7EW4X14FtabqnEYbLAbEW98rGVeCqg-tx6bv-1q9AMOb7m6pBDJLo0VaDy4x0u_yWTEnDqhhB1bXox5bbzKAHwK7sZt_R-BBmamhg4=",
+          "title": "agritrio.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF98FqfXgqMzrCrcaZAFAmEQdPjwq8NenproneahT5FiBFS7T6-p03P8ysP3pGSNVvUfRVu4aSsoSOybJkW6jjpq_WLfw57-Hu4yGKKYdGlBbviptRav1mHebj9w9s6aL0pFtmt_YPJGk4_-IslkQWVUgnX4RglBvDdnw==",
+          "title": "yahoo.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE86TNHaG533na24FjNHGh1afBtentS_Sy_EEhg9S9yf97kAWKttJ1G5V0GjtgXhSXtVuKcan8qk6_XVak5x96olxDeQJCho5VIiZWUgyNawIQMyOar7WStXk3xyOqd4zc_XZZA",
+          "title": "sakura.ne.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMqJraWYepkJE9E4_2qWJVUw2pCNimPDA_-IWyhLj-WoJafyMI9cW5E8TQylvew8H3aRg9-X7xI4TAqpsKd1DtPOn4WVTKzRCmSjLLV1-ORugvKFz3mVxAhJ6OE7tDhiI=",
+          "title": "toyoalumi-ekco.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgYSE7nOl85WC_yF5kVsovJeugCWQZQQWM3UJSbSD8xSvhbN6JoogayLBL6QFDk02oKzCAhUMBs3ksD0ltEYD5eN9Pc9IfB8aXHQ-xW7QBra7ygrw9gWDZ0c4jb7aGgQ1plib_8Y_HzQ==",
+          "title": "fnn.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMUrgfE6pRbQUjHyvd9ONhmhd-WzQz25j8CY3mwOnedPtmGqzuPXHJsza_6m5TGKVKu5t2ckWWakinswUxXuzpERmfKIeoyTMzh6Qo4DX4tVw1I4n-MbM=",
+          "title": "toyoda.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhcjg_ZFee1OFY0CUufVnCdiEFwuccR07LoIBfKORsyopLUZUmHU1LnUDYxqv7-WQFv40lcHV11V510WQnhJCrNOLOcF7gSmczvAhPl8UDYMKONEqeygnvztMd0bdfmxBWOpaqyDaKlmbQU9avJFxckvbyO12mlTS7OGUeUjpcwTo1f_R8fasEtyCCoTdU3ztr_v0J0oi9UTfrgbtWHc-tMxYasayWhewLw6Drl9mPeJ8ha8-FhtaQRG0nMFHBwjH2Xl47BdqqYZk3Gu4zVZ92C_2s_-hsw_5VaMRFXpFKLfr3AMqcav4Ujocu89GFqN62FiPcGMJjmyrCL6oe1DwFgtKqdE19YsEZZSWCFArN6D-FejXle_c3wi4xFw==",
+          "title": "kyopro.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHme4NoZXFmpYv-sZ1PA22GOyv1FDrXFbo93hGm5blPgkh9fEF-CFnzdferaf1nDtv4GmQlKgSLGmSd85U_KcawPtKQdKWrFr-e7ijnsN8bwaruiyxUg7m3uXh9kXw5t0JedGOsz50=",
           "title": "note.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNbbzE30K3xuzo_nYiLzq9kjSrsofOjUPtqz7LLNWdIfc0lYwP_Rdp5iVb4g4thzKUlH4gRuRqPXJq60FyfVKMRuZoLcw7neP4QfRYAOmfcy2HeiZro16QcFQ=",
-          "title": "mikawamirin.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKJ9zkLU9B1UPU4hIH-iUPebuI6U67cZ7MLv0t294fyPLzd2rCjkatNGbwUq-4QaK949FYq6ctHi64KAv9zfR1DFqUEKjgSc0r1lw9GgbTpkjE4dVq",
+          "title": "conpt.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJijmz1ed__Mb_bBKieYdbcObAuHib1Ow61wBeIJzQhZ_DMccroRINap9y1DX13kb6lL0xI2sknSsg0e50qQElft01pQQ9zqfphcyTph908BIEwOlu",
-          "title": "hakkou.or.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkiA0WSqgVpH2AYHP5QiHOdNiNZ3HGDB-o9SeFtVjYDiLZ5OGctIkd3RTlubaFdJ-9xaxojYImq3CqwJ-AP7R10xTL9sQpT30ARhKKS6emM_yNc-mjoLyQWrDECy1yy5ZC79pj0Wv4_qtwDPo-Ls6qp1wmoMQDv6UpxxKXjrzj988eUjUBiHVgoGgxZSU0TKbrzOAEg3y0ot4vo6Gb8D9AH_ykdzb1YldDA4GCynHZBSqsFbbQMIBl8vpVHAEIbdPygIUXHCabt73UwqbZt8rATGn32RGnKz-ntLt_IVlhA5pX6UqZi0T3vkrK7wpXdCBp1Km5FACaQPkjZCRkDbblY4MIAMtVuqMXkILWQ0dMuGnkoyAJ",
+          "title": "osojihouse.net"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL_JpShHQHH_ww7yjifdTEkQYYJKZh4dQiR4rELRovJ6iWH4MCeNxKBaoudonf-QAm6czRIV3ww7XMouXQL6Wv230SyuDGtTTOKsZ4Ghxd2jti",
-          "title": "kokonoe.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeLQBmIkdySTIF0HjWRqt0ZGwCSazfqPw5eBv3igwAV2mygAi-KenGEo327K3ZI0TWwFFOq-c09HclWF7N2oQhYsAfN9bZBXF0GgnK3z9GnYxQ480HnOp3Xw==",
+          "title": "hint-pot.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmBmbwiuae8mJLYs7h0Weo6vBYjC1GecILfEJGtFrtK9gy6xBJuClqNpxKpMo1QUzJmBVz9B9TOnavMYc-WZL0OStyNaJi_zC75GkETCDRc2hSqg==",
-          "title": "mirinya.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqOkx8oK5S2TJ7_nU87nmBTnMFFPaDWdgAEVZMbtxOWMgj6DBq84HsZ-9xLDlDus2hOqoqqGAp_vcSfmVO6EOhGiDAtLuOyeJSE4Bdv32vT-yiSiOA46t1Hk8_EXo8_34pfLdk",
+          "title": "washtech.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdDCNqUhEOHsK5YXuVmD_GwbBIRmy6kHgk8jwflCU7UGLr6J_KfgSil5q90E0WBHtrI-5Hg7ss41nEH4iKj1cuXddSPRa1l7BGhfBEHw9qpVnesBEyp4Kv2g==",
-          "title": "e-sogi.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV1Djrc2_f61ZR7fmgOGPAE-DdnbmVYkwvVMmLI1yTWJ1MfNH82ebQr2aoIu3NVVioyaG0fUIxLUrxDzJ07siD76MGK8EgFLj3Y9o8M9CtK7x1zLj8ycTwFYj8Vl0Z99tHp8bJkwvB2qAYtNm-cmJq7X4EN6BiOOA=",
-          "title": "wikipedia.org"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2YaKm9EwO7a1l4kz-xmHeXLrhscrzwbr4vwrzZogLY0pm3wz1VpHs6f9Gwyh9DS-XKrtjAcfUVl0LVOOvvDHlj1rhih3woAweKRA-wxIHEXNYIMGq9ZqQu4DcIgxjZrl-43zuwENl47H-WgDyuyzfDpHER7B6_NKXEXPgjuMfD4Y=",
-          "title": "ndl.go.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjPUiYiB8Ox-3qEPqUmfOxBp76RjCqgR0FiNiFdVlA8aUuQp3D_ElHfUp7drQ3zCQDThYzPdc5eUTdqcOaJHydz-oeDds4BCS3EUfUjuPHMTtmokd5LfgE4-7ot2wE9Ls=",
-          "title": "jalan.net"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECQDvdC46n8lVBTE0XnmQAJVBL8KGjuZjepU_LOEQQySR_7-KmDZI3Vmaofx3IwRKsUoVImfoL_wBUyW21hR4exvA6MkNpCPBZZwd847E5AmnYl5eJCD6scPAr2QNw0OYI_g0wWJ8=",
-          "title": "1200irori.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkklkfKtpDKBAX3q69qhyzADgBpf4CspnzzETiwVRpnKRj0USUu2jZ136Kg9xp719ZaaL_Tp1LutTz35jRfgFKBZkR7F7-stpUL3frU63_B_J8JiVY9V-MWhZ-Zcszng==",
-          "title": "kongohin.or.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvtU_6cH6b43Ug6IMMEpBJ1ahn2yqnfvj9cLMoT7aQ27tvNklx-7lwny6CIgsq_PHFNwtIyBsLyHEOx4N3FuMmiy8UHsFnsL4Dfw1vSmd4mPfWOzcE16n5YTYFvNeG5CSgeXN_d4uFwp0H",
-          "title": "intojapanwaraku.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGflDb5-WSKzbrScAWoYnxeGb3WJylis66MRzbwMe9EEj6rlyjwIaeusKNzNxeeSz0hLs9tXEVjNDU1Qq-QntrL-UzUTDZwOTsf3XMh9x6rDcR2BD7IC2W0LA6U7zMotzg7LbljLIY1bvN6DP216uxUGT5kXZXoQIWQ-4-kAxyZOMNdlqSx",
-          "title": "pref.shizuoka.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDv0UacDECOZC5RZR-h8dCuQCS5ycdmNKiy5SgUoSqwsWnjX-LFEfeLVtYDeqCy27jaT7kVkVz0lso_8NkbcOloRTqVPokcG3F5Q0XCg==",
-          "title": "oggi.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfrlPfgoFQRuqGBOt_RVfGq5TsDnhExbMFQ9tZUhOXQKtng3V4ZgVlRytqBt5EvGyoK-3ByXwoTlD1GR9gbJiJVdU5oNAqKTfUTcHLERbBbGM9cRUb6xIZubo2RwvCzk9XakuGHPUzsH_FVQAJizKLZ4tFZHW9wZbI1Tc4QrbnH20=",
-          "title": "ndl.go.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtzboIZmpbacGeXM5kpi8sfhCxMLJHfujCmq6MiSDHsTy6DIc9fSna27BU9PgD90bOi7omGCgAswMplJ-QrhRoxbuH3qhUZKLbQZP3TKmp5HmLilWs9DNkZX520fEEIBfie0w=",
-          "title": "note.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHayYLUdQjjAyhZcJoiKO5Gc9FGvdlcsPraGlLN9tWoBQEoRkWyfY4h3u5XbfaTDIhqu2mE1KLDuu_8nH7XATuG157zyhvamfY56BXXEliGjMK98yScnD-0IeSMuImmog4warK8Gt3GS37OexEF2ZmZ8wiP14tYJ_9PVTRQKOY5WsGWl3yAy9H0pqK2KddfMb2yKNbOraPyjocBvLxGyIte7w==",
-          "title": "sowakajuen.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8_0phd1aNJ-Mw-U14D9m35NEkOA3CybZn3pFY2jmkh9fQkqgLLIGXFlACkwP1Thr0c9colIQEGdeA_rPhmKnIz8dVtJucxHf8-yi3qkbsX-yzu-7TBOWtJKNIQnPY-u1P95_vifc=",
-          "title": "maff.go.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAlafSZUHJDM-wfOWMhn8lwOosjPiHVrDvdaovAuHNZXfIJkcLYqecWNDt3A2rWjuh3FQZ0agh_L__4gALVdDO-cabgqpI3QGo5g1WteeRoMvurS5PrgGg9aBu-V4pH6IxPoo9Zg68",
-          "title": "maff.go.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFswETiMQXwTy09FfesGoog7BuRTAkjq59c9zDHTLTEYQErG50UCyS2sDoXOldIUM1Hbj345kIn8GYUr8KCthWxSrDHid-tF59G5NJRogsy1KkVhXw=",
-          "title": "yomuno.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbz8GfpIFu9fIpMXiqvk4YUaOGOp8OVrJ9Vwb_MBjNvp8ic6aHhl91XMBb0tIoc_clL2LxpGb58B_EHzvE1KCw2kN2Rn04awyxSm80u9So5P8GKmnE201EA3Sv-cky",
+          "title": "newspark.jp"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 652,
-          "endIndex": 950,
-          "text": "現在では和食の味付けや照り出しに欠かせない調味料の「みりん（本みりん）」ですが、誕生した戦国時代から江戸時代にかけては、調味料ではなく**「女性や下戸向けの甘い高級酒」**としてそのまま飲用されていました"
+          "startIndex": 832,
+          "endIndex": 1027,
+          "text": "帝国データバンクが公表した「『食品主要195社』価格改定動向調査」によると、2026年12月に値上げが予定された飲食料品は167品目となっています"
         },
         "groundingChunkIndices": [
           0,
@@ -228,20 +224,9 @@
       },
       {
         "segment": {
-          "startIndex": 1136,
-          "endIndex": 1261,
-          "text": "**アルコール度数約14度、エキス分（糖分）40度以上**：本みりんは酒税法上も立派な酒類です"
-        },
-        "groundingChunkIndices": [
-          1,
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1264,
-          "endIndex": 1524,
-          "text": "清酒やビールのように酵母でアルコール発酵させるのではなく、蒸したもち米（約9割）と米麹（約1割）に本格焼酎を合わせ、麹菌の酵素で米のでんぷんを上品な甘みへと糖化させて造られます"
+          "startIndex": 1030,
+          "endIndex": 1278,
+          "text": "単月としては秋の集中期（10月の3,153品目など）に比べて大幅に落ち着いたものの、2026年年間の累計値上げ品目数は2万368品目に達し、2年連続で年間2万品目を超える高水準となりました"
         },
         "groundingChunkIndices": [
           0,
@@ -250,83 +235,138 @@
       },
       {
         "segment": {
-          "startIndex": 1530,
-          "endIndex": 1734,
-          "text": "料理の調味料として鰻屋や蕎麦屋のタレに使われ始めたのは江戸時代後期以降で、一般の家庭料理に広く普及したのは大正から昭和初期にかけてでした"
+          "startIndex": 1282,
+          "endIndex": 1476,
+          "text": "値上げ要因では「原材料高」が全体の91.3％を占め、次いで原油高に伴う「エネルギー」（63.8％）や物流費・人件費の上昇が要因となっています"
         },
         "groundingChunkIndices": [
-          3,
-          1
+          2
         ]
       },
       {
         "segment": {
-          "startIndex": 1759,
-          "endIndex": 1966,
-          "text": "砂糖が極めて貴重で手に入らなかった時代、米の自然な甘みと焼酎のコクが溶け合ったみりんは、現代でいう高級リキュールのような贅沢な嗜好品でした"
+          "startIndex": 1479,
+          "endIndex": 1584,
+          "text": "加工食品や調味料を中心に実質的な家計負担は依然として高止まりしています"
         },
         "groundingChunkIndices": [
-          1
+          2
         ]
       },
       {
         "segment": {
-          "startIndex": 2033,
-          "endIndex": 2126,
-          "text": "安城市のお隣・碧南市は、全国に名高い「三河みりん」の発祥地です"
+          "startIndex": 3014,
+          "endIndex": 3108,
+          "text": "*根拠資料：帝国データバンク「『食品主要195社』価格改定動向調査」"
         },
         "groundingChunkIndices": [
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2130,
-          "endIndex": 2302,
-          "text": "安永元年（1772年）、碧南の大浜村で廻船問屋を営んでいた石川八郎右衛門信敦（九重味淋の創始者）がみりん醸造を始めました"
-        },
-        "groundingChunkIndices": [
-          3,
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2305,
-          "endIndex": 2665,
-          "text": "海運業を通じて江戸での需要の高まりをいち早く察知した信敦は、三河の豊かな米、矢作川の清らかな水、そして三河の酒造りで大量に出る酒粕を活用した「粕取り焼酎」を組み合わせてみりんを造り、自前の船で江戸の新川へ運んで一大ブランドへと育て上げました"
-        },
-        "groundingChunkIndices": [
-          3,
           0,
           2
         ]
       },
       {
         "segment": {
-          "startIndex": 2699,
-          "endIndex": 2781,
-          "text": "九重味淋株式会社「九重に出逢う-本場・三河みりんの起源」"
+          "startIndex": 3502,
+          "endIndex": 3745,
+          "text": "愛知県はキャベツの作付面積全国1位（5,570ha）を誇り、特に11月から翌年3月にかけて収穫される「冬キャベツ」の出荷量は全国シェアの約3割から上位を占め、日本一となっています"
         },
         "groundingChunkIndices": [
-          3
+          3,
+          4
         ]
       },
       {
         "segment": {
-          "startIndex": 2786,
-          "endIndex": 2843,
-          "text": "株式会社角谷文治郎商店「みりんの歴史」"
+          "startIndex": 3749,
+          "endIndex": 3887,
+          "text": "キャベツは冷涼な気候を好みますが、真冬に地表が凍るほどの強い霜に当たると葉が傷んでしまいます"
         },
         "groundingChunkIndices": [
-          1
+          5,
+          6
         ]
       },
       {
         "segment": {
-          "startIndex": 2848,
-          "endIndex": 2932,
-          "text": "杉浦味淋株式会社「碧南と三河みりんの深い関係とは何か？」"
+          "startIndex": 3890,
+          "endIndex": 4100,
+          "text": "三河地域（東三河の田原・豊橋から西三河沿岸）が真冬の産地になれる最大の理由は、冬に関ヶ原を抜けて吹き付ける強い季節風（伊吹おろし）にあります"
+        },
+        "groundingChunkIndices": [
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4103,
+          "endIndex": 4353,
+          "text": "強い風が夜間も吹き抜けることで、地面近くの冷気が滞留せず、**「強風のおかげで霜が降りない」**という気象の逆転現象が起きるため、冬でも畑で凍らずに甘みを蓄えながら育ちます"
+        },
+        "groundingChunkIndices": [
+          5,
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4390,
+          "endIndex": 4689,
+          "text": "群馬県などの高原で栽培される「夏秋キャベツ」に対し、愛知県の冬キャベツは寒さに耐えるために葉が厚くぎゅっと固く巻き、加熱すると甘みがぐっと増すのが特徴です（愛知県産キャベツは冬系が約7割、春系が約3割）"
+        },
+        "groundingChunkIndices": [
+          8,
+          4,
+          9
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4714,
+          "endIndex": 4837,
+          "text": "三河台地はもともと水はけが良すぎる砂地や乾燥した台地で、干ばつに悩まされていました"
+        },
+        "groundingChunkIndices": [
+          10,
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4840,
+          "endIndex": 4933,
+          "text": "これを劇的に変えたのが昭和43年（1968年）の「豊川用水」の通水です"
+        },
+        "groundingChunkIndices": [
+          11,
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4936,
+          "endIndex": 5041,
+          "text": "豊富な農業用水が確保されたことで、日本一のキャベツ産地へと飛躍しました"
+        },
+        "groundingChunkIndices": [
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5044,
+          "endIndex": 5413,
+          "text": "さらに日本のキャベツ栽培史を遡ると、明治時代に愛知県（名古屋近郊）の野崎徳四郎が西洋品種を改良し、日本人の口に合う優良品種「野崎中生（のざきちゅうせい）キャベツ」を開発して全国へ普及させたという、愛知こそ近代キャベツ栽培の祖であった歴史があります"
+        },
+        "groundingChunkIndices": [
+          10,
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5418,
+          "endIndex": 5485,
+          "text": "*根拠資料：愛知県農業水産局「あいちの農産物」"
         },
         "groundingChunkIndices": [
           4
@@ -334,236 +374,63 @@
       },
       {
         "segment": {
-          "startIndex": 3075,
-          "endIndex": 3332,
-          "text": "大晦日の夜に撞く除夜の鐘といえば「108つの煩悩を取り払うため」というのが一般的ですが、実はもう一つ、**「1年間の暦（カレンダー）をすべて合計した数字」**という有力な説があります"
+          "startIndex": 5418,
+          "endIndex": 5532,
+          "text": "*根拠資料：愛知県農業水産局「あいちの農産物」、JAあいち経済連「あいちの野菜」"
         },
         "groundingChunkIndices": [
-          5,
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3372,
-          "endIndex": 3486,
-          "text": "日本の旧暦（太陽太陰暦）における季節の区分を足し算すると、見事に108になります"
-        },
-        "groundingChunkIndices": [
-          5,
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3492,
-          "endIndex": 3517,
-          "text": "1年の月の数：**12**"
-        },
-        "groundingChunkIndices": [
-          5,
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3520,
-          "endIndex": 3589,
-          "text": "立春や夏至などの季節の区分「二十四節気」：**24**"
-        },
-        "groundingChunkIndices": [
-          5,
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3592,
-          "endIndex": 3667,
-          "text": "気候や動植物の変化を細やかに表す「七十二候」：**72**"
-        },
-        "groundingChunkIndices": [
-          5,
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3670,
-          "endIndex": 3707,
-          "text": "**計算：12 ＋ 24 ＋ 72 ＝ 108**"
-        },
-        "groundingChunkIndices": [
-          5,
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3708,
-          "endIndex": 3865,
-          "text": "この計算から、「1年間のすべての季節と時間に感謝し、新しい年を迎えるため」に108回鳴らすとも伝えられています"
-        },
-        "groundingChunkIndices": [
-          6,
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3868,
-          "endIndex": 4022,
-          "text": "さらに、人生の様々な苦しみを表す「四苦八苦」の語呂合わせ（4×9＝36、8×9＝72、36＋72＝108）という説もあります"
-        },
-        "groundingChunkIndices": [
-          5,
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4155,
-          "endIndex": 4435,
-          "text": "**「107回を古い年（12月31日中）に撞き、最後の108回目は年が明けた新年（1月1日）になってから撞く」**のが本来の習わしとされています（ゆく年の煩悩を捨て、新年は煩悩に惑わされないようにという祈り）"
-        },
-        "groundingChunkIndices": [
-          7,
           8
         ]
       },
       {
         "segment": {
-          "startIndex": 4438,
-          "endIndex": 4570,
-          "text": "また、参拝客に撞かせてくれるお寺では、108回に限らず200回以上撞かれることも珍しくありません"
-        },
-        "groundingChunkIndices": [
-          6,
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4598,
-          "endIndex": 4730,
-          "text": "中国・宋代の禅寺の風習が鎌倉時代に日本に伝わり、室町時代に大晦日の行事として定着しました"
-        },
-        "groundingChunkIndices": [
-          9,
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4733,
-          "endIndex": 4966,
-          "text": "これが日本全国の津々浦々の家庭まで広く親しまれる国民的風物詩になったのは、昭和2年（1927年）の大晦日に始まったNHKラジオによる除夜の鐘の生中継が大きな契機でした"
-        },
-        "groundingChunkIndices": [
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5000,
-          "endIndex": 5154,
-          "text": "国立国会図書館 レファレンス協同データベース「除夜の鐘をなぜ108回鳴らすのかを紹介している児童書が見たい」"
-        },
-        "groundingChunkIndices": [
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5159,
-          "endIndex": 5272,
-          "text": "真言宗豊山派 金剛院 公式サイト「除夜の鐘の回数（108回）の由来はなんだろう？」"
-        },
-        "groundingChunkIndices": [
-          10
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5411,
-          "endIndex": 5521,
-          "text": "おめでたい初夢の象徴「一富士、二鷹、三茄子（いちふじ にたか さんなすび）」"
-        },
-        "groundingChunkIndices": [
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5524,
-          "endIndex": 5876,
-          "text": "日本一の山・富士山、勇壮な鳥・鷹に続き、なぜ身近な野菜である茄子が入っているのか不思議に思われがちですが、三河出身の天下人・**徳川家康が晩年を過ごした駿河国（静岡県）で「値段が高いもの」や「名物・好物」を並べた**という説が極めて有力です"
+          "startIndex": 5881,
+          "endIndex": 6095,
+          "text": "国内の家庭用アルミホイル大手メーカー「東洋アルミエコープロダクツ」の公式解説によると、**「一般的なアルミホイルに表裏はない」**というのが正解です"
         },
         "groundingChunkIndices": [
           12,
-          13,
-          14
+          13
         ]
       },
       {
         "segment": {
-          "startIndex": 5916,
-          "endIndex": 6135,
-          "text": "当時、促成栽培された駿河の初物ナスは、江戸の町で**「1個が1両」**（現代の価値で数万円〜十数万円相当）という破格の高値で取引される最高級の贅沢品でした"
+          "startIndex": 6098,
+          "endIndex": 6284,
+          "text": "どちらの面を食品に当てても、熱伝導率、熱の通りやすさ、保冷効果、食材のくっつきにくさなどの性能に科学的な違いは一切ありません"
         },
         "groundingChunkIndices": [
-          13,
-          15
+          12,
+          13
         ]
       },
       {
         "segment": {
-          "startIndex": 6139,
-          "endIndex": 6316,
-          "text": "家康自身が「駿河で高いものは、一番に富士、二番に愛鷹山（あしたかやま）、三番に初茄子」と語ったという逸話が残っています"
+          "startIndex": 6417,
+          "endIndex": 6462,
+          "text": "理由は製造の最終工程にあります"
         },
         "groundingChunkIndices": [
-          13,
-          15
+          12,
+          13
         ]
       },
       {
         "segment": {
-          "startIndex": 6319,
-          "endIndex": 6502,
-          "text": "また、「富士＝不死（無事）」「鷹＝高い（立身出世）」「茄子＝事を成す（実を結ぶ）」という吉祥の語呂合わせも兼ね備えています"
+          "startIndex": 6683,
+          "endIndex": 6789,
+          "text": "この薄さになると、1枚のままローラーを通すと摩擦や張力で破れてしまいます"
         },
         "groundingChunkIndices": [
-          13,
-          14
+          12,
+          13
         ]
       },
       {
         "segment": {
-          "startIndex": 6575,
-          "endIndex": 6702,
-          "text": "四番目以降は**「四扇（しせん）、五煙草（ごたばこ）、六座頭（ろくざとう）」**と続きます"
-        },
-        "groundingChunkIndices": [
-          11,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6705,
-          "endIndex": 6882,
-          "text": "扇は末広がり、煙草の煙は上へのぼる、座頭（髪を剃った琵琶法師）は「毛がない＝怪我ない（家内安全）」という意味を持ちます"
-        },
-        "groundingChunkIndices": [
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6910,
-          "endIndex": 7039,
-          "text": "家康が愛したこのナスは、三保の松原に近い折戸地区で栽培されていた在来種「折戸なす」です"
+          "startIndex": 6793,
+          "endIndex": 6918,
+          "text": "そこで、最終工程では**「2枚重ねにして同時にローラーを通す」**という圧延方法をとります"
         },
         "groundingChunkIndices": [
           12
@@ -571,9 +438,9 @@
       },
       {
         "segment": {
-          "startIndex": 7042,
-          "endIndex": 7201,
-          "text": "原種に近い品種で栽培が難しく収量が安定しなかったため、明治時代に一度栽培が途絶えて世の中から姿を消しました"
+          "startIndex": 6921,
+          "endIndex": 7287,
+          "text": "このとき、磨き上げられた金属ローラーに直接触れていた外側の面は鏡のようにツルツルに磨かれて「ピカピカ面（光沢面）」になり、アルミホイル同士が合わさっていた内側の面は金属同士が微小に擦れ合って細かな凹凸ができ、「つや消し面（マット面）」になります"
         },
         "groundingChunkIndices": [
           12
@@ -581,9 +448,41 @@
       },
       {
         "segment": {
-          "startIndex": 7204,
-          "endIndex": 7398,
-          "text": "ところが約20年前、三重県の農業試験場にわずか数粒の種が保存されていることが判明し、生産者の手によって奇跡的に現代へ復活を遂げました"
+          "startIndex": 7290,
+          "endIndex": 7362,
+          "text": "つまり、製造上の都合で偶然できた違いに過ぎません"
+        },
+        "groundingChunkIndices": [
+          12,
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7366,
+          "endIndex": 7540,
+          "text": "（※片面にシリコーン樹脂を塗った「くっつかないフライパン用ホイル」など、特殊加工品のみ食品をのせる面が決まっています"
+        },
+        "groundingChunkIndices": [
+          12,
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7926,
+          "endIndex": 8047,
+          "text": "日本には1930年頃に技術が導入され、当初はタバコや医薬品の防湿包装として普及しました"
+        },
+        "groundingChunkIndices": [
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8639,
+          "endIndex": 8881,
+          "text": "薄さ約0.01ミリまで伸ばす際、破れないように2枚重ねてローラーを通すため、ローラーに当たった面だけが光沢になり、重なり合っていた面がつや消しになる製造工程の副産物です"
         },
         "groundingChunkIndices": [
           12
@@ -591,19 +490,9 @@
       },
       {
         "segment": {
-          "startIndex": 7432,
-          "endIndex": 7556,
-          "text": "国立国会図書館 レファレンス協同データベース「『一富士二鷹三茄子』の由来を知りたい」"
-        },
-        "groundingChunkIndices": [
-          14
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7561,
-          "endIndex": 7697,
-          "text": "静岡県 しずおか食の情報センター「徳川家康も愛した歴史の味：静岡・折戸なすの魅力とその伝統」"
+          "startIndex": 8889,
+          "endIndex": 9010,
+          "text": "*根拠資料：東洋アルミエコープロダクツ株式会社「暮らしのアイデア：アルミホイルQ&A」"
         },
         "groundingChunkIndices": [
           12
@@ -611,190 +500,155 @@
       },
       {
         "segment": {
-          "startIndex": 7851,
-          "endIndex": 7956,
-          "text": "冬のこたつでみかんを食べる際、几帳面に取ってしまいがちなあの「白い筋」"
+          "startIndex": 9419,
+          "endIndex": 9569,
+          "text": "水で少し湿らせて丸めた新聞紙で拭き、仕上げに乾いた新聞紙で拭き取ると窓ガラスが驚くほど透明になります"
         },
         "groundingChunkIndices": [
-          16
+          14,
+          15
         ]
       },
       {
         "segment": {
-          "startIndex": 7959,
-          "endIndex": 8167,
-          "text": "実は植物学的には**「維管束（いかんそく）」**と呼ばれる大切な器官で、根や葉が吸い上げた水や栄養分を果実全体に届けるパイプライン（生命線）です"
+          "startIndex": 9572,
+          "endIndex": 9624,
+          "text": "これには2つの科学的な理由があります"
         },
         "groundingChunkIndices": [
-          17,
-          16
+          14,
+          15
         ]
       },
       {
         "segment": {
-          "startIndex": 8321,
-          "endIndex": 8496,
-          "text": "農林水産省の解説によると、**「房の中にあるどのつぶも、必ず外側の白い維管束と一本一本繋がっている」**構造になっています"
+          "startIndex": 9702,
+          "endIndex": 9828,
+          "text": "新聞の印刷インキ（植物油や樹脂、顔料のカーボンブラックなど）には油分が含まれています"
         },
         "groundingChunkIndices": [
+          14,
+          16,
           17
         ]
       },
       {
         "segment": {
-          "startIndex": 8499,
-          "endIndex": 8613,
-          "text": "あの一粒一粒のみずみずしい果汁は、すべてこの白い筋を通って蓄えられたものです"
+          "startIndex": 9831,
+          "endIndex": 9954,
+          "text": "窓ガラスの主な汚れは手の皮脂（手垢）や料理の油煙、排気ガスなどの「油性の汚れ」です"
         },
         "groundingChunkIndices": [
-          17,
-          16
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8638,
-          "endIndex": 8798,
-          "text": "この白い筋や皮の内側の白いスポンジ状の部分は、ラテン語で「白」を意味する**「アルベド（Albedo）」**と呼ばれます"
-        },
-        "groundingChunkIndices": [
-          18,
-          16
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8801,
-          "endIndex": 9129,
-          "text": "食感が気になるからと捨てられがちですが、柑橘類特有のポリフェノールの一種「ヘスペリジン（ビタミンP）」や食物繊維の「ペクチン」が果肉部分よりも豊富に含まれており、栄養面を考えるとそのまま食べるのが非常に理にかなっています"
-        },
-        "groundingChunkIndices": [
-          18,
-          16
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9181,
-          "endIndex": 9265,
-          "text": "みかんの剥き方によって、白い筋の取れ方が大きく変わります"
-        },
-        "groundingChunkIndices": [
-          18,
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9268,
-          "endIndex": 9443,
-          "text": "農林水産省の情報によると、**「ヘタ側（軸のある方）」から皮を剥くと白い筋が外皮と一緒に綺麗に取れやすい**とされています"
-        },
-        "groundingChunkIndices": [
-          18,
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9446,
-          "endIndex": 9614,
-          "text": "逆に、栄養ごと美味しく筋も食べたいときは、お尻側（果頂部のくぼみ）から半分に割って剥くと筋が実にしっかり残ります"
-        },
-        "groundingChunkIndices": [
-          18,
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9747,
-          "endIndex": 9772,
-          "text": "消費者の部屋 Q&A）"
-        },
-        "groundingChunkIndices": [
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9883,
-          "endIndex": 9919,
-          "text": "みかんの選び方・食べ方」"
-        },
-        "groundingChunkIndices": [
+          14,
           18
         ]
       },
       {
         "segment": {
-          "startIndex": 9998,
-          "endIndex": 10123,
-          "text": "初夢に見ると縁起が良いとされる「一富士、二鷹、三茄子（いちふじ にたか さんなすび）」"
+          "startIndex": 9957,
+          "endIndex": 10071,
+          "text": "インキの油分が「油をもって油を制す」ように皮脂汚れを浮き上がらせて溶かします"
         },
         "groundingChunkIndices": [
-          11
+          14,
+          16,
+          19
         ]
       },
       {
         "segment": {
-          "startIndex": 10127,
-          "endIndex": 10460,
-          "text": "徳川家康が駿河の国で「値段や背が高いもの」を自慢したことに由来するという説がありますが、一番高い「富士山」、超高級品だった三番目の「初茄子」に対して、二番目の「鷹」はもともと鳥ではなく、何のことだったと言われているでしょう"
+          "startIndex": 10074,
+          "endIndex": 10284,
+          "text": "さらに、インキの微細な樹脂成分がガラスの目に見えない微細な隙間に入り込み、ワックスのようなコーティング効果（ツヤ出し・防汚効果）を発揮します"
         },
         "groundingChunkIndices": [
-          13,
+          14,
           15
         ]
       },
       {
         "segment": {
-          "startIndex": 10725,
-          "endIndex": 10808,
-          "text": "**2番：富士山の南にそびえる山「愛鷹山（あしたかやま）」**"
+          "startIndex": 10335,
+          "endIndex": 10446,
+          "text": "新聞紙は古紙や木材パルプから作られており、繊維同士が緻密に絡み合っています"
         },
         "groundingChunkIndices": [
-          13,
-          15
+          14
         ]
       },
       {
         "segment": {
-          "startIndex": 10827,
-          "endIndex": 11028,
-          "text": "諸説ありますが、徳川家康が「駿河で高いものは、一番に富士山、二番に愛鷹山、三番に初茄子（の値段）」と言ったのが始まりという説があります"
+          "startIndex": 10449,
+          "endIndex": 10569,
+          "text": "水分を適度に吸い取りながら汚れを掻き取るため、拭きムラが起きにくい性質があります"
         },
         "groundingChunkIndices": [
-          13,
-          15
+          14,
+          18
         ]
       },
       {
         "segment": {
-          "startIndex": 11031,
-          "endIndex": 11184,
-          "text": "二番目に高い山である「愛鷹山」が、いつの間にか親しみやすい鳥の「鷹」に変化して広まったと言われています"
+          "startIndex": 10606,
+          "endIndex": 10870,
+          "text": "一般的な木綿の雑巾やタオルで水拭きすると、ガラス表面に細かな毛羽（糸くず）がびっしり付着したり、乾いた後に水道水のカルシウム成分や汚れが白い筋（拭き跡）となって残ってしまいます"
         },
         "groundingChunkIndices": [
-          13
+          14,
+          18
         ]
       },
       {
         "segment": {
-          "startIndex": 11187,
-          "endIndex": 11262,
-          "text": "家族で初夢の話をするときに、ぜひ話してみてください"
+          "startIndex": 10873,
+          "endIndex": 11071,
+          "text": "新聞紙は繊維がちぎれにくく、水分を均一に吸着・蒸発させるため、糸くずや拭き跡が残らず、専用洗剤を使った場合と同等の透明度が得られます"
         },
         "groundingChunkIndices": [
-          13
+          14,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11096,
+          "endIndex": 11318,
+          "text": "かつて昭和の新聞インキは石油由来の鉱物油が中心でしたが、近年の新聞は環境配慮から大豆油などの「植物油インキ（ベジタブルインキ）」に置き換わっています"
+        },
+        "groundingChunkIndices": [
+          18,
+          17,
+          20
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11321,
+          "endIndex": 11597,
+          "text": "植物油になっても油を溶かし込む親油性の効果は変わらず、むしろ揮発性有機化合物（VOC）が大幅に削減されたため、手肌や室内の空気環境にとっても安心な大掃除の知恵として現代も受け継がれています"
+        },
+        "groundingChunkIndices": [
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11602,
+          "endIndex": 11655,
+          "text": "*根拠資料：日本新聞協会 技術関連資料"
+        },
+        "groundingChunkIndices": [
+          21,
+          17
         ]
       }
     ],
     "webSearchQueries": [
-      "一富士二鷹三茄子 由来 徳川家康",
-      "三河 みりん 歴史 江戸時代 飲み物 碧南",
-      "除夜の鐘 108 理由 24節気 72候",
-      "みかん 白い筋 アルベド 役割 農林水産省"
+      "新聞紙 窓掃除 インク 理由 メーカー",
+      "アルミホイル 表裏 違い 東洋アルミ",
+      "帝国データバンク 食品主要100社 価格改定動向調査 2024 12月",
+      "愛知 キャベツ 生産量 日本一 理由 愛知県",
+      "新聞紙 窓拭き 日本新聞協会 印刷インキ"
     ]
   }
 }
