@@ -1,221 +1,229 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "暮らしの知恵・身近な工夫",
-  "characters": 2153,
+  "theme": "食べ物・台所の雑学",
+  "characters": 2143,
   "estimated_minutes": 6.5,
   "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "料理で使うアルミホイルにはピカピカな面とつや消しの面がありますが、質感が違う理由は何でしょうか。1番、薄く伸ばすときに2枚重ねたから。2番、光を反射させるため。3番、裏表で味付けを変えてあるから。",
-    "answer": "正解は1番！薄さ0.011ミリまで伸ばすとき破れないよう2枚重ねてローラーを通すため、内側がつや消しになるんだって！味付けはついとらんよ！",
-    "source_ids": [
-      14
-    ],
-    "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMqJraWYepkJE9E4_2qWJVUw2pCNimPDA_-IWyhLj-WoJafyMI9cW5E8TQylvew8H3aRg9-X7xI4TAqpsKd1DtPOn4WVTKzRCmSjLLV1-ORugvKFz3mVxAhJ6OE7tDhiI="
-    ]
-  },
-  "izumi": {
-    "text": "月曜恒例、みおんの和泉ディープ！今日は和泉町生まれのスーパーレジェンド、石川丈山の京都での隠居ライフに迫るよ！丈山さんといえば武士をやめた後、59歳で京都の一乗寺に山荘を建てたんだけど、その名前が「凹凸窠（おうとつか）」。…えっ、ちょっと待って？おうとつか？漢字のデコボコに、穴ぐらって書くだに！現代なら「我が家はデコボコハウスです」って看板掲げとるようなもんじゃんね！でもここが、かの有名な「詩仙堂」なんだわ。でね、丈山さんがこの山荘でやったことが本当にすごい！中国の偉大な詩人36人を自分の推しとしてガチ選抜して「三十六詩仙」と命名！狩野探幽に肖像画を描かせて、その上に自分で隷書の漢詩をバチッと書き込んで部屋にズラリと飾ったの！今で言う「推しのポスターで部屋を埋め尽くしたオタク部屋」じゃんね！これ、現代ならSNSで「推しへの愛が深すぎる件」ってバズっとるわ！しかも丈山さんは隷書を日本でいち早く取り入れた書家だし、煎茶の祖とも呼ばれて、庭づくりや漢詩に打ち込んで90歳まで長生きしたんだよ。好きなものに囲まれてトコトン極める生き方、めっちゃかっこいいよね！そんな超一流の文化人が和泉町から飛び出したなんて、地元の誇りだらけだに！",
+    "question": "和泉そうめんは夏に仕込み、夕方に三河湾の湿った風で麺を戻しますが、この工程を何と呼ぶでしょうか。1番、半生もどし。2番、麺の二度寝。3番、潮風スチーム。",
+    "answer": "正解は1番の半生もどしでした！強い日差しで乾かした麺を、夕方の風でしっとり戻すんだに。二度寝させたら、いつまでも茹で上がらんわ！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://anjo-izumi.life/jyozan/"
+      "https://anjo-izumi.life/somen/"
+    ]
+  },
+  "izumi": {
+    "text": "さあ、やってきました「みおんの和泉ディープ」！今日は和泉が誇る伝統の味、和泉手延べそうめんの話だに。約250年の歴史があって、天明の大飢饉をきっかけに米が育ちにくいこの地で広まったんだけど、一番の衝撃はその長さ！なんと2本の竹の棒を使って手作業で、3メートル60センチほどまでビヨーンと伸ばしちゃうじゃんね。間杉手延製麺所さんでは3メートル以上のまま商品にしとって「日本一長い手延べそうめん」と言われとるんだけど…えっ、ちょっと待って？3メートル60センチって台所でどうするの？天井よりずっと高いし、鍋に入れたら麺の先が換気扇を突き抜けてまうわ！今なら「そうめん茹でたら天井に刺さった」って絶対SNSでバズるやつだら！もちろん茹でるときは切るんだけど、この長さを一本も切らさずに伸ばしきる職人さんの技、すごすぎない？たつみ麺店さんや和泉麺店さん、みや子製麺さんなど製麺所が町内にいくつもあるのも納得だに。極限まで引き伸ばすからこそ、抜群のコシとなめらかな喉ごしが生まれるんだよね。台所の鍋には収まりきらんスケールの長さ、和泉の人の情熱が生んだ世界に誇る宝物だに！みんなも誇らしく食べてりん！",
+    "source_ids": [
+      1
+    ],
+    "source_urls": [
+      "https://anjo-izumi.life/somen/"
     ],
     "angle": {
-      "id": "jozan-shisendo",
-      "hook": "京都の詩仙堂。おうとつかという変わった名前と、詩人36人のアイドル選抜"
+      "id": "somen-length",
+      "hook": "3メートル60センチという長さのインパクト。家の台所でどうするの問題"
     }
   },
   "local": {
-    "text": "安城市歴史博物館では、来年1月24日まで特別展「葬送のかたち－弥生墳墓と古墳－」が開催中だに。年末年始のちょっとしたお出かけに、昔の歴史をのぞいてみるのも面白そうだよね！",
+    "text": "今日12月29日から、安城市で「アリーナ・シーホース三河・アリーザ愛知PR企画展」がスタートするじゃんね！来年1月31日まで開催されとるよ。年末年始のお出かけついでに立ち寄ってみるのも楽しそうだら！気になる人はぜひチェックしてみてりん！",
     "source_ids": [
-      25
+      26
     ],
     "source_urls": [
-      "https://www.city.anjo.aichi.jp/event/20261205sousounokatachi.html"
+      "https://www.city.anjo.aichi.jp/event/ari-natenn2026.html"
     ]
   },
   "segments": [
     {
-      "topic": "真冬に愛知がキャベツ日本一の理由と長持ちの裏ワザ",
-      "text": "年末の買い物でスーパーに行くと、ずっしり重い冬キャベツが並んどるよね。実は愛知県、キャベツの作付面積が5570ヘクタールで全国1位！しかも11月から3月に出荷される冬キャベツは、全国シェアのおよそ3割を誇る日本一の産地なんだわ！でもさ、ちょっと待って？キャベツって凍るような強い霜に当たると葉が傷んじゃうじゃん。なんで真冬の愛知で元気に育つのん？って不思議に思わん？実はこれ、あの身を切るように冷たい「伊吹おろし」の強風のおかげなんだって！夜のあいだ吹き荒れる強風が地面近くの冷たい空気を吹き飛ばすから、なんと「強風のせいで霜が降りない」っていう気象の逆転現象が起きとるらしいの！冷風の天然バリア、すごすぎん？寒さに耐えて葉がぎゅっと詰まって、加熱すると甘みが倍増するんだよ。そんなキャベツ、ひと玉買ったら絶対やってほしい知恵があるの！芯の根元を包丁でくり抜いて、水を含ませたキッチンペーパーを詰めてポリ袋に入れて野菜室へ入れるだけ。芯にある「成長点」が生きてて外の葉から水分を吸い上げちゃうのを、湿ったペーパーで防ぐんだって。これだけで普段1週間でしなびるのが、3週間前後も長持ちするらしいよ！半分に切らず外の葉から1枚ずつ剥がして使うのがコツ。今夜のお鍋で試してみりん！",
+      "topic": "「白だし」は愛知生まれ！誕生のきっかけは料亭の時短だった！？",
+      "text": "台所といえば、うどんや煮物に一本あると味がバシッと決まる「白だし」、みんな使っとる？実はあの万能調味料、お隣の碧南市にある白醤油の蔵元「七福醸造」が日本で初めて開発したんだに！しかも誕生のきっかけが、意外な時短のお悩みだったの。昭和50年代、営業の方が全国の厨房を回っていたら、料亭の板前さんから切実な相談を受けたんだって。「宴会で何百食も茶碗蒸しを作るとき、熱いだしを冷ます時間がどうしても間に合わん！」って。…えっ、冷ます時間？って思うじゃんね。でも茶碗蒸しって、熱いだしを卵に注ぐと、混ぜる前に勝手に固まっちゃうの！だから冷ますのが必須なんだけど、大忙しの厨房では大ピンチだったわけ。そこで「最初から本格だしが入った白醤油があれば助かる！」と開発がスタート。日本の醤油生産量の中でわずか1パーセント未満という超希少な白醤油に、本枯節や昆布、椎茸を贅沢に合わせて3年半もかけて完成させたんだって！こうして1978年に発売された「料亭白だし」はプロを救い、今や全国の家庭の味になったじゃん。七福醸造さんは碧南の本社のほか、安城市東端町にも事業本部があるんだよ。今夜茶碗蒸しを食べるときは、「これ碧南生まれの時短の結晶なんだよ」って家族に自慢してみてりん！",
       "source_ids": [
-        2,
-        5,
-        6,
-        10
+        3,
+        4,
+        6
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqDHTj7AFII_0gJ8ShbnId50idmxGu2PPjHmRrKEPjkbx6V50iYZ_nKRgZ_Q5gBBMGtMPMOS6VPRUuwYgQ8lBq6SOASzkFwR2wFARZnp6vXf467Jt-1w0q_jvi4p3InBgFYIN20zjV",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGs8sxGNIc_8t4hIBR5alntEvgCObxD6lKNWZFxySFUsr__dK_wgoxQMsk-UN1QRc8sqZl2MzcivgpFaW5MDF9DONVH2GV9zIK90VLUR-Lvv0SVnqwR2blTEZH8gckqaX4=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_x53MH7fWI4mwklNXh9PfvzHo1lvNsm6ua1Tj487u8yTDoPCY-tw0kTTuddUXzJwPfkbcLBrlhZa4bdsKdoPOAsagkoNyyg30f6Ozn609NsIVEeNUG6Ax5Xca5HMn9dpK_eyfKyr72iz1l6u-1kTvI70=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHueRphDyyJXLL0hPjbBMi8Bf_4WFU30IzKf7MyYuVrUGinvtT8UTAh7hO53ZqdPuL0BxyxlIzERptmUtrfHMm76wOBZh4UeT4c2cO37zHwviAR9JrC7wiP4-Ikiy6yRY05EqBdK1C0SUWhj7IBzPaATjg6HmM="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLSVIvSXjnwaOblQWrBueuEbKw-IG4lankgfpoVpevSXUuP7M83yZWG-nXewX0U7eVSthKX8zPxmnTruQSpSN2txg24aLv-LxpdqT_Oe6mEu9qSh37pD6In2hg9qFyG5V7pNhTBu4oPg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu5Pe2iToyvKBNjrX_NUw4WdWxu7hAFwCOepXySMk976bZF4pVkvYNHs01NA8w1DLYP49BvQjVn1YW03qySMMBA-SYMOzhA5wKAdEqjMdiE6wEr-Aa7stxpiIDf-Ljuz-3Sw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmLI2dfNtE-MEet3qaOBoryxYTi2i3vZb5vdoruhWwFzg8MedJThx6FXqdZK0f4XXOB75P48vPSbVn89-HnAH23kRzHuVrvdEl_qW5qtir8O30zA=="
       ]
     },
     {
-      "topic": "新聞紙で窓を拭くと洗剤いらずでピカピカになる科学",
-      "text": "お鍋の話が出たついでに、年末の大仕事といえば大掃除！特に窓ガラス掃除って、雑巾で水拭きすると白いスジが残ったり、タオルの細かい糸くずがびっしり張り付いて「キーッ！」ってならん？そんなときは昔ながらの知恵、新聞紙の出番だに！水で少し湿らせて丸めた新聞紙で窓を拭いて、最後に乾いた新聞紙でサーッと拭き取るだけ。これだけで洗剤も使わんと、まるで新品みたいにピカピカになるんだわ！えっ、インクで逆に黒く汚れそうじゃんって思うでしょ？みおんも最初は嘘でしょって思ったんだけど、実はそのインクこそが最大の秘密兵器！新聞の印刷インキに含まれる油分が、手垢や料理の油煙などの油汚れを「油をもって油を制す」で浮き上がらせて溶かしてくれるんだって！さらにインキの樹脂成分がガラスの細かい凸凹に入り込んで、天然のツヤ出しワックスみたいなコーティングまでしてくれるらしいの。しかも新聞紙の木材パルプ繊維は水に強くてちぎれにくいから、あのイライラする糸くずも一切残らんの！今の新聞インキは植物油ベースだから手肌にも優しいしね。特別な洗剤をわざわざ買いに行かんでも、読み終わった新聞紙があれば一発解決！これ、今日窓を拭く家族にドヤ顔で教えてあげりんね！",
+      "topic": "味噌汁を沸騰させるなは嘘！？愛知の「豆味噌」が煮込むほど旨くなる科学",
+      "text": "白だしの透き通る色の話が出たついでに、今度はガラッと色を変えて、あの真っ黒いお味噌の話だに！料理番組とかで「味噌汁は絶対に沸騰させちゃダメ！煮えばなで火を止めなさい！」って耳タコになるくらい聞くじゃんね。うっかり煮立てて怒られた経験、誰でもあるはず！…でもね、愛知の「豆味噌」を使っとるなら、その怒られ損かもしれないよ？沸騰NGなのは全国の8割を占める米味噌の話で、米味噌の甘い香りは熱に弱く、98度で30分煮ると香り成分が約62パーセントも消えちゃうの。ところが愛知の豆味噌は大豆と塩だけで長期熟成させるもんで、熱にめちゃくちゃ強い！むしろグツグツ煮込むほど香ばしさが立ち上ってコク深くなるっていう、無敵のタフさを持っとるんだに！煮込みに強いからこそ、味噌煮込みうどんやどて煮みたいに土鍋でちんちんに煮詰める名物料理が生まれたわけ。しかも肉や魚の臭みを抑える力まであるんだから、まさに台所のスーパーヒーローじゃん！元々は三河武士たちが戦場でグツグツ煮て食べても味が落ちない最強の兵糧だったんだって。もし料理本を見て沸騰をビビっとる人がいたら、「三河の豆味噌は煮込んでなんぼだに！」って教えてあげりん！",
       "source_ids": [
-        20,
-        21,
-        23
+        8,
+        10
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkiA0WSqgVpH2AYHP5QiHOdNiNZ3HGDB-o9SeFtVjYDiLZ5OGctIkd3RTlubaFdJ-9xaxojYImq3CqwJ-AP7R10xTL9sQpT30ARhKKS6emM_yNc-mjoLyQWrDECy1yy5ZC79pj0Wv4_qtwDPo-Ls6qp1wmoMQDv6UpxxKXjrzj988eUjUBiHVgoGgxZSU0TKbrzOAEg3y0ot4vo6Gb8D9AH_ykdzb1YldDA4GCynHZBSqsFbbQMIBl8vpVHAEIbdPygIUXHCabt73UwqbZt8rATGn32RGnKz-ntLt_IVlhA5pX6UqZi0T3vkrK7wpXdCBp1Km5FACaQPkjZCRkDbblY4MIAMtVuqMXkILWQ0dMuGnkoyAJ",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeLQBmIkdySTIF0HjWRqt0ZGwCSazfqPw5eBv3igwAV2mygAi-KenGEo327K3ZI0TWwFFOq-c09HclWF7N2oQhYsAfN9bZBXF0GgnK3z9GnYxQ480HnOp3Xw==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbz8GfpIFu9fIpMXiqvk4YUaOGOp8OVrJ9Vwb_MBjNvp8ic6aHhl91XMBb0tIoc_clL2LxpGb58B_EHzvE1KCw2kN2Rn04awyxSm80u9So5P8GKmnE201EA3Sv-cky"
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDO6LVMC2fImynQNz99nPwd2poCUaxp54UNou9O5A2U9DC6e2-HjYpA-4JjUCm3PYESBHOoG9tHUBgHwhAa_LD5MIYM5QYwtmr1mBZQXZkH6GL8M3Dt0qHupc49oHFzOA=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-s7bIIyz_BBvsUuxqmH1hRBslPL4VXcBIypgHfs41T1zfa5QiuNTpxiBREwZh0f__soq8pia5xcA3bs-JYDhAUGKTzBoXG4tcFJUV0D0kl80kDDi1nz-aNHygfkOKWkAKeQ=="
       ]
     }
   ],
-  "research": "愛知県安城市和泉町向けの地域ラジオ番組用として、冬の暮らしに役立つ「暮らしの知恵・身近な工夫」をテーマにした調査メモを作成しました。家族に話したくなる「へえ、そうだったのか！」という身近な疑問と科学的な裏付け、歴史のエピソードを交えています。\n\n---\n\n# ラジオ放送用調査メモ：暮らしの知恵・身近な工夫\n\n---\n\n## 1. 【家計の日】2026年12月の食品値上げ動向と、冬野菜を無駄にしない「成長点リセット」の知恵\n\n### 疑問・テーマ\n秋の値上げラッシュが一段落した今、食費はどう動いている？ 買った野菜を長持ちさせて家計を守る身近な工夫とは？\n\n### 理由と背景（帝国データバンクの公表資料）\n帝国データバンクが公表した「『食品主要195社』価格改定動向調査」によると、2026年12月に値上げが予定された飲食料品は167品目となっています。単月としては秋の集中期（10月の3,153品目など）に比べて大幅に落ち着いたものの、2026年年間の累計値上げ品目数は2万368品目に達し、2年連続で年間2万品目を超える高水準となりました。\n値上げ要因では「原材料高」が全体の91.3％を占め、次いで原油高に伴う「エネルギー」（63.8％）や物流費・人件費の上昇が要因となっています。加工食品や調味料を中心に実質的な家計負担は依然として高止まりしています。\n\n### 家計のやりくり豆知識（具体的な数字と比較）\n物価高における最大の家計防衛は「買った食材を傷ませず100％使い切ること」です。特に冬場に大玉で買うとお得なキャベツなどの葉物野菜は、収穫後も芯にある「成長点」が生きており、外側の葉から水分や糖分を吸い上げて成長を続けようとするため、葉が急速に痩せて傷んでしまいます。\nそこで有効なのが、**キャベツの芯の根元をくり抜き、水を含ませたキッチンペーパーを詰めてポリ袋に入れる工夫**です。成長点に直接水分を補給して葉からの水分奪取を抑えることで、そのまま野菜室に置いた場合（約1週間で葉がしなびる）に比べ、鮮度を2〜3倍（約3週間前後）長持ちさせることができます。また、包丁で半分に切ると断面から酸化が進むため、外側の葉から1枚ずつ剥がして使うことも長持ちの鉄則です。\n\n### 歴史の裏話\nかつて昭和の青果店では、キャベツの芯に十字の切り込みを入れて出荷・保存する職人の知恵がありました。植物ホルモンのエチレンや成長点の仕組みが科学的に解明される前から、現場の経験則として「芯に手を入れると長持ちする」ことが受け継がれていました。\n\n*根拠資料：帝国データバンク「『食品主要195社』価格改定動向調査」、農林水産省・青果物保存情報*\n\n---\n\n## 2. 【愛知・三河の知恵】なぜ愛知県は真冬に「キャベツ生産日本一」なのか？〜強風が寒さから守る逆転現象〜\n\n### 疑問・テーマ\n寒さが厳しい真冬に、なぜ愛知県（特に三河地域）はキャベツの出荷量が全国トップになるのか？\n\n### 理由と科学の仕組み\n愛知県はキャベツの作付面積全国1位（5,570ha）を誇り、特に11月から翌年3月にかけて収穫される「冬キャベツ」の出荷量は全国シェアの約3割から上位を占め、日本一となっています。\nキャベツは冷涼な気候を好みますが、真冬に地表が凍るほどの強い霜に当たると葉が傷んでしまいます。三河地域（東三河の田原・豊橋から西三河沿岸）が真冬の産地になれる最大の理由は、冬に関ヶ原を抜けて吹き付ける強い季節風（伊吹おろし）にあります。強い風が夜間も吹き抜けることで、地面近くの冷気が滞留せず、**「強風のおかげで霜が降りない」**という気象の逆転現象が起きるため、冬でも畑で凍らずに甘みを蓄えながら育ちます。\n\n### 具体的な数字と比較\n群馬県などの高原で栽培される「夏秋キャベツ」に対し、愛知県の冬キャベツは寒さに耐えるために葉が厚くぎゅっと固く巻き、加熱すると甘みがぐっと増すのが特徴です（愛知県産キャベツは冬系が約7割、春系が約3割）。\n\n### 歴史の裏話\n三河台地はもともと水はけが良すぎる砂地や乾燥した台地で、干ばつに悩まされていました。これを劇的に変えたのが昭和43年（1968年）の「豊川用水」の通水です。豊富な農業用水が確保されたことで、日本一のキャベツ産地へと飛躍しました。さらに日本のキャベツ栽培史を遡ると、明治時代に愛知県（名古屋近郊）の野崎徳四郎が西洋品種を改良し、日本人の口に合う優良品種「野崎中生（のざきちゅうせい）キャベツ」を開発して全国へ普及させたという、愛知こそ近代キャベツ栽培の祖であった歴史があります。\n\n*根拠資料：愛知県農業水産局「あいちの農産物」、JAあいち経済連「あいちの野菜」*\n\n---\n\n## 3. 【クイズの対象】アルミホイルの「ピカピカ面」と「つや消し面」、どっちが表？\n\n### 疑問・テーマ\nアルミホイルを使うとき、「ピカピカした面」と「くすんだマットな面」、どちらを表にして食品を包むのが正解なのか？\n\n### 理由と科学の仕組み\n国内の家庭用アルミホイル大手メーカー「東洋アルミエコープロダクツ」の公式解説によると、**「一般的なアルミホイルに表裏はない」**というのが正解です。どちらの面を食品に当てても、熱伝導率、熱の通りやすさ、保冷効果、食材のくっつきにくさなどの性能に科学的な違いは一切ありません。\n\n### 意外な点と製造の秘密（具体的な数字）\nでは、なぜ表と裏で質感が全く違うのでしょうか。理由は製造の最終工程にあります。\nアルミホイルは金属の塊をローラーで極限まで薄く押し延ばして作られますが、家庭用ホイルの厚さはわずか約11マイクロメートル（0.011ミリ）しかありません。この薄さになると、1枚のままローラーを通すと摩擦や張力で破れてしまいます。\nそこで、最終工程では**「2枚重ねにして同時にローラーを通す」**という圧延方法をとります。このとき、磨き上げられた金属ローラーに直接触れていた外側の面は鏡のようにツルツルに磨かれて「ピカピカ面（光沢面）」になり、アルミホイル同士が合わさっていた内側の面は金属同士が微小に擦れ合って細かな凹凸ができ、「つや消し面（マット面）」になります。つまり、製造上の都合で偶然できた違いに過ぎません。\n（※片面にシリコーン樹脂を塗った「くっつかないフライパン用ホイル」など、特殊加工品のみ食品をのせる面が決まっています。）\n\n### 歴史の裏話\nシート状の薄いアルミホイルは、1910年頃にスイスでチョコレートを湿気や光から守る包装材として実用化されました。それ以前はスズ（錫）を延ばした錫箔（すずはく）が使われていましたが、アルミホイルの登場で安価かつ無臭で食品を包めるようになりました。日本には1930年頃に技術が導入され、当初はタバコや医薬品の防湿包装として普及しました。\n\n### ★番組で使える3択クイズ\n**問題：**\n「料理でおなじみのアルミホイル。片面はピカピカ、もう片面はつや消しになっていますが、質感が違っている理由は何でしょう？」\n- **1番：** 食品がくっつかないよう特殊な粉を塗っているから\n- **2番：** 薄く伸ばすときに破れないよう2枚重ねてローラーを通したから\n- **3番：** 料理の熱を逃がさないよう光を反射させるため\n\n**正解：2番**\n（解説：アルミホイルに表裏の性能差はありません。薄さ約0.01ミリまで伸ばす際、破れないように2枚重ねてローラーを通すため、ローラーに当たった面だけが光沢になり、重なり合っていた面がつや消しになる製造工程の副産物です。）\n\n*根拠資料：東洋アルミエコープロダクツ株式会社「暮らしのアイデア：アルミホイルQ&A」、日本アルミニウム協会資料*\n\n---\n\n## 4. 【大掃除の知恵】なぜ「新聞紙」で窓を拭くと洗剤いらずでピカピカになるのか？\n\n### 疑問・テーマ\n年末の大掃除の定番「新聞紙で窓拭き」。特別なガラス用洗剤を使わなくても、なぜ新聞紙だけで手垢やくもりがすっきりと落ちるのか？\n\n### 理由と科学の仕組み\n水で少し湿らせて丸めた新聞紙で拭き、仕上げに乾いた新聞紙で拭き取ると窓ガラスが驚くほど透明になります。これには2つの科学的な理由があります。\n1. **インクの油分による油膜分解＆ツヤ出し効果：**\n   新聞の印刷インキ（植物油や樹脂、顔料のカーボンブラックなど）には油分が含まれています。窓ガラスの主な汚れは手の皮脂（手垢）や料理の油煙、排気ガスなどの「油性の汚れ」です。インキの油分が「油をもって油を制す」ように皮脂汚れを浮き上がらせて溶かします。さらに、インキの微細な樹脂成分がガラスの目に見えない微細な隙間に入り込み、ワックスのようなコーティング効果（ツヤ出し・防汚効果）を発揮します。\n2. **木材パルプ繊維の緻密さ：**\n   新聞紙は古紙や木材パルプから作られており、繊維同士が緻密に絡み合っています。水分を適度に吸い取りながら汚れを掻き取るため、拭きムラが起きにくい性質があります。\n\n### 具体的な数字と比較\n一般的な木綿の雑巾やタオルで水拭きすると、ガラス表面に細かな毛羽（糸くず）がびっしり付着したり、乾いた後に水道水のカルシウム成分や汚れが白い筋（拭き跡）となって残ってしまいます。新聞紙は繊維がちぎれにくく、水分を均一に吸着・蒸発させるため、糸くずや拭き跡が残らず、専用洗剤を使った場合と同等の透明度が得られます。\n\n### 歴史の裏話\nかつて昭和の新聞インキは石油由来の鉱物油が中心でしたが、近年の新聞は環境配慮から大豆油などの「植物油インキ（ベジタブルインキ）」に置き換わっています。植物油になっても油を溶かし込む親油性の効果は変わらず、むしろ揮発性有機化合物（VOC）が大幅に削減されたため、手肌や室内の空気環境にとっても安心な大掃除の知恵として現代も受け継がれています。\n\n*根拠資料：日本新聞協会 技術関連資料、印刷インキ工業会「植物油インキの特性」*",
+  "research": "愛知県安城市和泉町の地域ラジオ番組向けに、台所や食卓ですぐに話題にできる「食べ物・台所の雑学」に関する調査メモを作成しました。地元・西三河や愛知の食文化にまつわる話題も取り入れています。\n\n---\n\n# 食べ物・台所の雑学 調査メモ（4選）\n\n---\n\n### 1. 「白だし」は愛知生まれ！誕生のきっかけは料亭の“あの料理”の時短だった？\n\n* **理由：**\n  全国のスーパーに並ぶ万能調味料「白だし」は、愛知県碧南市の白醤油蔵「七福醸造」が日本で初めて開発・商品化しました。誕生のきっかけは、料亭の板前さんから「宴会で何百食もの『茶碗蒸し』を作るとき、熱い一番だしを引いてから冷ます手間と時間がどうしても間に合わない。白醤油にあらかじめ本格的なダシを合わせた調味料を作ってほしい」と相談を受けたことでした。\n* **具体的な数字や比較：**\n  日本の醤油の全生産量のうち、小麦を約9割使用する琥珀色の「白醤油」のシェアはわずか「1％未満」です。希少な白醤油をベースに、鹿児島県産の本枯節や北海道産昆布、大分県産どんこ椎茸などを贅沢にブレンドし、開発に「3年半」の月日を費やして1978（昭和53）年に日本初の「料亭白だし」が発売されました。\n* **意外な点：**\n  今や家庭のうどんや煮物、卵焼きなどに欠かせない調味料ですが、もともとは一般家庭向けではなく「料亭の料理人の仕込み時間を劇的に短縮するためのプロ用アイテム」として生まれた点です。七福醸造は碧南市に本社工場を置くほか、安城市東端町にも事業本部を構えています。\n* **歴史の裏話：**\n  昭和50年代、七福醸造の当時の営業担当（現会長）が全国の厨房を飛び回る中で板前さんの切実な悩みを拾い上げました。茶碗蒸しは卵が固まるのを防ぐため熱いだしを冷ましてから混ぜる必要があり、繁忙期の厨房ではだしの冷却が最大のボトルネックになっていたという現場発祥のイノベーションでした。\n* **主な出典：**\n  * 七福醸造株式会社 公式サイト「会社概要・沿革」\n  * 七福醸造 公式オンラインショップ「白だし誕生秘話」\n  * 本場の本物（食品産業センター）「三河碧南の白だし」\n\n---\n\n### 2. 味噌汁は煮立てるとダメなのに、なぜ愛知の「豆味噌」は煮込むほど旨くなるのか？\n\n* **理由：**\n  一般的な味噌汁の基本である「煮えばな（沸騰直前で火を止める）」は、全国の約8割を占める「米味噌」の科学です。米味噌の香りは酵母由来のアルコールやエステル類など熱で蒸発しやすい揮発性成分が主体のため、沸騰させると香りが外へ逃げてしまいます。一方、愛知の「豆味噌（八丁味噌など）」は大豆と塩のみで長期熟成させるため、加熱しても風味が損なわれません。さらに加熱によって特有の香ばしい香気成分が立ち上り、濃厚なコクとうま味成分がより引き出されます。\n* **具体的な数字や比較：**\n  米味噌の味噌汁を98℃で30分間加熱すると、味噌特有の甘い香り成分（HEMF）が「約62％」も減少してしまいます。これに対し、愛知県食品工業技術センターの研究報告などによると、豆味噌は加熱しても香りが崩れにくく、煮込むことで肉や魚の臭み成分を吸着・抑制する調理特性にも優れていることが数値化されています。\n* **意外な点：**\n  料理本などに書かれている「味噌汁は絶対に沸騰させてはいけない」という全国標準の鉄則は、豆味噌には当てはまりません。むしろ豆味噌はグツグツ煮込むことで真価を発揮するため、郷土料理の「味噌煮込みうどん」や「どて煮」のように土鍋で強火で煮詰める調理法が発達しました。\n* **歴史の裏話：**\n  三河武士や戦国武将たちの兵糧として重宝された豆味噌は、高温多湿な夏でも傷みにくく、野戦の陣中で雑炊や煮込みにしても味が落ちない頑丈な保存食として重宝されていました。三河の風土と長期熟成が、熱に負けない独自の調味料を生み出しました。\n* **主な出典：**\n  * 愛知県食品工業技術センター報「豆味噌の調理特性の解明」\n  * 合資会社八丁味噌（カクキュー）「味噌の豆知識」\n  * 日本調理科学会誌「豆味噌の加熱香気がこくに与える影響」（井上ら）\n\n---\n\n### 3. レンコンの穴はなぜ規則正しく空いている？（実は「根っこ」じゃない！）\n\n* **理由：**\n  冬の煮物やおせち料理に欠かせないレンコンに穴が空いているのは、植物としての「呼吸パイプ」だからです。レンコンが育つ水底の泥の中には酸素がほとんど含まれていません。そこで、水面の上に出ている葉の気孔から取り込んだ空気を、地下深くまで送り届ける通気口として穴が空いています。\n* **具体的な数字や比較：**\n  レンコンの断面を見ると、中央に「1個」、その周りに「8〜9個」の穴が綺麗に円を描くように並び、合計で9〜10個前後の穴が規則的に開いています。この穴は地下茎の節を越えてずっとトンネルのように続いており、呼吸で発生した二酸化炭素を水上へ排気する煙突の役割も兼ねています。\n* **意外な点：**\n  「蓮の根（レンコン）」という漢字を書きますが、私たちが食べている部分は植物学上「根」ではなく「地下茎（太くなった茎）」です。また、お祝い事で好まれる「先が見通せる」という縁起は人間の後付けで、植物にとっては「泥の中で窒息死しないための命綱（シュノーケル）」でした。\n* **歴史の裏話：**\n  愛知県西部（尾張温泉周辺や愛西市など）は木曽川下流の湿地帯を活かした全国屈指のレンコン産地です。かつては深泥に胸まで浸かりながら手作業や鍬で掘り起こす過酷な重労働でしたが、水圧で泥を吹き飛ばす収穫ホースが導入されたことで大きく作業性が向上しました。\n* **主な出典：**\n  * カゴメ株式会社 野菜の豆知識「［れんこんの穴の秘密］開いてる理由は？」\n  * 国立国会図書館 レファレンス協同データベース「レンコンにはどうして穴があいているのか」\n  * アマノフーズ公式「れんこんの穴は何個？なぜ空いてるの？れんこんの秘密」\n\n---\n\n### 4. ゆで卵の殻がボロボロになる科学（実は「新鮮すぎる卵」が原因だった！）\n\n* **理由：**\n  ゆで卵を作った際、白身が殻の薄皮にくっついてボロボロに崩れてしまう最大の原因は、卵が「新鮮すぎる」ことにあります。産みたてに近い新鮮な卵の卵白には、親鶏の体内由来の「炭酸ガス（二酸化炭素）」が大量に溶け込んでいます。これを熱湯で急激に温めるとガスが気化して内部から膨張し、白身を卵殻の内側にある薄皮（卵殻膜）へと強く押し付けたまま固まってしまうためです。\n* **具体的な数字や比較：**\n  卵の殻には「気孔（きこう）」と呼ばれる微細な穴が「約1万個」空いています。産卵直後の卵白の水素イオン濃度（pH）は7.6前後のほぼ中性ですが、日数が経つと気孔から炭酸ガスが自然に抜け、pHが9前後（アルカリ性）に上がります。pHが高くなると卵白のタンパク質構造が変化して薄皮から離れやすくなるため、ツルンと剥けるようになります。\n* **意外な点：**\n  多くの料理では「新鮮＝正義」とされますが、ゆで卵に限っては「買ってすぐの超新鮮な卵」は最も適していません。冷蔵庫や常温で数日から1週間ほど置き、少し炭酸ガスが抜けた卵のほうが、白身もなめらかで綺麗に殻が剥けます。\n* **歴史の裏話：**\n  江戸時代中期のベストセラー料理書『料理物語』や、卵料理だけを103品集めた『万宝料理秘密箱（卵百珍）』の頃からゆで卵は作られていましたが、昔の料理人も科学的理由は知らずとも「産みたてより少し置いた卵のほうが剥きやすい」ことを経験則として伝えていました。\n* **主な出典：**\n  * 一般社団法人日本養鶏協会「ゆで卵の殻むきに失敗する理由」\n  * 株式会社八千代ポートリー「たまごの素朴な疑問」\n  * 東都生活協同組合「ゆでたまごの殻がむきにくい」\n\n---\n\n## 3択リスナークイズ案（1件目の「白だし」より）\n\n**【問題】**\n今やどこのご家庭の台所にもある万能調味料「白だし」。実は、お隣の碧南市にある蔵元（七福醸造）が日本で初めて開発しました。\nでは、この白だしが誕生したきっかけとなった、板前さんからの「ある相談」とは何だったでしょうか？\n\n* **①** 「茶碗蒸し」を作るときに、だしを冷ます時間が足りなくて困る\n* **②** 「そうめん」のつゆの色が濃すぎて、自慢の白い麺が染まってしまう\n* **③** 「おでん」の大根に、だしの味が中まで早く染み込まない\n\n**【正解】**\n**① 「茶碗蒸し」を作るときに、だしを冷ます時間が足りなくて困る**\n\n**【解説トーク用メモ】**\n茶碗蒸しは卵を使うため、熱いだしを混ぜると卵が固まってしまいます。宴会などで何百食も作るとき、だしを取って「冷ます」時間が間に合わないという板前さんの相談から、「最初から本格的なだしが入った白醤油があれば助かる！」と開発されました。プロの時短の知恵が、今や全国の家庭の味になっているという身近な西三河の誇れる雑学です。",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%96%B0%E8%81%9E%E7%B4%99+%E7%AA%93%E6%8E%83%E9%99%A4+%E3%82%A4%E3%83%B3%E3%82%AF+%E7%90%86%E7%94%B1+%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC&client=app-vertex-grounding&safesearch=active\">新聞紙 窓掃除 インク 理由 メーカー</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%A2%E3%83%AB%E3%83%9F%E3%83%9B%E3%82%A4%E3%83%AB+%E8%A1%A8%E8%A3%8F+%E9%81%95%E3%81%84+%E6%9D%B1%E6%B4%8B%E3%82%A2%E3%83%AB%E3%83%9F&client=app-vertex-grounding&safesearch=active\">アルミホイル 表裏 違い 東洋アルミ</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%B8%9D%E5%9B%BD%E3%83%87%E3%83%BC%E3%82%BF%E3%83%90%E3%83%B3%E3%82%AF+%E9%A3%9F%E5%93%81%E4%B8%BB%E8%A6%81100%E7%A4%BE+%E4%BE%A1%E6%A0%BC%E6%94%B9%E5%AE%9A%E5%8B%95%E5%90%91%E8%AA%BF%E6%9F%BB+2024+12%E6%9C%88&client=app-vertex-grounding&safesearch=active\">帝国データバンク 食品主要100社 価格改定動向調査 2024 12月</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%84%9B%E7%9F%A5+%E3%82%AD%E3%83%A3%E3%83%99%E3%83%84+%E7%94%9F%E7%94%A3%E9%87%8F+%E6%97%A5%E6%9C%AC%E4%B8%80+%E7%90%86%E7%94%B1+%E6%84%9B%E7%9F%A5%E7%9C%8C&client=app-vertex-grounding&safesearch=active\">愛知 キャベツ 生産量 日本一 理由 愛知県</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%96%B0%E8%81%9E%E7%B4%99+%E7%AA%93%E6%8B%AD%E3%81%8D+%E6%97%A5%E6%9C%AC%E6%96%B0%E8%81%9E%E5%8D%94%E4%BC%9A+%E5%8D%B0%E5%88%B7%E3%82%A4%E3%83%B3%E3%82%AD&client=app-vertex-grounding&safesearch=active\">新聞紙 窓拭き 日本新聞協会 印刷インキ</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%86%E3%81%A7%E5%8D%B5+%E6%AE%BB+%E5%89%A5%E3%81%8D%E3%81%AB%E3%81%8F%E3%81%84+%E9%AE%AE%E5%BA%A6+%E7%82%AD%E9%85%B8%E3%82%AC%E3%82%B9+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">ゆで卵 殻 剥きにくい 鮮度 炭酸ガス 理由</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E8%B1%86%E5%91%B3%E5%99%8C+%E7%85%AE%E8%BE%BC%E3%82%80%E3%81%BB%E3%81%A9+%E9%A2%A8%E5%91%B3+%E9%A6%99%E3%82%8A+%E9%A3%9B%E3%81%B0%E3%81%AA%E3%81%84+%E7%90%86%E7%94%B1+%E7%A7%91%E5%AD%A6+%E7%B1%B3%E5%91%B3%E5%99%8C&client=app-vertex-grounding&safesearch=active\">豆味噌 煮込むほど 風味 香り 飛ばない 理由 科学 米味噌</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%99%BD%E3%81%A0%E3%81%97+%E9%96%8B%E7%99%BA+%E7%A2%A7%E5%8D%97+%E4%B8%83%E7%A6%8F%E9%86%B8%E9%80%A0+%E6%AD%B4%E5%8F%B2+%E3%81%8D%E3%81%A3%E3%81%8B%E3%81%91&client=app-vertex-grounding&safesearch=active\">白だし 開発 碧南 七福醸造 歴史 きっかけ</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%83%AC%E3%83%B3%E3%82%B3%E3%83%B3+%E7%A9%B4+%E3%81%AA%E3%81%9C+%E7%90%86%E7%94%B1+%E6%A4%8D%E7%89%A9+%E5%91%BC%E5%90%B8+%E6%84%9B%E8%A5%BF&client=app-vertex-grounding&safesearch=active\">レンコン 穴 なぜ 理由 植物 呼吸 愛西</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqDHTj7AFII_0gJ8ShbnId50idmxGu2PPjHmRrKEPjkbx6V50iYZ_nKRgZ_Q5gBBMGtMPMOS6VPRUuwYgQ8lBq6SOASzkFwR2wFARZnp6vXf467Jt-1w0q_jvi4p3InBgFYIN20zjV",
-          "title": "risktaisaku.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpZ-m__vWZDUxlYc6-oVrP_-xMtW0ahfNgmJDj1ZNbsVV3DCmxBO1FdS3W3NJB04qeF4kO0_0BRUHz1crFAq8q7fjV8rcD2h1gP45PoTT1ZLpJzi2xzCvCQg==",
+          "title": "nihonmono.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLJD_13LilQYjv6O8L1enszDGRoDqlqekJitKb1kFC_q66w1QT4EOgTEGs1fU-GZzUcWDqXbJyvvNWQcq4x2VrvH0McslPOap-SC_jio7G03CWJIGoVZELw1QPQe6HY4LOgwTHYRz6uQp5HDrCCWCyvPswGY2ynOk2k0wxh3VFSfit40IOjQ==",
-          "title": "yahoo.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLSVIvSXjnwaOblQWrBueuEbKw-IG4lankgfpoVpevSXUuP7M83yZWG-nXewX0U7eVSthKX8zPxmnTruQSpSN2txg24aLv-LxpdqT_Oe6mEu9qSh37pD6In2hg9qFyG5V7pNhTBu4oPg==",
+          "title": "honbamon.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkS1obdtESJdFt-ZXUyfzIigVpFqCG_Wb1tyKuZCR8sjN735JLe7hBE0yl9UfwKS5JoW3ILt9jNdQaiPvROghFe_-qVx2oFHCzdpdygkZ7J2n2oemJLGkk",
-          "title": "logi-today.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu5Pe2iToyvKBNjrX_NUw4WdWxu7hAFwCOepXySMk976bZF4pVkvYNHs01NA8w1DLYP49BvQjVn1YW03qySMMBA-SYMOzhA5wKAdEqjMdiE6wEr-Aa7stxpiIDf-Ljuz-3Sw==",
+          "title": "ajitokokoro.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGs8sxGNIc_8t4hIBR5alntEvgCObxD6lKNWZFxySFUsr__dK_wgoxQMsk-UN1QRc8sqZl2MzcivgpFaW5MDF9DONVH2GV9zIK90VLUR-Lvv0SVnqwR2blTEZH8gckqaX4=",
-          "title": "vegetablescience.org"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIM6aFDAiESapqyTucXVh598dZvKiv-50Af6TIpD5ADlsPHWh53YaSIwc3XxhM8Z4LHu6gV7AJ2uYQqUsh7CbiL8ZPZcKofgpkdhIrAUUJZCG4QFkKQB0_yffU6cADsWXca6xz-A8SwM9ejglRXXluRg==",
+          "title": "katch.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_x53MH7fWI4mwklNXh9PfvzHo1lvNsm6ua1Tj487u8yTDoPCY-tw0kTTuddUXzJwPfkbcLBrlhZa4bdsKdoPOAsagkoNyyg30f6Ozn609NsIVEeNUG6Ax5Xca5HMn9dpK_eyfKyr72iz1l6u-1kTvI70=",
-          "title": "pref.aichi.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmLI2dfNtE-MEet3qaOBoryxYTi2i3vZb5vdoruhWwFzg8MedJThx6FXqdZK0f4XXOB75P48vPSbVn89-HnAH23kRzHuVrvdEl_qW5qtir8O30zA==",
+          "title": "7fukuj.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1k4IaWmxU_4PC7ntxzZ1ZSMxpkZjJxtYM23SNV5k5_dTTNl-XDzdk8X9UaE390UUU6RWo8C5samHQ5iIQwiFsnO6d5flkfYrIQCPrqlqAYT49izgZItokwWTKtL-2vyWsSN2uKEY=",
-          "title": "tohokuseed.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvVSe0AjfCf5F459eEXSHlV7jSeJb9l8gA_qU4yqzYBrqcHsAq2X4lCACXU_RJ07fqF3TsPuRGUdN1N-gL-SY7ZFvLwSbU5LLrfCtijScpaX4Ob5NpUsDfMFxZuW8=",
-          "title": "meirin-zemi.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEFzr6X1V0KN1838cEdwh3d95gBrPc2oNQiIeezx_1ZLJBRcSTb2BTQT6kCo6Uk_NNqZLrk8XnG1U20sJBk0QFpvSqZlQP24qH33rbkPyNuLk7Ty1EiKlUvmg0faoDfbOfpoOogw9cky2s_Q==",
-          "title": "croplifejapan.org"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHueRphDyyJXLL0hPjbBMi8Bf_4WFU30IzKf7MyYuVrUGinvtT8UTAh7hO53ZqdPuL0BxyxlIzERptmUtrfHMm76wOBZh4UeT4c2cO37zHwviAR9JrC7wiP4-Ikiy6yRY05EqBdK1C0SUWhj7IBzPaATjg6HmM=",
-          "title": "ja-aichi.or.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFy96wHL9abRT-_uqz8_qkwBZp3H7EW4X14FtabqnEYbLAbEW98rGVeCqg-tx6bv-1q9AMOb7m6pBDJLo0VaDy4x0u_yWTEnDqhhB1bXox5bbzKAHwK7sZt_R-BBmamhg4=",
-          "title": "agritrio.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF98FqfXgqMzrCrcaZAFAmEQdPjwq8NenproneahT5FiBFS7T6-p03P8ysP3pGSNVvUfRVu4aSsoSOybJkW6jjpq_WLfw57-Hu4yGKKYdGlBbviptRav1mHebj9w9s6aL0pFtmt_YPJGk4_-IslkQWVUgnX4RglBvDdnw==",
-          "title": "yahoo.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE86TNHaG533na24FjNHGh1afBtentS_Sy_EEhg9S9yf97kAWKttJ1G5V0GjtgXhSXtVuKcan8qk6_XVak5x96olxDeQJCho5VIiZWUgyNawIQMyOar7WStXk3xyOqd4zc_XZZA",
-          "title": "sakura.ne.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMqJraWYepkJE9E4_2qWJVUw2pCNimPDA_-IWyhLj-WoJafyMI9cW5E8TQylvew8H3aRg9-X7xI4TAqpsKd1DtPOn4WVTKzRCmSjLLV1-ORugvKFz3mVxAhJ6OE7tDhiI=",
-          "title": "toyoalumi-ekco.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgYSE7nOl85WC_yF5kVsovJeugCWQZQQWM3UJSbSD8xSvhbN6JoogayLBL6QFDk02oKzCAhUMBs3ksD0ltEYD5eN9Pc9IfB8aXHQ-xW7QBra7ygrw9gWDZ0c4jb7aGgQ1plib_8Y_HzQ==",
-          "title": "fnn.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMUrgfE6pRbQUjHyvd9ONhmhd-WzQz25j8CY3mwOnedPtmGqzuPXHJsza_6m5TGKVKu5t2ckWWakinswUxXuzpERmfKIeoyTMzh6Qo4DX4tVw1I4n-MbM=",
-          "title": "toyoda.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhcjg_ZFee1OFY0CUufVnCdiEFwuccR07LoIBfKORsyopLUZUmHU1LnUDYxqv7-WQFv40lcHV11V510WQnhJCrNOLOcF7gSmczvAhPl8UDYMKONEqeygnvztMd0bdfmxBWOpaqyDaKlmbQU9avJFxckvbyO12mlTS7OGUeUjpcwTo1f_R8fasEtyCCoTdU3ztr_v0J0oi9UTfrgbtWHc-tMxYasayWhewLw6Drl9mPeJ8ha8-FhtaQRG0nMFHBwjH2Xl47BdqqYZk3Gu4zVZ92C_2s_-hsw_5VaMRFXpFKLfr3AMqcav4Ujocu89GFqN62FiPcGMJjmyrCL6oe1DwFgtKqdE19YsEZZSWCFArN6D-FejXle_c3wi4xFw==",
-          "title": "kyopro.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHme4NoZXFmpYv-sZ1PA22GOyv1FDrXFbo93hGm5blPgkh9fEF-CFnzdferaf1nDtv4GmQlKgSLGmSd85U_KcawPtKQdKWrFr-e7ijnsN8bwaruiyxUg7m3uXh9kXw5t0JedGOsz50=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTfktClfijuFkT2x9JWQKZZH9-yBB_JFKLmqdEwmjEk3VJHRsZIKcADyz0DDe7mMYWyM5BOChUd0Y2y64ucgHQ4aE2s3vl22ebxiSvQWjd1Du-d6IWxPY6yNaNxwEjrVk=",
           "title": "note.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKJ9zkLU9B1UPU4hIH-iUPebuI6U67cZ7MLv0t294fyPLzd2rCjkatNGbwUq-4QaK949FYq6ctHi64KAv9zfR1DFqUEKjgSc0r1lw9GgbTpkjE4dVq",
-          "title": "conpt.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDO6LVMC2fImynQNz99nPwd2poCUaxp54UNou9O5A2U9DC6e2-HjYpA-4JjUCm3PYESBHOoG9tHUBgHwhAa_LD5MIYM5QYwtmr1mBZQXZkH6GL8M3Dt0qHupc49oHFzOA=",
+          "title": "kakukyu.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkiA0WSqgVpH2AYHP5QiHOdNiNZ3HGDB-o9SeFtVjYDiLZ5OGctIkd3RTlubaFdJ-9xaxojYImq3CqwJ-AP7R10xTL9sQpT30ARhKKS6emM_yNc-mjoLyQWrDECy1yy5ZC79pj0Wv4_qtwDPo-Ls6qp1wmoMQDv6UpxxKXjrzj988eUjUBiHVgoGgxZSU0TKbrzOAEg3y0ot4vo6Gb8D9AH_ykdzb1YldDA4GCynHZBSqsFbbQMIBl8vpVHAEIbdPygIUXHCabt73UwqbZt8rATGn32RGnKz-ntLt_IVlhA5pX6UqZi0T3vkrK7wpXdCBp1Km5FACaQPkjZCRkDbblY4MIAMtVuqMXkILWQ0dMuGnkoyAJ",
-          "title": "osojihouse.net"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNR5sWFI9tABVvVObHwMsJwsEtGUPJwrdJ0st93N7E0oIeU1KYPLBcM6Pm-wC61bzwrQgul1npFGZlBltM3MM6gL07Lm6Faop0HybgQR70Du28IlqKbFC9lbF_yI2BzFtL",
+          "title": "youtube.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeLQBmIkdySTIF0HjWRqt0ZGwCSazfqPw5eBv3igwAV2mygAi-KenGEo327K3ZI0TWwFFOq-c09HclWF7N2oQhYsAfN9bZBXF0GgnK3z9GnYxQ480HnOp3Xw==",
-          "title": "hint-pot.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-s7bIIyz_BBvsUuxqmH1hRBslPL4VXcBIypgHfs41T1zfa5QiuNTpxiBREwZh0f__soq8pia5xcA3bs-JYDhAUGKTzBoXG4tcFJUV0D0kl80kDDi1nz-aNHygfkOKWkAKeQ==",
+          "title": "aichi-inst.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqOkx8oK5S2TJ7_nU87nmBTnMFFPaDWdgAEVZMbtxOWMgj6DBq84HsZ-9xLDlDus2hOqoqqGAp_vcSfmVO6EOhGiDAtLuOyeJSE4Bdv32vT-yiSiOA46t1Hk8_EXo8_34pfLdk",
-          "title": "washtech.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBnP-UNucqDsR5o_y9bci1ZYLTkw8fIjG8qBd6HAyIiFJUwOz4am43NSl9XAO57BYBYdpQXwcBjCnsKEjSVMu1iFnTBGsE3R8qURch9ZjzJVkxB2D9tXU-5zllQuEjof_7fNxLgjKVXb4=",
+          "title": "affrc.go.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbz8GfpIFu9fIpMXiqvk4YUaOGOp8OVrJ9Vwb_MBjNvp8ic6aHhl91XMBb0tIoc_clL2LxpGb58B_EHzvE1KCw2kN2Rn04awyxSm80u9So5P8GKmnE201EA3Sv-cky",
-          "title": "newspark.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEGRh099Wgkw73ZKg3B487jFgiPd4O_romuwT_MLigIk3iVvDW3kgoX7VGMahPjH2GC-y7bjt_sL-SEaI1c4q5NSL6vh0fdojhGp4gagv0aYmAKYPSvzmtnVOrKaAP-JBjw7eH",
+          "title": "hasegawa-letter.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoxfvOKsudHxNRYgpXpCsAKjNb6D1QyE142sgEAf2RJFHNTetFRqOl6yMTtI-iGGvR8FmevhjyCsnpFxeFDk45M3qmgwtmnfwaYHGwuou70B0vxVCZnWbbpmvuSUGL6BVfyHDRhwGx0vgBfIDQjZCTdXsGjbAmZVIvb3vpRiBcUr4=",
+          "title": "ndl.go.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqXG4frqyWKmsRxZWzvqUDTSidCK8MLNtO3hpaNTj5ZBY8OogERaI_vO32ux7B6eoane1YcTIf5WjkFehTotRBNO6dcUY6truOD8PF4Vf1j1L_PmR642r5OvDXhNM=",
+          "title": "amanofoods.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOAy8XTf9t7PVqJclSDzwuUfAIOx5-xZkHkitkN6E45Ba2jZ4rCVQS75I44-aqHLl44mFKOeuJ_chOLdL0jPIs46hxQE93txT6uq4GmckXZO32FzXXuOnDdyeYoMM=",
+          "title": "nskitchen.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSXp9PUzdgfxxbtLTsUDi9KEYWr5Uzi86qdzwF1e1exnYBjjb0Fq6KVx36rKnBjzOi8mtryKhQukq2sVYYnA4sCh3n-F9Ehiu3dTQJqxUVc5vdExEmTB_4tLTuje6AAiOUKOI12swAxt8q",
+          "title": "kankitsukeip.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOUglC2ldFAZXIASTXrkk52_p1ggeoRlDZdloCywfvPE0ZeulR5iTQkAsWvVXs8ZXqy9xO9YxH9ZdEdYYhleyIdg3RJY6WVQy47YQOmSaHSN0sdFiu5drlCCZKP-sT-OeQlqhMAhGd23i_",
+          "title": "kagome.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH36zpsBZDwiOgYy-ILW9vbCxXMI8lJGSBUvouFqGgOWfkQcHNCFYcGTWvQ_ro9sD0GpVmb6_JmV69dUs1pbbQnshGRRYq-KIe_aTlGNykWuodv1-wswrzrPRGuKI6g7Kw2T-c=",
+          "title": "coopnet.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXjhi-9C95r7Eac2JbM-_TppRYZWe8qkGVHFTzp4uM_WoSI6s3ReF1grMsgSG6UwJ2PkZ5DqIRgckOmAoZY4JVF64dmbwcJ625t3XH3M7csZ2sHE_zrHeYmsWrm7IgcUqe",
+          "title": "youtube.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFi9XTAqlPns6aT2QjV7NoMSgIWpTwaYTI7efoWSN-JzhOllI47VbPISddhIF9XyeRdk7YtttdjAHZcMk2XS_ASAoLWn4zHQpJ7ak9hhZGH",
+          "title": "grapee.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbRNdMeaPJnhlyUs8cazkTn7zfY5kvL7WXwgjAh7TBnTgMt93IgQv9ujzPO3qwqNuMDo4x_R2gEuwczI8N6_OZ4lEHyhc-t-x5BSf_YzQWbYCYTMzHZcKPmKlEdxGyFn64d5VQd1xu7A0OoFx8_SngJ8nr7H4ynMeMud3uqbeCV5hZuaAaF6vM_-B6XoQiW2wnDe-w_YvMED7r2hBGN4xbZa0awETxXeLcIeNfNTB0TO9PPW_qIGjBd3jfhSkYOugw3yFP9J1QRjD_zftDokzqp2HU1fex-PCCdtwWP3WQdVD_",
+          "title": "tohto-coop.or.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9HFfqWmpJ4QxgMUngbGfhL7o-geELLykBl9b4-LdtugDeY3ptd7lbnknFmSO30k_1s5HZH8Tt3YPx3YDf-ylNfSLCa-C4h9bmpHc4s6xZX1uX8KPq",
+          "title": "fnf.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFsKMUqPMzq6I6-nws7SQtvEQ6Jbzzm2qWbgZJSpUjNabUMRpP0bh3Jx6feRuPVujBgZAPvonVW7NOi6PC76pNooI-Fx2mTGPVjYIPjTsCV9L788dsO6meeQRLAyD5yPOyw4leFSfoQtNv6Z2JpA==",
+          "title": "yachiyo-egg.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEL8VhDGFY4RjQUGMU7KiPWABdZaEo9i8sc6X3y8lmAcp35RbPcbU8dkGQeN4-HlmfiB2_-kLYfpSAWglNHZzE91k9Qcq9dzyK7kRUx5giI8bkuMfZukCNBAg==",
+          "title": "ok-sibusi.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTw2KDf6KsShD4C7ZiyclNWoU29ANAffL2r_7xJ2pZ_ALtIFdREXAzm87JdnEv2CjU4skfyEtzGGuYICm7DIxLSpbCkg4SKsN301atF9lBP6fJfP6SxqkHxwHRqK74",
+          "title": "miyakeya-ranzou.com"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 832,
-          "endIndex": 1027,
-          "text": "帝国データバンクが公表した「『食品主要195社』価格改定動向調査」によると、2026年12月に値上げが予定された飲食料品は167品目となっています"
+          "startIndex": 480,
+          "endIndex": 648,
+          "text": "全国のスーパーに並ぶ万能調味料「白だし」は、愛知県碧南市の白醤油蔵「七福醸造」が日本で初めて開発・商品化しました"
         },
         "groundingChunkIndices": [
           0,
@@ -224,62 +232,114 @@
       },
       {
         "segment": {
-          "startIndex": 1030,
-          "endIndex": 1278,
-          "text": "単月としては秋の集中期（10月の3,153品目など）に比べて大幅に落ち着いたものの、2026年年間の累計値上げ品目数は2万368品目に達し、2年連続で年間2万品目を超える高水準となりました"
+          "startIndex": 867,
+          "endIndex": 996,
+          "text": "白醤油にあらかじめ本格的なダシを合わせた調味料を作ってほしい」と相談を受けたことでした"
+        },
+        "groundingChunkIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1039,
+          "endIndex": 1182,
+          "text": "日本の醤油の全生産量のうち、小麦を約9割使用する琥珀色の「白醤油」のシェアはわずか「1％未満」です"
+        },
+        "groundingChunkIndices": [
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1185,
+          "endIndex": 1462,
+          "text": "希少な白醤油をベースに、鹿児島県産の本枯節や北海道産昆布、大分県産どんこ椎茸などを贅沢にブレンドし、開発に「3年半」の月日を費やして1978（昭和53）年に日本初の「料亭白だし」が発売されました"
+        },
+        "groundingChunkIndices": [
+          1,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1490,
+          "endIndex": 1751,
+          "text": "今や家庭のうどんや煮物、卵焼きなどに欠かせない調味料ですが、もともとは一般家庭向けではなく「料亭の料理人の仕込み時間を劇的に短縮するためのプロ用アイテム」として生まれた点です"
         },
         "groundingChunkIndices": [
           0,
-          2
+          1,
+          3
         ]
       },
       {
         "segment": {
-          "startIndex": 1282,
-          "endIndex": 1476,
-          "text": "値上げ要因では「原材料高」が全体の91.3％を占め、次いで原油高に伴う「エネルギー」（63.8％）や物流費・人件費の上昇が要因となっています"
+          "startIndex": 1754,
+          "endIndex": 1868,
+          "text": "七福醸造は碧南市に本社工場を置くほか、安城市東端町にも事業本部を構えています"
         },
         "groundingChunkIndices": [
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1479,
-          "endIndex": 1584,
-          "text": "加工食品や調味料を中心に実質的な家計負担は依然として高止まりしています"
-        },
-        "groundingChunkIndices": [
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3014,
-          "endIndex": 3108,
-          "text": "*根拠資料：帝国データバンク「『食品主要195社』価格改定動向調査」"
-        },
-        "groundingChunkIndices": [
-          0,
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3502,
-          "endIndex": 3745,
-          "text": "愛知県はキャベツの作付面積全国1位（5,570ha）を誇り、特に11月から翌年3月にかけて収穫される「冬キャベツ」の出荷量は全国シェアの約3割から上位を占め、日本一となっています"
-        },
-        "groundingChunkIndices": [
-          3,
           4
         ]
       },
       {
         "segment": {
-          "startIndex": 3749,
-          "endIndex": 3887,
-          "text": "キャベツは冷涼な気候を好みますが、真冬に地表が凍るほどの強い霜に当たると葉が傷んでしまいます"
+          "startIndex": 1899,
+          "endIndex": 2060,
+          "text": "昭和50年代、七福醸造の当時の営業担当（現会長）が全国の厨房を飛び回る中で板前さんの切実な悩みを拾い上げました"
+        },
+        "groundingChunkIndices": [
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2063,
+          "endIndex": 2312,
+          "text": "茶碗蒸しは卵が固まるのを防ぐため熱いだしを冷ましてから混ぜる必要があり、繁忙期の厨房ではだしの冷却が最大のボトルネックになっていたという現場発祥のイノベーションでした"
+        },
+        "groundingChunkIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2342,
+          "endIndex": 2409,
+          "text": "七福醸造株式会社 公式サイト「会社概要・沿革」"
+        },
+        "groundingChunkIndices": [
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2414,
+          "endIndex": 2487,
+          "text": "七福醸造 公式オンラインショップ「白だし誕生秘話」"
+        },
+        "groundingChunkIndices": [
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2492,
+          "endIndex": 2567,
+          "text": "本場の本物（食品産業センター）「三河碧南の白だし」"
+        },
+        "groundingChunkIndices": [
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2715,
+          "endIndex": 2872,
+          "text": "一般的な味噌汁の基本である「煮えばな（沸騰直前で火を止める）」は、全国の約8割を占める「米味噌」の科学です"
         },
         "groundingChunkIndices": [
           5,
@@ -288,9 +348,42 @@
       },
       {
         "segment": {
-          "startIndex": 3890,
-          "endIndex": 4100,
-          "text": "三河地域（東三河の田原・豊橋から西三河沿岸）が真冬の産地になれる最大の理由は、冬に関ヶ原を抜けて吹き付ける強い季節風（伊吹おろし）にあります"
+          "startIndex": 2875,
+          "endIndex": 3067,
+          "text": "米味噌の香りは酵母由来のアルコールやエステル類など熱で蒸発しやすい揮発性成分が主体のため、沸騰させると香りが外へ逃げてしまいます"
+        },
+        "groundingChunkIndices": [
+          7,
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3070,
+          "endIndex": 3226,
+          "text": "一方、愛知の「豆味噌（八丁味噌など）」は大豆と塩のみで長期熟成させるため、加熱しても風味が損なわれません"
+        },
+        "groundingChunkIndices": [
+          8,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3229,
+          "endIndex": 3370,
+          "text": "さらに加熱によって特有の香ばしい香気成分が立ち上り、濃厚なコクとうま味成分がより引き出されます"
+        },
+        "groundingChunkIndices": [
+          8,
+          9
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3413,
+          "endIndex": 3561,
+          "text": "米味噌の味噌汁を98℃で30分間加熱すると、味噌特有の甘い香り成分（HEMF）が「約62％」も減少してしまいます"
         },
         "groundingChunkIndices": [
           5
@@ -298,85 +391,9 @@
       },
       {
         "segment": {
-          "startIndex": 4103,
-          "endIndex": 4353,
-          "text": "強い風が夜間も吹き抜けることで、地面近くの冷気が滞留せず、**「強風のおかげで霜が降りない」**という気象の逆転現象が起きるため、冬でも畑で凍らずに甘みを蓄えながら育ちます"
-        },
-        "groundingChunkIndices": [
-          5,
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4390,
-          "endIndex": 4689,
-          "text": "群馬県などの高原で栽培される「夏秋キャベツ」に対し、愛知県の冬キャベツは寒さに耐えるために葉が厚くぎゅっと固く巻き、加熱すると甘みがぐっと増すのが特徴です（愛知県産キャベツは冬系が約7割、春系が約3割）"
-        },
-        "groundingChunkIndices": [
-          8,
-          4,
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4714,
-          "endIndex": 4837,
-          "text": "三河台地はもともと水はけが良すぎる砂地や乾燥した台地で、干ばつに悩まされていました"
-        },
-        "groundingChunkIndices": [
-          10,
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4840,
-          "endIndex": 4933,
-          "text": "これを劇的に変えたのが昭和43年（1968年）の「豊川用水」の通水です"
-        },
-        "groundingChunkIndices": [
-          11,
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4936,
-          "endIndex": 5041,
-          "text": "豊富な農業用水が確保されたことで、日本一のキャベツ産地へと飛躍しました"
-        },
-        "groundingChunkIndices": [
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5044,
-          "endIndex": 5413,
-          "text": "さらに日本のキャベツ栽培史を遡ると、明治時代に愛知県（名古屋近郊）の野崎徳四郎が西洋品種を改良し、日本人の口に合う優良品種「野崎中生（のざきちゅうせい）キャベツ」を開発して全国へ普及させたという、愛知こそ近代キャベツ栽培の祖であった歴史があります"
-        },
-        "groundingChunkIndices": [
-          10,
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5418,
-          "endIndex": 5485,
-          "text": "*根拠資料：愛知県農業水産局「あいちの農産物」"
-        },
-        "groundingChunkIndices": [
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5418,
-          "endIndex": 5532,
-          "text": "*根拠資料：愛知県農業水産局「あいちの農産物」、JAあいち経済連「あいちの野菜」"
+          "startIndex": 3564,
+          "endIndex": 3846,
+          "text": "これに対し、愛知県食品工業技術センターの研究報告などによると、豆味噌は加熱しても香りが崩れにくく、煮込むことで肉や魚の臭み成分を吸着・抑制する調理特性にも優れていることが数値化されています"
         },
         "groundingChunkIndices": [
           8
@@ -384,193 +401,93 @@
       },
       {
         "segment": {
-          "startIndex": 5881,
-          "endIndex": 6095,
-          "text": "国内の家庭用アルミホイル大手メーカー「東洋アルミエコープロダクツ」の公式解説によると、**「一般的なアルミホイルに表裏はない」**というのが正解です"
+          "startIndex": 3874,
+          "endIndex": 4042,
+          "text": "料理本などに書かれている「味噌汁は絶対に沸騰させてはいけない」という全国標準の鉄則は、豆味噌には当てはまりません"
         },
         "groundingChunkIndices": [
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4045,
+          "endIndex": 4261,
+          "text": "むしろ豆味噌はグツグツ煮込むことで真価を発揮するため、郷土料理の「味噌煮込みうどん」や「どて煮」のように土鍋で強火で煮詰める調理法が発達しました"
+        },
+        "groundingChunkIndices": [
+          8,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4292,
+          "endIndex": 4535,
+          "text": "三河武士や戦国武将たちの兵糧として重宝された豆味噌は、高温多湿な夏でも傷みにくく、野戦の陣中で雑炊や煮込みにしても味が落ちない頑丈な保存食として重宝されていました"
+        },
+        "groundingChunkIndices": [
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4538,
+          "endIndex": 4634,
+          "text": "三河の風土と長期熟成が、熱に負けない独自の調味料を生み出しました"
+        },
+        "groundingChunkIndices": [
+          6,
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4664,
+          "endIndex": 4745,
+          "text": "愛知県食品工業技術センター報「豆味噌の調理特性の解明」"
+        },
+        "groundingChunkIndices": [
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4750,
+          "endIndex": 4819,
+          "text": "合資会社八丁味噌（カクキュー）「味噌の豆知識」"
+        },
+        "groundingChunkIndices": [
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4824,
+          "endIndex": 4920,
+          "text": "日本調理科学会誌「豆味噌の加熱香気がこくに与える影響」（井上ら）"
+        },
+        "groundingChunkIndices": [
+          9
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5056,
+          "endIndex": 5203,
+          "text": "冬の煮物やおせち料理に欠かせないレンコンに穴が空いているのは、植物としての「呼吸パイプ」だからです"
+        },
+        "groundingChunkIndices": [
+          11,
           12,
           13
         ]
       },
       {
         "segment": {
-          "startIndex": 6098,
-          "endIndex": 6284,
-          "text": "どちらの面を食品に当てても、熱伝導率、熱の通りやすさ、保冷効果、食材のくっつきにくさなどの性能に科学的な違いは一切ありません"
-        },
-        "groundingChunkIndices": [
-          12,
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6417,
-          "endIndex": 6462,
-          "text": "理由は製造の最終工程にあります"
-        },
-        "groundingChunkIndices": [
-          12,
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6683,
-          "endIndex": 6789,
-          "text": "この薄さになると、1枚のままローラーを通すと摩擦や張力で破れてしまいます"
-        },
-        "groundingChunkIndices": [
-          12,
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6793,
-          "endIndex": 6918,
-          "text": "そこで、最終工程では**「2枚重ねにして同時にローラーを通す」**という圧延方法をとります"
-        },
-        "groundingChunkIndices": [
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6921,
-          "endIndex": 7287,
-          "text": "このとき、磨き上げられた金属ローラーに直接触れていた外側の面は鏡のようにツルツルに磨かれて「ピカピカ面（光沢面）」になり、アルミホイル同士が合わさっていた内側の面は金属同士が微小に擦れ合って細かな凹凸ができ、「つや消し面（マット面）」になります"
-        },
-        "groundingChunkIndices": [
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7290,
-          "endIndex": 7362,
-          "text": "つまり、製造上の都合で偶然できた違いに過ぎません"
-        },
-        "groundingChunkIndices": [
-          12,
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7366,
-          "endIndex": 7540,
-          "text": "（※片面にシリコーン樹脂を塗った「くっつかないフライパン用ホイル」など、特殊加工品のみ食品をのせる面が決まっています"
-        },
-        "groundingChunkIndices": [
-          12,
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7926,
-          "endIndex": 8047,
-          "text": "日本には1930年頃に技術が導入され、当初はタバコや医薬品の防湿包装として普及しました"
-        },
-        "groundingChunkIndices": [
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8639,
-          "endIndex": 8881,
-          "text": "薄さ約0.01ミリまで伸ばす際、破れないように2枚重ねてローラーを通すため、ローラーに当たった面だけが光沢になり、重なり合っていた面がつや消しになる製造工程の副産物です"
-        },
-        "groundingChunkIndices": [
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8889,
-          "endIndex": 9010,
-          "text": "*根拠資料：東洋アルミエコープロダクツ株式会社「暮らしのアイデア：アルミホイルQ&A」"
-        },
-        "groundingChunkIndices": [
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9419,
-          "endIndex": 9569,
-          "text": "水で少し湿らせて丸めた新聞紙で拭き、仕上げに乾いた新聞紙で拭き取ると窓ガラスが驚くほど透明になります"
-        },
-        "groundingChunkIndices": [
-          14,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9572,
-          "endIndex": 9624,
-          "text": "これには2つの科学的な理由があります"
-        },
-        "groundingChunkIndices": [
-          14,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9702,
-          "endIndex": 9828,
-          "text": "新聞の印刷インキ（植物油や樹脂、顔料のカーボンブラックなど）には油分が含まれています"
-        },
-        "groundingChunkIndices": [
-          14,
-          16,
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9831,
-          "endIndex": 9954,
-          "text": "窓ガラスの主な汚れは手の皮脂（手垢）や料理の油煙、排気ガスなどの「油性の汚れ」です"
-        },
-        "groundingChunkIndices": [
-          14,
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9957,
-          "endIndex": 10071,
-          "text": "インキの油分が「油をもって油を制す」ように皮脂汚れを浮き上がらせて溶かします"
-        },
-        "groundingChunkIndices": [
-          14,
-          16,
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10074,
-          "endIndex": 10284,
-          "text": "さらに、インキの微細な樹脂成分がガラスの目に見えない微細な隙間に入り込み、ワックスのようなコーティング効果（ツヤ出し・防汚効果）を発揮します"
-        },
-        "groundingChunkIndices": [
-          14,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10335,
-          "endIndex": 10446,
-          "text": "新聞紙は古紙や木材パルプから作られており、繊維同士が緻密に絡み合っています"
+          "startIndex": 5206,
+          "endIndex": 5296,
+          "text": "レンコンが育つ水底の泥の中には酸素がほとんど含まれていません"
         },
         "groundingChunkIndices": [
           14
@@ -578,54 +495,148 @@
       },
       {
         "segment": {
-          "startIndex": 10449,
-          "endIndex": 10569,
-          "text": "水分を適度に吸い取りながら汚れを掻き取るため、拭きムラが起きにくい性質があります"
+          "startIndex": 5299,
+          "endIndex": 5458,
+          "text": "そこで、水面の上に出ている葉の気孔から取り込んだ空気を、地下深くまで送り届ける通気口として穴が空いています"
         },
         "groundingChunkIndices": [
           14,
-          18
+          11
         ]
       },
       {
         "segment": {
-          "startIndex": 10606,
-          "endIndex": 10870,
-          "text": "一般的な木綿の雑巾やタオルで水拭きすると、ガラス表面に細かな毛羽（糸くず）がびっしり付着したり、乾いた後に水道水のカルシウム成分や汚れが白い筋（拭き跡）となって残ってしまいます"
+          "startIndex": 5501,
+          "endIndex": 5699,
+          "text": "レンコンの断面を見ると、中央に「1個」、その周りに「8〜9個」の穴が綺麗に円を描くように並び、合計で9〜10個前後の穴が規則的に開いています"
         },
         "groundingChunkIndices": [
-          14,
-          18
+          12
         ]
       },
       {
         "segment": {
-          "startIndex": 10873,
-          "endIndex": 11071,
-          "text": "新聞紙は繊維がちぎれにくく、水分を均一に吸着・蒸発させるため、糸くずや拭き跡が残らず、専用洗剤を使った場合と同等の透明度が得られます"
+          "startIndex": 5702,
+          "endIndex": 5888,
+          "text": "この穴は地下茎の節を越えてずっとトンネルのように続いており、呼吸で発生した二酸化炭素を水上へ排気する煙突の役割も兼ねています"
         },
         "groundingChunkIndices": [
-          14,
-          18
+          11
         ]
       },
       {
         "segment": {
-          "startIndex": 11096,
-          "endIndex": 11318,
-          "text": "かつて昭和の新聞インキは石油由来の鉱物油が中心でしたが、近年の新聞は環境配慮から大豆油などの「植物油インキ（ベジタブルインキ）」に置き換わっています"
+          "startIndex": 5916,
+          "endIndex": 6099,
+          "text": "「蓮の根（レンコン）」という漢字を書きますが、私たちが食べている部分は植物学上「根」ではなく「地下茎（太くなった茎）」です"
         },
         "groundingChunkIndices": [
-          18,
+          14,
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6102,
+          "endIndex": 6309,
+          "text": "また、お祝い事で好まれる「先が見通せる」という縁起は人間の後付けで、植物にとっては「泥の中で窒息死しないための命綱（シュノーケル）」でした"
+        },
+        "groundingChunkIndices": [
+          14,
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6484,
+          "endIndex": 6709,
+          "text": "かつては深泥に胸まで浸かりながら手作業や鍬で掘り起こす過酷な重労働でしたが、水圧で泥を吹き飛ばす収穫ホースが導入されたことで大きく作業性が向上しました"
+        },
+        "groundingChunkIndices": [
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6739,
+          "endIndex": 6842,
+          "text": "カゴメ株式会社 野菜の豆知識「［れんこんの穴の秘密］開いてる理由は？」"
+        },
+        "groundingChunkIndices": [
+          15
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6847,
+          "endIndex": 6974,
+          "text": "国立国会図書館 レファレンス協同データベース「レンコンにはどうして穴があいているのか」"
+        },
+        "groundingChunkIndices": [
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7060,
+          "endIndex": 7084,
+          "text": "れんこんの秘密」"
+        },
+        "groundingChunkIndices": [
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7220,
+          "endIndex": 7388,
+          "text": "ゆで卵を作った際、白身が殻の薄皮にくっついてボロボロに崩れてしまう最大の原因は、卵が「新鮮すぎる」ことにあります"
+        },
+        "groundingChunkIndices": [
+          16,
           17,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7391,
+          "endIndex": 7541,
+          "text": "産みたてに近い新鮮な卵の卵白には、親鶏の体内由来の「炭酸ガス（二酸化炭素）」が大量に溶け込んでいます"
+        },
+        "groundingChunkIndices": [
+          16,
+          19,
           20
         ]
       },
       {
         "segment": {
-          "startIndex": 11321,
-          "endIndex": 11597,
-          "text": "植物油になっても油を溶かし込む親油性の効果は変わらず、むしろ揮発性有機化合物（VOC）が大幅に削減されたため、手肌や室内の空気環境にとっても安心な大掃除の知恵として現代も受け継がれています"
+          "startIndex": 7544,
+          "endIndex": 7748,
+          "text": "これを熱湯で急激に温めるとガスが気化して内部から膨張し、白身を卵殻の内側にある薄皮（卵殻膜）へと強く押し付けたまま固まってしまうためです"
+        },
+        "groundingChunkIndices": [
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7791,
+          "endIndex": 7897,
+          "text": "卵の殻には「気孔（きこう）」と呼ばれる微細な穴が「約1万個」空いています"
+        },
+        "groundingChunkIndices": [
+          21
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7900,
+          "endIndex": 8106,
+          "text": "産卵直後の卵白の水素イオン濃度（pH）は7.6前後のほぼ中性ですが、日数が経つと気孔から炭酸ガスが自然に抜け、pHが9前後（アルカリ性）に上がります"
         },
         "groundingChunkIndices": [
           17
@@ -633,22 +644,149 @@
       },
       {
         "segment": {
-          "startIndex": 11602,
-          "endIndex": 11655,
-          "text": "*根拠資料：日本新聞協会 技術関連資料"
+          "startIndex": 8109,
+          "endIndex": 8258,
+          "text": "pHが高くなると卵白のタンパク質構造が変化して薄皮から離れやすくなるため、ツルンと剥けるようになります"
         },
         "groundingChunkIndices": [
-          21,
           17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8286,
+          "endIndex": 8442,
+          "text": "多くの料理では「新鮮＝正義」とされますが、ゆで卵に限っては「買ってすぐの超新鮮な卵」は最も適していません"
+        },
+        "groundingChunkIndices": [
+          22,
+          20,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8445,
+          "endIndex": 8599,
+          "text": "冷蔵庫や常温で数日から1週間ほど置き、少し炭酸ガスが抜けた卵のほうが、白身もなめらかで綺麗に殻が剥けます"
+        },
+        "groundingChunkIndices": [
+          22,
+          21,
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9029,
+          "endIndex": 9113,
+          "text": "一般社団法人日本養鶏協会「ゆで卵の殻むきに失敗する理由」"
+        },
+        "groundingChunkIndices": [
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9118,
+          "endIndex": 9187,
+          "text": "株式会社八千代ポートリー「たまごの素朴な疑問」"
+        },
+        "groundingChunkIndices": [
+          21
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9192,
+          "endIndex": 9261,
+          "text": "東都生活協同組合「ゆでたまごの殻がむきにくい」"
+        },
+        "groundingChunkIndices": [
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9355,
+          "endIndex": 9430,
+          "text": "今やどこのご家庭の台所にもある万能調味料「白だし」"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9433,
+          "endIndex": 9532,
+          "text": "実は、お隣の碧南市にある蔵元（七福醸造）が日本で初めて開発しました"
+        },
+        "groundingChunkIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9681,
+          "endIndex": 9776,
+          "text": "**①** 「茶碗蒸し」を作るときに、だしを冷ます時間が足りなくて困る"
+        },
+        "groundingChunkIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9988,
+          "endIndex": 10083,
+          "text": "**① 「茶碗蒸し」を作るときに、だしを冷ます時間が足りなくて困る**"
+        },
+        "groundingChunkIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10120,
+          "endIndex": 10216,
+          "text": "茶碗蒸しは卵を使うため、熱いだしを混ぜると卵が固まってしまいます"
+        },
+        "groundingChunkIndices": [
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10441,
+          "endIndex": 10465,
+          "text": "と開発されました"
+        },
+        "groundingChunkIndices": [
+          2,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10468,
+          "endIndex": 10594,
+          "text": "プロの時短の知恵が、今や全国の家庭の味になっているという身近な西三河の誇れる雑学です"
+        },
+        "groundingChunkIndices": [
+          0,
+          1
         ]
       }
     ],
     "webSearchQueries": [
-      "新聞紙 窓掃除 インク 理由 メーカー",
-      "アルミホイル 表裏 違い 東洋アルミ",
-      "帝国データバンク 食品主要100社 価格改定動向調査 2024 12月",
-      "愛知 キャベツ 生産量 日本一 理由 愛知県",
-      "新聞紙 窓拭き 日本新聞協会 印刷インキ"
+      "ゆで卵 殻 剥きにくい 鮮度 炭酸ガス 理由",
+      "豆味噌 煮込むほど 風味 香り 飛ばない 理由 科学 米味噌",
+      "白だし 開発 碧南 七福醸造 歴史 きっかけ",
+      "レンコン 穴 なぜ 理由 植物 呼吸 愛西"
     ]
   }
 }
