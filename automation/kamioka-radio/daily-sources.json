@@ -1,285 +1,287 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "暮らしの知恵・身近な工夫",
-  "characters": 2298,
-  "estimated_minutes": 7,
+  "theme": "食べ物・台所の雑学",
+  "characters": 2053,
+  "estimated_minutes": 6.2,
   "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "お正月の鏡餅に飾る橙には、植物として不思議な特徴があります。それはどれでしょうか。1番、翌年の夏にまた緑色に戻る。2番、表面からハチミツが染み出る。3番、正月が終わると勝手に爆発する。",
-    "answer": "正解は1番、翌年の夏にまた緑色に戻るでした！冬に黄色く熟した実が落ちず、夏に緑へ若返るんだって。代々実が続くから縁起が良いらしいよ。3番の爆発はお餅が散乱してだちかん、だめやさ！",
+    "question": "ゆで卵を作るとき、殻の内側の薄皮に白身がくっついてボロボロになりやすいのはどれでしょうか。1番、産みたての超新鮮な卵。2番、賞味期限が近い卵。3番、ニワトリが二度寝して産んだ卵。",
+    "answer": "正解は1番、産みたての超新鮮な卵でした！新鮮な卵は白身に炭酸ガスが多くて、熱で膨らんで殻に張り付いちゃうんだって。3番の二度寝した卵は、みおんの願望が入っとるだけやさ！",
     "source_ids": [
-      16,
-      17,
-      20
+      20,
+      21
     ],
     "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGE63gXCXDpov7gLvmZBSVjCLmPRjb07k0t7QCAxnC_Wchdp-DWmKlEVBwZyhbOWJhKkHzlry-xyJUYM4LAO3cxt-vMWCau6KT25WW7kWQnVbm49iAIWkh98Q==",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPZBsOZhx4RPVfs0144zvTf55kRRYtEzF0UiOcSywv76LIdF8Ul8OnkNUnp3pc-yfXiJunU6TefcLCybbVWgUjfjgdYmbK-nO6yThjLPPqAQ3Ro1up-01gqCOAycY1cwtllYodr5V2bk6nRh2e57FR5zA3tZAzavp77kQRXaV0XT4=",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLxy8V-Z3Qxrx9e3c88k0Jdi7Xx4Zgn-kRLpHQ317JvH2umIuyIKm9lYSmlYdO11hHabbTd_hHWMVaNg6JUUQ0X6t0IHAmqV_OfuVPHBI0265a_NPtaA1ri3HuZsidfEaj8pOxK-WFiIBe42eL"
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyq3iBk4tCnCOWjc52vjPzH2pg2VHt-rSXpPO1l3ZlNSKv2tRMblAcb5uAUdZqZDernlUdltuF1IcTX748fuHnzATC3V9Pf69YSH2V26K3SFIzzaZwOknaxJ8Pfc5U3f1qQi9fN59BQ8Y=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpSI5Z8JHO1mIjBWGbQqaNCtJnrGVUvjt5rdr_DN47BFmo8nrIfIaz-e9kRhc38B8mEhpmCJmBVZCXRf05muApIU5B877fO0mKB3FXA9Yj-5J8Es4GmPC9mMgord87RczS9hnKkMUotsDoJJgNNIqYXLSaFKCwTfXLgPQkpk1127jSG7oSqy9OZnZUQ_XFEc7ood7an4kWAMt_gkr3iWZhsrxNAkTMTD38biJ5e9n9x1p38tV0BNi7QXQ7RzQ6lrr4SX3EPT_Xuydxo4SE2X_fDxcW77BE_HNHTOkEl8Z7zrA="
     ]
   },
   "izumi": {
-    "text": "神岡の魅力を熱く語るみおんの神岡ディープ！今日は大人気のアトラクション、レールマウンテンバイク ガッタンゴーの誕生秘話やさ。国鉄神岡線を引き継いで1984年10月1日に第三セクターとして開業した神岡鉄道ですが、2006年12月1日に猪谷から奥飛騨温泉口までが廃止されてしまいました。普通ならレールを撤去して終わりやろーって思うところですが、神岡の人は違った！なんと翌年の2007年、地元の有志が廃線の線路を自転車で走るレールマウンテンバイクを始めちゃったんです。そのきっかけが、サイパン島で線路の上を自転車で走るツアーを体験したことだったというから驚きやさ！南国のサイパン旅行の思いつきを、そのまま雪国の廃線で再現しちゃうなんて、今ならSNSでバズり散らかすレベルの発想力やよね。2011年からはNPO法人神岡・町づくりネットワークが運営していて、今の自転車はすべて電動アシスト付き！奥飛騨温泉口駅から神岡鉱山前駅までの往復5.8キロを40分から50分ほどで走るまちなかコースでは、神岡第1トンネル、神岡第2トンネル、神岡橋梁を通ります。さらに2018年には旧漆山駅から二ツ屋トンネルまで往復6.6キロの渓谷コースも増えて、11月初めには紅葉も楽しめるんだって。水曜日は休みだけど祝日やゴールデンウィーク、8月は営業しています。廃線を最高の遊び場に変えた神岡の情熱、めっちゃ誇らしいやさ！",
+    "text": "神岡の地下1000メートルにあるすごい施設といえば、東大宇宙線研究所の観測装置やさ！初代のカミオカンデは1983年に観測をスタートして、タンクの中には純水が3000トン、光をとらえる光電子増倍管が1000本も並んどったんやよ。そして歴史が動いたのが、1987年2月23日！なんと地球から気の遠くなるような彼方、大マゼラン星雲で星が大爆発したんです。いわゆる超新星爆発やね。そこから飛び出した目に見えない粒子、ニュートリノが宇宙を旅して神岡の山の中に飛び込んできたのを、カミオカンデが世界で初めてキャッチしたんやさ！星の爆発を地下の水たまりで待ち構えて捕まえるなんて、今ならSNSで「神岡が宇宙捕獲した！」って世界中で大バズりするレベルやろー。この歴史的快挙が決め手となって、小柴昌俊さんが2002年にノーベル物理学賞を受賞されました。1996年まで活躍した初代カミオカンデだけど、夜空を見上げるんじゃなくて、地下深くに潜って宇宙の始まりを見つめるなんてロマンありすぎやしませんか？世界中の教科書に載る大発見が、神岡の地下から生まれたなんて本当に誇らしいやさ！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://tabi-mag.jp/gi0335/"
+      "https://www.icrr.u-tokyo.ac.jp/prwps/wp-content/uploads/Kamioka_01.pdf"
     ],
     "angle": {
-      "id": "gt-saipan",
-      "hook": "サイパン旅行の思いつきから始まった、廃線を自転車で走る遊び"
+      "id": "kk-1987",
+      "hook": "1987年、大マゼラン星雲の星の爆発から来た粒子を、世界で初めて神岡の地下でキャッチした話"
     }
   },
-  "local": {
-    "text": "ハートぴあ広場と神岡親子ふれあい広場では、天候を気にせず親子で思いきり遊べる全天候型の子どもの遊び場が開設されています。冬休みのお出かけ先として、スケジュールをチェックして利用してみてくださいね。",
-    "source_ids": [
-      23
-    ],
-    "source_urls": [
-      "https://www.city.hida.gifu.jp/site/kosodate/33977.html"
-    ]
-  },
+  "local": null,
   "segments": [
     {
-      "topic": "拭くだけでホコリを寄せ付けない！？柔軟剤の静電気ガード術",
-      "text": "大掃除の時期、本棚やテレビの周りを拭いても、数日後にははやホコリがうっすら積もっとってガッカリしたことない？あの憎きホコリ、実は空気中をフワフワ漂いながら、静電気に磁石みたいに吸い寄せられてピタッとくっついとるんです。水拭きや乾拭きをすると摩擦でプラスの静電気が起きて、かえってホコリを呼んじゃうんだって。せっかく掃除したのにホコリを呼び寄せるなんて、えらい、疲れた気分になるよね。そこで大活躍するのが、お洗濯で使う衣類用の柔軟剤！作り方はめちゃくちゃ簡単で、コップ1杯、200ミリリットルの水に柔軟剤を小さじ半分から1杯垂らして混ぜるだけ。これに布を浸して、固く絞ってから棚やテレビの枠、コード周りを拭くんです。柔軟剤に入っとる陽イオン界面活性剤が空気中の湿気をキャッチして、発生した静電気を自然に空気中へ逃がしてくれるんだって。いわば家具に静電気防止のバリアを張るようなものやさ！普通なら2、3日で目立つホコリが、1週間から2週間もつきにくくなるらしいよ。掃除のついでにお部屋がいい香りに包まれるのも嬉しいよね。ただし精密機器のショートを防ぐために布はしっかり固く絞ることと、液晶画面そのものは拭かないのが鉄則！みおんも手があれば家中を柔軟剤コーティングして回りたいくらい。ぜひ今日の掃除から試してみてな！",
+      "topic": "名前は豚なのに実は牛！？「神岡とんちゃん」に隠された鉱山の知恵",
+      "text": "神岡のソウルフードといえば「神岡とんちゃん」やさ！でもね、県外の人から「とんちゃんって言うのに、なんで豚肉やなくて牛ホルモンなん？」って突っ込まれたことない？…ほんとや、言われてみれば「とん」なのに牛ってどういうことなんけな！実は名前の由来には諸説あって、朝鮮語で内臓を親しみを込めて呼ぶ言葉から来た説や、近隣の味付け文化が伝わったときに、よりスタミナをつけようと牛ホルモンに変えた説があるんだって。しかも普通のとんちゃんは豚の白モツ1種類が多いのに、神岡とんちゃんはホソ、ミノ、ハチノス、センマイ、レバーなど、なんと8種類から10種類もの国産牛の内臓が豪快にミックスされとるんやさ！なんでこんな贅沢になったかというと、半世紀以上前に東洋一の亜鉛鉱山として栄えた神岡鉱山の歴史があるからなんやね。過酷な肉体労働を終えた鉱山男たちが「安くて、早く焼けて、最高に精がつくスタミナ料理」を求めた結果、濃厚な牛ホルモンを野菜や特製ダレと一緒に鉄板で焼き上げる神岡流が完成したわけです。さらに驚くのはシメの文化！具を食べ終わった濃厚なタレで、1回目はうどん、2回目はご飯を投入して「2回シメる」のが鉄則なんだとか。炭水化物の二段構え、最高すぎん？神岡の男たちの熱気と知恵が詰まったとんちゃん、今日の晩ごはんに鉄板囲んで食べまい！",
       "source_ids": [
-        6,
-        7,
-        8,
-        10
+        2,
+        3,
+        6
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsts-11Ul_uGSYATNY4XKjCNlul6Vf2BHSdEbAvPZaCQFmUtcfM-5Oz3Vu5DEgJU4ThwnXJLiqpJ4sygr6P3DE_iSSU8VT_nPdOe53CpDyUwcC9mQddEQHUd5pNvkfUbyBGBb8ZyU5AlItm-xxUn80HpiHLgddE7RC",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHC3yOoBMxwgQCA835XnejZHmBqo6r1G4scEU-kOm7t1zXOx_PuMCFekzNSEh-Zw_IfdEAZLbz4bLMW-0P33gA_4Tfxl-aWIkApsGX0bZXXnbeEp9HTYJV5ny7nHSU_uJdSTSsdrOFWY7v8LA==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfn78zaHzTWSMuK7UtHbTMbaiHedMmrUWEqX6ycVDiuq6DPo2uF55mJYSiyjKyC725kt4lnx80A0PYTXzXd9cNMGk7b-Vvf-YCHzk1BN9keW3hubq4K1m_Z9GyipCWfHDNeZyTLOAnIgdL8qRUSdNJpFdYo2mwgFzu",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRt8GNGCvoy3_9TWafaREK5WbcyK_bdtJ7Eudr17wL4ch6R011ZMpHkNdZZTj7j_UwV0vdfxI3not_wSjeFrCsFChwkIKg4_sccC4YGl470veEgz5UGKAf2_-qabR32j3FGHCHZGg8CoHTfEc="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEPRgV18XPYShEs2rfonM_rsnCbN7awXNYOX6LO4_QFX5fiVich_zoXJREg3Ib2_b15xjG6kMpPm3P221GP6kp2DX6fPQPiNOrgidn5fOC9A==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdUquDp7TtN4OX_EW7V1F5HqzLmBUTZdGUEugnn2UVfPZOQTGES1L3c03Z2Rep5JEviIXBMktsrvGsgmgRzy0PB2dkxhRhW2L-NZly-Z9sSrVSDJuS8ocF4LxHVsQf10gAq9WTe_A3lArNT27gHA==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx9UeCDNhfOLQ1gox2FqNNfCq1pZllY3jldFbRJ7REunYIE6OVwcUb-YURUASu2oSZm8Sdv75EQoiK2MRxgc9d5btUyc-dq09KGt2J_y8AaL6HpFqdJFRx_2Ecg8zwlWuFSA11Qj_nuMc="
       ]
     },
     {
-      "topic": "氷点下で凍死しないための知恵！雪下野菜がフルーツ並みに甘くなる理由",
-      "text": "お掃除で体を動かしたら、今度はお腹が空いてきたやろー！冬の飛騨といえば、雪の下から掘り出したキャベツや大根、ニンジンがめちゃくちゃ甘くて美味しいよね。でも、なんで冷たい雪の中に埋もれとるのに、あんなにフルーツみたいに甘くなるか知っとる？あれ、人間を喜ばせようとしとるんやなくて、野菜が凍死しないための決死のサバイバル作戦なんです！植物の細胞の中の水分が凍ると、氷のトゲが細胞の膜を突き破って自分が死んじゃうの。そこで野菜は氷点下の寒さにさらされると、体に蓄えとったデンプンを分解して、大急ぎでブドウ糖やショ糖、つまりお砂糖の仲間に変えて細胞液に溶かし込むんだって。理科で習った凝固点降下ってやつで、水にお砂糖や塩が溶けると凍る温度がグンと下がるやろ？野菜は自前で天然の不凍液を作り出して、体を凍らせんように守っとるんです。外がマイナス10度になっても、雪の中は毛布に包まれたみたいに0度前後に保たれるから、凍るか凍らないかのギリギリの戦いの中でどんどん糖分を溜め込むわけ。秋に収穫したニンジンの糖度が6度から7度くらいなのに、雪の下で越冬したものは9度から10度以上になって、イチゴやメロン並みの甘さになるんだって！野菜が命がけで生き延びた甘さだと思うと、ひと口も無駄にできんよね。今夜の食卓で、家族にドヤ顔で教えてあげまい！",
+      "topic": "怒りながらすりおろすと激辛に！？大根おろしの辛さを決める細胞マジック",
+      "text": "そういえば、年末年始のごちそうに大根おろしを添える機会も増えるよね。でも同じ大根なのに、涙が出るほど辛い日と、ほんのり甘い日があって首をかしげたことない？昔から「大根おろしは怒りっぽい奴におろさせろ」なんて料理の言い伝えがあるけど、あれ、ただの迷信やなくてガチの科学なんやさ！実はね、丸ごとの大根の中には辛味成分そのものは入っとらんの。細胞の中に「辛味のもと」と「酵素」が別々の部屋に分かれて住んどって、すりおろして細胞が破壊された瞬間に混ざり合って、化学反応で「イソチオシアネート」っていう辛味成分が爆誕する仕組みなんだって！つまり、イライラして「キーッ！」って力任せにガシガシ直線的におろすと、細胞が徹底的に粉砕されて、大根の中で緊急事態宣言が発令！超激辛おろしになっちゃうわけやね。優しく円を描くようにおろすと、細胞が壊れにくくて甘く仕上がるんやよ。ちなみに大根の先端は葉っぱ側よりも虫から身を守るために辛味のもとが多く集まっとるから、ピリッと辛くしたい時は先端を使ってね。しかも辛さはすりおろして5分から6分後がピークで、30分たつと空気中に逃げてマイルドになるんだって。台所で誰かが猛烈な勢いで大根をおろしとったら、「あ、今めちゃくちゃ怒っとるな」って察して、そっと優しくしてあげてな！",
       "source_ids": [
-        14,
-        18,
-        19,
-        21,
-        22
+        8,
+        11,
+        12
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1h2YywPIe_YXYT4ffnsmJ2oHmPug6O_b6B47IaRgYOYCH4wYgsMSFYMempVMYK6c0fkUWiKh1tAyHaWo8KN4C-r63AGx42Ds0qAbB_nRnMdU88PR-UoZ0chF-CNIMTnbT",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlnWfDqUssL9nfVjTXAtFAY-GbK4EouxTxuMrneYPB1aHriJ_QZJPvNVckqxBMHwhIrJXr2DF0uIokU4prUYY_zWYqwBov3CG1do0sEMMxQvGbS09wLuynkElzNUSQ50k7HUugQ84E2Ms=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJ6YLA_Q-sd_piCiAWG1ZAKROsyPghpCjgTMyFzFxhmsp7hEtsXgtEXiKmabwR_ZMbPFnhViCZGr3Dc-6_03SvUpMAH64OsSKWKW-d6q8cCTmCNrcT",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJGGMvyazqqGRlClK0YNk1fkFF3LSVhfozfyEjdGFUbxoNAk-nojH39_OpDSvXb-ON4WtstYg8aTlLrcjs-zyRe1qS-LQhCMNJ3jt3RNFHgtdMuCg=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEED88-9uA7Kf_F7cLB4RSvUnfcZMitsWP5Lvdx58LrOZeFCe1aTWDMDp19Y3atqnSceHbUDaSdTgFNncjYHjnPkhoAzSwOHsaz-LvnCrf2g8_r0GkSo7AJf7aSjSxK7owTk_DrTz6xzIfhNsY="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV4RNYrmYNTgREMSdW3XwNZdweKFyjD-X5AUVQzjYdfnciMR5ZayCWrNWvhhUjQIMk3MdF4Z9K43RYHC5ly9A1EtCaITeyXoEeM3PwFsPexDyZ-FMQIpsrAsEp71rPhSfwSj6LmzQVLJlcvUJbGHGRyCApHSsOK4c9_3DA_FiaJu4klJmNl5WSNaXz",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGihOXyfEXNB-qxMum3Ptq88ltFr9BH53TaMVa-orgaFudoi5vfX3gphvHQaTaRzGELhhIz-CisLYqOelfetXpZ4lX3yjg1c6SWZbBaMMTpe4Bweq5llCo2XU_9poJu3lOxB45xadBO3g==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrzjUqD79uZiuODmIUg93vE_mOLcB9FTem7g6VRjL8I4Ymctryhpde9IJl8l7U0Y4tKpCou36zBcorTWALrZxPQvn8maR3fYbdjYk35xCuKLBMF1a3BwONcdzyCQlOqRBs-1zMWOkGY7oaSkG-X7He6Ao="
       ]
     }
   ],
-  "research": "日本時間2026年12月28日の岐阜県飛騨市神岡町向け地域ラジオ放送に向けて、「暮らしの知恵・身近な工夫」をテーマにした調査メモを作成しました。\n\n月曜日の「家計の日」に合わせた今月の値上げ動向とやりくり術をはじめ、年末年始の大掃除や正月飾り、雪国の冬の暮らしに直結する4つの疑問を整理しています。\n\n---\n\n# 暮らしの知恵・身近な工夫 調査メモ\n\n---\n\n## 1. 【家計の日】今月の値上げ動向と、ムダをゼロにする「冷凍・使い切り」の知恵\n\n### 疑問\n「年末年始の買い物シーズン、食品の値上げはどうなっている？どう工夫すれば家計を守れる？」\n\n### 理由と背景\n* **2026年12月の値上げ状況**：帝国データバンクの調査によると、2026年12月の飲食料品値上げは**167品目**にとどまりました。秋口（9〜11月）の大規模な改定に比べると一時的な「小康状態」となっています。\n* **値上げの対象と理由**：主な品目は調味料（一部のマヨネーズや塩など）やプロテイン飲料、乳製品などです。主な要因は原材料費の高止まりに加え、物流費や人件費などのサービスコストの上昇です。\n* **注意点と家計の知恵**：12月は品目数が抑えられているものの、年明け2027年春（1〜4月）には累計4,000品目を超える再度の値上げラッシュが控えていると予測されています。だからといって「年末の安売りで大量に買い込む」と、冷蔵庫の奥で使い切れずに腐らせてしまう「直接廃棄」につながり、かえって家計を圧迫します。\n\n### 具体的な数字・比較\n* 農林水産省や消費者庁の食品ロス統計によると、日本の家庭から出る年間約240万トンの食品ロスのうち、約半分が「食べ残し」と、賞味期限切れなどで手つかずのまま捨てられる「直接廃棄」です。\n* 年末年始のやりくりで最も費用対効果が高いのは、買いだめではなく**「使い切りと小分け冷凍」**です。例えば、年末の鍋や煮物で余りがちな白菜・きのこ・長ネギは、生のまま刻んで冷凍用保存袋に入れて冷凍すれば約1か月持ちます。水分が抜けて味が染み込みやすくなるため、解凍せずそのまま味噌汁やスープに投入でき、調理時間の短縮（ガス・電気代節約）にもつながります。\n\n### 意外な点\n「値上げに対抗するには節約＝まとめ買い」と思いがちですが、家庭内で手つかずのまま廃棄される食品は金額にして一世帯あたり年間数万円分に上ると試算されています。買ってきた食材を100%食べ切る仕組みを作るほうが、特売を追いかけるよりも確実に家計の防衛になります。\n\n### 歴史の裏話\nかつての高度経済成長期の物価高では「買い占め・買いだめ」が頻発しましたが、現代の冷蔵・冷凍技術と保存袋の進化により、「適切な下処理をして冷凍庫を第二の食糧庫にする」という保存科学が、最も賢い防衛策として定着しました。\n\n* **出典・根拠**：帝国データバンク「食品主要195社 価格改定動向調査」（2026年11月末発表）、農林水産省「食品ロス及びリサイクルをめぐる情勢」\n\n---\n\n## 2. 【大掃除の知恵】柔軟剤でサッと拭くだけ！テレビや棚にホコリが寄らなくなる科学\n\n### 疑問\n「きれいに拭いたはずのテレビ台や本棚に、数日でまたホコリが積もるのはなぜ？柔軟剤で防げるって本当？」\n\n### 理由\n* ホコリが家具や家電の表面に吸い寄せられる最大の原因は**「静電気」**です。\n* 水拭きや乾拭きをすると摩擦でプラスの静電気が発生し、空気中を漂う微細なハウスダストやホコリを磁石のように引き寄せてしまいます。\n* ここで衣類用の「柔軟剤」を使います。柔軟剤に含まれる**「陽イオン（カチオン）界面活性剤」**は、分子の一端が電気を帯びやすく、空気中のわずかな水分（湿気）を表面に吸着させる働きがあります。これにより表面の電気抵抗が下がり、発生した静電気が空気中へ自然に逃げていく（放電される）ため、ホコリを引き寄せる力が大幅に弱まります。\n\n### 具体的な数字・工夫\n* **作り方**：水200ml（コップ1杯）に対して、柔軟剤を小さじ半分〜1杯（またはバケツ1杯の水に柔軟剤を5〜6滴）垂らしてよく混ぜます。\n* 布やタオルを浸して**「固く絞ってから」**棚やテレビの枠・背面、巾木（壁と床の境目の板）などを拭きます。\n* 通常の水拭きだと2〜3日で目立ってくるホコリが、柔軟剤拭きをしておくことで1〜2週間ほどつきにくくなります。\n\n### 意外な点\n洗剤や柔軟剤は「洗い流すもの」というイメージがありますが、ごく薄い膜を表面に残すことで「静電気防止コーティング」として働きます。また、拭き掃除をしたあとに部屋中へほのかにお気に入りの香りが広がるという嬉しい副産物もあります。\n（※液晶画面そのものへの直接使用や、濡らしすぎによる精密機器のショートには注意し、固く絞った布で枠やコード周りを拭くのが鉄則です）\n\n### 歴史の裏話\n界面活性剤による帯電防止効果は、昭和30〜40年代にナイロンやポリエステルといった化学繊維が普及し、冬場に衣服がパチパチ張り付く問題が多発したことで本格的に研究・開発された技術です。それが清掃のプロや主婦の知恵として家電・家具の掃除に応用されるようになりました。\n\n* **出典・根拠**：花王「マイ花王 暮らしの研究（静電気と柔軟剤の働き・花粉対策掃除）」、日本石鹸洗剤工業会（JSDA）界面活性剤の機能解説\n\n---\n\n## 3. 【正月の知恵・クイズ対象】鏡餅に乗せるのはミカンじゃない！？「橙（ダイダイ）」の驚くべき植物学\n\n### 疑問\n「鏡餅の上にちょこんと乗っている柑橘類。なぜミカンではなく、本来は『橙（ダイダイ）』を乗せるのか？」\n\n### 理由\n* 橙を飾る理由は、単なる語呂合わせ（代々栄える）だけではありません。\n* 橙の果実は、冬に熟して鮮やかなオレンジ色になった後、収穫せずにそのまま放っておくと、春から夏にかけて**木から落ちずに再び青い（緑色）実へと戻る**という驚くべき性質を持っています（植物学で「回青（かいせい）」と呼ばれる現象）。\n* しかも果実は木から落ちず、そのまま4〜5年、長ければ数年も枝につき続けます。その間に翌年、翌々年の新しい花が咲いて新しい実がなり、ひとつの木に「親・子・孫」の世代の実が同時に同居することから、命が途切れず家系が長く続く「代々繁栄」の最大のシンボルとされました。\n\n### 具体的な数字・比較\n* 温州みかんは熟すと皮が浮いて自然と落果してしまいますが、橙のヘタと枝の結合部は非常に強固で、風雪に耐えて**数年間も木に実を留めます**。\n* 一方で、橙の果肉は非常に酸味が強く苦味もあり、糖度も低いため生食には向きません（ポン酢などの醸造用に使われます）。そのため、昭和後期以降に手に入りやすく美味しく食べられる「温州みかん」が代用品として一般家庭に普及しました。\n\n### 意外な点\n冬に黄色く熟した果実が、夏になると新緑のように緑色に戻る「若返り」の現象です。葉緑素（クロロフィル）が夏の強い日差しに反応して果皮に再び合成されることで緑色に戻り、秋から冬の寒さで再び黄色に熟します。\n\n### 歴史の裏話\n『日本書紀』には、垂仁天皇の命を受けた田道間守（たじまもり）が「不老不死の薬」を求めて常世の国から持ち帰った「非時香菓（ときじくのかぐのこのみ）」という伝説の果実が登場しますが、これが橙や橘のルーツとされています。「何年も木から落ちず若返る実」だからこそ、古来の人々は不老長寿の霊力があると信じて神様へのお供えにしたのです。\n\n---\n\n### ★ ラジオ用3択クイズ\n\n**【問題】**\nお正月の鏡餅の上に本来飾られる「橙（ダイダイ）」という果物には、植物として大変珍しい不思議な特徴があります。それは次のうちどれでしょう？\n\n* **① 寒くなると果実の表面から自然と甘い蜜が染み出してくる**\n* **② 冬に黄色く熟した実が、落ちずに翌年の夏になると再び「緑色」に戻る**\n* **③ 実が枝についたまま、果汁が蒸発して自然とドライフルーツになる**\n\n**【正解】**\n**② 冬に黄色く熟した実が、落ちずに翌年の夏になると再び「緑色」に戻る**\n\n**【解説の一言】**\n橙の実は熟しても木から落ちず、夏になると再び緑色に戻り、何年も木に留まります。ひとつの木に何世代もの実が同時に実ることから、「家が代々（橙）栄える」という縁起物として鏡餅に乗せられるようになりました。\n\n* **出典・根拠**：農林水産省「aff（あふ）かんきつの歴史」、国立国会図書館レファレンス協同データベース（鏡餅と橙の由来）\n\n---\n\n## 4. 【雪国の知恵・飛騨の冬】雪の下で野菜がフルーツ並みに甘くなる「不凍液」のサバイバル科学\n\n### 疑問\n「雪深い神岡や飛騨の冬、雪の下に埋もれたキャベツや大根、ニンジンはどうして驚くほど甘くなるのか？」\n\n### 理由\n* 人間を喜ばせるためではなく、**「野菜自身が凍死しないための生存戦略（凍結防御反応）」**です。\n* 植物の細胞の中にある水分が凍ってしまうと、氷の結晶が細胞膜を突き破って細胞が壊れ、枯死してしまいます。\n* そこで野菜は氷点下の寒さにさらされると、体内に蓄えていたデンプンを酵素で急速に分解し、**ブドウ糖や果糖、ショ糖（砂糖の主成分）に変えて細胞液に溶かし込みます**。水に糖などの不純物が溶けると凍る温度が下がる現象（物理学の**「凝固点降下」**）を利用し、自らの体を凍りにくくする天然の「不凍液」を作り出しているのです。\n\n### 具体的な数字・比較\n* 雪の中は、外気温がマイナス10℃以下に冷え込んでも、雪が毛布のような断熱材となって**「常に温度約0℃前後・湿度95%以上」**の安定した環境に保たれます。野菜にとっては「凍るか凍らないかのギリギリの低温」です。\n* 各地の農業試験場（新潟県高冷地農業技術センターや東北各県など）の成分分析によると、秋収穫の一般的なニンジンの糖度が6〜7度前後であるのに対し、雪の下で越冬させた「雪下にんじん」は**糖度9〜10度以上（イチゴや一般的なメロンに匹敵する甘さ）**に跳ね上がります。さらに、アスパラギン酸やグリシンなどの「うま味アミノ酸」も増加し、野菜特有の青臭さやえぐみが抜けることが確認されています。\n\n### 意外な点\n冷蔵庫の野菜室（約3〜5℃）に入れておくだけでは、野菜は「まだ秋くらいの涼しさだな」と認識するため糖化はあまり進みません。雪の中という「0℃付近の限界の寒さ」と「暗闇」「高湿度」が揃うことで初めて、野菜の防衛スイッチが最大限に作動します。\n\n### 歴史の裏話・飛騨神岡との関わり\n豪雪地帯である飛騨地域では、昔から雪に閉ざされる冬の間、キャベツや大根をあえて畑の雪の下に残したり、土蔵の横に雪をかぶせて保存する生活の知恵が受け継がれてきました。かつては冷蔵庫がない時代の単なる「越冬備蓄」でしたが、現代ではその驚異的な甘さとみずみずしさが見直され、冬ならではの貴重な高付加価値グルメとして愛されています。\n\n* **出典・根拠**：一般社団法人日本植物生理学会「みんなのひろば（冬野菜の糖度の仕組み）」、農林水産省「こどもそうだん（貯蔵すると甘くなる理由）」、新潟県農業総合研究所研究報告（雪下野菜の糖・アミノ酸変化）",
+  "research": "岐阜県飛騨市神岡町の地域ラジオ番組向けに、日々の食卓や台所で思わず家族に話したくなる「食べ物・台所の雑学」調査メモを作成しました。神岡町・飛騨地域の食文化から身近な台所の科学まで、公的機関や専門機関の資料をベースにまとめています。\n\n---\n\n# 地域ラジオ用調査メモ：食卓＆台所の「へえ、そうだったのか！」雑学集\n\n---\n\n## 1. 【神岡町】名前は「とん」なのに豚じゃない！？「神岡とんちゃん」が牛ホルモンになった理由\n\n### ◆ リスナーの疑問\n「『とんちゃん』と聞くと豚肉を思い浮かべますが、神岡名物の『神岡とんちゃん』はなぜ牛ホルモン（牛もつ）を使うのでしょうか？」\n\n### ◆ 理由・からくり\n神岡とんちゃんは、神岡鉱山の労働者のスタミナ源として誕生・定着した料理です。名前の由来には、朝鮮語で大腸などの内臓を親しみを込めて呼ぶ「똥창（トンチャン）」から来ているという説や、近隣地域で親しまれていた味付けスタイル（豚ホルモンの味噌炒め鍋）の呼び名が伝わった際に、鉱山の男たちにより精をつけてもらおうと栄養豊富な牛ホルモンが使われた説などがあります。\n\n### ◆ 具体的な数字や比較\n一般的な豚のとんちゃんが一種類の豚もつ（白モツ）を使うことが多いのに対し、神岡とんちゃんはホソ（小腸）、ミノ（第1胃）、ハチノス（第2胃）、センマイ（第3胃）、レバーなど、なんと「8〜10種類」もの国産牛の内臓部位がミックスされているのが特徴です。牛ホルモンの濃厚な脂の甘みと多様な歯ごたえが、地元特製のニンニク入り味噌・醤油ダレとキャベツや玉ねぎに絡みます。\n\n### ◆ 意外な点と歴史の裏話\n半世紀以上前、東洋一の亜鉛鉱山として栄えた神岡鉱山の現場では、過酷な肉体労働を終えた鉱山労働者たちが「安くて、早く焼けて、スタミナがつく料理」を求めていました。その熱気に合わせて考案されたのが始まりです。神岡流の鉄則として、野菜とホルモンを食べ終えた後、鉄板に残った濃厚なタレで「1回目はうどん」「2回目はご飯」を炒めて食べるという、“シメを2度味わう”独自の食文化が今も家庭や専門店で受け継がれています。\n\n> **根拠・出典：**\n> * 飛騨市公式ウェブサイト「きのえ（神岡とんちゃん）」：「神岡鉱山で働く労働者がさっと炒めてすぐに食べられるようにと考案されたスタミナ料理……ホソやミノ、センマイなど、8、9もの部位を味噌やしょうゆ、にんにくなどで甘辛く味付け」\n> * 岐阜県観光公式サイト 岐阜の旅ガイド「神岡とんちゃん」：「半世紀以上前から神岡鉱山で働く労働者などによって食べられていた……各店秘伝の味噌ダレで味付けされた国産牛ホルモンと野菜を一緒に鉄板などで煮て食べるスタミナ料理」\n> * 鶏ちゃん合衆国 公式サイト「国際ちゃんちゃん連合」：「神岡の”とんちゃん”は豚ではなく牛ホルモンを使います。……鉱山の町に昔から伝わるスタミナ料理です」\n\n---\n\n## 2. 【飛騨地域】塩しか加えていないのに、なぜ真っ赤に？「赤かぶ漬け」を染め上げる乳酸菌マジック\n\n### ◆ リスナーの疑問\n「飛騨の冬に欠かせない『赤かぶ漬け』。生の赤かぶを切ると中は真っ白なのに、調味料は塩だけなのになぜ中まで鮮やかな紅色に染まるのでしょうか？（着色料も酢も使わないのに不思議！）」\n\n### ◆ 理由・からくり\n赤かぶの赤い皮に含まれる天然色素「アントシアニン」の化学変化によるものです。アントシアニンは中性では赤紫色ですが、「酸性」になると鮮やかな紅色に変化する性質を持っています。樽の中に住み着いた植物性乳酸菌がかぶの糖分をエサにして発酵し、「乳酸（酸）」を作り出すことで、酢を一切使っていなくても樽の中が酸性になり、溶け出した赤い色素が白い果肉の中心まで浸透して全体を鮮やかに染め上げます。\n\n### ◆ 具体的な数字や比較\n飛騨の赤かぶ漬けに使われる品種「飛騨紅（べに）かぶ」は、大正7年（1918年）に高山市丹生川町の八賀郷で、紫色の八賀かぶの中から紅色の突然変異株が偶然発見されたことで誕生しました。木樽に塩と一緒に漬け込み、約2カ月間じっくりと寒さの中で乳酸発酵させて完成します。\n\n### ◆ 意外な点と歴史の裏話\n山深く海から遠い飛騨地域では、かつて「塩」が大変な貴重品でした。そのため、余計な調味料や大量の塩を使わずに保存性を高める知恵として、寒さの中でじっくり「乳酸発酵」を促す江戸時代以来の伝統製法が編み出されました。雑菌が入ると鮮やかな赤色にならず、きちんと乳酸菌が繁殖して酸性になったものだけが美しいピンク・紅色に染まるため、昔の人々にとっては「綺麗に赤く染まること＝発酵が成功した証」でもありました。\n\n> **根拠・出典：**\n> * 農林水産省「うちの郷土料理：赤かぶ漬け 岐阜県」：「大正7年（1918年）に、八賀かぶの中から紅色の突然変異株が発見されて生まれた……塩が貴重であったため、塩を節約するために生まれた江戸時代以来の伝統製法」「鮮やかな紅色は、皮の色素による自然の色で、発酵が進むとともに、もともと白かった身を赤く染め」\n> * 岐阜県「ぎふの農産物：飛騨紅かぶ」：「大正7年（1918）に、八賀かぶの中から紅色の突然変異株が発見されて生まれた」「2カ月程度、発酵、熟成させれば完成」\n> * フジクリーン工業株式会社 水の話「漬物」：「生の赤カブを切ってみると、赤いのは表面だけで中は白い色をしています。ところが赤カブ漬は中まで赤く染まっています。これは乳酸菌の酸によってカブの成分が赤くなるからです」\n\n---\n\n## 3. 【台所の科学】怒ってすりおろすと激辛に！？「大根おろし」の辛さを左右する細胞の秘密\n\n### ◆ リスナーの疑問\n「同じ1本の大根なのに、日によって大根おろしが涙が出るほど辛かったり、逆にほんのり甘かったりするのはなぜでしょうか？」\n\n### ◆ 理由・からくり\n実は、丸ごとの大根の中には「辛味成分」そのものはほとんど存在していません。辛さの正体である「イソチオシアネート」は、大根の細胞の中にある辛味のもと（グルコシノレート）と、別の部屋にある酵素（ミロシナーゼ）が、すりおろされて細胞が破壊された瞬間に混ざり合い、化学反応を起こして初めて生成されます。そのため、力任せに激しくすりおろすほど細胞が粉々に壊れて酵素反応が一気に進み、強烈に辛くなります。逆に優しく円を描くようにおろすと細胞が壊れにくく辛みが抑えられます。\n\n### ◆ 具体的な数字や比較\n* **部位による違い**：葉に近い上部は辛味が少なく糖分が多いのに対し、土に深く潜る「先端（根の先）」は、害虫から身を守るためにイソチオシアネートの元が根の上部より多く集まっています。甘い大根おろしにしたい時は葉側、ピリッと辛くしたい時は先端を使います。\n* **時間による変化**：すりおろした直後から辛味成分の生成が進み、「おろしてから約5〜6分後」に辛さのピークに達します。イソチオシアネートは揮発性のため、30分ほど放置すると空気中に抜けて辛さがマイルドになります。\n\n### ◆ 意外な点と歴史の裏話\n昔から料理の言い伝えで「大根おろしは怒りっぽい奴におろさせろ」「根性の悪い人がおろすと辛くなる」などと言われますが、これは迷信ではなく立派な科学です。イライラして力を込めてガシガシと直線的におろすと、細胞が徹底的に破壊されて本当に激辛の大根おろしが仕上がってしまいます。\n\n> **根拠・出典：**\n> * 農林水産省「消費者の部屋：大根をサラダにして生で食べたら非常に辛く感じたが、どうしてですか」：「部位によってイソチオシアネートの含有量が異なり、大根の先端に近づくほど含有量は多くなり」\n> * 農畜産業振興機構（alic）「野菜情報：だいこん」：「ミロシナーゼという分解酵素と混じりあうことにより辛み成分である芥子油（イソチオシアナート）が引き出されます。辛いだいこんおろしを作りたい場合は根の下部を使い、直線的に力強くおろすことによって細胞が細かく破壊され辛みの強いだいこんおろしを作ることができます」\n> * 日本植物生理学会「みんなのひろば：ダイコンの辛さ」：「グルコシノレートとミロシナーゼが、植物の中で別々の場所に存在するため……すりおろされて均一化されますと、互いに接触して酵素反応が起き、イソチオシアネートが発生します」\n\n---\n\n## 4. 【台所の科学】新鮮な卵ほどボロボロに！？ゆで卵の殻が「ツルンと剥けない」逆転の理由\n\n### ◆ リスナーの疑問\n「ゆで卵を作った時、白身が殻の内側の薄皮にべったりくっついて表面がボロボロになってしまうことがあります。新鮮な良い卵を使ったはずなのに、なぜ剥きにくいのでしょうか？」\n\n### ◆ 理由・からくり\n「新鮮な卵を使ったからこそ」剥きにくくなります。産みたての卵白には、親鶏の体内から持ち込まれた「二酸化炭素（炭酸ガス）」が大量に溶け込んでいます。これをそのまま茹でると、熱で炭酸ガスが急激に膨張し、白身を殻の内側にある薄皮（卵殻膜）へギューッと強く押し付けます。その圧力密着状態のまま白身のタンパク質が熱で固まってしまうため、薄皮と白身が一体化して剥がれなくなってしまいます。\n\n### ◆ 具体的な数字や比較\n卵の殻には「気孔（きこう）」と呼ばれる目に見えない小さな穴が無数（1個あたり約7,000〜1万個以上）に空いています。産卵から日数が経つと、この気孔から余分な炭酸ガスが徐々に外へ抜けていきます。ガスが抜けると卵白のpHがアルカリ側に傾いて白身と薄皮の結びつきが弱まり、卵のお尻にある気室に空気の隙間ができるため、驚くほどツルンと綺麗に剥けるようになります。\n\n### ◆ 意外な点と歴史の裏話\n料理の世界では「新鮮な食材＝正義」と思われがちですが、ゆで卵に関しては「買ってきてすぐの超新鮮な卵」よりも「冷蔵庫で数日〜1週間ほど寝かせた少し日数の経った卵」のほうが適しています。養鶏団体や卵のプロたちも、ゆで卵やお弁当用には産みたてではなく、少し日数が経過してガスが抜けた卵を使うことを推奨しています。\n\n> **根拠・出典：**\n> * 山口県養鶏協会「卵のＱ＆Ａ」：「新鮮な卵ほどカラがむけにくいことをご存じですか。これは、卵中に含まれる炭酸ガスの量が多いため、これが加熱によって急激に膨張し、卵殻膜をカラに押しつけるためむけにくくなるのです」\n> * 東都生活協同組合「よくあるご質問：ゆでたまごの殻がむきにくい」：「産卵後間もない鮮度の良い卵には、卵白の中に二酸化炭素が多く含まれています。このため、ゆでた時に二酸化炭素が膨張し、卵白と卵殻の内側にある薄皮がくっついたまま固まって殻がむきにくくなることがあります」\n\n---\n\n## 3択クイズコーナー案（番組中のリスナー参加用）\n\n4件目の「ゆで卵」の雑学から、直感と逆を行く驚きの3択クイズです。\n\n* **問題**：\n  「ゆで卵を作るとき、殻の内側の薄皮に白身がくっついてボロボロになりやすいのは、次のうちどんな卵でしょう？」\n  * **① 産みたてで超新鮮な卵**\n  * **② 賞味期限が近くなった卵**\n  * **③ 殻が茶色い赤玉の卵**\n\n* **正解**：\n  **① 産みたてで超新鮮な卵**\n\n* **解説トークの要点**：\n  「新鮮な卵のほうが美味しくて上手にできそうな気がしますよね！でも実は正解は①。産みたての新鮮な卵は白身の中に炭酸ガスがたっぷり含まれていて、茹でるとガスが膨らんで白身を殻の薄皮に押し付けて固まってしまうんです。ゆで卵をツルンと綺麗に剥きたい時は、買ってきてすぐの卵ではなく、冷蔵庫で少し置いた卵を使うのがプロの知恵なんですよ！」",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%9B%AA%E5%AE%A4+%E9%87%8E%E8%8F%9C+%E7%94%98%E3%81%8F%E3%81%AA%E3%82%8B+%E7%90%86%E7%94%B1+%E7%B3%96%E5%BA%A6+%E4%BB%95%E7%B5%84%E3%81%BF+%E8%BE%B2%E6%9E%97%E6%B0%B4%E7%94%A3%E7%9C%81&client=app-vertex-grounding&safesearch=active\">雪室 野菜 甘くなる 理由 糖度 仕組み 農林水産省</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%8F%A1%E9%A4%85+%E6%A9%99+%E3%81%AA%E3%81%9C+%E8%90%BD%E3%81%A1%E3%81%AA%E3%81%84+%E6%A4%8D%E7%89%A9%E5%AD%A6&client=app-vertex-grounding&safesearch=active\">鏡餅 橙 なぜ 落ちない 植物学</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%B8%9D%E5%9B%BD%E3%83%87%E3%83%BC%E3%82%BF%E3%83%90%E3%83%B3%E3%82%AF+%E9%A3%9F%E5%93%81%E5%80%A4%E4%B8%8A%E3%81%92%E5%8B%95%E5%90%91+12%E6%9C%88&client=app-vertex-grounding&safesearch=active\">帝国データバンク 食品値上げ動向 12月</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%9F%94%E8%BB%9F%E5%89%A4+%E6%8B%AD%E3%81%8D%E6%8E%83%E9%99%A4+%E9%9D%99%E9%9B%BB%E6%B0%97+%E3%83%9B%E3%82%B3%E3%83%AA+%E8%8A%B1%E7%8E%8B&client=app-vertex-grounding&safesearch=active\">柔軟剤 拭き掃除 静電気 ホコリ 花王</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%A4%A7%E6%A0%B9%E3%81%8A%E3%82%8D%E3%81%97+%E8%BE%9B%E3%81%95+%E5%85%88%E7%AB%AF+%E8%91%89+%E3%83%9F%E3%83%AD%E3%82%B7%E3%83%8A%E3%83%BC%E3%82%BC+%E8%BE%B2%E6%9E%97%E6%B0%B4%E7%94%A3%E7%9C%81&client=app-vertex-grounding&safesearch=active\">大根おろし 辛さ 先端 葉 ミロシナーゼ 農林水産省</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%A5%9E%E5%B2%A1%E3%81%A8%E3%82%93%E3%81%A1%E3%82%83%E3%82%93+%E7%89%9B%E3%83%9B%E3%83%AB%E3%83%A2%E3%83%B3+%E7%94%B1%E6%9D%A5&client=app-vertex-grounding&safesearch=active\">神岡とんちゃん 牛ホルモン 由来</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%A3%9B%E9%A8%A8+%E8%B5%A4%E3%81%8B%E3%81%B6%E6%BC%AC%E3%81%91+%E4%B9%B3%E9%85%B8%E8%8F%8C+%E3%82%A2%E3%83%B3%E3%83%88%E3%82%B7%E3%82%A2%E3%83%8B%E3%83%B3+%E8%B5%A4%E3%81%8F%E3%81%AA%E3%82%8B+%E8%BE%B2%E6%9E%97%E6%B0%B4%E7%94%A3%E7%9C%81&client=app-vertex-grounding&safesearch=active\">飛騨 赤かぶ漬け 乳酸菌 アントシアニン 赤くなる 農林水産省</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%86%E3%81%A7%E5%8D%B5+%E6%AE%BB+%E5%89%A5%E3%81%8D%E3%81%AB%E3%81%8F%E3%81%84+%E6%96%B0%E9%AE%AE+%E7%90%86%E7%94%B1+%E6%97%A5%E6%9C%AC%E9%A4%8A%E9%B6%8F%E5%8D%94%E4%BC%9A&client=app-vertex-grounding&safesearch=active\">ゆで卵 殻 剥きにくい 新鮮 理由 日本養鶏協会</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV0MRdepGOy1tQb1VPTzzTuwqnBtWbaUrY7qeDgPJp3UOg-M2398jvLb5VsQX76j1COFE0FfOJtEfGtKGTeDoUgQ7EO8TiE6VFlLJNfO-SPQe3Y_3tiz6CYXflRcjbQWF-",
-          "title": "youtube.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEPRgV18XPYShEs2rfonM_rsnCbN7awXNYOX6LO4_QFX5fiVich_zoXJREg3Ib2_b15xjG6kMpPm3P221GP6kp2DX6fPQPiNOrgidn5fOC9A==",
+          "title": "keichan-us.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJRW2JyTSiuxXGtN2z43TnYP51-3Aq8eRR762kS4ZR6FvLhWfklO1erkKBwppUNOOI2csD3Z6LblCgBbWpohkPKtjptYJn88RGs0Fydv90sJyXyEs5yU-k0IOiApqEZnNdOKKZo05VhPT1wjruDdQK",
-          "title": "advance-news.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdUquDp7TtN4OX_EW7V1F5HqzLmBUTZdGUEugnn2UVfPZOQTGES1L3c03Z2Rep5JEviIXBMktsrvGsgmgRzy0PB2dkxhRhW2L-NZly-Z9sSrVSDJuS8ocF4LxHVsQf10gAq9WTe_A3lArNT27gHA==",
+          "title": "city.hida.gifu.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQ-qHA_3y0lf2Hzd2TJlbZCOepUckLGoILPGm7mHKNTfzyHg8CXozLJ_5QKnrppWc58z3esC6qlt6EQ2GZuVfAbl1tCimcLecug7Ngewd5TGJfIDNVCYEN6xLogeOSLOKZEGD2saQRmLxMUXY=",
-          "title": "tdb.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_Uq9xOUlxQf6J67ggunKgu20-we4_56qiKteseKGMwrVvgeKT45L6phSm66aLy9t4YwDo_gYEjWWgzscgN3kVvx2NGE9d8zAYqUhTGvlqD-VwYJL39V1AfyUaSPcYjrYyXJDYCrGa3NMAVDoK7PZFl8T0VjNa7tq4KiyhGS4i3SujTpeYrqMdSiQy2nnJnfYjhea2v3dqvyNlpBUlM5bOdXzlILmu8YQMGJGWeyQKtEj3GCZ-SPG23GiRrOLpe6TPP4V-Sl6Us4IsCmMaXIxwSvG90xoQvEZJlrVpQsDn0tH6zDKsW5DoNud2VUIY_aUXuu1EP1nd8Yu5bQ8=",
+          "title": "korea-koseki.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbEtZVcIe2kLDCdrxwRKd2NZsHahrUc_6nT3A5Ie5yEJWNoofpUnE4sT3DE3ybQ4AZi7FDL7YqLvJFoKZBUIq6imAvRjkhykBkOM6G0auuDNtinDibvUNPEB3R6iESqXJlZiamg_SyKGwbmbexmX0Q2sAciirvUWYqrRYrDv4ZarKZNUDddg==",
-          "title": "yahoo.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhC_9epKq7c1X9icgERSurtKcoC4HMROTY1T3JcsrX5Vc-szjGKenP3KRR0qFfm28GsfvDrlPkwK4yM_9BKyX0nJyE_UKQ3TIwopUS-VuQT9XbfcaQR-1h0pfL8bjIC3_NlXlPttaqrLLB-hEc5nYpFKPpChRgNQ==",
+          "title": "hicbc.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsts-11Ul_uGSYATNY4XKjCNlul6Vf2BHSdEbAvPZaCQFmUtcfM-5Oz3Vu5DEgJU4ThwnXJLiqpJ4sygr6P3DE_iSSU8VT_nPdOe53CpDyUwcC9mQddEQHUd5pNvkfUbyBGBb8ZyU5AlItm-xxUn80HpiHLgddE7RC",
-          "title": "kao-kirei.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx9UeCDNhfOLQ1gox2FqNNfCq1pZllY3jldFbRJ7REunYIE6OVwcUb-YURUASu2oSZm8Sdv75EQoiK2MRxgc9d5btUyc-dq09KGt2J_y8AaL6HpFqdJFRx_2Ecg8zwlWuFSA11Qj_nuMc=",
+          "title": "kankou-gifu.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHC3yOoBMxwgQCA835XnejZHmBqo6r1G4scEU-kOm7t1zXOx_PuMCFekzNSEh-Zw_IfdEAZLbz4bLMW-0P33gA_4Tfxl-aWIkApsGX0bZXXnbeEp9HTYJV5ny7nHSU_uJdSTSsdrOFWY7v8LA==",
-          "title": "dreamhouse-jp.net"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCNxbB_C1cYJFaHPmtZ_5Y-JhFg4ZsG5wa3iIfzHJD-rMoZXif_dCLbma8yZh55DnMzFuy08VXtSD73L2DEcDkzlZeYsqqEabo_a_jsmlD9CB7rkzmH9CKiGHTQWiet7asUoxPxqLDsWM=",
+          "title": "s3jumaru.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfn78zaHzTWSMuK7UtHbTMbaiHedMmrUWEqX6ycVDiuq6DPo2uF55mJYSiyjKyC725kt4lnx80A0PYTXzXd9cNMGk7b-Vvf-YCHzk1BN9keW3hubq4K1m_Z9GyipCWfHDNeZyTLOAnIgdL8qRUSdNJpFdYo2mwgFzu",
-          "title": "lemon8-app.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeZTBX5ZxeYZl_hQFQgtpUgFdnP7kaLPXdCVIi4BZp6QIKBHpWwMQmNIa3l0tppBHA6lV6qB6drDR7Zk5ZCFxmhZKDXhTO19CjmmSG4lX2uBKGi1-Px7Ax-vZBMtzzWs_iXOHCxvrpcBluOHu40MvDy-NftzMUH5rh8hZmwUsYcCi_sM7JQycsp09BxIN4dAIO3s5BX-_YJlQ8IzYG3o5KbIzds73OLfTLMlQb6dY2BH2JJa5ddyhe54Gprq807RS3zIElase7BZY9VDt0MFGL8bB0YfNKWOOcw1QG2x1AaHdsjVTlLz1xxtMdQwUz9xSshlE363_vRUkdukGCSMhvk5LRcMjRyolEQzbuijv-C1AsFbvNdPsUvHlAiHVDVdKWGAfOqL_mVXwKxcK1faOkHTdpDaZHBMDSh7dPQ7mTNqJheggIZvuzBNGUKFJeELHW0kb6H-_FIXZNIelNjw==",
-          "title": "o-oi.net"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRt8GNGCvoy3_9TWafaREK5WbcyK_bdtJ7Eudr17wL4ch6R011ZMpHkNdZZTj7j_UwV0vdfxI3not_wSjeFrCsFChwkIKg4_sccC4YGl470veEgz5UGKAf2_-qabR32j3FGHCHZGg8CoHTfEc=",
-          "title": "matsuden235.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGC0NGOIgEXr501iSk6obDOqudRuoGqf7kkiZunarXcl0eb9vBdZzlaMeTuq9K4B8O7ROfatC4sJ7ggX2FR5axKTRt6GnwrEbsgyhwzNxG_vHgm6koB5AUCcozjiH7DwQ==",
-          "title": "nippon.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIkC-dpYSpv0lelBsc2R6kKKFnC8sHBBRZ_BzlDyXyygd_r7_um7-JikPWaQCci5kUK41ZTBjCeg_g52AGTj29SulCS3iVW1eH725JeU3-HtEFMxQgVsEghuBYW5pUROnMP7166vWVX9uhTIkRS24_djSkZfS6jajyeQ==",
-          "title": "yahoo.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSZ84wGdHM7p-xSOGfn03A26Be4mgWoVm4-JWxqLIwjB72WGDhd3FlAwYUkh08FvMSH4R-Hq1mxG6AY098USeoGzq0qfpPi4ipsZx_Ph6HSWIEgupBqLkSjn4Wgp6X3bn4oWFgcCQ=",
-          "title": "gishi.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1h2YywPIe_YXYT4ffnsmJ2oHmPug6O_b6B47IaRgYOYCH4wYgsMSFYMempVMYK6c0fkUWiKh1tAyHaWo8KN4C-r63AGx42Ds0qAbB_nRnMdU88PR-UoZ0chF-CNIMTnbT",
-          "title": "mainichigrillbu.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDYQ16AECtlN70ZrDzrS9vRoiEW2NogvGj000vQzT4tq7gMHIvD2lDPrmK6JyLlk9E5rEW1To9AJhHXuyk_B9-GCHGrNOnAf1SnsHCNtXYZRkC6piowQd8ljNjAXiDSmkwnVh7U3jRZ24OMWSbOs3ejUt_vYXKOVz9FW0=",
-          "title": "yahoo.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGE63gXCXDpov7gLvmZBSVjCLmPRjb07k0t7QCAxnC_Wchdp-DWmKlEVBwZyhbOWJhKkHzlry-xyJUYM4LAO3cxt-vMWCau6KT25WW7kWQnVbm49iAIWkh98Q==",
-          "title": "wanosuteki.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPZBsOZhx4RPVfs0144zvTf55kRRYtEzF0UiOcSywv76LIdF8Ul8OnkNUnp3pc-yfXiJunU6TefcLCybbVWgUjfjgdYmbK-nO6yThjLPPqAQ3Ro1up-01gqCOAycY1cwtllYodr5V2bk6nRh2e57FR5zA3tZAzavp77kQRXaV0XT4=",
-          "title": "ndl.go.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlnWfDqUssL9nfVjTXAtFAY-GbK4EouxTxuMrneYPB1aHriJ_QZJPvNVckqxBMHwhIrJXr2DF0uIokU4prUYY_zWYqwBov3CG1do0sEMMxQvGbS09wLuynkElzNUSQ50k7HUugQ84E2Ms=",
-          "title": "jspp.org"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJ6YLA_Q-sd_piCiAWG1ZAKROsyPghpCjgTMyFzFxhmsp7hEtsXgtEXiKmabwR_ZMbPFnhViCZGr3Dc-6_03SvUpMAH64OsSKWKW-d6q8cCTmCNrcT",
-          "title": "mitoseika.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLxy8V-Z3Qxrx9e3c88k0Jdi7Xx4Zgn-kRLpHQ317JvH2umIuyIKm9lYSmlYdO11hHabbTd_hHWMVaNg6JUUQ0X6t0IHAmqV_OfuVPHBI0265a_NPtaA1ri3HuZsidfEaj8pOxK-WFiIBe42eL",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV4RNYrmYNTgREMSdW3XwNZdweKFyjD-X5AUVQzjYdfnciMR5ZayCWrNWvhhUjQIMk3MdF4Z9K43RYHC5ly9A1EtCaITeyXoEeM3PwFsPexDyZ-FMQIpsrAsEp71rPhSfwSj6LmzQVLJlcvUJbGHGRyCApHSsOK4c9_3DA_FiaJu4klJmNl5WSNaXz",
           "title": "maff.go.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJGGMvyazqqGRlClK0YNk1fkFF3LSVhfozfyEjdGFUbxoNAk-nojH39_OpDSvXb-ON4WtstYg8aTlLrcjs-zyRe1qS-LQhCMNJ3jt3RNFHgtdMuCg=",
-          "title": "scfplus.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTFUq-KM5mrTfgJDNCB1jm8MOW025VdVrR7cnxtJzxBjY-gKYL0jXyfWUOzzUXhQIi3zvwB3BN9ptIIAEq_StKSV32Qh12pyrhWmetGgt03FtzDrh3y6eJyOMz8KXC-7B_z3LHoLKC8-0EyMjg2zuuS7fOrQ==",
+          "title": "fujiclean.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEED88-9uA7Kf_F7cLB4RSvUnfcZMitsWP5Lvdx58LrOZeFCe1aTWDMDp19Y3atqnSceHbUDaSdTgFNncjYHjnPkhoAzSwOHsaz-LvnCrf2g8_r0GkSo7AJf7aSjSxK7owTk_DrTz6xzIfhNsY=",
-          "title": "fieldnote-farm.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgqXN81v5eH9pTw_9VYoGZEEyhgGD3qB2LUYw1F9glKu_vh_dB16QfXaePKK_KPRV6sH0NyMprca_AsXbp-u467qwNDVh-V3R3QZTR0ZscQhMmWAx-i414OYaARs01EAO1Dg==",
+          "title": "gifu-tisan.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGihOXyfEXNB-qxMum3Ptq88ltFr9BH53TaMVa-orgaFudoi5vfX3gphvHQaTaRzGELhhIz-CisLYqOelfetXpZ4lX3yjg1c6SWZbBaMMTpe4Bweq5llCo2XU_9poJu3lOxB45xadBO3g==",
+          "title": "jspp.org"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrzjUqD79uZiuODmIUg93vE_mOLcB9FTem7g6VRjL8I4Ymctryhpde9IJl8l7U0Y4tKpCou36zBcorTWALrZxPQvn8maR3fYbdjYk35xCuKLBMF1a3BwONcdzyCQlOqRBs-1zMWOkGY7oaSkG-X7He6Ao=",
+          "title": "alic.go.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZeW7bLWcCVCKXRYj_kOuLRnra18gEMqomq6gp0pFw_UPQDNIEC9xZ0JPIJMHetukcOuwpSASbkxO4Ao8mTQj7e74FO5SCA0lQSpqPAV16TbeGvsf2g7dqH_57WTkGe0wDIN3ESaHnVmjEMCsHwcmMJyWk7A==",
+          "title": "olive-hitomawashi.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGe2Fht2RWXnJcjokbGh-uPG1YePO1S5iH2rBcBTagCyGLrG85v7-bRBsnAdMrClxLA3qMC7J5AgydDvBavVZVUF5v0z0cLMAqdLFglWX1JMMjTQiaTi5E00G7a9bpvMW9Njrds4g==",
+          "title": "maff.go.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHW55gtSal-jzVGuT_OGGaUJoMwc5hJBeBC8HjUYDOw7sks6oeolnx0i6q7KbMJX5X7wibR6azBN6SSsm6t_tU7CKnZ2N62eZoiJ1PwSE9NNbJ9GvZ-Z6x09UHcyQnxOMatAUoO",
+          "title": "nosui.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCJGOxHmhJIaPDYyLGN1Rc3Kq5jp0JbmkgGYqumIj6RyiYqPgRqyx2x-Wf_4vrC1Jqois-g4jDiiN6JqwIXrt7x1rv-TAO5hHCZG3a8O5HQtv1I1026Kksg8Fam0wrpRl2IQlTOFzHWEqKYumvgJC4",
+          "title": "hyponex.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeeqERK6RzGoFtBJx233yoGZdzp30SYeQ4d1RXmV4lJVkBmx85b7fVAVfxIxP1AL5ccF-HBgmYCPafr7gPkuPirc-cnIhYyMdS527b3Qu-11dpBz3mmAByK7AnDB5Qq5McBQ==",
+          "title": "coopnet.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7gx1203JKA_dtEW9yZvbOIgOmXhhuLID8Vh26AvdWO_6_YQG-Aa7isx_pP3u_VnE_avh41uS6PPi4WV7h4dmxRMGvJa1Ir3xOCF_1KU0Qi8VCEYEk_S2D45omHXgm9A==",
+          "title": "weathernews.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH08KMAoDT_0Bsp2qq46LqAiA6WPRh0YigwPhB91PrlhnEbI3TObAULf_GfoxTFGnDohGD6R1Wat20bpxmSQy8akLaQCMxGztIRw9T9-VGDvTfTMg_wvSNq1eeLHsyhyA==",
+          "title": "youtube.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyq3iBk4tCnCOWjc52vjPzH2pg2VHt-rSXpPO1l3ZlNSKv2tRMblAcb5uAUdZqZDernlUdltuF1IcTX748fuHnzATC3V9Pf69YSH2V26K3SFIzzaZwOknaxJ8Pfc5U3f1qQi9fN59BQ8Y=",
+          "title": "yamaguchi-youkei.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpSI5Z8JHO1mIjBWGbQqaNCtJnrGVUvjt5rdr_DN47BFmo8nrIfIaz-e9kRhc38B8mEhpmCJmBVZCXRf05muApIU5B877fO0mKB3FXA9Yj-5J8Es4GmPC9mMgord87RczS9hnKkMUotsDoJJgNNIqYXLSaFKCwTfXLgPQkpk1127jSG7oSqy9OZnZUQ_XFEc7ood7an4kWAMt_gkr3iWZhsrxNAkTMTD38biJ5e9n9x1p38tV0BNi7QXQ7RzQ6lrr4SX3EPT_Xuydxo4SE2X_fDxcW77BE_HNHTOkEl8Z7zrA=",
+          "title": "tohto-coop.or.jp"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 773,
-          "endIndex": 934,
-          "text": "**2026年12月の値上げ状況**：帝国データバンクの調査によると、2026年12月の飲食料品値上げは**167品目**にとどまりました"
+          "startIndex": 845,
+          "endIndex": 956,
+          "text": "神岡とんちゃんは、神岡鉱山の労働者のスタミナ源として誕生・定着した料理です"
         },
         "groundingChunkIndices": [
-          0
+          0,
+          1
         ]
       },
       {
         "segment": {
-          "startIndex": 937,
-          "endIndex": 1045,
-          "text": "秋口（9〜11月）の大規模な改定に比べると一時的な「小康状態」となっています"
+          "startIndex": 959,
+          "endIndex": 1373,
+          "text": "名前の由来には、朝鮮語で大腸などの内臓を親しみを込めて呼ぶ「똥창（トンチャン）」から来ているという説や、近隣地域で親しまれていた味付けスタイル（豚ホルモンの味噌炒め鍋）の呼び名が伝わった際に、鉱山の男たちにより精をつけてもらおうと栄養豊富な牛ホルモンが使われた説などがあります"
         },
         "groundingChunkIndices": [
-          1,
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1051,
-          "endIndex": 1199,
-          "text": "**値上げの対象と理由**：主な品目は調味料（一部のマヨネーズや塩など）やプロテイン飲料、乳製品などです"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1202,
-          "endIndex": 1322,
-          "text": "主な要因は原材料費の高止まりに加え、物流費や人件費などのサービスコストの上昇です"
-        },
-        "groundingChunkIndices": [
+          0,
           2
         ]
       },
       {
         "segment": {
-          "startIndex": 1328,
-          "endIndex": 1558,
-          "text": "**注意点と家計の知恵**：12月は品目数が抑えられているものの、年明け2027年春（1〜4月）には累計4,000品目を超える再度の値上げラッシュが控えていると予測されています"
+          "startIndex": 1414,
+          "endIndex": 1771,
+          "text": "一般的な豚のとんちゃんが一種類の豚もつ（白モツ）を使うことが多いのに対し、神岡とんちゃんはホソ（小腸）、ミノ（第1胃）、ハチノス（第2胃）、センマイ（第3胃）、レバーなど、なんと「8〜10種類」もの国産牛の内臓部位がミックスされているのが特徴です"
         },
         "groundingChunkIndices": [
-          0
+          0,
+          1
         ]
       },
       {
         "segment": {
-          "startIndex": 3343,
-          "endIndex": 3465,
-          "text": "**出典・根拠**：帝国データバンク「食品主要195社 価格改定動向調査」（2026年11月末発表）"
+          "startIndex": 1774,
+          "endIndex": 1939,
+          "text": "牛ホルモンの濃厚な脂の甘みと多様な歯ごたえが、地元特製のニンニク入り味噌・醤油ダレとキャベツや玉ねぎに絡みます"
         },
         "groundingChunkIndices": [
-          3,
-          0
+          0,
+          1
         ]
       },
       {
         "segment": {
-          "startIndex": 4423,
-          "endIndex": 4621,
-          "text": "これにより表面の電気抵抗が下がり、発生した静電気が空気中へ自然に逃げていく（放電される）ため、ホコリを引き寄せる力が大幅に弱まります"
+          "startIndex": 1983,
+          "endIndex": 2220,
+          "text": "半世紀以上前、東洋一の亜鉛鉱山として栄えた神岡鉱山の現場では、過酷な肉体労働を終えた鉱山労働者たちが「安くて、早く焼けて、スタミナがつく料理」を求めていました"
+        },
+        "groundingChunkIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2223,
+          "endIndex": 2286,
+          "text": "その熱気に合わせて考案されたのが始まりです"
+        },
+        "groundingChunkIndices": [
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2289,
+          "endIndex": 2583,
+          "text": "神岡流の鉄則として、野菜とホルモンを食べ終えた後、鉄板に残った濃厚なタレで「1回目はうどん」「2回目はご飯」を炒めて食べるという、“シメを2度味わう”独自の食文化が今も家庭や専門店で受け継がれています"
+        },
+        "groundingChunkIndices": [
+          0,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2615,
+          "endIndex": 2949,
+          "text": "* 飛騨市公式ウェブサイト「きのえ（神岡とんちゃん）」：「神岡鉱山で働く労働者がさっと炒めてすぐに食べられるようにと考案されたスタミナ料理……ホソやミノ、センマイなど、8、9もの部位を味噌やしょうゆ、にんにくなどで甘辛く味付け」"
+        },
+        "groundingChunkIndices": [
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2952,
+          "endIndex": 3279,
+          "text": "* 岐阜県観光公式サイト 岐阜の旅ガイド「神岡とんちゃん」：「半世紀以上前から神岡鉱山で働く労働者などによって食べられていた……各店秘伝の味噌ダレで味付けされた国産牛ホルモンと野菜を一緒に鉄板などで煮て食べるスタミナ料理」"
         },
         "groundingChunkIndices": [
           4
@@ -287,20 +289,29 @@
       },
       {
         "segment": {
-          "startIndex": 4660,
-          "endIndex": 4839,
-          "text": "**作り方**：水200ml（コップ1杯）に対して、柔軟剤を小さじ半分〜1杯（またはバケツ1杯の水に柔軟剤を5〜6滴）垂らしてよく混ぜます"
+          "startIndex": 3444,
+          "endIndex": 3510,
+          "text": "……鉱山の町に昔から伝わるスタミナ料理です」"
         },
         "groundingChunkIndices": [
-          5,
-          6
+          0
         ]
       },
       {
         "segment": {
-          "startIndex": 4845,
-          "endIndex": 4993,
-          "text": "布やタオルを浸して**「固く絞ってから」**棚やテレビの枠・背面、巾木（壁と床の境目の板）などを拭きます"
+          "startIndex": 3986,
+          "endIndex": 4097,
+          "text": "赤かぶの赤い皮に含まれる天然色素「アントシアニン」の化学変化によるものです"
+        },
+        "groundingChunkIndices": [
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4244,
+          "endIndex": 4559,
+          "text": "樽の中に住み着いた植物性乳酸菌がかぶの糖分をエサにして発酵し、「乳酸（酸）」を作り出すことで、酢を一切使っていなくても樽の中が酸性になり、溶け出した赤い色素が白い果肉の中心まで浸透して全体を鮮やかに染め上げます"
         },
         "groundingChunkIndices": [
           6,
@@ -309,9 +320,41 @@
       },
       {
         "segment": {
-          "startIndex": 4999,
-          "endIndex": 5150,
-          "text": "通常の水拭きだと2〜3日で目立ってくるホコリが、柔軟剤拭きをしておくことで1〜2週間ほどつきにくくなります"
+          "startIndex": 4600,
+          "endIndex": 4857,
+          "text": "飛騨の赤かぶ漬けに使われる品種「飛騨紅（べに）かぶ」は、大正7年（1918年）に高山市丹生川町の八賀郷で、紫色の八賀かぶの中から紅色の突然変異株が偶然発見されたことで誕生しました"
+        },
+        "groundingChunkIndices": [
+          6,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4860,
+          "endIndex": 4978,
+          "text": "木樽に塩と一緒に漬け込み、約2カ月間じっくりと寒さの中で乳酸発酵させて完成します"
+        },
+        "groundingChunkIndices": [
+          6,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5118,
+          "endIndex": 5334,
+          "text": "そのため、余計な調味料や大量の塩を使わずに保存性を高める知恵として、寒さの中でじっくり「乳酸発酵」を促す江戸時代以来の伝統製法が編み出されました"
+        },
+        "groundingChunkIndices": [
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5337,
+          "endIndex": 5616,
+          "text": "雑菌が入ると鮮やかな赤色にならず、きちんと乳酸菌が繁殖して酸性になったものだけが美しいピンク・紅色に染まるため、昔の人々にとっては「綺麗に赤く染まること＝発酵が成功した証」でもありました"
         },
         "groundingChunkIndices": [
           7
@@ -319,50 +362,39 @@
       },
       {
         "segment": {
-          "startIndex": 5364,
-          "endIndex": 5505,
-          "text": "また、拭き掃除をしたあとに部屋中へほのかにお気に入りの香りが広がるという嬉しい副産物もあります"
+          "startIndex": 5648,
+          "endIndex": 6088,
+          "text": "* 農林水産省「うちの郷土料理：赤かぶ漬け 岐阜県」：「大正7年（1918年）に、八賀かぶの中から紅色の突然変異株が発見されて生まれた……塩が貴重であったため、塩を節約するために生まれた江戸時代以来の伝統製法」「鮮やかな紅色は、皮の色素による自然の色で、発酵が進むとともに、もともと白かった身を赤く染め」"
         },
         "groundingChunkIndices": [
-          8,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6091,
+          "endIndex": 6312,
+          "text": "* 岐阜県「ぎふの農産物：飛騨紅かぶ」：「大正7年（1918）に、八賀かぶの中から紅色の突然変異株が発見されて生まれた」「2カ月程度、発酵、熟成させれば完成」"
+        },
+        "groundingChunkIndices": [
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6549,
+          "endIndex": 6630,
+          "text": "これは乳酸菌の酸によってカブの成分が赤くなるからです」"
+        },
+        "groundingChunkIndices": [
           7
         ]
       },
       {
         "segment": {
-          "startIndex": 5509,
-          "endIndex": 5701,
-          "text": "（※液晶画面そのものへの直接使用や、濡らしすぎによる精密機器のショートには注意し、固く絞った布で枠やコード周りを拭くのが鉄則です"
-        },
-        "groundingChunkIndices": [
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5726,
-          "endIndex": 5988,
-          "text": "界面活性剤による帯電防止効果は、昭和30〜40年代にナイロンやポリエステルといった化学繊維が普及し、冬場に衣服がパチパチ張り付く問題が多発したことで本格的に研究・開発された技術です"
-        },
-        "groundingChunkIndices": [
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6115,
-          "endIndex": 6237,
-          "text": "**出典・根拠**：花王「マイ花王 暮らしの研究（静電気と柔軟剤の働き・花粉対策掃除）」"
-        },
-        "groundingChunkIndices": [
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6639,
-          "endIndex": 6735,
-          "text": "橙を飾る理由は、単なる語呂合わせ（代々栄える）だけではありません"
+          "startIndex": 7005,
+          "endIndex": 7113,
+          "text": "実は、丸ごとの大根の中には「辛味成分」そのものはほとんど存在していません"
         },
         "groundingChunkIndices": [
           9
@@ -370,31 +402,9 @@
       },
       {
         "segment": {
-          "startIndex": 6741,
-          "endIndex": 7003,
-          "text": "橙の果実は、冬に熟して鮮やかなオレンジ色になった後、収穫せずにそのまま放っておくと、春から夏にかけて**木から落ちずに再び青い（緑色）実へと戻る**という驚くべき性質を持っています"
-        },
-        "groundingChunkIndices": [
-          10,
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7078,
-          "endIndex": 7185,
-          "text": "しかも果実は木から落ちず、そのまま4〜5年、長ければ数年も枝につき続けます"
-        },
-        "groundingChunkIndices": [
-          10,
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7188,
-          "endIndex": 7461,
-          "text": "その間に翌年、翌々年の新しい花が咲いて新しい実がなり、ひとつの木に「親・子・孫」の世代の実が同時に同居することから、命が途切れず家系が長く続く「代々繁栄」の最大のシンボルとされました"
+          "startIndex": 7116,
+          "endIndex": 7443,
+          "text": "辛さの正体である「イソチオシアネート」は、大根の細胞の中にある辛味のもと（グルコシノレート）と、別の部屋にある酵素（ミロシナーゼ）が、すりおろされて細胞が破壊された瞬間に混ざり合い、化学反応を起こして初めて生成されます"
         },
         "groundingChunkIndices": [
           10,
@@ -403,9 +413,9 @@
       },
       {
         "segment": {
-          "startIndex": 7500,
-          "endIndex": 7696,
-          "text": "温州みかんは熟すと皮が浮いて自然と落果してしまいますが、橙のヘタと枝の結合部は非常に強固で、風雪に耐えて**数年間も木に実を留めます**"
+          "startIndex": 7446,
+          "endIndex": 7590,
+          "text": "そのため、力任せに激しくすりおろすほど細胞が粉々に壊れて酵素反応が一気に進み、強烈に辛くなります"
         },
         "groundingChunkIndices": [
           10,
@@ -414,31 +424,32 @@
       },
       {
         "segment": {
-          "startIndex": 7702,
-          "endIndex": 7870,
-          "text": "一方で、橙の果肉は非常に酸味が強く苦味もあり、糖度も低いため生食には向きません（ポン酢などの醸造用に使われます）"
+          "startIndex": 7593,
+          "endIndex": 7692,
+          "text": "逆に優しく円を描くようにおろすと細胞が壊れにくく辛みが抑えられます"
+        },
+        "groundingChunkIndices": [
+          10,
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7735,
+          "endIndex": 7997,
+          "text": "**部位による違い**：葉に近い上部は辛味が少なく糖分が多いのに対し、土に深く潜る「先端（根の先）」は、害虫から身を守るためにイソチオシアネートの元が根の上部より多く集まっています"
         },
         "groundingChunkIndices": [
           12,
-          9
+          10,
+          11
         ]
       },
       {
         "segment": {
-          "startIndex": 7873,
-          "endIndex": 8032,
-          "text": "そのため、昭和後期以降に手に入りやすく美味しく食べられる「温州みかん」が代用品として一般家庭に普及しました"
-        },
-        "groundingChunkIndices": [
-          12,
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8054,
-          "endIndex": 8168,
-          "text": "冬に黄色く熟した果実が、夏になると新緑のように緑色に戻る「若返り」の現象です"
+          "startIndex": 8000,
+          "endIndex": 8102,
+          "text": "甘い大根おろしにしたい時は葉側、ピリッと辛くしたい時は先端を使います"
         },
         "groundingChunkIndices": [
           10,
@@ -447,9 +458,20 @@
       },
       {
         "segment": {
-          "startIndex": 8376,
-          "endIndex": 8694,
-          "text": "『日本書紀』には、垂仁天皇の命を受けた田道間守（たじまもり）が「不老不死の薬」を求めて常世の国から持ち帰った「非時香菓（ときじくのかぐのこのみ）」という伝説の果実が登場しますが、これが橙や橘のルーツとされています"
+          "startIndex": 8108,
+          "endIndex": 8273,
+          "text": "**時間による変化**：すりおろした直後から辛味成分の生成が進み、「おろしてから約5〜6分後」に辛さのピークに達します"
+        },
+        "groundingChunkIndices": [
+          13,
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8276,
+          "endIndex": 8410,
+          "text": "イソチオシアネートは揮発性のため、30分ほど放置すると空気中に抜けて辛さがマイルドになります"
         },
         "groundingChunkIndices": [
           14
@@ -457,20 +479,19 @@
       },
       {
         "segment": {
-          "startIndex": 8700,
-          "endIndex": 8859,
-          "text": "何年も木から落ちず若返る実」だからこそ、古来の人々は不老長寿の霊力があると信じて神様へのお供えにしたのです"
+          "startIndex": 8454,
+          "endIndex": 8676,
+          "text": "昔から料理の言い伝えで「大根おろしは怒りっぽい奴におろさせろ」「根性の悪い人がおろすと辛くなる」などと言われますが、これは迷信ではなく立派な科学です"
         },
         "groundingChunkIndices": [
-          10,
-          14
+          11
         ]
       },
       {
         "segment": {
-          "startIndex": 9574,
-          "endIndex": 9688,
-          "text": "橙の実は熟しても木から落ちず、夏になると再び緑色に戻り、何年も木に留まります"
+          "startIndex": 8679,
+          "endIndex": 8856,
+          "text": "イライラして力を込めてガシガシと直線的におろすと、細胞が徹底的に破壊されて本当に激辛の大根おろしが仕上がってしまいます"
         },
         "groundingChunkIndices": [
           10,
@@ -479,137 +500,61 @@
       },
       {
         "segment": {
-          "startIndex": 9691,
-          "endIndex": 9871,
-          "text": "ひとつの木に何世代もの実が同時に実ることから、「家が代々（橙）栄える」という縁起物として鏡餅に乗せられるようになりました"
+          "startIndex": 8888,
+          "endIndex": 9166,
+          "text": "* 農林水産省「消費者の部屋：大根をサラダにして生で食べたら非常に辛く感じたが、どうしてですか」：「部位によってイソチオシアネートの含有量が異なり、大根の先端に近づくほど含有量は多くなり」"
         },
         "groundingChunkIndices": [
-          10,
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9406,
+          "endIndex": 9628,
+          "text": "辛いだいこんおろしを作りたい場合は根の下部を使い、直線的に力強くおろすことによって細胞が細かく破壊され辛みの強いだいこんおろしを作ることができます」"
+        },
+        "groundingChunkIndices": [
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9631,
+          "endIndex": 9963,
+          "text": "* 日本植物生理学会「みんなのひろば：ダイコンの辛さ」：「グルコシノレートとミロシナーゼが、植物の中で別々の場所に存在するため……すりおろされて均一化されますと、互いに接触して酵素反応が起き、イソチオシアネートが発生します」"
+        },
+        "groundingChunkIndices": [
           9
         ]
       },
       {
         "segment": {
-          "startIndex": 9878,
-          "endIndex": 10050,
-          "text": "**出典・根拠**：農林水産省「aff（あふ）かんきつの歴史」、国立国会図書館レファレンス協同データベース（鏡餅と橙の由来）"
+          "startIndex": 10412,
+          "endIndex": 10481,
+          "text": "「新鮮な卵を使ったからこそ」剥きにくくなります"
         },
         "groundingChunkIndices": [
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10367,
-          "endIndex": 10500,
-          "text": "人間を喜ばせるためではなく、**「野菜自身が凍死しないための生存戦略（凍結防御反応）」**です"
-        },
-        "groundingChunkIndices": [
-          16,
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10506,
-          "endIndex": 10656,
-          "text": "植物の細胞の中にある水分が凍ってしまうと、氷の結晶が細胞膜を突き破って細胞が壊れ、枯死してしまいます"
-        },
-        "groundingChunkIndices": [
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10662,
-          "endIndex": 10897,
-          "text": "そこで野菜は氷点下の寒さにさらされると、体内に蓄えていたデンプンを酵素で急速に分解し、**ブドウ糖や果糖、ショ糖（砂糖の主成分）に変えて細胞液に溶かし込みます**"
-        },
-        "groundingChunkIndices": [
-          16,
-          18,
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10900,
-          "endIndex": 11123,
-          "text": "水に糖などの不純物が溶けると凍る温度が下がる現象（物理学の**「凝固点降下」**）を利用し、自らの体を凍りにくくする天然の「不凍液」を作り出しているのです"
-        },
-        "groundingChunkIndices": [
+          15,
           16
         ]
       },
       {
         "segment": {
-          "startIndex": 11162,
-          "endIndex": 11373,
-          "text": "雪の中は、外気温がマイナス10℃以下に冷え込んでも、雪が毛布のような断熱材となって**「常に温度約0℃前後・湿度95%以上」**の安定した環境に保たれます"
+          "startIndex": 10484,
+          "endIndex": 10628,
+          "text": "産みたての卵白には、親鶏の体内から持ち込まれた「二酸化炭素（炭酸ガス）」が大量に溶け込んでいます"
         },
         "groundingChunkIndices": [
-          18,
+          15,
           17
         ]
       },
       {
         "segment": {
-          "startIndex": 11463,
-          "endIndex": 11835,
-          "text": "各地の農業試験場（新潟県高冷地農業技術センターや東北各県など）の成分分析によると、秋収穫の一般的なニンジンの糖度が6〜7度前後であるのに対し、雪の下で越冬させた「雪下にんじん」は**糖度9〜10度以上（イチゴや一般的なメロンに匹敵する甘さ）**に跳ね上がります"
-        },
-        "groundingChunkIndices": [
-          19,
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11838,
-          "endIndex": 12018,
-          "text": "さらに、アスパラギン酸やグリシンなどの「うま味アミノ酸」も増加し、野菜特有の青臭さやえぐみが抜けることが確認されています"
-        },
-        "groundingChunkIndices": [
-          20,
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 12219,
-          "endIndex": 12388,
-          "text": "雪の中という「0℃付近の限界の寒さ」と「暗闇」「高湿度」が揃うことで初めて、野菜の防衛スイッチが最大限に作動します"
-        },
-        "groundingChunkIndices": [
-          18,
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 12689,
-          "endIndex": 12926,
-          "text": "かつては冷蔵庫がない時代の単なる「越冬備蓄」でしたが、現代ではその驚異的な甘さとみずみずしさが見直され、冬ならではの貴重な高付加価値グルメとして愛されています"
-        },
-        "groundingChunkIndices": [
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 12933,
-          "endIndex": 13060,
-          "text": "**出典・根拠**：一般社団法人日本植物生理学会「みんなのひろば（冬野菜の糖度の仕組み）」"
-        },
-        "groundingChunkIndices": [
-          16
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 12933,
-          "endIndex": 13144,
-          "text": "**出典・根拠**：一般社団法人日本植物生理学会「みんなのひろば（冬野菜の糖度の仕組み）」、農林水産省「こどもそうだん（貯蔵すると甘くなる理由）」"
+          "startIndex": 10631,
+          "endIndex": 10802,
+          "text": "これをそのまま茹でると、熱で炭酸ガスが急激に膨張し、白身を殻の内側にある薄皮（卵殻膜）へギューッと強く押し付けます"
         },
         "groundingChunkIndices": [
           18
@@ -617,21 +562,93 @@
       },
       {
         "segment": {
-          "startIndex": 12933,
-          "endIndex": 13234,
-          "text": "**出典・根拠**：一般社団法人日本植物生理学会「みんなのひろば（冬野菜の糖度の仕組み）」、農林水産省「こどもそうだん（貯蔵すると甘くなる理由）」、新潟県農業総合研究所研究報告（雪下野菜の糖・アミノ酸変化）"
+          "startIndex": 10805,
+          "endIndex": 10973,
+          "text": "その圧力密着状態のまま白身のタンパク質が熱で固まってしまうため、薄皮と白身が一体化して剥がれなくなってしまいます"
         },
         "groundingChunkIndices": [
-          20,
+          16,
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11177,
+          "endIndex": 11288,
+          "text": "産卵から日数が経つと、この気孔から余分な炭酸ガスが徐々に外へ抜けていきます"
+        },
+        "groundingChunkIndices": [
           17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11291,
+          "endIndex": 11527,
+          "text": "ガスが抜けると卵白のpHがアルカリ側に傾いて白身と薄皮の結びつきが弱まり、卵のお尻にある気室に空気の隙間ができるため、驚くほどツルンと綺麗に剥けるようになります"
+        },
+        "groundingChunkIndices": [
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11571,
+          "endIndex": 11839,
+          "text": "料理の世界では「新鮮な食材＝正義」と思われがちですが、ゆで卵に関しては「買ってきてすぐの超新鮮な卵」よりも「冷蔵庫で数日〜1週間ほど寝かせた少し日数の経った卵」のほうが適しています"
+        },
+        "groundingChunkIndices": [
+          16,
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11842,
+          "endIndex": 12025,
+          "text": "養鶏団体や卵のプロたちも、ゆで卵やお弁当用には産みたてではなく、少し日数が経過してガスが抜けた卵を使うことを推奨しています"
+        },
+        "groundingChunkIndices": [
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 12179,
+          "endIndex": 12371,
+          "text": "これは、卵中に含まれる炭酸ガスの量が多いため、これが加熱によって急激に膨張し、卵殻膜をカラに押しつけるためむけにくくなるのです」"
+        },
+        "groundingChunkIndices": [
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 12586,
+          "endIndex": 12772,
+          "text": "このため、ゆでた時に二酸化炭素が膨張し、卵白と卵殻の内側にある薄皮がくっついたまま固まって殻がむきにくくなることがあります」"
+        },
+        "groundingChunkIndices": [
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 13665,
+          "endIndex": 13842,
+          "text": "ゆで卵をツルンと綺麗に剥きたい時は、買ってきてすぐの卵ではなく、冷蔵庫で少し置いた卵を使うのがプロの知恵なんですよ！」"
+        },
+        "groundingChunkIndices": [
+          16,
+          18
         ]
       }
     ],
     "webSearchQueries": [
-      "雪室 野菜 甘くなる 理由 糖度 仕組み 農林水産省",
-      "鏡餅 橙 なぜ 落ちない 植物学",
-      "帝国データバンク 食品値上げ動向 12月",
-      "柔軟剤 拭き掃除 静電気 ホコリ 花王"
+      "大根おろし 辛さ 先端 葉 ミロシナーゼ 農林水産省",
+      "神岡とんちゃん 牛ホルモン 由来",
+      "飛騨 赤かぶ漬け 乳酸菌 アントシアニン 赤くなる 農林水産省",
+      "ゆで卵 殻 剥きにくい 新鮮 理由 日本養鶏協会"
     ]
   }
 }
