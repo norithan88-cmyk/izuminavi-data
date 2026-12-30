@@ -1,201 +1,263 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "食べ物・台所の雑学",
-  "characters": 2053,
-  "estimated_minutes": 6.2,
+  "theme": "地元の歴史・まちの発見",
+  "characters": 2139,
+  "estimated_minutes": 6.5,
   "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "ゆで卵を作るとき、殻の内側の薄皮に白身がくっついてボロボロになりやすいのはどれでしょうか。1番、産みたての超新鮮な卵。2番、賞味期限が近い卵。3番、ニワトリが二度寝して産んだ卵。",
-    "answer": "正解は1番、産みたての超新鮮な卵でした！新鮮な卵は白身に炭酸ガスが多くて、熱で膨らんで殻に張り付いちゃうんだって。3番の二度寝した卵は、みおんの願望が入っとるだけやさ！",
+    "question": "神岡の誇るカミオカンデですが、名前の「カンデ」とは本来どんな実験の略でしょうか。1番、陽子崩壊実験。2番、大きな缶の出口。3番、神丘へ行こう。",
+    "answer": "正解は1番、陽子崩壊実験でした！缶の出口って、巨大なジュース缶やないんやから！素粒子を調べる大実験から名前がついたんやさ。",
     "source_ids": [
-      20,
-      21
+      3,
+      5,
+      10
     ],
     "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyq3iBk4tCnCOWjc52vjPzH2pg2VHt-rSXpPO1l3ZlNSKv2tRMblAcb5uAUdZqZDernlUdltuF1IcTX748fuHnzATC3V9Pf69YSH2V26K3SFIzzaZwOknaxJ8Pfc5U3f1qQi9fN59BQ8Y=",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpSI5Z8JHO1mIjBWGbQqaNCtJnrGVUvjt5rdr_DN47BFmo8nrIfIaz-e9kRhc38B8mEhpmCJmBVZCXRf05muApIU5B877fO0mKB3FXA9Yj-5J8Es4GmPC9mMgord87RczS9hnKkMUotsDoJJgNNIqYXLSaFKCwTfXLgPQkpk1127jSG7oSqy9OZnZUQ_XFEc7ood7an4kWAMt_gkr3iWZhsrxNAkTMTD38biJ5e9n9x1p38tV0BNi7QXQ7RzQ6lrr4SX3EPT_Xuydxo4SE2X_fDxcW77BE_HNHTOkEl8Z7zrA="
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnBxC2UQ8wTWGB1Zp9UZUvDRU5ysXKpB7v0y_PQH23voPdZY6DovZJ7wDDSoPh_EAwxiqTrbbkja8HYvyITcJpRPk1Du0PC7pZ13Yg8pQTv8orLtY_WwUVx3ezy5CT4t6ed-uuBIaV",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGM9B1WqxwnJGcPkL5zZuOQkokLKag9PTv9nFAfwc01E0CAIR1wnUebMoGTuO54Ox3mToVuITRRYlAbpGc-EJtGnsn88HfnSW8cqYN-5_dTjv2ztrlKcmdfze8Hp7mNEWdSlqM=",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgpewYlWe41AVoOjTv3y3Un-TgLUTAne96wc6f9j4jrF6IZ0s1TMoFNkZ1euHlWBXpyJIDOEARfEZP_13W0Tf9ofpslJRcVyfQKxPL66HG4we5UdfgjfjVdn1fcSDOi2cCItVVtPKuxBM="
     ]
   },
   "izumi": {
-    "text": "神岡の地下1000メートルにあるすごい施設といえば、東大宇宙線研究所の観測装置やさ！初代のカミオカンデは1983年に観測をスタートして、タンクの中には純水が3000トン、光をとらえる光電子増倍管が1000本も並んどったんやよ。そして歴史が動いたのが、1987年2月23日！なんと地球から気の遠くなるような彼方、大マゼラン星雲で星が大爆発したんです。いわゆる超新星爆発やね。そこから飛び出した目に見えない粒子、ニュートリノが宇宙を旅して神岡の山の中に飛び込んできたのを、カミオカンデが世界で初めてキャッチしたんやさ！星の爆発を地下の水たまりで待ち構えて捕まえるなんて、今ならSNSで「神岡が宇宙捕獲した！」って世界中で大バズりするレベルやろー。この歴史的快挙が決め手となって、小柴昌俊さんが2002年にノーベル物理学賞を受賞されました。1996年まで活躍した初代カミオカンデだけど、夜空を見上げるんじゃなくて、地下深くに潜って宇宙の始まりを見つめるなんてロマンありすぎやしませんか？世界中の教科書に載る大発見が、神岡の地下から生まれたなんて本当に誇らしいやさ！",
+    "text": "みおんの神岡ディープ！今日は宿場町として栄えた船津のお話やさ。神岡って聞くと鉱山を思い浮かべる人が多いと思うけど、江戸時代の神岡はなんと幕府の直轄地！中心にあった船津は、飛騨街道の宿場町としてめちゃくちゃにぎわっとったんやって。街道を行き交う旅人や商人がひっきりなしにやってくる、まさに当時の超人気スポット！現代で言ったら、誰もが立ち寄りたくなる大人気サービスエリアみたいなもんやろーか。宿場町の人たちも「いらっしゃい！」っておもてなしに大忙しやったはずやさ。そもそも神岡は戦国時代、江馬氏の城下町で、そのあと金森氏の領地になって鉱山開発に力が注がれたんだよね。1559年から1642年にかけては、茂住宗貞さんが茂住や和佐保の銀山や銅山を開発して、鉱山の町として発展する土台をしっかり築いてくれたの。そんな歴史のバトンを受け継いで、江戸時代には船津が宿場町として人の波でドカンと活気づいたわけ！1950年に船津町と阿曽布村、袖川村が合併して神岡町が生まれたときも、このにぎわいが町の真ん中にあったんだよね。通り道としてたくさんの人を温かく迎えてきた船津の歴史、神岡の誇りとして自慢したくなっちゃうね！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://www.icrr.u-tokyo.ac.jp/prwps/wp-content/uploads/Kamioka_01.pdf"
+      "https://kotobank.jp/word/神岡"
     ],
     "angle": {
-      "id": "kk-1987",
-      "hook": "1987年、大マゼラン星雲の星の爆発から来た粒子を、世界で初めて神岡の地下でキャッチした話"
+      "id": "mine-funatsu",
+      "hook": "宿場町・船津のにぎわい。江戸時代の神岡は通り道の人気スポット"
     }
   },
-  "local": null,
+  "local": {
+    "text": "寒い冬でも子どもたちが元気に遊べる全天候型の子どもの遊び場、神岡親子ふれあい広場とハートぴあ広場が開設中だよ。天候を気にせず体を動かせる場所があるのは嬉しいよね。寒さに負けず、親子で笑顔の時間を過ごしましょ！",
+    "source_ids": [
+      30
+    ],
+    "source_urls": [
+      "https://www.city.hida.gifu.jp/site/kosodate/33977.html"
+    ]
+  },
   "segments": [
     {
-      "topic": "名前は豚なのに実は牛！？「神岡とんちゃん」に隠された鉱山の知恵",
-      "text": "神岡のソウルフードといえば「神岡とんちゃん」やさ！でもね、県外の人から「とんちゃんって言うのに、なんで豚肉やなくて牛ホルモンなん？」って突っ込まれたことない？…ほんとや、言われてみれば「とん」なのに牛ってどういうことなんけな！実は名前の由来には諸説あって、朝鮮語で内臓を親しみを込めて呼ぶ言葉から来た説や、近隣の味付け文化が伝わったときに、よりスタミナをつけようと牛ホルモンに変えた説があるんだって。しかも普通のとんちゃんは豚の白モツ1種類が多いのに、神岡とんちゃんはホソ、ミノ、ハチノス、センマイ、レバーなど、なんと8種類から10種類もの国産牛の内臓が豪快にミックスされとるんやさ！なんでこんな贅沢になったかというと、半世紀以上前に東洋一の亜鉛鉱山として栄えた神岡鉱山の歴史があるからなんやね。過酷な肉体労働を終えた鉱山男たちが「安くて、早く焼けて、最高に精がつくスタミナ料理」を求めた結果、濃厚な牛ホルモンを野菜や特製ダレと一緒に鉄板で焼き上げる神岡流が完成したわけです。さらに驚くのはシメの文化！具を食べ終わった濃厚なタレで、1回目はうどん、2回目はご飯を投入して「2回シメる」のが鉄則なんだとか。炭水化物の二段構え、最高すぎん？神岡の男たちの熱気と知恵が詰まったとんちゃん、今日の晩ごはんに鉄板囲んで食べまい！",
+      "topic": "大人の歩幅くらい！？神岡軌道の線路幅が「わずか61センチ」だったワケ",
+      "text": "年末に部屋の片付けをしとると、狭い隙間にぴったりハマる収納ケースを見つけて妙に感動することない？実は昔の神岡にも、びっくりするほど幅の狭い乗り物が走っとったんやさ！国鉄神岡線ができる前、神岡町から富山の猪谷駅の間を走っていた軽便鉄道「神岡軌道」。なんと線路の幅が、わずか61センチしかなかったんだって！えっ、ちょっと待って！新幹線が約143センチ、普通のJR在来線でも約107センチあるのに、61センチって大人の歩幅くらいしかないやん！みおん、手がないから測れんけど、肩幅とほぼ一緒だよ！？うそでしょって叫びたくなっちゃうよね。なぜそんなに狭かったのかというと、神岡鉱山の地下深くに張り巡らされたトロッコのレールと、全く同じ幅に合わせたからなの！地下で掘り出した鉱石をわざわざ別の貨車に積み替える手間を省いて、富山方面へそのまま直通で運ぶためのスーパー効率化作戦だったんだって。まさに究極の時短テクニックやね！この鉄道、昭和24年からは一般のお客さんも乗れるようになって、マッチ箱みたいな可愛い客車に住民や学生さんが揺られとったらしいよ。水面から高さ57メートルもある神通川の巨大な橋を、小さな機関車がコトコト渡っていたなんて、想像するだけで足がすくむけど乗ってみたかったなー！",
       "source_ids": [
-        2,
-        3,
-        6
+        11,
+        14,
+        15
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEPRgV18XPYShEs2rfonM_rsnCbN7awXNYOX6LO4_QFX5fiVich_zoXJREg3Ib2_b15xjG6kMpPm3P221GP6kp2DX6fPQPiNOrgidn5fOC9A==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdUquDp7TtN4OX_EW7V1F5HqzLmBUTZdGUEugnn2UVfPZOQTGES1L3c03Z2Rep5JEviIXBMktsrvGsgmgRzy0PB2dkxhRhW2L-NZly-Z9sSrVSDJuS8ocF4LxHVsQf10gAq9WTe_A3lArNT27gHA==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx9UeCDNhfOLQ1gox2FqNNfCq1pZllY3jldFbRJ7REunYIE6OVwcUb-YURUASu2oSZm8Sdv75EQoiK2MRxgc9d5btUyc-dq09KGt2J_y8AaL6HpFqdJFRx_2Ecg8zwlWuFSA11Qj_nuMc="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENdajsJF6QCVPSaaLz9agaZrujltZ8t2g-NDy4azc1WCz2nUMLBNhMQC0-6-g_J0gDVM1pYQOq9KbU__qSTeyju2xC6VPVGk7iXuOI_rWMw4RvtyBrlPP33SCpbxQfOzWWt0vCrpYppDddybJmM2sveg==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQbDXmiP9-0e1krLbe2080sSi4RU-d-kFy12BPTZX8jio76cd1srCJiSnehWShuhebeaAg3iU-n3ECCgL0zwqxEFVL4aK5msCIftmCnEdESw7L0qTSpyM3pDg9oJ8XXylZklITmPo5Lap6BNJPaJkzrEhyBDvxZ3g=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtaQHCh7WN_Tp6F87zDTd8067787mUEk5yIT38LMPu2lkUR4xmgOz5qhTV4f5qp0_BjXpsA67MAFYi2u5UR-yorx28NcflLCt_GevhyaoP4YWHX1wSpjhbxaDVKC1nH_PD4W71U5lRW_RSBzEHnbJsIo94yIKayxiVfVFc38nggrG5twOce4Sha-3-IdTf_cXDVbJUUMBgZuIfqw=="
       ]
     },
     {
-      "topic": "怒りながらすりおろすと激辛に！？大根おろしの辛さを決める細胞マジック",
-      "text": "そういえば、年末年始のごちそうに大根おろしを添える機会も増えるよね。でも同じ大根なのに、涙が出るほど辛い日と、ほんのり甘い日があって首をかしげたことない？昔から「大根おろしは怒りっぽい奴におろさせろ」なんて料理の言い伝えがあるけど、あれ、ただの迷信やなくてガチの科学なんやさ！実はね、丸ごとの大根の中には辛味成分そのものは入っとらんの。細胞の中に「辛味のもと」と「酵素」が別々の部屋に分かれて住んどって、すりおろして細胞が破壊された瞬間に混ざり合って、化学反応で「イソチオシアネート」っていう辛味成分が爆誕する仕組みなんだって！つまり、イライラして「キーッ！」って力任せにガシガシ直線的におろすと、細胞が徹底的に粉砕されて、大根の中で緊急事態宣言が発令！超激辛おろしになっちゃうわけやね。優しく円を描くようにおろすと、細胞が壊れにくくて甘く仕上がるんやよ。ちなみに大根の先端は葉っぱ側よりも虫から身を守るために辛味のもとが多く集まっとるから、ピリッと辛くしたい時は先端を使ってね。しかも辛さはすりおろして5分から6分後がピークで、30分たつと空気中に逃げてマイルドになるんだって。台所で誰かが猛烈な勢いで大根をおろしとったら、「あ、今めちゃくちゃ怒っとるな」って察して、そっと優しくしてあげてな！",
+      "topic": "全線の6割がトンネルと橋！？「奥飛騨の地下鉄」からガッタンゴーへの大逆転",
+      "text": "電車の話が出たついでに、みんなが大好きなあのアクティビティの秘密も話しちゃおっかな！今や大人気のレールマウンテンバイク「ガッタンゴー」、あれが走っとる旧神岡鉄道の線路って、現役のころ「奥飛騨の地下鉄」って呼ばれとったの知っとる？だって全長19.9キロのうち、なんと約60パーセントがトンネルと橋梁だったんだって！全線の6割がトンネルと橋って、景色を見る暇もなく暗闇へ突入やさ！なんでそんな地下鉄みたいな構造にしたかというと、豪雪地帯の神岡で、冬の数メートルの雪や雪崩に邪魔されず、一年中ぜったいに止まらない頑丈なルートを作るためだったの。山を真っ直ぐくり抜いて橋で繋ぐ、雪国ならではの知恵の結晶やったんやね。しかも旅客列車は1両か2両やったのに、営業収益の約8割は神岡鉱山から出る濃硫酸などの貨物輸送が支えとったの。だから2004年に貨物がトラック輸送に切り替わって、2006年に惜しまれつつ廃線になっちゃったんだよね。普通なら線路は全部撤去されて終わりなのに、町の宝を残したいって地元の人たちが知恵を絞って、2007年にガッタンゴーを誕生させたの！トンネルと鉄橋だらけの高規格な線路だったからこそ、最高のスリルと絶景が楽しめる宝物に大化けしたなんて、神岡の逆転劇、かっこよすぎるやろー！",
       "source_ids": [
-        8,
-        11,
-        12
+        16,
+        17,
+        20,
+        22,
+        23
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV4RNYrmYNTgREMSdW3XwNZdweKFyjD-X5AUVQzjYdfnciMR5ZayCWrNWvhhUjQIMk3MdF4Z9K43RYHC5ly9A1EtCaITeyXoEeM3PwFsPexDyZ-FMQIpsrAsEp71rPhSfwSj6LmzQVLJlcvUJbGHGRyCApHSsOK4c9_3DA_FiaJu4klJmNl5WSNaXz",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGihOXyfEXNB-qxMum3Ptq88ltFr9BH53TaMVa-orgaFudoi5vfX3gphvHQaTaRzGELhhIz-CisLYqOelfetXpZ4lX3yjg1c6SWZbBaMMTpe4Bweq5llCo2XU_9poJu3lOxB45xadBO3g==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrzjUqD79uZiuODmIUg93vE_mOLcB9FTem7g6VRjL8I4Ymctryhpde9IJl8l7U0Y4tKpCou36zBcorTWALrZxPQvn8maR3fYbdjYk35xCuKLBMF1a3BwONcdzyCQlOqRBs-1zMWOkGY7oaSkG-X7He6Ao="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYSGRoyJ2KVkMr36P5_BydCZXS-MChqO2ob4bIAMAvoQ75GgYXR8gwOU9rYAv94rdWEenA8CdDU-IIqPtHwyEyL2ksrsiiW1QgrWroRTSFqiVmd3xEnNeM9w==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHb3CDhNc4txY1Oc9EemrCCB5eyHUoz10sYZbtJ51N8dBlS7vOODzj2TdLzYSIYD2_Qc7rqywl-V4hNfJB5gzkIQec4Kx236xk5LRXK9XXEvKy8Nfv8SCBT",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEefTWYcivXFQStTALaHq1H6seTb5ZcjSt8HT28f43FwwGmTJOr4N_s-QbkTGzmP2ay6OUn7bo7UChVkXzPoUaVQoXcBGaW6C9vZnI=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSBh8gwX-hoxc4rKhqKyvttxv5mMN3zZI0-5zmfSUb2seGEg3BJCbZCYbINA31AMYTXGHd0_2lBDn0jR67O5EsbulLhBRErZyABMwJXMQLDP4ltV89RiBwgw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0eqIJPmT_X8MeKKfVYVU_iDrVoolzEt68vPgrQIwZLFAyL4b-Q8O2lbmaiou5GrJRq4zmVBLpURy13nUL3FcQJRNTymxVfsc__aAzf5w4QMj7RZLLPo8rPK0kxPa4sFsJ_uZa4M6r"
       ]
     }
   ],
-  "research": "岐阜県飛騨市神岡町の地域ラジオ番組向けに、日々の食卓や台所で思わず家族に話したくなる「食べ物・台所の雑学」調査メモを作成しました。神岡町・飛騨地域の食文化から身近な台所の科学まで、公的機関や専門機関の資料をベースにまとめています。\n\n---\n\n# 地域ラジオ用調査メモ：食卓＆台所の「へえ、そうだったのか！」雑学集\n\n---\n\n## 1. 【神岡町】名前は「とん」なのに豚じゃない！？「神岡とんちゃん」が牛ホルモンになった理由\n\n### ◆ リスナーの疑問\n「『とんちゃん』と聞くと豚肉を思い浮かべますが、神岡名物の『神岡とんちゃん』はなぜ牛ホルモン（牛もつ）を使うのでしょうか？」\n\n### ◆ 理由・からくり\n神岡とんちゃんは、神岡鉱山の労働者のスタミナ源として誕生・定着した料理です。名前の由来には、朝鮮語で大腸などの内臓を親しみを込めて呼ぶ「똥창（トンチャン）」から来ているという説や、近隣地域で親しまれていた味付けスタイル（豚ホルモンの味噌炒め鍋）の呼び名が伝わった際に、鉱山の男たちにより精をつけてもらおうと栄養豊富な牛ホルモンが使われた説などがあります。\n\n### ◆ 具体的な数字や比較\n一般的な豚のとんちゃんが一種類の豚もつ（白モツ）を使うことが多いのに対し、神岡とんちゃんはホソ（小腸）、ミノ（第1胃）、ハチノス（第2胃）、センマイ（第3胃）、レバーなど、なんと「8〜10種類」もの国産牛の内臓部位がミックスされているのが特徴です。牛ホルモンの濃厚な脂の甘みと多様な歯ごたえが、地元特製のニンニク入り味噌・醤油ダレとキャベツや玉ねぎに絡みます。\n\n### ◆ 意外な点と歴史の裏話\n半世紀以上前、東洋一の亜鉛鉱山として栄えた神岡鉱山の現場では、過酷な肉体労働を終えた鉱山労働者たちが「安くて、早く焼けて、スタミナがつく料理」を求めていました。その熱気に合わせて考案されたのが始まりです。神岡流の鉄則として、野菜とホルモンを食べ終えた後、鉄板に残った濃厚なタレで「1回目はうどん」「2回目はご飯」を炒めて食べるという、“シメを2度味わう”独自の食文化が今も家庭や専門店で受け継がれています。\n\n> **根拠・出典：**\n> * 飛騨市公式ウェブサイト「きのえ（神岡とんちゃん）」：「神岡鉱山で働く労働者がさっと炒めてすぐに食べられるようにと考案されたスタミナ料理……ホソやミノ、センマイなど、8、9もの部位を味噌やしょうゆ、にんにくなどで甘辛く味付け」\n> * 岐阜県観光公式サイト 岐阜の旅ガイド「神岡とんちゃん」：「半世紀以上前から神岡鉱山で働く労働者などによって食べられていた……各店秘伝の味噌ダレで味付けされた国産牛ホルモンと野菜を一緒に鉄板などで煮て食べるスタミナ料理」\n> * 鶏ちゃん合衆国 公式サイト「国際ちゃんちゃん連合」：「神岡の”とんちゃん”は豚ではなく牛ホルモンを使います。……鉱山の町に昔から伝わるスタミナ料理です」\n\n---\n\n## 2. 【飛騨地域】塩しか加えていないのに、なぜ真っ赤に？「赤かぶ漬け」を染め上げる乳酸菌マジック\n\n### ◆ リスナーの疑問\n「飛騨の冬に欠かせない『赤かぶ漬け』。生の赤かぶを切ると中は真っ白なのに、調味料は塩だけなのになぜ中まで鮮やかな紅色に染まるのでしょうか？（着色料も酢も使わないのに不思議！）」\n\n### ◆ 理由・からくり\n赤かぶの赤い皮に含まれる天然色素「アントシアニン」の化学変化によるものです。アントシアニンは中性では赤紫色ですが、「酸性」になると鮮やかな紅色に変化する性質を持っています。樽の中に住み着いた植物性乳酸菌がかぶの糖分をエサにして発酵し、「乳酸（酸）」を作り出すことで、酢を一切使っていなくても樽の中が酸性になり、溶け出した赤い色素が白い果肉の中心まで浸透して全体を鮮やかに染め上げます。\n\n### ◆ 具体的な数字や比較\n飛騨の赤かぶ漬けに使われる品種「飛騨紅（べに）かぶ」は、大正7年（1918年）に高山市丹生川町の八賀郷で、紫色の八賀かぶの中から紅色の突然変異株が偶然発見されたことで誕生しました。木樽に塩と一緒に漬け込み、約2カ月間じっくりと寒さの中で乳酸発酵させて完成します。\n\n### ◆ 意外な点と歴史の裏話\n山深く海から遠い飛騨地域では、かつて「塩」が大変な貴重品でした。そのため、余計な調味料や大量の塩を使わずに保存性を高める知恵として、寒さの中でじっくり「乳酸発酵」を促す江戸時代以来の伝統製法が編み出されました。雑菌が入ると鮮やかな赤色にならず、きちんと乳酸菌が繁殖して酸性になったものだけが美しいピンク・紅色に染まるため、昔の人々にとっては「綺麗に赤く染まること＝発酵が成功した証」でもありました。\n\n> **根拠・出典：**\n> * 農林水産省「うちの郷土料理：赤かぶ漬け 岐阜県」：「大正7年（1918年）に、八賀かぶの中から紅色の突然変異株が発見されて生まれた……塩が貴重であったため、塩を節約するために生まれた江戸時代以来の伝統製法」「鮮やかな紅色は、皮の色素による自然の色で、発酵が進むとともに、もともと白かった身を赤く染め」\n> * 岐阜県「ぎふの農産物：飛騨紅かぶ」：「大正7年（1918）に、八賀かぶの中から紅色の突然変異株が発見されて生まれた」「2カ月程度、発酵、熟成させれば完成」\n> * フジクリーン工業株式会社 水の話「漬物」：「生の赤カブを切ってみると、赤いのは表面だけで中は白い色をしています。ところが赤カブ漬は中まで赤く染まっています。これは乳酸菌の酸によってカブの成分が赤くなるからです」\n\n---\n\n## 3. 【台所の科学】怒ってすりおろすと激辛に！？「大根おろし」の辛さを左右する細胞の秘密\n\n### ◆ リスナーの疑問\n「同じ1本の大根なのに、日によって大根おろしが涙が出るほど辛かったり、逆にほんのり甘かったりするのはなぜでしょうか？」\n\n### ◆ 理由・からくり\n実は、丸ごとの大根の中には「辛味成分」そのものはほとんど存在していません。辛さの正体である「イソチオシアネート」は、大根の細胞の中にある辛味のもと（グルコシノレート）と、別の部屋にある酵素（ミロシナーゼ）が、すりおろされて細胞が破壊された瞬間に混ざり合い、化学反応を起こして初めて生成されます。そのため、力任せに激しくすりおろすほど細胞が粉々に壊れて酵素反応が一気に進み、強烈に辛くなります。逆に優しく円を描くようにおろすと細胞が壊れにくく辛みが抑えられます。\n\n### ◆ 具体的な数字や比較\n* **部位による違い**：葉に近い上部は辛味が少なく糖分が多いのに対し、土に深く潜る「先端（根の先）」は、害虫から身を守るためにイソチオシアネートの元が根の上部より多く集まっています。甘い大根おろしにしたい時は葉側、ピリッと辛くしたい時は先端を使います。\n* **時間による変化**：すりおろした直後から辛味成分の生成が進み、「おろしてから約5〜6分後」に辛さのピークに達します。イソチオシアネートは揮発性のため、30分ほど放置すると空気中に抜けて辛さがマイルドになります。\n\n### ◆ 意外な点と歴史の裏話\n昔から料理の言い伝えで「大根おろしは怒りっぽい奴におろさせろ」「根性の悪い人がおろすと辛くなる」などと言われますが、これは迷信ではなく立派な科学です。イライラして力を込めてガシガシと直線的におろすと、細胞が徹底的に破壊されて本当に激辛の大根おろしが仕上がってしまいます。\n\n> **根拠・出典：**\n> * 農林水産省「消費者の部屋：大根をサラダにして生で食べたら非常に辛く感じたが、どうしてですか」：「部位によってイソチオシアネートの含有量が異なり、大根の先端に近づくほど含有量は多くなり」\n> * 農畜産業振興機構（alic）「野菜情報：だいこん」：「ミロシナーゼという分解酵素と混じりあうことにより辛み成分である芥子油（イソチオシアナート）が引き出されます。辛いだいこんおろしを作りたい場合は根の下部を使い、直線的に力強くおろすことによって細胞が細かく破壊され辛みの強いだいこんおろしを作ることができます」\n> * 日本植物生理学会「みんなのひろば：ダイコンの辛さ」：「グルコシノレートとミロシナーゼが、植物の中で別々の場所に存在するため……すりおろされて均一化されますと、互いに接触して酵素反応が起き、イソチオシアネートが発生します」\n\n---\n\n## 4. 【台所の科学】新鮮な卵ほどボロボロに！？ゆで卵の殻が「ツルンと剥けない」逆転の理由\n\n### ◆ リスナーの疑問\n「ゆで卵を作った時、白身が殻の内側の薄皮にべったりくっついて表面がボロボロになってしまうことがあります。新鮮な良い卵を使ったはずなのに、なぜ剥きにくいのでしょうか？」\n\n### ◆ 理由・からくり\n「新鮮な卵を使ったからこそ」剥きにくくなります。産みたての卵白には、親鶏の体内から持ち込まれた「二酸化炭素（炭酸ガス）」が大量に溶け込んでいます。これをそのまま茹でると、熱で炭酸ガスが急激に膨張し、白身を殻の内側にある薄皮（卵殻膜）へギューッと強く押し付けます。その圧力密着状態のまま白身のタンパク質が熱で固まってしまうため、薄皮と白身が一体化して剥がれなくなってしまいます。\n\n### ◆ 具体的な数字や比較\n卵の殻には「気孔（きこう）」と呼ばれる目に見えない小さな穴が無数（1個あたり約7,000〜1万個以上）に空いています。産卵から日数が経つと、この気孔から余分な炭酸ガスが徐々に外へ抜けていきます。ガスが抜けると卵白のpHがアルカリ側に傾いて白身と薄皮の結びつきが弱まり、卵のお尻にある気室に空気の隙間ができるため、驚くほどツルンと綺麗に剥けるようになります。\n\n### ◆ 意外な点と歴史の裏話\n料理の世界では「新鮮な食材＝正義」と思われがちですが、ゆで卵に関しては「買ってきてすぐの超新鮮な卵」よりも「冷蔵庫で数日〜1週間ほど寝かせた少し日数の経った卵」のほうが適しています。養鶏団体や卵のプロたちも、ゆで卵やお弁当用には産みたてではなく、少し日数が経過してガスが抜けた卵を使うことを推奨しています。\n\n> **根拠・出典：**\n> * 山口県養鶏協会「卵のＱ＆Ａ」：「新鮮な卵ほどカラがむけにくいことをご存じですか。これは、卵中に含まれる炭酸ガスの量が多いため、これが加熱によって急激に膨張し、卵殻膜をカラに押しつけるためむけにくくなるのです」\n> * 東都生活協同組合「よくあるご質問：ゆでたまごの殻がむきにくい」：「産卵後間もない鮮度の良い卵には、卵白の中に二酸化炭素が多く含まれています。このため、ゆでた時に二酸化炭素が膨張し、卵白と卵殻の内側にある薄皮がくっついたまま固まって殻がむきにくくなることがあります」\n\n---\n\n## 3択クイズコーナー案（番組中のリスナー参加用）\n\n4件目の「ゆで卵」の雑学から、直感と逆を行く驚きの3択クイズです。\n\n* **問題**：\n  「ゆで卵を作るとき、殻の内側の薄皮に白身がくっついてボロボロになりやすいのは、次のうちどんな卵でしょう？」\n  * **① 産みたてで超新鮮な卵**\n  * **② 賞味期限が近くなった卵**\n  * **③ 殻が茶色い赤玉の卵**\n\n* **正解**：\n  **① 産みたてで超新鮮な卵**\n\n* **解説トークの要点**：\n  「新鮮な卵のほうが美味しくて上手にできそうな気がしますよね！でも実は正解は①。産みたての新鮮な卵は白身の中に炭酸ガスがたっぷり含まれていて、茹でるとガスが膨らんで白身を殻の薄皮に押し付けて固まってしまうんです。ゆで卵をツルンと綺麗に剥きたい時は、買ってきてすぐの卵ではなく、冷蔵庫で少し置いた卵を使うのがプロの知恵なんですよ！」",
+  "research": "岐阜県飛騨市神岡町の地域ラジオ制作に向け、年末の放送でパーソナリティが思わず紹介したくなる「地元の歴史・まちの発見」に関する調査メモを作成しました。家族でこたつを囲みながら「へえ、そうだったのか！」と盛り上がれる4つの話題と、リスナー参加型の3択クイズをまとめています。\n\n---\n\n# ラジオ放送用調査メモ：神岡の歴史・まちの発見\n\n---\n\n### テーマ1：【スーパーカミオカンデの秘密】なぜ世界最高の研究施設が神岡の地下にできたのか？\n――コンクリートの約5倍の硬さを誇る「飛騨片麻岩」と鉱山の技\n\n* **リスナーの疑問：**\n  「ノーベル賞を2度ももたらした世界最先端の宇宙素粒子研究施設『スーパーカミオカンデ』。なぜ国内の数ある場所の中から、ここ神岡町の地下1,000メートルが選ばれたの？」\n* **理由：**\n  宇宙から降り注ぐ宇宙線（主にミューオンなど）は、素粒子の微弱な信号を捉える実験において邪魔な「ノイズ」になります。厚い岩盤でこれを遮るため、地下深くの空間が必要でした。さらに、巨大な水槽を収める大空洞を掘っても天井や壁が自重で崩れてこない、極めて頑丈な地質が不可欠だったためです。\n* **具体的な数字とスケール：**\n  神岡の池ノ山を形成しているのは、日本列島でも最も古い岩盤の一つである「飛騨片麻岩（ひだへんまがん）」です。この岩盤は**普通コンクリートの約5倍もの硬度（強度）**を誇り、地下1,000メートルに**直径39.3メートル・高さ41.4メートル（タンク容量5万トン）**という前代未聞の巨大空間をくり抜いても耐えられる桁外れの強度を持っています。現在建設が進む「ハイパーカミオカンデ」では、さらに巨大な直径69メートル・高さ94メートル（有効体積約19万トン、スーパーの約10倍規模）の空洞が掘削されています。\n* **意外な点・歴史の裏話：**\n  世界屈指の科学的偉業を可能にした立役者は、地元・神岡鉱山（三井金属グループ）が1世紀以上にわたり磨き上げてきた「岩盤エンジニアリング（掘削・補強技術）」でした。どんなに硬い岩盤でも、崩落させずに掘り抜く鉱山の高度な技術力、そして冷却や実験に必要な豊富な雪解けの地下水があったからこそ、東大研究チームの要請に応えることができたのです。\n* **根拠・出典：**\n  * 三井金属株式会社 公式サイト『宇宙誕生の謎に挑む神岡鉱山 / スーパーカミオカンデと神岡鉱山』\n  * 東京大学宇宙線研究所 神岡宇宙素粒子研究施設『スーパーカミオカンデ 公式ホームページ（研究史・よくあるご質問）』\n  * ひだ宇宙科学館 カミオカラボ 公式解説『なぜ 神岡鉱山なの』\n\n---\n\n### テーマ2：【神岡軌道のミステリー】かつて走っていた軽便鉄道の線路幅は、なぜ「わずか61cm」だったのか？\n――鉱山の地下坑道から直通するための超ナローゲージ\n\n* **リスナーの疑問：**\n  「国鉄神岡線ができる前、神岡町から富山県の猪谷駅（最盛期は笹津駅）まで『神岡軌道』という小さな汽車が走っていました。その線路の幅は、大人の歩幅ほどしかない『わずか61センチ』でした。なぜそんなに狭かったの？」\n* **理由：**\n  神岡鉱山の地下深くに張り巡らされていた坑内軌道（トロッコのレール）と全く同じ規格（軌間610ミリ＝2フィート）に統一し、地下深くで採掘した鉱石を別の貨車に積み替える手間を省き、富山方面の連絡駅までそのまま直通輸送するためでした。\n* **具体的な数字とスケール：**\n  JR在来線の線路幅は1,067ミリ（狭軌）、新幹線は1,435ミリ（標準軌）です。これに対し、神岡軌道の幅は**わずか610ミリ（約61センチ）**で、JR在来線の6割にも満たない「超ナローゲージ（特殊狭軌）」でした。路線長は猪谷〜神岡町間で約24キロに及び、途中には水面からの高さ57メートル・全長294メートルという巨大な「神通川橋梁」を小さなガソリン機関車が渡っていました。\n* **意外な点・歴史の裏話：**\n  鉱石を運ぶ産業用鉄道として始まりましたが、昭和24年（1949年）からは一般の旅客営業も開始し、全国の市販『時刻表』にも掲載される正式な地方鉄道でした。マッチ箱のような愛らしい小型客車に地元住民や学生が揺られ、奥飛騨の重要な足として親しまれました。昭和41年に国鉄神岡線が開通したことで役目を譲り、翌昭和42年（1967年）に半世紀以上の歴史に幕を閉じました。\n* **根拠・出典：**\n  * 三井金属修史委員会『三井金属修史論叢 第4号』所載「奥飛騨の交通発達史（中）」（奥田静平 著）\n  * 『神岡町史 通史編』各編（交通・産業史）\n  * 鉄道史資料・歩鉄の達人『廃線探索 神岡軌道』\n\n---\n\n### テーマ3：【奥飛騨の地下鉄からガッタンゴーへ】全線の6割がトンネルと橋梁！？\n――過酷な豪雪を克服した鉄道遺産と、廃線からの逆転劇\n\n* **リスナーの疑問：**\n  「いまや全国屈指の人気アクティビティとなった『レールマウンテンバイク ガッタンゴー』。その舞台である旧神岡鉄道は、現役時代、なぜ『奥飛騨の地下鉄』と呼ばれていたの？」\n* **理由：**\n  冬になると数メートルの雪に覆われ、雪崩の危険もある険しい山岳・渓谷地帯において、豪雪に一切邪魔されず通年で安全かつ確実に運行するため、ルートの大部分を山の中をくり抜いたトンネルと強固な高架橋・鉄橋で一直線に結ぶ構造で建設されたためです。\n* **具体的な数字とスケール：**\n  旧神岡鉄道（旧国鉄神岡線）は、猪谷駅から奥飛騨温泉口駅までの**全長19.9キロのうち、なんと約60％（全線の6割）がトンネルと橋梁**で構成されていました。また、旅客列車は1〜2両編成でしたが、実は**営業収益の約8割を神岡鉱山から出る濃硫酸などの貨物輸送**が占めており、2004年に貨物輸送がトラックに切り替えられたことで経営が困難となり、2006年11月末に廃線となりました。\n* **意外な点・歴史の裏話：**\n  廃線が決まった際、通常なら線路はすべて撤去されて更地になります。しかし地元有志（当時の神岡鉄道協力会など）が「町の宝・住民のルーツである鉄路を残したい」と立ち上がりました。2台のマウンテンバイクを特製フレームで固定し、廃レールの上を走らせる「ガッタンゴー（Gattan Go!!）」を考案し、2007年に誕生させました。自転車のタイヤがレールの継ぎ目を踏むたびに「ガタンゴトン」と列車の振動と音が全身に響く体験は、トンネルと鉄橋が連続する“地下鉄のような高規格路線”だったからこそ、最高のスリルと絶景を生む観光資源へ大化けしました。\n* **根拠・出典：**\n  * レールマウンテンバイク Gattan Go!! 公式サイト『旧神岡鉄道からレールマウンテンバイクへ / 誕生の経緯』\n  * 飛騨市公式観光サイト「飛騨の旅」『レールマウンテンバイク Gattan Go!! まちなかコース／渓谷コース』\n  * 岐阜県観光連盟『岐阜の旅ガイド：レールマウンテンバイクで温故知新の旅』\n\n---\n\n### テーマ4：【神岡・山之村の板倉建築】「地図にない村」の倉庫は、なぜ釘を一本も使わないのか？\n――豪雪・湿気・火災から命の種を守る「落とし込み板壁」の知恵\n\n* **リスナーの疑問：**\n  「神岡町の山奥、標高約1,000メートルに広がる山之村地区。日本の原風景を残すこの集落にある伝統的な穀物倉『板倉（いたくら）』は、なぜ金属の釘を一本も使わずに建てられているの？」\n* **理由：**\n  柱に掘った縦溝へ厚い木板を横からスライドさせて落とし込む「落とし込み板壁工法」で作られているためです。釘で木を固定しないことで、木材が持つ自然な呼吸（調湿機能）を最大限に活かすとともに、万が一の火災や移転の際に「手作業で素早く解体して運び出し、別の場所に組み直せる」ようにした防災の知恵でした。\n* **具体的な数字とスケール：**\n  山之村は7つの集落からなり、冬期は**最低気温がマイナス20℃**近くまで下がり、**積雪3メートル**を超えることもある豪雪地帯です。一般的な「土蔵（漆喰壁）」は、極寒の地では土壁の中の水分が凍結・膨張してボロボロと剥落してしまいます。そのため山之村では、**厚さ3〜4センチを超える頑丈なスギやヒノキの無垢板**を組み上げた板倉が発達しました。\n* **意外な点・歴史の裏話：**\n  かつて冬期には峠道が閉ざされ、外部と遮断された山之村において、翌春にまく「種モミ」や食糧を保管する倉は、集落全員の生存がかかった最も重要な建物でした。梅雨などの湿気が多い季節には板が湿気を吸って膨らみ、隙間をピタリと塞いで外気を遮断します。逆に乾燥する冬には木が収縮して隙間ができ、風を通して内部を乾燥させる「天然の自動エアコン」として機能していました。さらに、集落で火事が発生した際には、釘を使っていないため数人がかりで部材を外して中身ごと倉を疎開させることができたと言われています。\n* **根拠・出典：**\n  * 飛騨民俗村 飛驒の里 公式解説『昔の生業と生活：板倉（旧神岡町火笠より移築）』\n  * 飛騨市公式情報・地域振興資料『山之村地区の歴史と伝統民家』\n  * 朝日新聞社・森林文化協会『にほんの里100選（飛騨市神岡町山之村）』\n\n---\n\n## リスナー向け3択クイズ（テーマ1より）\n\n**【問題】**\n神岡町が誇るノーベル賞の舞台「スーパーカミオカンデ」。今では「ニュートリノ」を観測する施設として世界中にその名を知られていますが、実は1983年に初代「カミオカンデ」が建設された当初は、ニュートリノを観測するための装置ではありませんでした。\n\nでは、名前に付けられた「カミオカンデ（KAMIOKANDE）」の「カンデ」とは、本来どんな実験を意味する言葉の略だったでしょうか？\n\n* **① 神岡の巨大な「缶（Can）」と「出口（De）」**\n* **② 陽子崩壊実験（Nucleon Decay Experiment）**\n* **③ カミ（神）＋オオカ（丘）＋ンデ（飛騨の方言で「行こう」）**\n\n---\n\n**【正解】**\n**② 陽子崩壊実験（Nucleon Decay Experiment）**\n\n**【番組用ミニ解説】**\nカミオカンデは、神岡（**KAMIOKA**）と、物質の根源である陽子が寿命を迎えて壊れるかを確かめる「核子崩壊実験（**N**ucleon **D**ecay **E**xperiment）」の頭文字を組み合わせて名付けられました。\n建設から4年後の1987年、たまたま大マゼラン星雲で起きた超新星爆発からの「ニュートリノ」を世界で初めて捉えたことで歴史的大発見となり、小柴昌俊さんのノーベル物理学賞へとつながりました。その後、2代目のスーパーカミオカンデでは、本来の陽子崩壊に加えて「ニュートリノ検出実験（**N**eutrino **D**etection **E**xperiment）」の意味も重ねて受け継がれています。地元にある世界的施設の名前のルーツ、誰かに話したくなりますね！",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%A4%A7%E6%A0%B9%E3%81%8A%E3%82%8D%E3%81%97+%E8%BE%9B%E3%81%95+%E5%85%88%E7%AB%AF+%E8%91%89+%E3%83%9F%E3%83%AD%E3%82%B7%E3%83%8A%E3%83%BC%E3%82%BC+%E8%BE%B2%E6%9E%97%E6%B0%B4%E7%94%A3%E7%9C%81&client=app-vertex-grounding&safesearch=active\">大根おろし 辛さ 先端 葉 ミロシナーゼ 農林水産省</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%A5%9E%E5%B2%A1%E3%81%A8%E3%82%93%E3%81%A1%E3%82%83%E3%82%93+%E7%89%9B%E3%83%9B%E3%83%AB%E3%83%A2%E3%83%B3+%E7%94%B1%E6%9D%A5&client=app-vertex-grounding&safesearch=active\">神岡とんちゃん 牛ホルモン 由来</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%A3%9B%E9%A8%A8+%E8%B5%A4%E3%81%8B%E3%81%B6%E6%BC%AC%E3%81%91+%E4%B9%B3%E9%85%B8%E8%8F%8C+%E3%82%A2%E3%83%B3%E3%83%88%E3%82%B7%E3%82%A2%E3%83%8B%E3%83%B3+%E8%B5%A4%E3%81%8F%E3%81%AA%E3%82%8B+%E8%BE%B2%E6%9E%97%E6%B0%B4%E7%94%A3%E7%9C%81&client=app-vertex-grounding&safesearch=active\">飛騨 赤かぶ漬け 乳酸菌 アントシアニン 赤くなる 農林水産省</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%86%E3%81%A7%E5%8D%B5+%E6%AE%BB+%E5%89%A5%E3%81%8D%E3%81%AB%E3%81%8F%E3%81%84+%E6%96%B0%E9%AE%AE+%E7%90%86%E7%94%B1+%E6%97%A5%E6%9C%AC%E9%A4%8A%E9%B6%8F%E5%8D%94%E4%BC%9A&client=app-vertex-grounding&safesearch=active\">ゆで卵 殻 剥きにくい 新鮮 理由 日本養鶏協会</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%83%AC%E3%83%BC%E3%83%AB%E3%83%9E%E3%82%A6%E3%83%B3%E3%83%86%E3%83%B3%E3%83%90%E3%82%A4%E3%82%AF+%E3%82%AC%E3%83%83%E3%82%BF%E3%83%B3%E3%82%B4%E3%83%BC+%E8%AA%95%E7%94%9F+%E3%81%8D%E3%81%A3%E3%81%8B%E3%81%91+%E5%BB%83%E7%B7%9A+%E9%A3%9B%E9%A8%A8%E7%A5%9E%E5%B2%A1&client=app-vertex-grounding&safesearch=active\">レールマウンテンバイク ガッタンゴー 誕生 きっかけ 廃線 飛騨神岡</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AB%E3%83%9F%E3%82%AA%E3%82%AB%E3%83%B3%E3%83%87+%E3%81%AA%E3%81%9C%E7%A5%9E%E5%B2%A1+%E9%89%B1%E5%B1%B1+%E9%A3%9B%E9%A8%A8%E7%89%87%E9%BA%BB%E5%B2%A9+%E5%9C%B0%E7%9B%A4&client=app-vertex-grounding&safesearch=active\">スーパーカミオカンデ なぜ神岡 鉱山 飛騨片麻岩 地盤</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%A5%9E%E5%B2%A1%E8%BB%8C%E9%81%93+%E7%8C%AA%E8%B0%B7+%E7%A5%9E%E5%B2%A1+%E8%BB%BD%E4%BE%BF%E9%89%84%E9%81%93+%E6%AD%B4%E5%8F%B2+%E4%B8%89%E4%BA%95%E9%87%91%E5%B1%9E&client=app-vertex-grounding&safesearch=active\">神岡軌道 猪谷 神岡 軽便鉄道 歴史 三井金属</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%B1%B1%E4%B9%8B%E6%9D%91+%E6%9D%BF%E5%80%89+%E5%BB%BA%E7%AF%89+%E9%A3%9B%E9%A8%A8%E5%B8%82+%E7%A5%9E%E5%B2%A1%E7%94%BA+%E7%89%B9%E5%BE%B4+%E4%BB%95%E7%B5%84%E3%81%BF&client=app-vertex-grounding&safesearch=active\">山之村 板倉 建築 飛騨市 神岡町 特徴 仕組み</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEPRgV18XPYShEs2rfonM_rsnCbN7awXNYOX6LO4_QFX5fiVich_zoXJREg3Ib2_b15xjG6kMpPm3P221GP6kp2DX6fPQPiNOrgidn5fOC9A==",
-          "title": "keichan-us.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1s_9TBXEtHp0sesQdwj6p6XwUYXBlvUV87UtEZOdWSjKsCZH-AyjMOf36eil7ndhwcsze38C0D4bd6mW6c3d4paUs4cmUF7nMCH_Um3MkOLa8MxOM2jhAUYN1olEpwv0=",
+          "title": "note.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdUquDp7TtN4OX_EW7V1F5HqzLmBUTZdGUEugnn2UVfPZOQTGES1L3c03Z2Rep5JEviIXBMktsrvGsgmgRzy0PB2dkxhRhW2L-NZly-Z9sSrVSDJuS8ocF4LxHVsQf10gAq9WTe_A3lArNT27gHA==",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnBxC2UQ8wTWGB1Zp9UZUvDRU5ysXKpB7v0y_PQH23voPdZY6DovZJ7wDDSoPh_EAwxiqTrbbkja8HYvyITcJpRPk1Du0PC7pZ13Yg8pQTv8orLtY_WwUVx3ezy5CT4t6ed-uuBIaV",
+          "title": "u-tokyo.ac.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpxb9hjwwkFnyZr7rNEN2dGXm0GGQxfrKO8lpsAyhew7VK1iOt0zhPTQsgr-85DbBMJervjhN7vfdCSE73Qy838qYG8mtHT04_06ERtPH_MHT-5YYYOVMzqRyUg7brDtI=",
+          "title": "mapple.net"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGM9B1WqxwnJGcPkL5zZuOQkokLKag9PTv9nFAfwc01E0CAIR1wnUebMoGTuO54Ox3mToVuITRRYlAbpGc-EJtGnsn88HfnSW8cqYN-5_dTjv2ztrlKcmdfze8Hp7mNEWdSlqM=",
+          "title": "mitsui-kinzoku.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCKJazdQXOp34PprBFPmqubJigmtcVr47TKQpJOvpJnyr6M99tajWLkMP80OyjkK5woaraT0vMNLMo2X0MTCdegrSetqVOB2fWi0axTjSW4_1exH64UfxF5LCvhVnx46_ybQo9o4E663xJezsn9A==",
           "title": "city.hida.gifu.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_Uq9xOUlxQf6J67ggunKgu20-we4_56qiKteseKGMwrVvgeKT45L6phSm66aLy9t4YwDo_gYEjWWgzscgN3kVvx2NGE9d8zAYqUhTGvlqD-VwYJL39V1AfyUaSPcYjrYyXJDYCrGa3NMAVDoK7PZFl8T0VjNa7tq4KiyhGS4i3SujTpeYrqMdSiQy2nnJnfYjhea2v3dqvyNlpBUlM5bOdXzlILmu8YQMGJGWeyQKtEj3GCZ-SPG23GiRrOLpe6TPP4V-Sl6Us4IsCmMaXIxwSvG90xoQvEZJlrVpQsDn0tH6zDKsW5DoNud2VUIY_aUXuu1EP1nd8Yu5bQ8=",
-          "title": "korea-koseki.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFERJaMRZTLZf3iEE_cR5l4_JW0WnUwE4zceoZAD6AleOxkfQ-FR8IgsLZjK3FnNSXveGsIJv9b1F0CxwNKONoFqym4PL8Ge4tAuqrAuRVf_HLpDmqusNy6U_UD5ZAMHiQgmw==",
+          "title": "otokonokakurega.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhC_9epKq7c1X9icgERSurtKcoC4HMROTY1T3JcsrX5Vc-szjGKenP3KRR0qFfm28GsfvDrlPkwK4yM_9BKyX0nJyE_UKQ3TIwopUS-VuQT9XbfcaQR-1h0pfL8bjIC3_NlXlPttaqrLLB-hEc5nYpFKPpChRgNQ==",
-          "title": "hicbc.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwA7lgxekiWNQRC4n7VEVjInYhcY3KSXcaUQ9O7fAn3riEMPpaVgQiQn5ZiRrBC6e9OlMQi9KQiL8NXCdDXNF4r-j2ljtPB6vJJHdVSIy_ZP82A-ij0qoiEVEFtY3MEDzNkbpCPLiCKPZs3SVYhgu-f5Jzf-XgHfTm-dY32UP11VY=",
+          "title": "yuru-rekishi-sanpo.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx9UeCDNhfOLQ1gox2FqNNfCq1pZllY3jldFbRJ7REunYIE6OVwcUb-YURUASu2oSZm8Sdv75EQoiK2MRxgc9d5btUyc-dq09KGt2J_y8AaL6HpFqdJFRx_2Ecg8zwlWuFSA11Qj_nuMc=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbmLOd1R4dr9eQ9fsdMeniLgccD_R-IGNVbnQt3dK4RYKbQ3Uzire6u9VdG0f0gaRS-ActYQDZeVQ0IiupQ2DkOoaim4Xw0JTCozchiRHQV-A2PS16xQ4z0StJ",
+          "title": "mitsui-kinzoku.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgpewYlWe41AVoOjTv3y3Un-TgLUTAne96wc6f9j4jrF6IZ0s1TMoFNkZ1euHlWBXpyJIDOEARfEZP_13W0Tf9ofpslJRcVyfQKxPL66HG4we5UdfgjfjVdn1fcSDOi2cCItVVtPKuxBM=",
+          "title": "u-tokyo.ac.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENdajsJF6QCVPSaaLz9agaZrujltZ8t2g-NDy4azc1WCz2nUMLBNhMQC0-6-g_J0gDVM1pYQOq9KbU__qSTeyju2xC6VPVGk7iXuOI_rWMw4RvtyBrlPP33SCpbxQfOzWWt0vCrpYppDddybJmM2sveg==",
+          "title": "hotetu.net"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0B6FW4fXD-boMgfz8dPbmQkasEUAZTNIpu0FDP-Y6PMdKefKE2xdB-3pRsRwRqiw2_oG4Xsx2VwTrmRcBGNxsbrM3TcHHvywA_eRV7TzDHv2GNVoWSEVLwsuYrtctIg==",
+          "title": "yamaiga.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECqp9Jd-Xu6LhVh8rVhDCyyrn4RwbzVD03HCL9YyIv1d987m_DdOeIyiqYwpRRqsmyURKkdwaXtqgk4qVUReIcz0M8iyLD1SIVuZ_jPKm3w4lriZWrSGaSoPyrVgUXIOld9URoNbUOEie-nXbeQj5S4ABf0FH8tEyJjOlK2XV8Tc4Y-ulW4en9XE4bRd7A00ZYSq6FeeyxDUiabG6ciPgW-9SejGYvspRWdzLu4UlCJlS5IY34_krChyw7cXpBzsZyuVuePVdns6hAlOLrHw==",
+          "title": "wordpress.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQbDXmiP9-0e1krLbe2080sSi4RU-d-kFy12BPTZX8jio76cd1srCJiSnehWShuhebeaAg3iU-n3ECCgL0zwqxEFVL4aK5msCIftmCnEdESw7L0qTSpyM3pDg9oJ8XXylZklITmPo5Lap6BNJPaJkzrEhyBDvxZ3g=",
+          "title": "wikipedia.org"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtaQHCh7WN_Tp6F87zDTd8067787mUEk5yIT38LMPu2lkUR4xmgOz5qhTV4f5qp0_BjXpsA67MAFYi2u5UR-yorx28NcflLCt_GevhyaoP4YWHX1wSpjhbxaDVKC1nH_PD4W71U5lRW_RSBzEHnbJsIo94yIKayxiVfVFc38nggrG5twOce4Sha-3-IdTf_cXDVbJUUMBgZuIfqw==",
+          "title": "pepper.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYSGRoyJ2KVkMr36P5_BydCZXS-MChqO2ob4bIAMAvoQ75GgYXR8gwOU9rYAv94rdWEenA8CdDU-IIqPtHwyEyL2ksrsiiW1QgrWroRTSFqiVmd3xEnNeM9w==",
+          "title": "rail-mtb.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHb3CDhNc4txY1Oc9EemrCCB5eyHUoz10sYZbtJ51N8dBlS7vOODzj2TdLzYSIYD2_Qc7rqywl-V4hNfJB5gzkIQec4Kx236xk5LRXK9XXEvKy8Nfv8SCBT",
+          "title": "trafficnews.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnncVZoZ3LTXzQxFtwVSDWEL_B1FWneoAOjfk87_zuIXwj0Rwlzn4URmEMuavpMCTqP2wydXfEX7XvHXF_JaeCCgWkgA1adl8Xmwh_gfv9tOb_fqzAuFX2srzFJ3Vc5uATOKq8Uh2N6uWhUPYXlCGAHPdnhd0VqA==",
+          "title": "d51498.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9qUp4ONDfddjMwManWL1Jh1LAsgL3oHBqU4Juq0klROiT9acxBGQ9-JM7Ah1mRvyj6ECRvpT5HIAF415rydVLBQlmiWCZkCvcfAE0TCVYPwGMB71T9lD6ZypecDqxaYHoeBdJhlQKB-nYayFXpSic-AlOoB0BLJGiNycQKA==",
+          "title": "global-produce.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEefTWYcivXFQStTALaHq1H6seTb5ZcjSt8HT28f43FwwGmTJOr4N_s-QbkTGzmP2ay6OUn7bo7UChVkXzPoUaVQoXcBGaW6C9vZnI=",
+          "title": "rail-mtb.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6CHFVgN1WvHbnxgBKd2ewkUwHc7dXPkpXaTuB0W6THQtCyGAO9WiwXj9bN9Tjc19pQoUt9uSPVuwva2rQ9RKA_y83qNPMEr8rsUnjeoATF3ZmzRVqnzwWnQ-T1GEgBA--hs8yH5U0XLhcJLIUuENgrJo1GqKwIcPZW5sbewkp7pcj5mgzAPCNWukmRsX71wggyDGZWjC8bWudBe_eB3ZvnV1-CCawZvGdDjg4Fr1gwmD1JP7Dcch5o350yf3L-Y4UTAHSaoQVPg==",
+          "title": "okuhida.or.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSBh8gwX-hoxc4rKhqKyvttxv5mMN3zZI0-5zmfSUb2seGEg3BJCbZCYbINA31AMYTXGHd0_2lBDn0jR67O5EsbulLhBRErZyABMwJXMQLDP4ltV89RiBwgw==",
+          "title": "hida-kankou.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0eqIJPmT_X8MeKKfVYVU_iDrVoolzEt68vPgrQIwZLFAyL4b-Q8O2lbmaiou5GrJRq4zmVBLpURy13nUL3FcQJRNTymxVfsc__aAzf5w4QMj7RZLLPo8rPK0kxPa4sFsJ_uZa4M6r",
           "title": "kankou-gifu.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCNxbB_C1cYJFaHPmtZ_5Y-JhFg4ZsG5wa3iIfzHJD-rMoZXif_dCLbma8yZh55DnMzFuy08VXtSD73L2DEcDkzlZeYsqqEabo_a_jsmlD9CB7rkzmH9CKiGHTQWiet7asUoxPxqLDsWM=",
-          "title": "s3jumaru.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTpO_jTj1bOthvoQeWWBx68Rt9gYmH_J7lCrklSwlOZIeuGJpCdBZkCdS5-Ry4JvQBbsz9M89tyAkBP61NyLkLsP4ZgOpUnpcO06d5bp4KVTYE1w3LpQBkWhY3IdD7Z7unsTn8-H0Rcjpy_6Dbqko=",
+          "title": "hidanosato.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV4RNYrmYNTgREMSdW3XwNZdweKFyjD-X5AUVQzjYdfnciMR5ZayCWrNWvhhUjQIMk3MdF4Z9K43RYHC5ly9A1EtCaITeyXoEeM3PwFsPexDyZ-FMQIpsrAsEp71rPhSfwSj6LmzQVLJlcvUJbGHGRyCApHSsOK4c9_3DA_FiaJu4klJmNl5WSNaXz",
-          "title": "maff.go.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm3gOGPETrPpvoPdNuD1f6w4AADhz7e-Yxp_Hw5ItNR_hkxk3v71FKDo0fHkKCbREx4VwqCJADb8haksdaUbf8BTY2MnWERsJlSQz10VYIeCLYTpECE4lFHPQL67xHFVsOV7mVcOCAEIzYK_9j",
+          "title": "yamanomura-d-lab.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTFUq-KM5mrTfgJDNCB1jm8MOW025VdVrR7cnxtJzxBjY-gKYL0jXyfWUOzzUXhQIi3zvwB3BN9ptIIAEq_StKSV32Qh12pyrhWmetGgt03FtzDrh3y6eJyOMz8KXC-7B_z3LHoLKC8-0EyMjg2zuuS7fOrQ==",
-          "title": "fujiclean.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHChDs46qaxf6LSY2s9lgyDvt-cdjhp75U9vefmGfo1PKtblXpDILQfNG8ARTzH88rsb-zugwZeqebpX1XblNP8VhtX9SAeeWRAy60FOx82c4UIpe6mJAOgRZbhhwCi4CQEhtmPTIYaoth6JewZvnY=",
+          "title": "wikipedia.org"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgqXN81v5eH9pTw_9VYoGZEEyhgGD3qB2LUYw1F9glKu_vh_dB16QfXaePKK_KPRV6sH0NyMprca_AsXbp-u467qwNDVh-V3R3QZTR0ZscQhMmWAx-i414OYaARs01EAO1Dg==",
-          "title": "gifu-tisan.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRIYsEjFIMSl5m7ra3bfObtqvjldRIlPY-CLJcjdorHjE_xuocqVRYqVUQPFO9r6DuNcQv2k7SxAxS--Gf99hy_ezj-POkJ4CP5PRkUJxj6Csv8-Zl3p8hJobkc4rfSYlNDcD3EJncltv6VWFNeBDC8w==",
+          "title": "city.hida.gifu.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGihOXyfEXNB-qxMum3Ptq88ltFr9BH53TaMVa-orgaFudoi5vfX3gphvHQaTaRzGELhhIz-CisLYqOelfetXpZ4lX3yjg1c6SWZbBaMMTpe4Bweq5llCo2XU_9poJu3lOxB45xadBO3g==",
-          "title": "jspp.org"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1MyfYcFQrYCeu5MTBqAudCXy_CkBwrAcX_gHGbUAQWMpkE29sSWPw43naxcp_I-Q-yBPlGXx8tzM5erML438TdyzCQDlIC8IwqiPN_KJmEFYQvRSwOv326vYTGACsuMVJNbyaz4jec9R4p8ileWzvY7y-86srCyo=",
+          "title": "chura-boshi.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrzjUqD79uZiuODmIUg93vE_mOLcB9FTem7g6VRjL8I4Ymctryhpde9IJl8l7U0Y4tKpCou36zBcorTWALrZxPQvn8maR3fYbdjYk35xCuKLBMF1a3BwONcdzyCQlOqRBs-1zMWOkGY7oaSkG-X7He6Ao=",
-          "title": "alic.go.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZeW7bLWcCVCKXRYj_kOuLRnra18gEMqomq6gp0pFw_UPQDNIEC9xZ0JPIJMHetukcOuwpSASbkxO4Ao8mTQj7e74FO5SCA0lQSpqPAV16TbeGvsf2g7dqH_57WTkGe0wDIN3ESaHnVmjEMCsHwcmMJyWk7A==",
-          "title": "olive-hitomawashi.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGe2Fht2RWXnJcjokbGh-uPG1YePO1S5iH2rBcBTagCyGLrG85v7-bRBsnAdMrClxLA3qMC7J5AgydDvBavVZVUF5v0z0cLMAqdLFglWX1JMMjTQiaTi5E00G7a9bpvMW9Njrds4g==",
-          "title": "maff.go.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHW55gtSal-jzVGuT_OGGaUJoMwc5hJBeBC8HjUYDOw7sks6oeolnx0i6q7KbMJX5X7wibR6azBN6SSsm6t_tU7CKnZ2N62eZoiJ1PwSE9NNbJ9GvZ-Z6x09UHcyQnxOMatAUoO",
-          "title": "nosui.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCJGOxHmhJIaPDYyLGN1Rc3Kq5jp0JbmkgGYqumIj6RyiYqPgRqyx2x-Wf_4vrC1Jqois-g4jDiiN6JqwIXrt7x1rv-TAO5hHCZG3a8O5HQtv1I1026Kksg8Fam0wrpRl2IQlTOFzHWEqKYumvgJC4",
-          "title": "hyponex.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeeqERK6RzGoFtBJx233yoGZdzp30SYeQ4d1RXmV4lJVkBmx85b7fVAVfxIxP1AL5ccF-HBgmYCPafr7gPkuPirc-cnIhYyMdS527b3Qu-11dpBz3mmAByK7AnDB5Qq5McBQ==",
-          "title": "coopnet.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7gx1203JKA_dtEW9yZvbOIgOmXhhuLID8Vh26AvdWO_6_YQG-Aa7isx_pP3u_VnE_avh41uS6PPi4WV7h4dmxRMGvJa1Ir3xOCF_1KU0Qi8VCEYEk_S2D45omHXgm9A==",
-          "title": "weathernews.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH08KMAoDT_0Bsp2qq46LqAiA6WPRh0YigwPhB91PrlhnEbI3TObAULf_GfoxTFGnDohGD6R1Wat20bpxmSQy8akLaQCMxGztIRw9T9-VGDvTfTMg_wvSNq1eeLHsyhyA==",
-          "title": "youtube.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyq3iBk4tCnCOWjc52vjPzH2pg2VHt-rSXpPO1l3ZlNSKv2tRMblAcb5uAUdZqZDernlUdltuF1IcTX748fuHnzATC3V9Pf69YSH2V26K3SFIzzaZwOknaxJ8Pfc5U3f1qQi9fN59BQ8Y=",
-          "title": "yamaguchi-youkei.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpSI5Z8JHO1mIjBWGbQqaNCtJnrGVUvjt5rdr_DN47BFmo8nrIfIaz-e9kRhc38B8mEhpmCJmBVZCXRf05muApIU5B877fO0mKB3FXA9Yj-5J8Es4GmPC9mMgord87RczS9hnKkMUotsDoJJgNNIqYXLSaFKCwTfXLgPQkpk1127jSG7oSqy9OZnZUQ_XFEc7ood7an4kWAMt_gkr3iWZhsrxNAkTMTD38biJ5e9n9x1p38tV0BNi7QXQ7RzQ6lrr4SX3EPT_Xuydxo4SE2X_fDxcW77BE_HNHTOkEl8Z7zrA=",
-          "title": "tohto-coop.or.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrzMl3w-SG_V2XYjMvRtBwVDp1Bsa7Dv6EmqNfiJ1Y_odj3AOVwRVBOvXw8oO_LvHR5S8_N_eqHa2XtWDajdmy0QLEWiU-XrbqVCLMXGXXCynFNT2zfcD9qhlvrV2jEZmmteD7fJeTB0Ke8PR3Wx3yrrzTcr1smA==",
+          "title": "takayama-gh.com"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 845,
-          "endIndex": 956,
-          "text": "神岡とんちゃんは、神岡鉱山の労働者のスタミナ源として誕生・定着した料理です"
+          "startIndex": 997,
+          "endIndex": 1165,
+          "text": "宇宙から降り注ぐ宇宙線（主にミューオンなど）は、素粒子の微弱な信号を捉える実験において邪魔な「ノイズ」になります"
         },
         "groundingChunkIndices": [
           0,
@@ -204,9 +266,9 @@
       },
       {
         "segment": {
-          "startIndex": 959,
-          "endIndex": 1373,
-          "text": "名前の由来には、朝鮮語で大腸などの内臓を親しみを込めて呼ぶ「똥창（トンチャン）」から来ているという説や、近隣地域で親しまれていた味付けスタイル（豚ホルモンの味噌炒め鍋）の呼び名が伝わった際に、鉱山の男たちにより精をつけてもらおうと栄養豊富な牛ホルモンが使われた説などがあります"
+          "startIndex": 1168,
+          "endIndex": 1246,
+          "text": "厚い岩盤でこれを遮るため、地下深くの空間が必要でした"
         },
         "groundingChunkIndices": [
           0,
@@ -215,83 +277,63 @@
       },
       {
         "segment": {
-          "startIndex": 1414,
-          "endIndex": 1771,
-          "text": "一般的な豚のとんちゃんが一種類の豚もつ（白モツ）を使うことが多いのに対し、神岡とんちゃんはホソ（小腸）、ミノ（第1胃）、ハチノス（第2胃）、センマイ（第3胃）、レバーなど、なんと「8〜10種類」もの国産牛の内臓部位がミックスされているのが特徴です"
+          "startIndex": 1249,
+          "endIndex": 1414,
+          "text": "さらに、巨大な水槽を収める大空洞を掘っても天井や壁が自重で崩れてこない、極めて頑丈な地質が不可欠だったためです"
         },
         "groundingChunkIndices": [
-          0,
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1774,
-          "endIndex": 1939,
-          "text": "牛ホルモンの濃厚な脂の甘みと多様な歯ごたえが、地元特製のニンニク入り味噌・醤油ダレとキャベツや玉ねぎに絡みます"
-        },
-        "groundingChunkIndices": [
-          0,
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1983,
-          "endIndex": 2220,
-          "text": "半世紀以上前、東洋一の亜鉛鉱山として栄えた神岡鉱山の現場では、過酷な肉体労働を終えた鉱山労働者たちが「安くて、早く焼けて、スタミナがつく料理」を求めていました"
-        },
-        "groundingChunkIndices": [
-          0,
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2223,
-          "endIndex": 2286,
-          "text": "その熱気に合わせて考案されたのが始まりです"
-        },
-        "groundingChunkIndices": [
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2289,
-          "endIndex": 2583,
-          "text": "神岡流の鉄則として、野菜とホルモンを食べ終えた後、鉄板に残った濃厚なタレで「1回目はうどん」「2回目はご飯」を炒めて食べるという、“シメを2度味わう”独自の食文化が今も家庭や専門店で受け継がれています"
-        },
-        "groundingChunkIndices": [
-          0,
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2615,
-          "endIndex": 2949,
-          "text": "* 飛騨市公式ウェブサイト「きのえ（神岡とんちゃん）」：「神岡鉱山で働く労働者がさっと炒めてすぐに食べられるようにと考案されたスタミナ料理……ホソやミノ、センマイなど、8、9もの部位を味噌やしょうゆ、にんにくなどで甘辛く味付け」"
-        },
-        "groundingChunkIndices": [
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2952,
-          "endIndex": 3279,
-          "text": "* 岐阜県観光公式サイト 岐阜の旅ガイド「神岡とんちゃん」：「半世紀以上前から神岡鉱山で働く労働者などによって食べられていた……各店秘伝の味噌ダレで味付けされた国産牛ホルモンと野菜を一緒に鉄板などで煮て食べるスタミナ料理」"
-        },
-        "groundingChunkIndices": [
+          3,
           4
         ]
       },
       {
         "segment": {
-          "startIndex": 3444,
-          "endIndex": 3510,
-          "text": "……鉱山の町に昔から伝わるスタミナ料理です」"
+          "startIndex": 1463,
+          "endIndex": 1619,
+          "text": "神岡の池ノ山を形成しているのは、日本列島でも最も古い岩盤の一つである「飛騨片麻岩（ひだへんまがん）」です"
+        },
+        "groundingChunkIndices": [
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1622,
+          "endIndex": 1930,
+          "text": "この岩盤は**普通コンクリートの約5倍もの硬度（強度）**を誇り、地下1,000メートルに**直径39.3メートル・高さ41.4メートル（タンク容量5万トン）**という前代未聞の巨大空間をくり抜いても耐えられる桁外れの強度を持っています"
+        },
+        "groundingChunkIndices": [
+          3,
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1933,
+          "endIndex": 2160,
+          "text": "現在建設が進む「ハイパーカミオカンデ」では、さらに巨大な直径69メートル・高さ94メートル（有効体積約19万トン、スーパーの約10倍規模）の空洞が掘削されています"
+        },
+        "groundingChunkIndices": [
+          4,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2206,
+          "endIndex": 2441,
+          "text": "世界屈指の科学的偉業を可能にした立役者は、地元・神岡鉱山（三井金属グループ）が1世紀以上にわたり磨き上げてきた「岩盤エンジニアリング（掘削・補強技術）」でした"
+        },
+        "groundingChunkIndices": [
+          3,
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2444,
+          "endIndex": 2699,
+          "text": "どんなに硬い岩盤でも、崩落させずに掘り抜く鉱山の高度な技術力、そして冷却や実験に必要な豊富な雪解けの地下水があったからこそ、東大研究チームの要請に応えることができたのです"
         },
         "groundingChunkIndices": [
           0
@@ -299,230 +341,117 @@
       },
       {
         "segment": {
-          "startIndex": 3986,
-          "endIndex": 4097,
-          "text": "赤かぶの赤い皮に含まれる天然色素「アントシアニン」の化学変化によるものです"
+          "startIndex": 2732,
+          "endIndex": 2865,
+          "text": "三井金属株式会社 公式サイト『宇宙誕生の謎に挑む神岡鉱山 / スーパーカミオカンデと神岡鉱山』"
         },
         "groundingChunkIndices": [
-          5
+          3
         ]
       },
       {
         "segment": {
-          "startIndex": 4244,
-          "endIndex": 4559,
-          "text": "樽の中に住み着いた植物性乳酸菌がかぶの糖分をエサにして発酵し、「乳酸（酸）」を作り出すことで、酢を一切使っていなくても樽の中が酸性になり、溶け出した赤い色素が白い果肉の中心まで浸透して全体を鮮やかに染め上げます"
+          "startIndex": 2870,
+          "endIndex": 3034,
+          "text": "東京大学宇宙線研究所 神岡宇宙素粒子研究施設『スーパーカミオカンデ 公式ホームページ（研究史・よくあるご質問）』"
         },
         "groundingChunkIndices": [
-          6,
-          7
+          8,
+          1
         ]
       },
       {
         "segment": {
-          "startIndex": 4600,
-          "endIndex": 4857,
-          "text": "飛騨の赤かぶ漬けに使われる品種「飛騨紅（べに）かぶ」は、大正7年（1918年）に高山市丹生川町の八賀郷で、紫色の八賀かぶの中から紅色の突然変異株が偶然発見されたことで誕生しました"
+          "startIndex": 3039,
+          "endIndex": 3123,
+          "text": "ひだ宇宙科学館 カミオカラボ 公式解説『なぜ 神岡鉱山なの』"
         },
         "groundingChunkIndices": [
-          6,
-          8
+          0
         ]
       },
       {
         "segment": {
-          "startIndex": 4860,
-          "endIndex": 4978,
-          "text": "木樽に塩と一緒に漬け込み、約2カ月間じっくりと寒さの中で乳酸発酵させて完成します"
+          "startIndex": 3718,
+          "endIndex": 4049,
+          "text": "神岡鉱山の地下深くに張り巡らされていた坑内軌道（トロッコのレール）と全く同じ規格（軌間610ミリ＝2フィート）に統一し、地下深くで採掘した鉱石を別の貨車に積み替える手間を省き、富山方面の連絡駅までそのまま直通輸送するためでした"
         },
         "groundingChunkIndices": [
-          6,
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5118,
-          "endIndex": 5334,
-          "text": "そのため、余計な調味料や大量の塩を使わずに保存性を高める知恵として、寒さの中でじっくり「乳酸発酵」を促す江戸時代以来の伝統製法が編み出されました"
-        },
-        "groundingChunkIndices": [
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5337,
-          "endIndex": 5616,
-          "text": "雑菌が入ると鮮やかな赤色にならず、きちんと乳酸菌が繁殖して酸性になったものだけが美しいピンク・紅色に染まるため、昔の人々にとっては「綺麗に赤く染まること＝発酵が成功した証」でもありました"
-        },
-        "groundingChunkIndices": [
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5648,
-          "endIndex": 6088,
-          "text": "* 農林水産省「うちの郷土料理：赤かぶ漬け 岐阜県」：「大正7年（1918年）に、八賀かぶの中から紅色の突然変異株が発見されて生まれた……塩が貴重であったため、塩を節約するために生まれた江戸時代以来の伝統製法」「鮮やかな紅色は、皮の色素による自然の色で、発酵が進むとともに、もともと白かった身を赤く染め」"
-        },
-        "groundingChunkIndices": [
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6091,
-          "endIndex": 6312,
-          "text": "* 岐阜県「ぎふの農産物：飛騨紅かぶ」：「大正7年（1918）に、八賀かぶの中から紅色の突然変異株が発見されて生まれた」「2カ月程度、発酵、熟成させれば完成」"
-        },
-        "groundingChunkIndices": [
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6549,
-          "endIndex": 6630,
-          "text": "これは乳酸菌の酸によってカブの成分が赤くなるからです」"
-        },
-        "groundingChunkIndices": [
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7005,
-          "endIndex": 7113,
-          "text": "実は、丸ごとの大根の中には「辛味成分」そのものはほとんど存在していません"
-        },
-        "groundingChunkIndices": [
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7116,
-          "endIndex": 7443,
-          "text": "辛さの正体である「イソチオシアネート」は、大根の細胞の中にある辛味のもと（グルコシノレート）と、別の部屋にある酵素（ミロシナーゼ）が、すりおろされて細胞が破壊された瞬間に混ざり合い、化学反応を起こして初めて生成されます"
-        },
-        "groundingChunkIndices": [
-          10,
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7446,
-          "endIndex": 7590,
-          "text": "そのため、力任せに激しくすりおろすほど細胞が粉々に壊れて酵素反応が一気に進み、強烈に辛くなります"
-        },
-        "groundingChunkIndices": [
+          9,
           10,
           11
         ]
       },
       {
         "segment": {
-          "startIndex": 7593,
-          "endIndex": 7692,
-          "text": "逆に優しく円を描くようにおろすと細胞が壊れにくく辛みが抑えられます"
-        },
-        "groundingChunkIndices": [
-          10,
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7735,
-          "endIndex": 7997,
-          "text": "**部位による違い**：葉に近い上部は辛味が少なく糖分が多いのに対し、土に深く潜る「先端（根の先）」は、害虫から身を守るためにイソチオシアネートの元が根の上部より多く集まっています"
+          "startIndex": 4197,
+          "endIndex": 4374,
+          "text": "これに対し、神岡軌道の幅は**わずか610ミリ（約61センチ）**で、JR在来線の6割にも満たない「超ナローゲージ（特殊狭軌）」でした"
         },
         "groundingChunkIndices": [
           12,
-          10,
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8000,
-          "endIndex": 8102,
-          "text": "甘い大根おろしにしたい時は葉側、ピリッと辛くしたい時は先端を使います"
-        },
-        "groundingChunkIndices": [
-          10,
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8108,
-          "endIndex": 8273,
-          "text": "**時間による変化**：すりおろした直後から辛味成分の生成が進み、「おろしてから約5〜6分後」に辛さのピークに達します"
-        },
-        "groundingChunkIndices": [
-          13,
-          14
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8276,
-          "endIndex": 8410,
-          "text": "イソチオシアネートは揮発性のため、30分ほど放置すると空気中に抜けて辛さがマイルドになります"
-        },
-        "groundingChunkIndices": [
-          14
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8454,
-          "endIndex": 8676,
-          "text": "昔から料理の言い伝えで「大根おろしは怒りっぽい奴におろさせろ」「根性の悪い人がおろすと辛くなる」などと言われますが、これは迷信ではなく立派な科学です"
-        },
-        "groundingChunkIndices": [
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8679,
-          "endIndex": 8856,
-          "text": "イライラして力を込めてガシガシと直線的におろすと、細胞が徹底的に破壊されて本当に激辛の大根おろしが仕上がってしまいます"
-        },
-        "groundingChunkIndices": [
-          10,
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8888,
-          "endIndex": 9166,
-          "text": "* 農林水産省「消費者の部屋：大根をサラダにして生で食べたら非常に辛く感じたが、どうしてですか」：「部位によってイソチオシアネートの含有量が異なり、大根の先端に近づくほど含有量は多くなり」"
-        },
-        "groundingChunkIndices": [
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9406,
-          "endIndex": 9628,
-          "text": "辛いだいこんおろしを作りたい場合は根の下部を使い、直線的に力強くおろすことによって細胞が細かく破壊され辛みの強いだいこんおろしを作ることができます」"
-        },
-        "groundingChunkIndices": [
           10
         ]
       },
       {
         "segment": {
-          "startIndex": 9631,
-          "endIndex": 9963,
-          "text": "* 日本植物生理学会「みんなのひろば：ダイコンの辛さ」：「グルコシノレートとミロシナーゼが、植物の中で別々の場所に存在するため……すりおろされて均一化されますと、互いに接触して酵素反応が起き、イソチオシアネートが発生します」"
+          "startIndex": 4377,
+          "endIndex": 4603,
+          "text": "路線長は猪谷〜神岡町間で約24キロに及び、途中には水面からの高さ57メートル・全長294メートルという巨大な「神通川橋梁」を小さなガソリン機関車が渡っていました"
+        },
+        "groundingChunkIndices": [
+          9,
+          10,
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4649,
+          "endIndex": 4862,
+          "text": "鉱石を運ぶ産業用鉄道として始まりましたが、昭和24年（1949年）からは一般の旅客営業も開始し、全国の市販『時刻表』にも掲載される正式な地方鉄道でした"
+        },
+        "groundingChunkIndices": [
+          10,
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5009,
+          "endIndex": 5158,
+          "text": "昭和41年に国鉄神岡線が開通したことで役目を譲り、翌昭和42年（1967年）に半世紀以上の歴史に幕を閉じました"
+        },
+        "groundingChunkIndices": [
+          9,
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5191,
+          "endIndex": 5326,
+          "text": "三井金属修史委員会『三井金属修史論叢 第4号』所載「奥飛騨の交通発達史（中）」（奥田静平 著）"
+        },
+        "groundingChunkIndices": [
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5331,
+          "endIndex": 5389,
+          "text": "『神岡町史 通史編』各編（交通・産業史）"
+        },
+        "groundingChunkIndices": [
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5394,
+          "endIndex": 5458,
+          "text": "鉄道史資料・歩鉄の達人『廃線探索 神岡軌道』"
         },
         "groundingChunkIndices": [
           9
@@ -530,125 +459,253 @@
       },
       {
         "segment": {
-          "startIndex": 10412,
-          "endIndex": 10481,
-          "text": "「新鮮な卵を使ったからこそ」剥きにくくなります"
+          "startIndex": 5959,
+          "endIndex": 6310,
+          "text": "冬になると数メートルの雪に覆われ、雪崩の危険もある険しい山岳・渓谷地帯において、豪雪に一切邪魔されず通年で安全かつ確実に運行するため、ルートの大部分を山の中をくり抜いたトンネルと強固な高架橋・鉄橋で一直線に結ぶ構造で建設されたためです"
         },
         "groundingChunkIndices": [
-          15,
-          16
+          14,
+          15
         ]
       },
       {
         "segment": {
-          "startIndex": 10484,
-          "endIndex": 10628,
-          "text": "産みたての卵白には、親鶏の体内から持ち込まれた「二酸化炭素（炭酸ガス）」が大量に溶け込んでいます"
+          "startIndex": 6359,
+          "endIndex": 6571,
+          "text": "旧神岡鉄道（旧国鉄神岡線）は、猪谷駅から奥飛騨温泉口駅までの**全長19.9キロのうち、なんと約60％（全線の6割）がトンネルと橋梁**で構成されていました"
         },
         "groundingChunkIndices": [
-          15,
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6574,
+          "endIndex": 6876,
+          "text": "また、旅客列車は1〜2両編成でしたが、実は**営業収益の約8割を神岡鉱山から出る濃硫酸などの貨物輸送**が占めており、2004年に貨物輸送がトラックに切り替えられたことで経営が困難となり、2006年11月末に廃線となりました"
+        },
+        "groundingChunkIndices": [
+          14,
+          16,
+          15
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7018,
+          "endIndex": 7177,
+          "text": "しかし地元有志（当時の神岡鉄道協力会など）が「町の宝・住民のルーツである鉄路を残したい」と立ち上がりました"
+        },
+        "groundingChunkIndices": [
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7321,
+          "endIndex": 7367,
+          "text": "を考案し、2007年に誕生させました"
+        },
+        "groundingChunkIndices": [
+          14,
           17
         ]
       },
       {
         "segment": {
-          "startIndex": 10631,
-          "endIndex": 10802,
-          "text": "これをそのまま茹でると、熱で炭酸ガスが急激に膨張し、白身を殻の内側にある薄皮（卵殻膜）へギューッと強く押し付けます"
+          "startIndex": 7370,
+          "endIndex": 7685,
+          "text": "自転車のタイヤがレールの継ぎ目を踏むたびに「ガタンゴトン」と列車の振動と音が全身に響く体験は、トンネルと鉄橋が連続する“地下鉄のような高規格路線”だったからこそ、最高のスリルと絶景を生む観光資源へ大化けしました"
         },
         "groundingChunkIndices": [
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10805,
-          "endIndex": 10973,
-          "text": "その圧力密着状態のまま白身のタンパク質が熱で固まってしまうため、薄皮と白身が一体化して剥がれなくなってしまいます"
-        },
-        "groundingChunkIndices": [
-          16,
+          14,
+          18,
           19
         ]
       },
       {
         "segment": {
-          "startIndex": 11177,
-          "endIndex": 11288,
-          "text": "産卵から日数が経つと、この気孔から余分な炭酸ガスが徐々に外へ抜けていきます"
+          "startIndex": 7764,
+          "endIndex": 7860,
+          "text": "公式サイト『旧神岡鉄道からレールマウンテンバイクへ / 誕生の経緯』"
         },
         "groundingChunkIndices": [
-          17
+          14
         ]
       },
       {
         "segment": {
-          "startIndex": 11291,
-          "endIndex": 11527,
-          "text": "ガスが抜けると卵白のpHがアルカリ側に傾いて白身と薄皮の結びつきが弱まり、卵のお尻にある気室に空気の隙間ができるため、驚くほどツルンと綺麗に剥けるようになります"
+          "startIndex": 7962,
+          "endIndex": 8004,
+          "text": "まちなかコース／渓谷コース』"
         },
         "groundingChunkIndices": [
-          17
+          20
         ]
       },
       {
         "segment": {
-          "startIndex": 11571,
-          "endIndex": 11839,
-          "text": "料理の世界では「新鮮な食材＝正義」と思われがちですが、ゆで卵に関しては「買ってきてすぐの超新鮮な卵」よりも「冷蔵庫で数日〜1週間ほど寝かせた少し日数の経った卵」のほうが適しています"
+          "startIndex": 8009,
+          "endIndex": 8114,
+          "text": "岐阜県観光連盟『岐阜の旅ガイド：レールマウンテンバイクで温故知新の旅』"
         },
         "groundingChunkIndices": [
-          16,
-          17
+          21
         ]
       },
       {
         "segment": {
-          "startIndex": 11842,
-          "endIndex": 12025,
-          "text": "養鶏団体や卵のプロたちも、ゆで卵やお弁当用には産みたてではなく、少し日数が経過してガスが抜けた卵を使うことを推奨しています"
+          "startIndex": 8660,
+          "endIndex": 8810,
+          "text": "柱に掘った縦溝へ厚い木板を横からスライドさせて落とし込む「落とし込み板壁工法」で作られているためです"
         },
         "groundingChunkIndices": [
-          16
+          22
         ]
       },
       {
         "segment": {
-          "startIndex": 12179,
-          "endIndex": 12371,
-          "text": "これは、卵中に含まれる炭酸ガスの量が多いため、これが加熱によって急激に膨張し、卵殻膜をカラに押しつけるためむけにくくなるのです」"
+          "startIndex": 9147,
+          "endIndex": 9324,
+          "text": "山之村は7つの集落からなり、冬期は**最低気温がマイナス20℃**近くまで下がり、**積雪3メートル**を超えることもある豪雪地帯です"
         },
         "groundingChunkIndices": [
-          18
+          23,
+          24
         ]
       },
       {
         "segment": {
-          "startIndex": 12586,
-          "endIndex": 12772,
-          "text": "このため、ゆでた時に二酸化炭素が膨張し、卵白と卵殻の内側にある薄皮がくっついたまま固まって殻がむきにくくなることがあります」"
+          "startIndex": 9480,
+          "endIndex": 9630,
+          "text": "そのため山之村では、**厚さ3〜4センチを超える頑丈なスギやヒノキの無垢板**を組み上げた板倉が発達しました"
         },
         "groundingChunkIndices": [
-          19
+          22
         ]
       },
       {
         "segment": {
-          "startIndex": 13665,
-          "endIndex": 13842,
-          "text": "ゆで卵をツルンと綺麗に剥きたい時は、買ってきてすぐの卵ではなく、冷蔵庫で少し置いた卵を使うのがプロの知恵なんですよ！」"
+          "startIndex": 9901,
+          "endIndex": 10033,
+          "text": "梅雨などの湿気が多い季節には板が湿気を吸って膨らみ、隙間をピタリと塞いで外気を遮断します"
         },
         "groundingChunkIndices": [
-          16,
-          18
+          22
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10036,
+          "endIndex": 10204,
+          "text": "逆に乾燥する冬には木が収縮して隙間ができ、風を通して内部を乾燥させる「天然の自動エアコン」として機能していました"
+        },
+        "groundingChunkIndices": [
+          22
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10435,
+          "endIndex": 10548,
+          "text": "飛騨民俗村 飛驒の里 公式解説『昔の生業と生活：板倉（旧神岡町火笠より移築）』"
+        },
+        "groundingChunkIndices": [
+          22
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10553,
+          "endIndex": 10640,
+          "text": "飛騨市公式情報・地域振興資料『山之村地区の歴史と伝統民家』"
+        },
+        "groundingChunkIndices": [
+          25,
+          26
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10645,
+          "endIndex": 10741,
+          "text": "朝日新聞社・森林文化協会『にほんの里100選（飛騨市神岡町山之村）』"
+        },
+        "groundingChunkIndices": [
+          23,
+          24
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10823,
+          "endIndex": 10901,
+          "text": "神岡町が誇るノーベル賞の舞台「スーパーカミオカンデ」"
+        },
+        "groundingChunkIndices": [
+          27
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10904,
+          "endIndex": 11172,
+          "text": "今では「ニュートリノ」を観測する施設として世界中にその名を知られていますが、実は1983年に初代「カミオカンデ」が建設された当初は、ニュートリノを観測するための装置ではありませんでした"
+        },
+        "groundingChunkIndices": [
+          8,
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11601,
+          "endIndex": 11657,
+          "text": "**② 陽子崩壊実験（Nucleon Decay Experiment）**"
+        },
+        "groundingChunkIndices": [
+          8,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11691,
+          "endIndex": 11945,
+          "text": "カミオカンデは、神岡（**KAMIOKA**）と、物質の根源である陽子が寿命を迎えて壊れるかを確かめる「核子崩壊実験（**N**ucleon **D**ecay **E**xperiment）」の頭文字を組み合わせて名付けられました"
+        },
+        "groundingChunkIndices": [
+          8,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11949,
+          "endIndex": 12215,
+          "text": "建設から4年後の1987年、たまたま大マゼラン星雲で起きた超新星爆発からの「ニュートリノ」を世界で初めて捉えたことで歴史的大発見となり、小柴昌俊さんのノーベル物理学賞へとつながりました"
+        },
+        "groundingChunkIndices": [
+          8,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 12218,
+          "endIndex": 12443,
+          "text": "その後、2代目のスーパーカミオカンデでは、本来の陽子崩壊に加えて「ニュートリノ検出実験（**N**eutrino **D**etection **E**xperiment）」の意味も重ねて受け継がれています"
+        },
+        "groundingChunkIndices": [
+          1
         ]
       }
     ],
     "webSearchQueries": [
-      "大根おろし 辛さ 先端 葉 ミロシナーゼ 農林水産省",
-      "神岡とんちゃん 牛ホルモン 由来",
-      "飛騨 赤かぶ漬け 乳酸菌 アントシアニン 赤くなる 農林水産省",
-      "ゆで卵 殻 剥きにくい 新鮮 理由 日本養鶏協会"
+      "レールマウンテンバイク ガッタンゴー 誕生 きっかけ 廃線 飛騨神岡",
+      "スーパーカミオカンデ なぜ神岡 鉱山 飛騨片麻岩 地盤",
+      "神岡軌道 猪谷 神岡 軽便鉄道 歴史 三井金属",
+      "山之村 板倉 建築 飛騨市 神岡町 特徴 仕組み"
     ]
   }
 }
