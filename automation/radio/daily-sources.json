@@ -1,229 +1,229 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "食べ物・台所の雑学",
-  "characters": 2143,
-  "estimated_minutes": 6.5,
+  "theme": "地元の歴史・まちの発見",
+  "characters": 2225,
+  "estimated_minutes": 6.7,
   "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "和泉そうめんは夏に仕込み、夕方に三河湾の湿った風で麺を戻しますが、この工程を何と呼ぶでしょうか。1番、半生もどし。2番、麺の二度寝。3番、潮風スチーム。",
-    "answer": "正解は1番の半生もどしでした！強い日差しで乾かした麺を、夕方の風でしっとり戻すんだに。二度寝させたら、いつまでも茹で上がらんわ！",
+    "question": "安城・和泉町生まれの偉人、石川丈山！33歳の大坂夏の陣で武士を引退するハメになった行動とは？1番、家康に内緒で抜け駆け突撃。2番、戦の最中に煎茶カフェを開店。3番、敵と囲碁を始めて遅刻。",
+    "answer": "正解は1番の抜け駆け突撃でした！家康公が禁止しとった一番乗りをして敵を倒したのに、軍令違反で大目玉！でもこの大失敗があったから、のちの名作庭家が誕生したんだに！",
     "source_ids": [
-      1
+      1,
+      2
     ],
     "source_urls": [
-      "https://anjo-izumi.life/somen/"
+      "https://anjo-izumi.life/jyozan/",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF_8BeydvfOiHKLLwgOfp1jaFTmG1tkiu8fpfoyoALVIf2wz9-P3F8QdgG7yN3iwdSNDdulnOCC55Az5iAVQy5Jeaxr4WDdFRBEZjZ_dEE"
     ]
   },
   "izumi": {
-    "text": "さあ、やってきました「みおんの和泉ディープ」！今日は和泉が誇る伝統の味、和泉手延べそうめんの話だに。約250年の歴史があって、天明の大飢饉をきっかけに米が育ちにくいこの地で広まったんだけど、一番の衝撃はその長さ！なんと2本の竹の棒を使って手作業で、3メートル60センチほどまでビヨーンと伸ばしちゃうじゃんね。間杉手延製麺所さんでは3メートル以上のまま商品にしとって「日本一長い手延べそうめん」と言われとるんだけど…えっ、ちょっと待って？3メートル60センチって台所でどうするの？天井よりずっと高いし、鍋に入れたら麺の先が換気扇を突き抜けてまうわ！今なら「そうめん茹でたら天井に刺さった」って絶対SNSでバズるやつだら！もちろん茹でるときは切るんだけど、この長さを一本も切らさずに伸ばしきる職人さんの技、すごすぎない？たつみ麺店さんや和泉麺店さん、みや子製麺さんなど製麺所が町内にいくつもあるのも納得だに。極限まで引き伸ばすからこそ、抜群のコシとなめらかな喉ごしが生まれるんだよね。台所の鍋には収まりきらんスケールの長さ、和泉の人の情熱が生んだ世界に誇る宝物だに！みんなも誇らしく食べてりん！",
+    "text": "大坂夏の陣で一番乗りをやらかして武士を辞めた和泉生まれの石川丈山先生だけど、その後の人生の切り替えが潔すぎるじゃんね！母への孝行で広島で13年過ごしたあと、京都へ戻って59歳で京都の一乗寺に山荘、凹凸窠を完成させたんだわ。これが今の詩仙堂だに！今の感覚だと、定年前後に大自然の中で理想の隠居ハウスを建てて完全リタイアしたようなもんだよね。羨ましすぎる！そこでおよそ30年間、漢詩や書、庭づくり、そして煎茶に没頭したんだって。江戸時代の文献『煎茶綺言』には、なんと「煎茶の祖」の一人として丈山先生の名前が挙げられとるんだよ。抹茶じゃなくて、急須で淹れる煎茶を優雅に楽しむ元祖インフルエンサーだったわけ！中国の詩人三十六詩仙を選んで、狩野探幽に絵を描かせて隷書で詩を書き添えたり、庭園設計の名手としても知られたり、趣味をとことん極めとるのがかっこいいじゃん？結局、詩仙堂で90歳まで生きて亡くなったんだけど、江戸時代で90歳ってとんでもない長寿だよね！戦場で血気盛んに暴れとった若者が、後半生はお庭とお茶を愛してのんびり長生き。このお茶の達人が和泉出身だなんて、地元のお茶を飲むたびにちょっと誇らしくなっちゃうね！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://anjo-izumi.life/somen/"
+      "https://anjo-izumi.life/jyozan/"
     ],
     "angle": {
-      "id": "somen-length",
-      "hook": "3メートル60センチという長さのインパクト。家の台所でどうするの問題"
+      "id": "jozan-sencha",
+      "hook": "煎茶の祖のひとり。90歳まで生きた、のんびり庭とお茶の後半生"
     }
   },
   "local": {
-    "text": "今日12月29日から、安城市で「アリーナ・シーホース三河・アリーザ愛知PR企画展」がスタートするじゃんね！来年1月31日まで開催されとるよ。年末年始のお出かけついでに立ち寄ってみるのも楽しそうだら！気になる人はぜひチェックしてみてりん！",
+    "text": "1月10日の日曜日に、令和9年安城市消防出初式が開催されるよ。年明け早々、地域の安全を守る消防団のみなさんの凛々しい姿が見られる機会だね。今年一年の無火災を祈りつつ、新年の引き締まった空気を感じに行ってみりん！",
     "source_ids": [
-      26
+      28
     ],
     "source_urls": [
-      "https://www.city.anjo.aichi.jp/event/ari-natenn2026.html"
+      "https://www.city.anjo.aichi.jp/event/270110dezomeshiki.html"
     ]
   },
   "segments": [
     {
-      "topic": "「白だし」は愛知生まれ！誕生のきっかけは料亭の時短だった！？",
-      "text": "台所といえば、うどんや煮物に一本あると味がバシッと決まる「白だし」、みんな使っとる？実はあの万能調味料、お隣の碧南市にある白醤油の蔵元「七福醸造」が日本で初めて開発したんだに！しかも誕生のきっかけが、意外な時短のお悩みだったの。昭和50年代、営業の方が全国の厨房を回っていたら、料亭の板前さんから切実な相談を受けたんだって。「宴会で何百食も茶碗蒸しを作るとき、熱いだしを冷ます時間がどうしても間に合わん！」って。…えっ、冷ます時間？って思うじゃんね。でも茶碗蒸しって、熱いだしを卵に注ぐと、混ぜる前に勝手に固まっちゃうの！だから冷ますのが必須なんだけど、大忙しの厨房では大ピンチだったわけ。そこで「最初から本格だしが入った白醤油があれば助かる！」と開発がスタート。日本の醤油生産量の中でわずか1パーセント未満という超希少な白醤油に、本枯節や昆布、椎茸を贅沢に合わせて3年半もかけて完成させたんだって！こうして1978年に発売された「料亭白だし」はプロを救い、今や全国の家庭の味になったじゃん。七福醸造さんは碧南の本社のほか、安城市東端町にも事業本部があるんだよ。今夜茶碗蒸しを食べるときは、「これ碧南生まれの時短の結晶なんだよ」って家族に自慢してみてりん！",
+      "topic": "愛知県唯一の天然湖「油ヶ淵」は徳川家康の土木工事で生まれた！？",
+      "text": "お茶でまったりしたところで、水辺のミステリーにいってみりん！安城と碧南の境にある「油ヶ淵」。愛知に3300以上ある池や湖の中で、唯一の「天然湖」に指定されとるんだよね。でもこれ、聞いて驚かんといて？実は約400年前まで、湖じゃなくて海だったんだわ！北浦っていう三河湾の入り江で、魚どころか海の潮風が吹いとった場所なんだって。えっ、ちょっと待って、じゃあなんで湖になったのん？って思うじゃん。なんと黒幕は、あの徳川家康公！慶長10年の1605年、暴れ川だった矢作川の洪水を防ぐために、家康が川筋を油ヶ淵のほうへ付け替える巨大な工事を命じたんだわ。すると、新しくできた川からドバドバと大量の土砂が海へ流れ込んで、わずか10年ほどで出口に砂の堤防が完成！海の入り江がパカーンと塞がれて、取り残されて湖になっちゃったんだって！人間が川を曲げたせいで海が湖になったのに、指定は「天然湖」って、なんだかクスッとしちゃうよね。しかも面白いのが「油ヶ淵」っていう名前。湖になる前の海だった頃、息子の無事を祈るお母さんが油を買い求めて岬を照らしたっていう竜神の伝説からついたもんで、湖ができる前から名前があった珍しい湖なんだに！今度近くを通ったら、ここ家康のせいで湖になった海だらけ、って誰かにドヤ顔で話してみてりん！",
       "source_ids": [
-        3,
-        4,
-        6
+        9,
+        10,
+        11
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLSVIvSXjnwaOblQWrBueuEbKw-IG4lankgfpoVpevSXUuP7M83yZWG-nXewX0U7eVSthKX8zPxmnTruQSpSN2txg24aLv-LxpdqT_Oe6mEu9qSh37pD6In2hg9qFyG5V7pNhTBu4oPg==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu5Pe2iToyvKBNjrX_NUw4WdWxu7hAFwCOepXySMk976bZF4pVkvYNHs01NA8w1DLYP49BvQjVn1YW03qySMMBA-SYMOzhA5wKAdEqjMdiE6wEr-Aa7stxpiIDf-Ljuz-3Sw==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmLI2dfNtE-MEet3qaOBoryxYTi2i3vZb5vdoruhWwFzg8MedJThx6FXqdZK0f4XXOB75P48vPSbVn89-HnAH23kRzHuVrvdEl_qW5qtir8O30zA=="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8hmz_j9na_eRbRx3ic3xCRbDWP1L1d0cAem_9ceD44gDDgaH68rsle_IGR_d6UqQKUdV8WReOs3b8MIWshZDSi1kwjs5djI5Xrc_bpP4fTdI6d-X-aOABh5TxQPZ1-7xBqLZLnyEj_M8RZY05JOF7gsh6zaUp1HipoKvU5F_1CHf5Zcu1s5xqPFYr34k-_uu7r_ZkyEti",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8pPR6q-XPtRqugCfXQ5Bt6KFJW7zTjVd9fUXEUMQCSGfnUL_oCr3MputjzjoSPCIR5lXUEPbUsAMBnYL4JGrnyJd7_iJ2-Zig9FSYA3Yr4PMtEPDwGk3dLWJKsrxm",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEb9w-44FT6iMs9zL29G-uJJZfwtlVhjbi_xv1iTwnRakphJpDd2tuLJ2lEUh23vbIwm85rSyLzjk49QydX4mEq4uPl5vjZ-x9-Oi44xnW8mxvIUr5JrigzUuujQpRoPatnoYgZYyiwMpOk2XV7hdgg7jBsI6cUGiLRqKx0yQ=="
       ]
     },
     {
-      "topic": "味噌汁を沸騰させるなは嘘！？愛知の「豆味噌」が煮込むほど旨くなる科学",
-      "text": "白だしの透き通る色の話が出たついでに、今度はガラッと色を変えて、あの真っ黒いお味噌の話だに！料理番組とかで「味噌汁は絶対に沸騰させちゃダメ！煮えばなで火を止めなさい！」って耳タコになるくらい聞くじゃんね。うっかり煮立てて怒られた経験、誰でもあるはず！…でもね、愛知の「豆味噌」を使っとるなら、その怒られ損かもしれないよ？沸騰NGなのは全国の8割を占める米味噌の話で、米味噌の甘い香りは熱に弱く、98度で30分煮ると香り成分が約62パーセントも消えちゃうの。ところが愛知の豆味噌は大豆と塩だけで長期熟成させるもんで、熱にめちゃくちゃ強い！むしろグツグツ煮込むほど香ばしさが立ち上ってコク深くなるっていう、無敵のタフさを持っとるんだに！煮込みに強いからこそ、味噌煮込みうどんやどて煮みたいに土鍋でちんちんに煮詰める名物料理が生まれたわけ。しかも肉や魚の臭みを抑える力まであるんだから、まさに台所のスーパーヒーローじゃん！元々は三河武士たちが戦場でグツグツ煮て食べても味が落ちない最強の兵糧だったんだって。もし料理本を見て沸騰をビビっとる人がいたら、「三河の豆味噌は煮込んでなんぼだに！」って教えてあげりん！",
+      "topic": "『ごんぎつね』の新美南吉！作家としての黄金期は安城の学校の先生時代だった",
+      "text": "歴史といえばもう一人、教科書でおなじみの文豪の意外な姿を紹介するね！切ないキツネの物語『ごんぎつね』を書いた新美南吉先生。知多の半田生まれとして超有名だけど、実は人生で一番充実しとった「黄金期」は、ここ安城で過ごした教員時代だったって知っとった？24歳から亡くなる直前の29歳までの約5年間、安城高等女学校、今の安城高校で英語や国語、農業を教える現役バリバリの先生をやっとったんだわ！安城市新田町にあった大見家の下宿で暮らして、かの名作『おぢいさんのランプ』や『牛をつないだ椿の木』を生み出したんだって。南吉って病弱で孤独なイメージを持たれがちだけど、安城時代は全然違ったらしいよ！担任をした女学校の生徒たちからめちゃくちゃ慕われて、文通したり学校の花壇の草花を一緒に眺めたりして、キラキラのアオハルを大満喫しとったんだに！生徒から愛される大人気イケメン先生として安定したお給料をもらいながら、仲間と文学に熱中した最高の5年間。あの温かくて優しい物語の数々は、安城の生徒たちとのほのぼのした日常があったからこそ生まれたんだね。切ないだけの作家じゃなくて、安城で生徒に囲まれてニッコニコだった南吉先生を想像すると、急に親近感が湧いてこん？",
       "source_ids": [
-        8,
-        10
+        18,
+        20,
+        22,
+        23
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDO6LVMC2fImynQNz99nPwd2poCUaxp54UNou9O5A2U9DC6e2-HjYpA-4JjUCm3PYESBHOoG9tHUBgHwhAa_LD5MIYM5QYwtmr1mBZQXZkH6GL8M3Dt0qHupc49oHFzOA=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-s7bIIyz_BBvsUuxqmH1hRBslPL4VXcBIypgHfs41T1zfa5QiuNTpxiBREwZh0f__soq8pia5xcA3bs-JYDhAUGKTzBoXG4tcFJUV0D0kl80kDDi1nz-aNHygfkOKWkAKeQ=="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEh8hH-T6viMtZedXkyQx6UBykwCx7OcKGjDImw9pL5Bw8_onmB0zZ62zutFFu4Di8wF14K-XzHhGYfXcyif1jXXVbHYCjU--tWR3y_QuUsbRh5NxnUMQlQTPbJgIjkvzJ7mlpZz5XzOvzDnPILCWMnmBhpamnSYss=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECvrK6Y-QhVv1PwPRAt-YMUA1ZZaE5i1WzwCN6UOsrm4aN6UBfxRUW063GXdbXZGUCTmHe5-abExpHFXcLlHYHxqzpwOz4RlztbJY62mPAnmn_LPFtbZges0Doy8q6EQK_Zt8At4Ws0JLMtKu3",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH80FazFHUIi5XqQBlLwD3nQwQpyRdE3AOmJhArkn1X_y-RFutGBywTNC5tc6TIre3ZAxTWtVtL0Lr46F69NemlAG1UcBD0Zt57w4HXU1ayB2uJ4ca-fslkDtA8HQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDZRMUKW6MdpTijqR8y929qrlDsEEmGUz09AORSduqarvMUA8kuL1SZhM1mkWwgDoWipbHni4Yue-HR5efz-rkYZkm47B9RN5WkSexoIVzKhfVWDNmKgM3J2xjYtlVwb3A0ZyjLddOVnVinxIiSPcFQgFSGZRJB6w_Xx9nIg=="
       ]
     }
   ],
-  "research": "愛知県安城市和泉町の地域ラジオ番組向けに、台所や食卓ですぐに話題にできる「食べ物・台所の雑学」に関する調査メモを作成しました。地元・西三河や愛知の食文化にまつわる話題も取り入れています。\n\n---\n\n# 食べ物・台所の雑学 調査メモ（4選）\n\n---\n\n### 1. 「白だし」は愛知生まれ！誕生のきっかけは料亭の“あの料理”の時短だった？\n\n* **理由：**\n  全国のスーパーに並ぶ万能調味料「白だし」は、愛知県碧南市の白醤油蔵「七福醸造」が日本で初めて開発・商品化しました。誕生のきっかけは、料亭の板前さんから「宴会で何百食もの『茶碗蒸し』を作るとき、熱い一番だしを引いてから冷ます手間と時間がどうしても間に合わない。白醤油にあらかじめ本格的なダシを合わせた調味料を作ってほしい」と相談を受けたことでした。\n* **具体的な数字や比較：**\n  日本の醤油の全生産量のうち、小麦を約9割使用する琥珀色の「白醤油」のシェアはわずか「1％未満」です。希少な白醤油をベースに、鹿児島県産の本枯節や北海道産昆布、大分県産どんこ椎茸などを贅沢にブレンドし、開発に「3年半」の月日を費やして1978（昭和53）年に日本初の「料亭白だし」が発売されました。\n* **意外な点：**\n  今や家庭のうどんや煮物、卵焼きなどに欠かせない調味料ですが、もともとは一般家庭向けではなく「料亭の料理人の仕込み時間を劇的に短縮するためのプロ用アイテム」として生まれた点です。七福醸造は碧南市に本社工場を置くほか、安城市東端町にも事業本部を構えています。\n* **歴史の裏話：**\n  昭和50年代、七福醸造の当時の営業担当（現会長）が全国の厨房を飛び回る中で板前さんの切実な悩みを拾い上げました。茶碗蒸しは卵が固まるのを防ぐため熱いだしを冷ましてから混ぜる必要があり、繁忙期の厨房ではだしの冷却が最大のボトルネックになっていたという現場発祥のイノベーションでした。\n* **主な出典：**\n  * 七福醸造株式会社 公式サイト「会社概要・沿革」\n  * 七福醸造 公式オンラインショップ「白だし誕生秘話」\n  * 本場の本物（食品産業センター）「三河碧南の白だし」\n\n---\n\n### 2. 味噌汁は煮立てるとダメなのに、なぜ愛知の「豆味噌」は煮込むほど旨くなるのか？\n\n* **理由：**\n  一般的な味噌汁の基本である「煮えばな（沸騰直前で火を止める）」は、全国の約8割を占める「米味噌」の科学です。米味噌の香りは酵母由来のアルコールやエステル類など熱で蒸発しやすい揮発性成分が主体のため、沸騰させると香りが外へ逃げてしまいます。一方、愛知の「豆味噌（八丁味噌など）」は大豆と塩のみで長期熟成させるため、加熱しても風味が損なわれません。さらに加熱によって特有の香ばしい香気成分が立ち上り、濃厚なコクとうま味成分がより引き出されます。\n* **具体的な数字や比較：**\n  米味噌の味噌汁を98℃で30分間加熱すると、味噌特有の甘い香り成分（HEMF）が「約62％」も減少してしまいます。これに対し、愛知県食品工業技術センターの研究報告などによると、豆味噌は加熱しても香りが崩れにくく、煮込むことで肉や魚の臭み成分を吸着・抑制する調理特性にも優れていることが数値化されています。\n* **意外な点：**\n  料理本などに書かれている「味噌汁は絶対に沸騰させてはいけない」という全国標準の鉄則は、豆味噌には当てはまりません。むしろ豆味噌はグツグツ煮込むことで真価を発揮するため、郷土料理の「味噌煮込みうどん」や「どて煮」のように土鍋で強火で煮詰める調理法が発達しました。\n* **歴史の裏話：**\n  三河武士や戦国武将たちの兵糧として重宝された豆味噌は、高温多湿な夏でも傷みにくく、野戦の陣中で雑炊や煮込みにしても味が落ちない頑丈な保存食として重宝されていました。三河の風土と長期熟成が、熱に負けない独自の調味料を生み出しました。\n* **主な出典：**\n  * 愛知県食品工業技術センター報「豆味噌の調理特性の解明」\n  * 合資会社八丁味噌（カクキュー）「味噌の豆知識」\n  * 日本調理科学会誌「豆味噌の加熱香気がこくに与える影響」（井上ら）\n\n---\n\n### 3. レンコンの穴はなぜ規則正しく空いている？（実は「根っこ」じゃない！）\n\n* **理由：**\n  冬の煮物やおせち料理に欠かせないレンコンに穴が空いているのは、植物としての「呼吸パイプ」だからです。レンコンが育つ水底の泥の中には酸素がほとんど含まれていません。そこで、水面の上に出ている葉の気孔から取り込んだ空気を、地下深くまで送り届ける通気口として穴が空いています。\n* **具体的な数字や比較：**\n  レンコンの断面を見ると、中央に「1個」、その周りに「8〜9個」の穴が綺麗に円を描くように並び、合計で9〜10個前後の穴が規則的に開いています。この穴は地下茎の節を越えてずっとトンネルのように続いており、呼吸で発生した二酸化炭素を水上へ排気する煙突の役割も兼ねています。\n* **意外な点：**\n  「蓮の根（レンコン）」という漢字を書きますが、私たちが食べている部分は植物学上「根」ではなく「地下茎（太くなった茎）」です。また、お祝い事で好まれる「先が見通せる」という縁起は人間の後付けで、植物にとっては「泥の中で窒息死しないための命綱（シュノーケル）」でした。\n* **歴史の裏話：**\n  愛知県西部（尾張温泉周辺や愛西市など）は木曽川下流の湿地帯を活かした全国屈指のレンコン産地です。かつては深泥に胸まで浸かりながら手作業や鍬で掘り起こす過酷な重労働でしたが、水圧で泥を吹き飛ばす収穫ホースが導入されたことで大きく作業性が向上しました。\n* **主な出典：**\n  * カゴメ株式会社 野菜の豆知識「［れんこんの穴の秘密］開いてる理由は？」\n  * 国立国会図書館 レファレンス協同データベース「レンコンにはどうして穴があいているのか」\n  * アマノフーズ公式「れんこんの穴は何個？なぜ空いてるの？れんこんの秘密」\n\n---\n\n### 4. ゆで卵の殻がボロボロになる科学（実は「新鮮すぎる卵」が原因だった！）\n\n* **理由：**\n  ゆで卵を作った際、白身が殻の薄皮にくっついてボロボロに崩れてしまう最大の原因は、卵が「新鮮すぎる」ことにあります。産みたてに近い新鮮な卵の卵白には、親鶏の体内由来の「炭酸ガス（二酸化炭素）」が大量に溶け込んでいます。これを熱湯で急激に温めるとガスが気化して内部から膨張し、白身を卵殻の内側にある薄皮（卵殻膜）へと強く押し付けたまま固まってしまうためです。\n* **具体的な数字や比較：**\n  卵の殻には「気孔（きこう）」と呼ばれる微細な穴が「約1万個」空いています。産卵直後の卵白の水素イオン濃度（pH）は7.6前後のほぼ中性ですが、日数が経つと気孔から炭酸ガスが自然に抜け、pHが9前後（アルカリ性）に上がります。pHが高くなると卵白のタンパク質構造が変化して薄皮から離れやすくなるため、ツルンと剥けるようになります。\n* **意外な点：**\n  多くの料理では「新鮮＝正義」とされますが、ゆで卵に限っては「買ってすぐの超新鮮な卵」は最も適していません。冷蔵庫や常温で数日から1週間ほど置き、少し炭酸ガスが抜けた卵のほうが、白身もなめらかで綺麗に殻が剥けます。\n* **歴史の裏話：**\n  江戸時代中期のベストセラー料理書『料理物語』や、卵料理だけを103品集めた『万宝料理秘密箱（卵百珍）』の頃からゆで卵は作られていましたが、昔の料理人も科学的理由は知らずとも「産みたてより少し置いた卵のほうが剥きやすい」ことを経験則として伝えていました。\n* **主な出典：**\n  * 一般社団法人日本養鶏協会「ゆで卵の殻むきに失敗する理由」\n  * 株式会社八千代ポートリー「たまごの素朴な疑問」\n  * 東都生活協同組合「ゆでたまごの殻がむきにくい」\n\n---\n\n## 3択リスナークイズ案（1件目の「白だし」より）\n\n**【問題】**\n今やどこのご家庭の台所にもある万能調味料「白だし」。実は、お隣の碧南市にある蔵元（七福醸造）が日本で初めて開発しました。\nでは、この白だしが誕生したきっかけとなった、板前さんからの「ある相談」とは何だったでしょうか？\n\n* **①** 「茶碗蒸し」を作るときに、だしを冷ます時間が足りなくて困る\n* **②** 「そうめん」のつゆの色が濃すぎて、自慢の白い麺が染まってしまう\n* **③** 「おでん」の大根に、だしの味が中まで早く染み込まない\n\n**【正解】**\n**① 「茶碗蒸し」を作るときに、だしを冷ます時間が足りなくて困る**\n\n**【解説トーク用メモ】**\n茶碗蒸しは卵を使うため、熱いだしを混ぜると卵が固まってしまいます。宴会などで何百食も作るとき、だしを取って「冷ます」時間が間に合わないという板前さんの相談から、「最初から本格的なだしが入った白醤油があれば助かる！」と開発されました。プロの時短の知恵が、今や全国の家庭の味になっているという身近な西三河の誇れる雑学です。",
+  "research": "愛知県安城市和泉町の地域ラジオ向けに、「地元の歴史・まちの発見」をテーマにした調査メモを作成しました。年末の団らんで家族に話したくなるような身近な驚きと歴史の裏話を、信頼性の高い公的資料や学術・地域資料をもとにまとめています。\n\n---\n\n# ラジオ放送用調査メモ：地元の歴史・まちの発見編\n\n---\n\n### 【トピック1】京都の名刹「詩仙堂」を開いた文化人・石川丈山は、実は和泉町出身の「暴れん坊武士」だった！？\n\n* **理由（なぜそう言えるのか）：**  \n  京都・一乗寺にある名刹「詩仙堂（しせんどう）」を建て、漢詩人・作庭家・日本の煎茶の開祖として歴史の教科書にも登場する石川丈山（いしかわ じょうざん）。実は天正11年（1583年）、まさにここ**三河国碧海郡泉郷（現在の安城市和泉町）**の武士の家に生まれました。和泉町にある本格日本庭園「丈山苑」は、彼の生誕の地（和泉城跡・丈山邸跡）に詩仙堂などを模して平成8年（1996年）に開苑されたものです。\n* **具体的な数字や比較：**  \n  16歳で徳川家康の近習（側近）として出仕。33歳の時に起きた慶長20年（1615年）の大坂夏の陣まで、17年間にわたり数々の合戦で功績を挙げたれっきとした戦国武士でした。文人に転身した後は90歳という当時としては驚異的な長寿を全うしています。\n* **意外な点：**  \n  京都で風雅を愛し、悠々自適に暮らした穏やかな文人というイメージとは正反対に、若い頃は手柄を急ぐあまり**家康の軍令を破って抜け駆け（一番乗り）をして大激怒された、血気盛んな熱血漢**でした。\n* **歴史の裏話：**  \n  大坂夏の陣の際、家康は混乱を防ぐために武士たちに「先陣争い（一番乗り）」を固く禁じていました。しかし血気にはやる丈山は命令を無視して敵陣へ一番乗りを果たしてしまいます。手柄になるどころか軍令違反で処罰・蟄居を命じられ、これを契機に「武士の限界」を感じた丈山は刀を捨て、学問・儒学の道へと舵を切ることになりました。家康へのフライングがなければ、詩仙堂も和泉町の丈山苑も生まれていなかったかもしれません。\n* **根拠・出典：**  \n  安城市公式ウェブサイト「公共施設案内 丈山苑」、丈山苑公式サイト「丈山苑について」、安城市観光協会「家康ゆかりの地 丈山苑（石川丈山邸址）」。\n\n---\n\n### 【トピック2】愛知県唯一の天然湖「油ヶ淵」は、徳川家康の工事がきっかけで生まれた！？\n\n* **理由（なぜそう言えるのか）：**  \n  安城市と碧南市の境に広がる「油ヶ淵（あぶらがふち）」は、愛知県内に3,300以上あるため池・湖沼の中で**「県内唯一の天然湖沼」**に指定されています。しかしその成り立ちを辿ると、自然現象だけでなく、江戸時代初期に行われた徳川家康による大規模な河川改修が決定打となって生まれた湖でした。\n* **具体的な数字や比較：**  \n  周囲約6.3km、面積0.64平方キロメートル、平均水深約3mの汽水湖です。約400年前までこの場所は湖ではなく、「北浦」と呼ばれる三河湾の海の入り江でした。\n* **意外な点：**  \n  「天然」湖沼と呼ばれているものの、海だった入り江が湖へと姿を変えたのは**慶長10年（1605年）に家康が命じた矢作川の付け替え工事（矢作新川の開削）**によるものでした。\n* **歴史の裏話：**  \n  当時、氾濫を繰り返していた矢作川（現在の矢作古川流域）の水害を減らすため、家康は台地を掘削して川筋を油ヶ淵方面へ付け替えさせました。すると勾配の急な新川から大量の土砂が海へ流出し、わずか10年ほどで砂州が発達して入り江の出口が塞がれ、海から切り離されて現在の「湖」が誕生しました。なお、「油ヶ淵」という名前は、湖になる前の海だった時代に起きた竜神の民話（母が息子の無事を祈って油を買い求め岬を照らした伝説）に由来するため、「湖ができる前から名前がついていた珍しい湖」でもあります。\n* **根拠・出典：**  \n  国土交通省 中部地方整備局「矢作川の歴史」、愛知県・碧南市地域地質資料「身近な地質スポット 愛知県安城市〜碧南市／油ヶ淵」、愛知県河川課資料。\n\n---\n\n### 【トピック3】食卓でおなじみの「チンゲンサイ」、実は安城市が愛知県内ナンバーワンの産地！\n\n* **理由（なぜそう言えるのか）：**  \n  中華料理や炒め物でおなじみの中国野菜「チンゲンサイ」。愛知県は全国第3位の収穫量を誇る大産地ですが、その県内における圧倒的トップの主産地が安城市（JAあいち中央管内）です。\n* **具体的な数字や比較：**  \n  JAあいち中央チンゲン菜生産部会では、約6.6ヘクタールのハウス施設（年間延べ作付面積約55〜56ヘクタール）を駆使し、わずか10人前後の生産者で年間約1,200トン〜1,400トンを出荷しています。一般的には年2〜3作のところ、温度管理と育苗技術により**「年間8〜9回」も回転させる周年栽培体系**を確立しています。\n* **意外な点：**  \n  チンゲンサイが日本に入ってきたのは昭和47年（1972年）の日中国交正常化以降と、野菜としての歴史は非常に浅いものです。安城で本格的に部会ができたのも平成に入ってから（平成3年に出荷サークル発足、平成8年に部会化）で、わずか30年ほどの間に県内トップへ登り詰めました。\n* **歴史の裏話：**  \n  かつて「日本デンマーク」として多角形農業を発展させた安城の農家は、新しい作物の栽培技術を確立するパイオニア精神に長けていました。真夏のハウス内の過酷な暑さを克服する遮光技術や、ハウスの一角で苗を集中的に育てる省力化技術を農家同士が協力して開発したことで、冬の寒さにも夏の猛暑にも負けず、一年中いつでも新鮮なチンゲンサイを届ける近代的な大産地が完成しました。\n* **根拠・出典：**  \n  安城市農務課「安城の農業（農畜産物）」、農畜産業振興機構（alic）野菜情報「愛知県 JAあいち中央 ハウス栽培でちんげんさいの周年安定供給を実現！」、JAあいち中央「チンゲン菜生産部会 ニュースリリース」。\n\n---\n\n### 【トピック4】『ごんぎつね』の新美南吉、作家として最も充実した「黄金期」は安城の教員時代だった！\n\n* **理由（なぜそう言えるのか）：**  \n  教科書でおなじみの童話作家・新美南吉。知多半田の出身として知られますが、24歳から亡くなる直前の29歳までの約5年間（昭和13年4月〜昭和18年2月）、**安城高等女学校（現・愛知県立安城高等学校）で英語や国語、農業を教える現役の先生**として安城で暮らしていました。\n* **具体的な数字や比較：**  \n  南吉は昭和14年（1939年）4月から約3年半、安城市新田町の大見家で下宿生活（門長屋の8畳間）を送りました。半田時代に書かれた代表作『ごんぎつね』（雑誌赤い鳥に投稿）以外の、生前に出版された初の単行本『良寛物語 手毬と鉢の子』や、傑作とされる『おぢいさんのランプ』『牛をつないだ椿の木』『花のき村と盗人たち』の多くは、この安城の下宿で執筆・推敲されたものです。\n* **意外な点：**  \n  「孤独で不遇な生涯」と語られがちな南吉ですが、安城時代は女学校の生徒たちから慕われ、安定した給料を得て仲間と文芸活動に打ち込み、人生で最も幸福でキラキラと輝いていた「青春時代」でした。\n* **歴史の裏話：**  \n  南吉が担任を務めた安城高女の「19回生」の生徒たちとは特に強い絆で結ばれていました。病弱だった南吉を気づかう生徒たちと文通を交わしたり、学校の裏山や花壇の草花をともに眺めたりした穏やかな日常が、南吉の紡ぎ出す温かい童話の世界の大きな原動力になっていたと伝えられています。\n* **根拠・出典：**  \n  愛知県立安城高等学校「新美南吉と安城高校」、新美南吉記念館「教え子たちが語る新美南吉」、安城市観光協会「新美南吉のまち安城」、安城市公式ウェブサイト。\n\n---\n\n## 3択リスナークイズ（トピック1：石川丈山より）\n\n**【問題】**  \n安城市和泉町生まれの偉人で、京都に名刹「詩仙堂」を建てた文人・石川丈山。彼は若い頃、徳川家康に仕える武士でした。しかし、33歳の大坂夏の陣のとき、ある「とんでもない行動」をして家康を大激怒させ、武士を辞めるきっかけになりました。その行動とは次のうちどれでしょう？\n\n1. 陣中で優雅に煎茶を点てていて、出陣の時間に遅刻した\n2. 手柄を急ぐあまり、家康が固く禁止していた「一番乗り（抜け駆け）」をして突撃した\n3. 戦の最中に敵の武将と意気投合し、囲碁の対局を始めてしまった\n\n---\n\n**【正解】**  \n**2. 手柄を急ぐあまり、家康が固く禁止していた「一番乗り（抜け駆け）」をして突撃した**\n\n**【解説トーク用メモ】**  \n「詩仙堂で静かに詩を詠んでいたイメージの丈山先生ですが、若い頃は手柄を立てたくてたまらない熱血漢でした。大坂夏の陣で家康公から『絶対に抜け駆けするな』と命じられていたのに、我慢できずに敵陣へ一番乗り！ 帰ってきたら褒められるどころか軍令違反で大目玉を食らい、これがきっかけで武士を辞めて学問の道へ進むことになりました。この失敗があったからこそ、歴史に残る名庭園や和泉町の丈山苑が生まれたと思うと、人生何が幸いするか分かりませんね」",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%86%E3%81%A7%E5%8D%B5+%E6%AE%BB+%E5%89%A5%E3%81%8D%E3%81%AB%E3%81%8F%E3%81%84+%E9%AE%AE%E5%BA%A6+%E7%82%AD%E9%85%B8%E3%82%AC%E3%82%B9+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">ゆで卵 殻 剥きにくい 鮮度 炭酸ガス 理由</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E8%B1%86%E5%91%B3%E5%99%8C+%E7%85%AE%E8%BE%BC%E3%82%80%E3%81%BB%E3%81%A9+%E9%A2%A8%E5%91%B3+%E9%A6%99%E3%82%8A+%E9%A3%9B%E3%81%B0%E3%81%AA%E3%81%84+%E7%90%86%E7%94%B1+%E7%A7%91%E5%AD%A6+%E7%B1%B3%E5%91%B3%E5%99%8C&client=app-vertex-grounding&safesearch=active\">豆味噌 煮込むほど 風味 香り 飛ばない 理由 科学 米味噌</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%99%BD%E3%81%A0%E3%81%97+%E9%96%8B%E7%99%BA+%E7%A2%A7%E5%8D%97+%E4%B8%83%E7%A6%8F%E9%86%B8%E9%80%A0+%E6%AD%B4%E5%8F%B2+%E3%81%8D%E3%81%A3%E3%81%8B%E3%81%91&client=app-vertex-grounding&safesearch=active\">白だし 開発 碧南 七福醸造 歴史 きっかけ</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%83%AC%E3%83%B3%E3%82%B3%E3%83%B3+%E7%A9%B4+%E3%81%AA%E3%81%9C+%E7%90%86%E7%94%B1+%E6%A4%8D%E7%89%A9+%E5%91%BC%E5%90%B8+%E6%84%9B%E8%A5%BF&client=app-vertex-grounding&safesearch=active\">レンコン 穴 なぜ 理由 植物 呼吸 愛西</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%96%B0%E7%BE%8E%E5%8D%97%E5%90%89+%E5%AE%89%E5%9F%8E%E9%AB%98%E7%AD%89%E5%A5%B3%E5%AD%A6%E6%A0%A1+%E6%9C%9F%E9%96%93+%E4%BD%9C%E5%93%81&client=app-vertex-grounding&safesearch=active\">新美南吉 安城高等女学校 期間 作品</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%B2%B9%E3%83%B6%E6%B7%B5+%E6%84%9B%E7%9F%A5%E7%9C%8C%E5%94%AF%E4%B8%80%E3%81%AE%E5%A4%A9%E7%84%B6%E6%B9%96+%E6%88%90%E3%82%8A%E7%AB%8B%E3%81%A1+%E7%9F%A2%E4%BD%9C%E5%B7%9D&client=app-vertex-grounding&safesearch=active\">油ヶ淵 愛知県唯一の天然湖 成り立ち 矢作川</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%9F%B3%E5%B7%9D%E4%B8%88%E5%B1%B1+%E5%AE%89%E5%9F%8E%E5%B8%82+%E5%92%8C%E6%B3%89%E7%94%BA+%E4%B8%88%E5%B1%B1%E8%8B%91+%E7%94%B1%E6%9D%A5&client=app-vertex-grounding&safesearch=active\">石川丈山 安城市 和泉町 丈山苑 由来</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%83%81%E3%83%B3%E3%82%B2%E3%83%B3%E3%82%B5%E3%82%A4+%E5%AE%89%E5%9F%8E%E5%B8%82+%E7%94%9F%E7%94%A3+%E6%AD%B4%E5%8F%B2+%E6%84%9B%E7%9F%A5%E7%9C%8C&client=app-vertex-grounding&safesearch=active\">チンゲンサイ 安城市 生産 歴史 愛知県</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpZ-m__vWZDUxlYc6-oVrP_-xMtW0ahfNgmJDj1ZNbsVV3DCmxBO1FdS3W3NJB04qeF4kO0_0BRUHz1crFAq8q7fjV8rcD2h1gP45PoTT1ZLpJzi2xzCvCQg==",
-          "title": "nihonmono.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF_8BeydvfOiHKLLwgOfp1jaFTmG1tkiu8fpfoyoALVIf2wz9-P3F8QdgG7yN3iwdSNDdulnOCC55Az5iAVQy5Jeaxr4WDdFRBEZjZ_dEE",
+          "title": "jozanen.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLSVIvSXjnwaOblQWrBueuEbKw-IG4lankgfpoVpevSXUuP7M83yZWG-nXewX0U7eVSthKX8zPxmnTruQSpSN2txg24aLv-LxpdqT_Oe6mEu9qSh37pD6In2hg9qFyG5V7pNhTBu4oPg==",
-          "title": "honbamon.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYMCkof5FrTjaexPmdG-6iQMqnpLTE7Z9e37FgcRMqewSJQNOEv_Xcd0orMfXp432dlnFSx-zdnnyOE-dM34qkwx-K7yzu41zOFxY5lZFwZQJxJNtMPtKpKK1WeD87tvsdKxk--z74JILCwFnw2sxh4y3tRcV0Jvo=",
+          "title": "wikipedia.org"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu5Pe2iToyvKBNjrX_NUw4WdWxu7hAFwCOepXySMk976bZF4pVkvYNHs01NA8w1DLYP49BvQjVn1YW03qySMMBA-SYMOzhA5wKAdEqjMdiE6wEr-Aa7stxpiIDf-Ljuz-3Sw==",
-          "title": "ajitokokoro.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyrYX3ekzrowhTh_EXOzMPexOLLrjmTs2089k2c4549NZvmKhCiqHZnpblAsqv5TTAhLsKEadgx_EN18wr2NxElVsqwkkE8Kv_hOe5LsIActDiJhcuIaht",
+          "title": "kikakubito.net"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIM6aFDAiESapqyTucXVh598dZvKiv-50Af6TIpD5ADlsPHWh53YaSIwc3XxhM8Z4LHu6gV7AJ2uYQqUsh7CbiL8ZPZcKofgpkdhIrAUUJZCG4QFkKQB0_yffU6cADsWXca6xz-A8SwM9ejglRXXluRg==",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoPT7j9YsRo1nJVqvK25KXhAcu9b3kCUeZPLrRbUUheDgZSCyWARN1NXXUSTtTQugXX33YcNn31JLMkCVvL4Ox-Aiu0lg1xLoopeqiju5ms3peIayWStWWjMQTzL0Wm8xjSD1-8m7fiWT1ug==",
+          "title": "anjo-tanabata.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpqzK_X92T2-_6bfmLfW5XEUdv-Q6UNepU41cdZ8Vt6igVn121kGf2HP2pjUWHs_FTigTyJJC2uFWNLKa5SDxo-a-DJDUspswbJX_p2VU96rM1pCttoN4KW5rqqwoMNe7G11bIjP0z5QTBKlRNGgh0t4UUbugUFwAGkBdYG6w3Uw==",
+          "title": "city.anjo.aichi.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFYaUgGHwNzlLTp-WbMq0m7GB-XlE8igCU-BQunCJNLEa6dMRVxZsK7lJgc7zyVot51q1Rjc9pWuFtwkfhnRrvxbmU35931RmsygwP1eL38-E8Cby5S7m7q-g9Lf_7xt0vuYB30eFlRDTDhin_BX4=",
+          "title": "wikipedia.org"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUHDpK8V4vHCNsD7MumBjV306pJ28Yz4PCoFaypj4nip3gdMYcFKtJwaQZh_ehIynhJwM7AeyR1cZGdaufEHngETJ8KRCmiZwmw-ZrbeUfqq21LkGk0k9x4BA9dIQcE0fNuNBupyN3ebY3Ag==",
+          "title": "hatenablog.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8hmz_j9na_eRbRx3ic3xCRbDWP1L1d0cAem_9ceD44gDDgaH68rsle_IGR_d6UqQKUdV8WReOs3b8MIWshZDSi1kwjs5djI5Xrc_bpP4fTdI6d-X-aOABh5TxQPZ1-7xBqLZLnyEj_M8RZY05JOF7gsh6zaUp1HipoKvU5F_1CHf5Zcu1s5xqPFYr34k-_uu7r_ZkyEti",
+          "title": "mlit.go.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8pPR6q-XPtRqugCfXQ5Bt6KFJW7zTjVd9fUXEUMQCSGfnUL_oCr3MputjzjoSPCIR5lXUEPbUsAMBnYL4JGrnyJd7_iJ2-Zig9FSYA3Yr4PMtEPDwGk3dLWJKsrxm",
+          "title": "chubu-geo.org"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEb9w-44FT6iMs9zL29G-uJJZfwtlVhjbi_xv1iTwnRakphJpDd2tuLJ2lEUh23vbIwm85rSyLzjk49QydX4mEq4uPl5vjZ-x9-Oi44xnW8mxvIUr5JrigzUuujQpRoPatnoYgZYyiwMpOk2XV7hdgg7jBsI6cUGiLRqKx0yQ==",
+          "title": "lakes-japan.net"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9oIIv9FrR4ny8V4qSAqos-8uiuGPKfS7JWg-oCVb_mpgRsQlaNO4UzaQp09Q9NTlRAlYkDWSzDviUoQuAOrmpYEJGoKdkMZKKejLeI1vcZO2mcw8rGCDHPSEUEQ22j4B_-JzPq1a61Gxd3MuWnQCK2pybTXx_qoGA9sPM9g==",
+          "title": "kasugai-kyushoku.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmle-6_Eo16LESRJd09HsyEeT5iAORb9UxU4hT2IFKjxZaWXoBc7iif1h20OdPMFomPHCK6qPG4X7BQj5ZPvnBeh9SNqJvc_h7IlfAm52xvrhvwhAYIuXF4qyqP0_xY3legWSJtPPLNADhN3nw6YxXiV2nmilKB2XUFjdeORxN5im8NGtSZdVjgPLxO9WpRMRhd1AAUHao",
+          "title": "aichi-ja.or.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiB4Qz2GFKd1S-kGOeBV2misDHKszNbdRMUZShFb-lYOzMC3AZmCHun3n7eeQ2UnguSQgHN6SWpE-CVzB91NRnmcYajx8PtJKUv1NYJoDPMtGCSnfW7g75nMF27wldL1XaO5rmtf6fuycoZXXh4ZQ4Jrkt",
+          "title": "alic.go.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0L6OTVgW5icwa-tDsUCBc9o9M4D67oaj_rMDz7tCLrwQlDdH2QYReiicfep0gwAq5QBWQBisWg5Nz06HaJA6hCEopU6G5WodU409GqfbxzIgUTy48MqwbxwB8nTvnb1cM40uxGFjhh7FPnvdls5hyhg==",
           "title": "katch.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmLI2dfNtE-MEet3qaOBoryxYTi2i3vZb5vdoruhWwFzg8MedJThx6FXqdZK0f4XXOB75P48vPSbVn89-HnAH23kRzHuVrvdEl_qW5qtir8O30zA==",
-          "title": "7fukuj.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2r0QpUJ349FnCfuyIO-63AAClE9qEVuqbtHM0PTpBYKJs01pl8j7lRabzhcoQ8gZ-P0Y6EaMTiwuAMV1ZJhb3YukbA7iqw3DCsC6zqqAWm9Go-9qkm0-e6J6TwUnhH7tuswrdFoY9cjD8g9bVJuLQgBtK3a15",
+          "title": "jaac.or.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTfktClfijuFkT2x9JWQKZZH9-yBB_JFKLmqdEwmjEk3VJHRsZIKcADyz0DDe7mMYWyM5BOChUd0Y2y64ucgHQ4aE2s3vl22ebxiSvQWjd1Du-d6IWxPY6yNaNxwEjrVk=",
-          "title": "note.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEG0hB3RRkYTa12hWhrY3U8iNGa5IjrZOrExyT8W6MdtFFKnF6oeVQp04D5YGPGQxvSHZfcYVnjGHz4fIt9QskZCbeBy240WujCxAHtMPedHweZNAKpJQN40lkcSbx7sCdi4qRWV3cInlCRkRXh38ks60tNPqc3JRMeZ893DAm9SRWidDwVGjjoE_SMb2OADE8S8Ds=",
+          "title": "city.anjo.aichi.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDO6LVMC2fImynQNz99nPwd2poCUaxp54UNou9O5A2U9DC6e2-HjYpA-4JjUCm3PYESBHOoG9tHUBgHwhAa_LD5MIYM5QYwtmr1mBZQXZkH6GL8M3Dt0qHupc49oHFzOA=",
-          "title": "kakukyu.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEh8hH-T6viMtZedXkyQx6UBykwCx7OcKGjDImw9pL5Bw8_onmB0zZ62zutFFu4Di8wF14K-XzHhGYfXcyif1jXXVbHYCjU--tWR3y_QuUsbRh5NxnUMQlQTPbJgIjkvzJ7mlpZz5XzOvzDnPILCWMnmBhpamnSYss=",
+          "title": "wikipedia.org"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNR5sWFI9tABVvVObHwMsJwsEtGUPJwrdJ0st93N7E0oIeU1KYPLBcM6Pm-wC61bzwrQgul1npFGZlBltM3MM6gL07Lm6Faop0HybgQR70Du28IlqKbFC9lbF_yI2BzFtL",
-          "title": "youtube.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEeywZQH-D1WdUn1-e0vfhzr5-lwhD-DRRsmQEdOKZFBhKUf33qsBeaSAmOBw0ri_nALaUR6xnihS0P1WewQbYBdmH2vVvYMzcHtJvl1tHDWShG34QskIwtsZUGBYPAL4H5z_44PgkgfaLZ32jgwxVkeApNwn4N2WJJXWKbdft7U_aXcOOFe5-W-0NepQ==",
+          "title": "city.anjo.aichi.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-s7bIIyz_BBvsUuxqmH1hRBslPL4VXcBIypgHfs41T1zfa5QiuNTpxiBREwZh0f__soq8pia5xcA3bs-JYDhAUGKTzBoXG4tcFJUV0D0kl80kDDi1nz-aNHygfkOKWkAKeQ==",
-          "title": "aichi-inst.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECvrK6Y-QhVv1PwPRAt-YMUA1ZZaE5i1WzwCN6UOsrm4aN6UBfxRUW063GXdbXZGUCTmHe5-abExpHFXcLlHYHxqzpwOz4RlztbJY62mPAnmn_LPFtbZges0Doy8q6EQK_Zt8At4Ws0JLMtKu3",
+          "title": "aichi-c.ed.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBnP-UNucqDsR5o_y9bci1ZYLTkw8fIjG8qBd6HAyIiFJUwOz4am43NSl9XAO57BYBYdpQXwcBjCnsKEjSVMu1iFnTBGsE3R8qURch9ZjzJVkxB2D9tXU-5zllQuEjof_7fNxLgjKVXb4=",
-          "title": "affrc.go.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4sp6JrMXuQcyk5MWOyZKoi2Z9CM9gGd7vBAXDAx2ztNUiQ7tVWSXGyY0oyCwaaa7rrpwmmNTu1Hl4Wzu97WzVQuH3XhwzSJKBK9s8GFTd13h46Aad8rLJtfjx3cHc",
+          "title": "anjo-tanabata.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEGRh099Wgkw73ZKg3B487jFgiPd4O_romuwT_MLigIk3iVvDW3kgoX7VGMahPjH2GC-y7bjt_sL-SEaI1c4q5NSL6vh0fdojhGp4gagv0aYmAKYPSvzmtnVOrKaAP-JBjw7eH",
-          "title": "hasegawa-letter.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH80FazFHUIi5XqQBlLwD3nQwQpyRdE3AOmJhArkn1X_y-RFutGBywTNC5tc6TIre3ZAxTWtVtL0Lr46F69NemlAG1UcBD0Zt57w4HXU1ayB2uJ4ca-fslkDtA8HQ==",
+          "title": "nankichi.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoxfvOKsudHxNRYgpXpCsAKjNb6D1QyE142sgEAf2RJFHNTetFRqOl6yMTtI-iGGvR8FmevhjyCsnpFxeFDk45M3qmgwtmnfwaYHGwuou70B0vxVCZnWbbpmvuSUGL6BVfyHDRhwGx0vgBfIDQjZCTdXsGjbAmZVIvb3vpRiBcUr4=",
-          "title": "ndl.go.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDZRMUKW6MdpTijqR8y929qrlDsEEmGUz09AORSduqarvMUA8kuL1SZhM1mkWwgDoWipbHni4Yue-HR5efz-rkYZkm47B9RN5WkSexoIVzKhfVWDNmKgM3J2xjYtlVwb3A0ZyjLddOVnVinxIiSPcFQgFSGZRJB6w_Xx9nIg==",
+          "title": "city.anjo.aichi.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqXG4frqyWKmsRxZWzvqUDTSidCK8MLNtO3hpaNTj5ZBY8OogERaI_vO32ux7B6eoane1YcTIf5WjkFehTotRBNO6dcUY6truOD8PF4Vf1j1L_PmR642r5OvDXhNM=",
-          "title": "amanofoods.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOAy8XTf9t7PVqJclSDzwuUfAIOx5-xZkHkitkN6E45Ba2jZ4rCVQS75I44-aqHLl44mFKOeuJ_chOLdL0jPIs46hxQE93txT6uq4GmckXZO32FzXXuOnDdyeYoMM=",
-          "title": "nskitchen.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSXp9PUzdgfxxbtLTsUDi9KEYWr5Uzi86qdzwF1e1exnYBjjb0Fq6KVx36rKnBjzOi8mtryKhQukq2sVYYnA4sCh3n-F9Ehiu3dTQJqxUVc5vdExEmTB_4tLTuje6AAiOUKOI12swAxt8q",
-          "title": "kankitsukeip.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOUglC2ldFAZXIASTXrkk52_p1ggeoRlDZdloCywfvPE0ZeulR5iTQkAsWvVXs8ZXqy9xO9YxH9ZdEdYYhleyIdg3RJY6WVQy47YQOmSaHSN0sdFiu5drlCCZKP-sT-OeQlqhMAhGd23i_",
-          "title": "kagome.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH36zpsBZDwiOgYy-ILW9vbCxXMI8lJGSBUvouFqGgOWfkQcHNCFYcGTWvQ_ro9sD0GpVmb6_JmV69dUs1pbbQnshGRRYq-KIe_aTlGNykWuodv1-wswrzrPRGuKI6g7Kw2T-c=",
-          "title": "coopnet.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXjhi-9C95r7Eac2JbM-_TppRYZWe8qkGVHFTzp4uM_WoSI6s3ReF1grMsgSG6UwJ2PkZ5DqIRgckOmAoZY4JVF64dmbwcJ625t3XH3M7csZ2sHE_zrHeYmsWrm7IgcUqe",
-          "title": "youtube.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFi9XTAqlPns6aT2QjV7NoMSgIWpTwaYTI7efoWSN-JzhOllI47VbPISddhIF9XyeRdk7YtttdjAHZcMk2XS_ASAoLWn4zHQpJ7ak9hhZGH",
-          "title": "grapee.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbRNdMeaPJnhlyUs8cazkTn7zfY5kvL7WXwgjAh7TBnTgMt93IgQv9ujzPO3qwqNuMDo4x_R2gEuwczI8N6_OZ4lEHyhc-t-x5BSf_YzQWbYCYTMzHZcKPmKlEdxGyFn64d5VQd1xu7A0OoFx8_SngJ8nr7H4ynMeMud3uqbeCV5hZuaAaF6vM_-B6XoQiW2wnDe-w_YvMED7r2hBGN4xbZa0awETxXeLcIeNfNTB0TO9PPW_qIGjBd3jfhSkYOugw3yFP9J1QRjD_zftDokzqp2HU1fex-PCCdtwWP3WQdVD_",
-          "title": "tohto-coop.or.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9HFfqWmpJ4QxgMUngbGfhL7o-geELLykBl9b4-LdtugDeY3ptd7lbnknFmSO30k_1s5HZH8Tt3YPx3YDf-ylNfSLCa-C4h9bmpHc4s6xZX1uX8KPq",
-          "title": "fnf.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFsKMUqPMzq6I6-nws7SQtvEQ6Jbzzm2qWbgZJSpUjNabUMRpP0bh3Jx6feRuPVujBgZAPvonVW7NOi6PC76pNooI-Fx2mTGPVjYIPjTsCV9L788dsO6meeQRLAyD5yPOyw4leFSfoQtNv6Z2JpA==",
-          "title": "yachiyo-egg.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEL8VhDGFY4RjQUGMU7KiPWABdZaEo9i8sc6X3y8lmAcp35RbPcbU8dkGQeN4-HlmfiB2_-kLYfpSAWglNHZzE91k9Qcq9dzyK7kRUx5giI8bkuMfZukCNBAg==",
-          "title": "ok-sibusi.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTw2KDf6KsShD4C7ZiyclNWoU29ANAffL2r_7xJ2pZ_ALtIFdREXAzm87JdnEv2CjU4skfyEtzGGuYICm7DIxLSpbCkg4SKsN301atF9lBP6fJfP6SxqkHxwHRqK74",
-          "title": "miyakeya-ranzou.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7GhbsEPpDNq7SA71AQ4iUgsJfKeC6QSEnlUZX5RTQolb2eG2EihR3xNJFK5bvzGJ4wlSJpjzUPE1wfWN3j75P1Fb-gM4ddc1z-sHQNuKbVouQFoWcFT-cmfc_pc2KCUqslB01JUDK",
+          "title": "nankichi.gr.jp"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 480,
-          "endIndex": 648,
-          "text": "全国のスーパーに並ぶ万能調味料「白だし」は、愛知県碧南市の白醤油蔵「七福醸造」が日本で初めて開発・商品化しました"
+          "startIndex": 637,
+          "endIndex": 857,
+          "text": "京都・一乗寺にある名刹「詩仙堂（しせんどう）」を建て、漢詩人・作庭家・日本の煎茶の開祖として歴史の教科書にも登場する石川丈山（いしかわ じょうざん）"
         },
         "groundingChunkIndices": [
           0,
@@ -232,41 +232,42 @@
       },
       {
         "segment": {
-          "startIndex": 867,
-          "endIndex": 996,
-          "text": "白醤油にあらかじめ本格的なダシを合わせた調味料を作ってほしい」と相談を受けたことでした"
+          "startIndex": 860,
+          "endIndex": 1005,
+          "text": "実は天正11年（1583年）、まさにここ**三河国碧海郡泉郷（現在の安城市和泉町）**の武士の家に生まれました"
         },
         "groundingChunkIndices": [
-          2,
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1039,
-          "endIndex": 1182,
-          "text": "日本の醤油の全生産量のうち、小麦を約9割使用する琥珀色の「白醤油」のシェアはわずか「1％未満」です"
-        },
-        "groundingChunkIndices": [
+          0,
           1
         ]
       },
       {
         "segment": {
-          "startIndex": 1185,
-          "endIndex": 1462,
-          "text": "希少な白醤油をベースに、鹿児島県産の本枯節や北海道産昆布、大分県産どんこ椎茸などを贅沢にブレンドし、開発に「3年半」の月日を費やして1978（昭和53）年に日本初の「料亭白だし」が発売されました"
+          "startIndex": 1008,
+          "endIndex": 1199,
+          "text": "和泉町にある本格日本庭園「丈山苑」は、彼の生誕の地（和泉城跡・丈山邸跡）に詩仙堂などを模して平成8年（1996年）に開苑されたものです"
         },
         "groundingChunkIndices": [
-          1,
+          0,
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1244,
+          "endIndex": 1300,
+          "text": "16歳で徳川家康の近習（側近）として出仕"
+        },
+        "groundingChunkIndices": [
+          0,
           3
         ]
       },
       {
         "segment": {
-          "startIndex": 1490,
-          "endIndex": 1751,
-          "text": "今や家庭のうどんや煮物、卵焼きなどに欠かせない調味料ですが、もともとは一般家庭向けではなく「料亭の料理人の仕込み時間を劇的に短縮するためのプロ用アイテム」として生まれた点です"
+          "startIndex": 1303,
+          "endIndex": 1472,
+          "text": "33歳の時に起きた慶長20年（1615年）の大坂夏の陣まで、17年間にわたり数々の合戦で功績を挙げたれっきとした戦国武士でした"
         },
         "groundingChunkIndices": [
           0,
@@ -276,40 +277,74 @@
       },
       {
         "segment": {
-          "startIndex": 1754,
-          "endIndex": 1868,
-          "text": "七福醸造は碧南市に本社工場を置くほか、安城市東端町にも事業本部を構えています"
+          "startIndex": 1475,
+          "endIndex": 1576,
+          "text": "文人に転身した後は90歳という当時としては驚異的な長寿を全うしています"
         },
         "groundingChunkIndices": [
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1899,
-          "endIndex": 2060,
-          "text": "昭和50年代、七福醸造の当時の営業担当（現会長）が全国の厨房を飛び回る中で板前さんの切実な悩みを拾い上げました"
-        },
-        "groundingChunkIndices": [
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2063,
-          "endIndex": 2312,
-          "text": "茶碗蒸しは卵が固まるのを防ぐため熱いだしを冷ましてから混ぜる必要があり、繁忙期の厨房ではだしの冷却が最大のボトルネックになっていたという現場発祥のイノベーションでした"
-        },
-        "groundingChunkIndices": [
-          2,
+          0,
           3
         ]
       },
       {
         "segment": {
-          "startIndex": 2342,
-          "endIndex": 2409,
-          "text": "七福醸造株式会社 公式サイト「会社概要・沿革」"
+          "startIndex": 1606,
+          "endIndex": 1880,
+          "text": "京都で風雅を愛し、悠々自適に暮らした穏やかな文人というイメージとは正反対に、若い頃は手柄を急ぐあまり**家康の軍令を破って抜け駆け（一番乗り）をして大激怒された、血気盛んな熱血漢**でした"
+        },
+        "groundingChunkIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1913,
+          "endIndex": 2051,
+          "text": "大坂夏の陣の際、家康は混乱を防ぐために武士たちに「先陣争い（一番乗り）」を固く禁じていました"
+        },
+        "groundingChunkIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2054,
+          "endIndex": 2162,
+          "text": "しかし血気にはやる丈山は命令を無視して敵陣へ一番乗りを果たしてしまいます"
+        },
+        "groundingChunkIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2165,
+          "endIndex": 2378,
+          "text": "手柄になるどころか軍令違反で処罰・蟄居を命じられ、これを契機に「武士の限界」を感じた丈山は刀を捨て、学問・儒学の道へと舵を切ることになりました"
+        },
+        "groundingChunkIndices": [
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2381,
+          "endIndex": 2510,
+          "text": "家康へのフライングがなければ、詩仙堂も和泉町の丈山苑も生まれていなかったかもしれません"
+        },
+        "groundingChunkIndices": [
+          0,
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2543,
+          "endIndex": 2610,
+          "text": "安城市公式ウェブサイト「公共施設案内 丈山苑」"
         },
         "groundingChunkIndices": [
           4
@@ -317,29 +352,29 @@
       },
       {
         "segment": {
-          "startIndex": 2414,
-          "endIndex": 2487,
-          "text": "七福醸造 公式オンラインショップ「白だし誕生秘話」"
+          "startIndex": 2543,
+          "endIndex": 2664,
+          "text": "安城市公式ウェブサイト「公共施設案内 丈山苑」、丈山苑公式サイト「丈山苑について」"
         },
         "groundingChunkIndices": [
-          2
+          0
         ]
       },
       {
         "segment": {
-          "startIndex": 2492,
-          "endIndex": 2567,
-          "text": "本場の本物（食品産業センター）「三河碧南の白だし」"
+          "startIndex": 2543,
+          "endIndex": 2749,
+          "text": "安城市公式ウェブサイト「公共施設案内 丈山苑」、丈山苑公式サイト「丈山苑について」、安城市観光協会「家康ゆかりの地 丈山苑（石川丈山邸址）」"
         },
         "groundingChunkIndices": [
-          1
+          3
         ]
       },
       {
         "segment": {
-          "startIndex": 2715,
-          "endIndex": 2872,
-          "text": "一般的な味噌汁の基本である「煮えばな（沸騰直前で火を止める）」は、全国の約8割を占める「米味噌」の科学です"
+          "startIndex": 2942,
+          "endIndex": 3149,
+          "text": "安城市と碧南市の境に広がる「油ヶ淵（あぶらがふち）」は、愛知県内に3,300以上あるため池・湖沼の中で**「県内唯一の天然湖沼」**に指定されています"
         },
         "groundingChunkIndices": [
           5,
@@ -348,20 +383,32 @@
       },
       {
         "segment": {
-          "startIndex": 2875,
-          "endIndex": 3067,
-          "text": "米味噌の香りは酵母由来のアルコールやエステル類など熱で蒸発しやすい揮発性成分が主体のため、沸騰させると香りが外へ逃げてしまいます"
+          "startIndex": 3152,
+          "endIndex": 3350,
+          "text": "しかしその成り立ちを辿ると、自然現象だけでなく、江戸時代初期に行われた徳川家康による大規模な河川改修が決定打となって生まれた湖でした"
         },
         "groundingChunkIndices": [
           7,
-          5
+          8,
+          9
         ]
       },
       {
         "segment": {
-          "startIndex": 3070,
-          "endIndex": 3226,
-          "text": "一方、愛知の「豆味噌（八丁味噌など）」は大豆と塩のみで長期熟成させるため、加熱しても風味が損なわれません"
+          "startIndex": 3395,
+          "endIndex": 3484,
+          "text": "周囲約6.3km、面積0.64平方キロメートル、平均水深約3mの汽水湖です"
+        },
+        "groundingChunkIndices": [
+          5,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3487,
+          "endIndex": 3601,
+          "text": "約400年前までこの場所は湖ではなく、「北浦」と呼ばれる三河湾の海の入り江でした"
         },
         "groundingChunkIndices": [
           8,
@@ -370,30 +417,31 @@
       },
       {
         "segment": {
-          "startIndex": 3229,
-          "endIndex": 3370,
-          "text": "さらに加熱によって特有の香ばしい香気成分が立ち上り、濃厚なコクとうま味成分がより引き出されます"
+          "startIndex": 3631,
+          "endIndex": 3866,
+          "text": "「天然」湖沼と呼ばれているものの、海だった入り江が湖へと姿を変えたのは**慶長10年（1605年）に家康が命じた矢作川の付け替え工事（矢作新川の開削）**によるものでした"
         },
         "groundingChunkIndices": [
-          8,
-          9
+          7,
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 3413,
-          "endIndex": 3561,
-          "text": "米味噌の味噌汁を98℃で30分間加熱すると、味噌特有の甘い香り成分（HEMF）が「約62％」も減少してしまいます"
+          "startIndex": 3899,
+          "endIndex": 4094,
+          "text": "当時、氾濫を繰り返していた矢作川（現在の矢作古川流域）の水害を減らすため、家康は台地を掘削して川筋を油ヶ淵方面へ付け替えさせました"
         },
         "groundingChunkIndices": [
-          5
+          7,
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 3564,
-          "endIndex": 3846,
-          "text": "これに対し、愛知県食品工業技術センターの研究報告などによると、豆味噌は加熱しても香りが崩れにくく、煮込むことで肉や魚の臭み成分を吸着・抑制する調理特性にも優れていることが数値化されています"
+          "startIndex": 4097,
+          "endIndex": 4312,
+          "text": "すると勾配の急な新川から大量の土砂が海へ流出し、わずか10年ほどで砂州が発達して入り江の出口が塞がれ、海から切り離されて現在の「湖」が誕生しました"
         },
         "groundingChunkIndices": [
           8
@@ -401,83 +449,53 @@
       },
       {
         "segment": {
-          "startIndex": 3874,
-          "endIndex": 4042,
-          "text": "料理本などに書かれている「味噌汁は絶対に沸騰させてはいけない」という全国標準の鉄則は、豆味噌には当てはまりません"
+          "startIndex": 4315,
+          "endIndex": 4612,
+          "text": "なお、「油ヶ淵」という名前は、湖になる前の海だった時代に起きた竜神の民話（母が息子の無事を祈って油を買い求め岬を照らした伝説）に由来するため、「湖ができる前から名前がついていた珍しい湖」でもあります"
         },
         "groundingChunkIndices": [
+          5,
           6
         ]
       },
       {
         "segment": {
-          "startIndex": 4045,
-          "endIndex": 4261,
-          "text": "むしろ豆味噌はグツグツ煮込むことで真価を発揮するため、郷土料理の「味噌煮込みうどん」や「どて煮」のように土鍋で強火で煮詰める調理法が発達しました"
+          "startIndex": 4645,
+          "endIndex": 4706,
+          "text": "国土交通省 中部地方整備局「矢作川の歴史」"
         },
         "groundingChunkIndices": [
-          8,
-          6
+          7
         ]
       },
       {
         "segment": {
-          "startIndex": 4292,
-          "endIndex": 4535,
-          "text": "三河武士や戦国武将たちの兵糧として重宝された豆味噌は、高温多湿な夏でも傷みにくく、野戦の陣中で雑炊や煮込みにしても味が落ちない頑丈な保存食として重宝されていました"
+          "startIndex": 4645,
+          "endIndex": 4824,
+          "text": "国土交通省 中部地方整備局「矢作川の歴史」、愛知県・碧南市地域地質資料「身近な地質スポット 愛知県安城市〜碧南市／油ヶ淵」"
         },
         "groundingChunkIndices": [
-          6
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 4538,
-          "endIndex": 4634,
-          "text": "三河の風土と長期熟成が、熱に負けない独自の調味料を生み出しました"
+          "startIndex": 5050,
+          "endIndex": 5128,
+          "text": "中華料理や炒め物でおなじみの中国野菜「チンゲンサイ」"
         },
         "groundingChunkIndices": [
-          6,
           10
         ]
       },
       {
         "segment": {
-          "startIndex": 4664,
-          "endIndex": 4745,
-          "text": "愛知県食品工業技術センター報「豆味噌の調理特性の解明」"
+          "startIndex": 5131,
+          "endIndex": 5299,
+          "text": "愛知県は全国第3位の収穫量を誇る大産地ですが、その県内における圧倒的トップの主産地が安城市（JAあいち中央管内）です"
         },
         "groundingChunkIndices": [
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4750,
-          "endIndex": 4819,
-          "text": "合資会社八丁味噌（カクキュー）「味噌の豆知識」"
-        },
-        "groundingChunkIndices": [
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4824,
-          "endIndex": 4920,
-          "text": "日本調理科学会誌「豆味噌の加熱香気がこくに与える影響」（井上ら）"
-        },
-        "groundingChunkIndices": [
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5056,
-          "endIndex": 5203,
-          "text": "冬の煮物やおせち料理に欠かせないレンコンに穴が空いているのは、植物としての「呼吸パイプ」だからです"
-        },
-        "groundingChunkIndices": [
+          10,
           11,
           12,
           13
@@ -485,50 +503,42 @@
       },
       {
         "segment": {
-          "startIndex": 5206,
-          "endIndex": 5296,
-          "text": "レンコンが育つ水底の泥の中には酸素がほとんど含まれていません"
-        },
-        "groundingChunkIndices": [
-          14
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5299,
-          "endIndex": 5458,
-          "text": "そこで、水面の上に出ている葉の気孔から取り込んだ空気を、地下深くまで送り届ける通気口として穴が空いています"
+          "startIndex": 5344,
+          "endIndex": 5599,
+          "text": "JAあいち中央チンゲン菜生産部会では、約6.6ヘクタールのハウス施設（年間延べ作付面積約55〜56ヘクタール）を駆使し、わずか10人前後の生産者で年間約1,200トン〜1,400トンを出荷しています"
         },
         "groundingChunkIndices": [
           14,
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5501,
-          "endIndex": 5699,
-          "text": "レンコンの断面を見ると、中央に「1個」、その周りに「8〜9個」の穴が綺麗に円を描くように並び、合計で9〜10個前後の穴が規則的に開いています"
-        },
-        "groundingChunkIndices": [
+          11,
           12
         ]
       },
       {
         "segment": {
-          "startIndex": 5702,
-          "endIndex": 5888,
-          "text": "この穴は地下茎の節を越えてずっとトンネルのように続いており、呼吸で発生した二酸化炭素を水上へ排気する煙突の役割も兼ねています"
+          "startIndex": 5602,
+          "endIndex": 5763,
+          "text": "一般的には年2〜3作のところ、温度管理と育苗技術により**「年間8〜9回」も回転させる周年栽培体系**を確立しています"
         },
         "groundingChunkIndices": [
-          11
+          11,
+          12
         ]
       },
       {
         "segment": {
-          "startIndex": 5916,
-          "endIndex": 6099,
-          "text": "「蓮の根（レンコン）」という漢字を書きますが、私たちが食べている部分は植物学上「根」ではなく「地下茎（太くなった茎）」です"
+          "startIndex": 5793,
+          "endIndex": 5958,
+          "text": "チンゲンサイが日本に入ってきたのは昭和47年（1972年）の日中国交正常化以降と、野菜としての歴史は非常に浅いものです"
+        },
+        "groundingChunkIndices": [
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5961,
+          "endIndex": 6172,
+          "text": "安城で本格的に部会ができたのも平成に入ってから（平成3年に出荷サークル発足、平成8年に部会化）で、わずか30年ほどの間に県内トップへ登り詰めました"
         },
         "groundingChunkIndices": [
           14,
@@ -537,30 +547,21 @@
       },
       {
         "segment": {
-          "startIndex": 6102,
-          "endIndex": 6309,
-          "text": "また、お祝い事で好まれる「先が見通せる」という縁起は人間の後付けで、植物にとっては「泥の中で窒息死しないための命綱（シュノーケル）」でした"
+          "startIndex": 6397,
+          "endIndex": 6736,
+          "text": "真夏のハウス内の過酷な暑さを克服する遮光技術や、ハウスの一角で苗を集中的に育てる省力化技術を農家同士が協力して開発したことで、冬の寒さにも夏の猛暑にも負けず、一年中いつでも新鮮なチンゲンサイを届ける近代的な大産地が完成しました"
         },
         "groundingChunkIndices": [
           14,
+          11,
           12
         ]
       },
       {
         "segment": {
-          "startIndex": 6484,
-          "endIndex": 6709,
-          "text": "かつては深泥に胸まで浸かりながら手作業や鍬で掘り起こす過酷な重労働でしたが、水圧で泥を吹き飛ばす収穫ホースが導入されたことで大きく作業性が向上しました"
-        },
-        "groundingChunkIndices": [
-          14
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6739,
-          "endIndex": 6842,
-          "text": "カゴメ株式会社 野菜の豆知識「［れんこんの穴の秘密］開いてる理由は？」"
+          "startIndex": 6769,
+          "endIndex": 6826,
+          "text": "安城市農務課「安城の農業（農畜産物）」"
         },
         "groundingChunkIndices": [
           15
@@ -568,19 +569,9 @@
       },
       {
         "segment": {
-          "startIndex": 6847,
-          "endIndex": 6974,
-          "text": "国立国会図書館 レファレンス協同データベース「レンコンにはどうして穴があいているのか」"
-        },
-        "groundingChunkIndices": [
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7060,
-          "endIndex": 7084,
-          "text": "れんこんの秘密」"
+          "startIndex": 6769,
+          "endIndex": 6978,
+          "text": "安城市農務課「安城の農業（農畜産物）」、農畜産業振興機構（alic）野菜情報「愛知県 JAあいち中央 ハウス栽培でちんげんさいの周年安定供給を実現！」"
         },
         "groundingChunkIndices": [
           12
@@ -588,21 +579,53 @@
       },
       {
         "segment": {
-          "startIndex": 7220,
-          "endIndex": 7388,
-          "text": "ゆで卵を作った際、白身が殻の薄皮にくっついてボロボロに崩れてしまう最大の原因は、卵が「新鮮すぎる」ことにあります"
+          "startIndex": 6769,
+          "endIndex": 7056,
+          "text": "安城市農務課「安城の農業（農畜産物）」、農畜産業振興機構（alic）野菜情報「愛知県 JAあいち中央 ハウス栽培でちんげんさいの周年安定供給を実現！」、JAあいち中央「チンゲン菜生産部会 ニュースリリース」"
         },
         "groundingChunkIndices": [
-          16,
-          17,
-          18
+          11
         ]
       },
       {
         "segment": {
-          "startIndex": 7391,
-          "endIndex": 7541,
-          "text": "産みたてに近い新鮮な卵の卵白には、親鶏の体内由来の「炭酸ガス（二酸化炭素）」が大量に溶け込んでいます"
+          "startIndex": 7267,
+          "endIndex": 7321,
+          "text": "教科書でおなじみの童話作家・新美南吉"
+        },
+        "groundingChunkIndices": [
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7324,
+          "endIndex": 7636,
+          "text": "知多半田の出身として知られますが、24歳から亡くなる直前の29歳までの約5年間（昭和13年4月〜昭和18年2月）、**安城高等女学校（現・愛知県立安城高等学校）で英語や国語、農業を教える現役の先生**として安城で暮らしていました"
+        },
+        "groundingChunkIndices": [
+          17,
+          16,
+          18,
+          19,
+          20
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7681,
+          "endIndex": 7825,
+          "text": "南吉は昭和14年（1939年）4月から約3年半、安城市新田町の大見家で下宿生活（門長屋の8畳間）を送りました"
+        },
+        "groundingChunkIndices": [
+          20
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7828,
+          "endIndex": 8201,
+          "text": "半田時代に書かれた代表作『ごんぎつね』（雑誌赤い鳥に投稿）以外の、生前に出版された初の単行本『良寛物語 手毬と鉢の子』や、傑作とされる『おぢいさんのランプ』『牛をつないだ椿の木』『花のき村と盗人たち』の多くは、この安城の下宿で執筆・推敲されたものです"
         },
         "groundingChunkIndices": [
           16,
@@ -612,75 +635,43 @@
       },
       {
         "segment": {
-          "startIndex": 7544,
-          "endIndex": 7748,
-          "text": "これを熱湯で急激に温めるとガスが気化して内部から膨張し、白身を卵殻の内側にある薄皮（卵殻膜）へと強く押し付けたまま固まってしまうためです"
+          "startIndex": 8231,
+          "endIndex": 8504,
+          "text": "「孤独で不遇な生涯」と語られがちな南吉ですが、安城時代は女学校の生徒たちから慕われ、安定した給料を得て仲間と文芸活動に打ち込み、人生で最も幸福でキラキラと輝いていた「青春時代」でした"
         },
         "groundingChunkIndices": [
+          17,
           19,
-          20,
           21
         ]
       },
       {
         "segment": {
-          "startIndex": 7791,
-          "endIndex": 7897,
-          "text": "卵の殻には「気孔（きこう）」と呼ばれる微細な穴が「約1万個」空いています"
+          "startIndex": 8537,
+          "endIndex": 8656,
+          "text": "南吉が担任を務めた安城高女の「19回生」の生徒たちとは特に強い絆で結ばれていました"
         },
         "groundingChunkIndices": [
-          21
+          17,
+          19
         ]
       },
       {
         "segment": {
-          "startIndex": 7900,
-          "endIndex": 8106,
-          "text": "産卵直後の卵白の水素イオン濃度（pH）は7.6前後のほぼ中性ですが、日数が経つと気孔から炭酸ガスが自然に抜け、pHが9前後（アルカリ性）に上がります"
+          "startIndex": 8659,
+          "endIndex": 8935,
+          "text": "病弱だった南吉を気づかう生徒たちと文通を交わしたり、学校の裏山や花壇の草花をともに眺めたりした穏やかな日常が、南吉の紡ぎ出す温かい童話の世界の大きな原動力になっていたと伝えられています"
         },
         "groundingChunkIndices": [
-          17
+          17,
+          19
         ]
       },
       {
         "segment": {
-          "startIndex": 8109,
-          "endIndex": 8258,
-          "text": "pHが高くなると卵白のタンパク質構造が変化して薄皮から離れやすくなるため、ツルンと剥けるようになります"
-        },
-        "groundingChunkIndices": [
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8286,
-          "endIndex": 8442,
-          "text": "多くの料理では「新鮮＝正義」とされますが、ゆで卵に限っては「買ってすぐの超新鮮な卵」は最も適していません"
-        },
-        "groundingChunkIndices": [
-          22,
-          20,
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8445,
-          "endIndex": 8599,
-          "text": "冷蔵庫や常温で数日から1週間ほど置き、少し炭酸ガスが抜けた卵のほうが、白身もなめらかで綺麗に殻が剥けます"
-        },
-        "groundingChunkIndices": [
-          22,
-          21,
-          23
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9029,
-          "endIndex": 9113,
-          "text": "一般社団法人日本養鶏協会「ゆで卵の殻むきに失敗する理由」"
+          "startIndex": 8968,
+          "endIndex": 9031,
+          "text": "愛知県立安城高等学校「新美南吉と安城高校」"
         },
         "groundingChunkIndices": [
           18
@@ -688,19 +679,19 @@
       },
       {
         "segment": {
-          "startIndex": 9118,
-          "endIndex": 9187,
-          "text": "株式会社八千代ポートリー「たまごの素朴な疑問」"
+          "startIndex": 8968,
+          "endIndex": 9097,
+          "text": "愛知県立安城高等学校「新美南吉と安城高校」、新美南吉記念館「教え子たちが語る新美南吉」"
         },
         "groundingChunkIndices": [
-          21
+          22
         ]
       },
       {
         "segment": {
-          "startIndex": 9192,
-          "endIndex": 9261,
-          "text": "東都生活協同組合「ゆでたまごの殻がむきにくい」"
+          "startIndex": 8968,
+          "endIndex": 9154,
+          "text": "愛知県立安城高等学校「新美南吉と安城高校」、新美南吉記念館「教え子たちが語る新美南吉」、安城市観光協会「新美南吉のまち安城」"
         },
         "groundingChunkIndices": [
           19
@@ -708,19 +699,9 @@
       },
       {
         "segment": {
-          "startIndex": 9355,
-          "endIndex": 9430,
-          "text": "今やどこのご家庭の台所にもある万能調味料「白だし」"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9433,
-          "endIndex": 9532,
-          "text": "実は、お隣の碧南市にある蔵元（七福醸造）が日本で初めて開発しました"
+          "startIndex": 10001,
+          "endIndex": 10120,
+          "text": "手柄を急ぐあまり、家康が固く禁止していた「一番乗り（抜け駆け）」をして突撃した**"
         },
         "groundingChunkIndices": [
           0,
@@ -729,64 +710,54 @@
       },
       {
         "segment": {
-          "startIndex": 9681,
-          "endIndex": 9776,
-          "text": "**①** 「茶碗蒸し」を作るときに、だしを冷ます時間が足りなくて困る"
-        },
-        "groundingChunkIndices": [
-          2,
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9988,
-          "endIndex": 10083,
-          "text": "**① 「茶碗蒸し」を作るときに、だしを冷ます時間が足りなくて困る**"
-        },
-        "groundingChunkIndices": [
-          2,
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10120,
-          "endIndex": 10216,
-          "text": "茶碗蒸しは卵を使うため、熱いだしを混ぜると卵が固まってしまいます"
-        },
-        "groundingChunkIndices": [
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10441,
-          "endIndex": 10465,
-          "text": "と開発されました"
-        },
-        "groundingChunkIndices": [
-          2,
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10468,
-          "endIndex": 10594,
-          "text": "プロの時短の知恵が、今や全国の家庭の味になっているという身近な西三河の誇れる雑学です"
+          "startIndex": 10159,
+          "endIndex": 10312,
+          "text": "「詩仙堂で静かに詩を詠んでいたイメージの丈山先生ですが、若い頃は手柄を立てたくてたまらない熱血漢でした"
         },
         "groundingChunkIndices": [
           0,
           1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10315,
+          "endIndex": 10459,
+          "text": "大坂夏の陣で家康公から『絶対に抜け駆けするな』と命じられていたのに、我慢できずに敵陣へ一番乗り！"
+        },
+        "groundingChunkIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10460,
+          "endIndex": 10631,
+          "text": "帰ってきたら褒められるどころか軍令違反で大目玉を食らい、これがきっかけで武士を辞めて学問の道へ進むことになりました"
+        },
+        "groundingChunkIndices": [
+          0,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10634,
+          "endIndex": 10799,
+          "text": "この失敗があったからこそ、歴史に残る名庭園や和泉町の丈山苑が生まれたと思うと、人生何が幸いするか分かりませんね"
+        },
+        "groundingChunkIndices": [
+          0,
+          2
         ]
       }
     ],
     "webSearchQueries": [
-      "ゆで卵 殻 剥きにくい 鮮度 炭酸ガス 理由",
-      "豆味噌 煮込むほど 風味 香り 飛ばない 理由 科学 米味噌",
-      "白だし 開発 碧南 七福醸造 歴史 きっかけ",
-      "レンコン 穴 なぜ 理由 植物 呼吸 愛西"
+      "新美南吉 安城高等女学校 期間 作品",
+      "油ヶ淵 愛知県唯一の天然湖 成り立ち 矢作川",
+      "石川丈山 安城市 和泉町 丈山苑 由来",
+      "チンゲンサイ 安城市 生産 歴史 愛知県"
     ]
   }
 }
