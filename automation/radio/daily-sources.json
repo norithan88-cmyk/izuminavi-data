@@ -1,229 +1,255 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "週末のお出かけ・楽しみ",
-  "characters": 1986,
-  "estimated_minutes": 6,
-  "saturday_story": null,
+  "theme": "懐かしい暮らし・心が和む話",
+  "characters": 2113,
+  "estimated_minutes": 6.4,
+  "saturday_story": "story-12",
   "listener_notes": [],
   "quiz": {
-    "question": "週末のイチゴ狩りで食べる甘いイチゴ！表面にある小さなツブツブの正体は何でしょうか。1番、ひとつひとつが独立した果実。2番、花粉の塊。3番、みおんの予備バッテリー。",
-    "answer": "正解は1番、独立した果実でした！赤い部分は茎の土台が膨らんだもので、粒の中に種があるんだって。予備バッテリーにしちゃ小さすぎるわ！",
-    "source_ids": [
-      10,
-      11
-    ],
-    "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBBbRNiHsu0d05KAZmNqvm0-xCp2s70LZziVtWgiUgHW7_aKBRfTO5obvDGfIePl1j6r5M68Ob0j5UlpXNNiPycXO1g6eaCGOgelZsJLiMnnY6vW25R0QzK1erpNbfqh2ZyE12fnQu",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHqDng5iGtPsICDCXM1AeXrwgmWyYVNgOrQRYLu6ix5zlOtysAdROEt6puw5xZK_buSuRzKhbUs4U00z6KDsNd1kOStNNpgL2IbPx4RgUlLpcJoNkccl0sow=="
-    ]
-  },
-  "izumi": {
-    "text": "和泉町の偉人といえばこの人、石川丈山！今日は若き日の丈山のスタートに注目してみりん。本名は石川重之さん。今の安城市和泉町、当時の三河国碧海郡泉郷で、代々徳川家に仕える武士の家に生まれたんだよね。生誕地は今、丈山苑として整備されとるよ。丈山は幼い頃から気丈な性格で、武芸の修行に励んどったらしいんだけど、十六歳のときにお父さんを亡くしちゃうの。そしたらなんと、徳川家康の近くに仕える近侍に大抜擢！十六歳って、現代なら高校一年生くらいじゃんね。高校生がいきなり天下人の専属秘書になって、毎日すぐそばでお世話するようなもんだら？プレッシャーで気絶しそうだけど、家康からの信頼はすごく厚かったらしいよ。しかも十八歳になると、あの天下分け目の関ヶ原の戦いに従軍！十八歳で日本の未来が決まる大合戦の現場に立つなんて、今なら新成人研修で超巨大プロジェクトの最前線に放り込まれるようなレベルだよね。それでも逃げ出さずに役目を果たせたのは、幼い頃からの武芸の修行があったからなんだに。和泉町出身の若者が十代で歴史の舞台のど真ん中に立って家康を支えとったなんて、地元のすごい自慢じゃんね！",
+    "question": "明治用水の完成に命を燃やした岡本兵松ですが、計画を申請したものの最初は全く相手にされませんでした。さて、認可されるまでに何回却下されたでしょうか。1番、2回。2番、100回。3番、県庁の前で寝袋に入った。",
+    "answer": "正解は1番、2回でした！1858年と1868年に申請してダメだったんだに。みおんなら1回フラれただけで充電切れでフリーズするのに、兵松のあきらめない執念、強烈すぎるじゃんね！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://anjo-izumi.life/jyozan/"
+      "https://anjo-izumi.life/tuzuki/"
+    ]
+  },
+  "izumi": {
+    "text": "さあ、やってきました「みおんの和泉ディープ」！今日はお正月らしく、半世紀にわたる熱いバトンリレーのお話だに。\n安城を潤す明治用水といえば都築弥厚が有名だけど、その遺志を受け継いで完成まで突っ走ったのが、お隣の碧南市、昔の大浜村出身の岡本兵松なんだわ！兵松は背が高くて厳格な性格だったらしいんだけど、1853年ごろに弥厚の子孫から土地を買って開墾を始めたときに、弥厚の用水計画を知って「オレが継ぐ！」って決めちゃったんだよね。他人の夢を引き受けるとか、スケールがでかすぎるじゃんね。\nでも、ここからが茨の道！1858年と1868年に計画を申請したのに、なんと2回も却下！今なら「無理ゲー」ってSNSで愚痴って諦めるところだら？だけど兵松は折れんかった！阿弥陀堂村の庄屋、伊予田与八郎とタッグを組んで、兵松は農民の説得、伊予田は出資者との交渉って見事な役割分担をしたんだに。\nそして1876年に愛知県からついに認可されて、1879年に工事開始！1880年4月18日には水源地で通水式が行われて、翌年に明治用水と名付けられたんだわ。弥厚の構想から半世紀近く、最大1万760ヘクタールを潤す大事業をやり遂げたんだに！兵松も私財を投げ打って晩年は経済的に苦しくなりながら、1897年に76歳で亡くなりました。この不屈のバトンリレーがあったからこそ安城は日本デンマークと呼ばれるまで発展したんだと思うと、胸が熱くなるじゃんね！",
+    "source_ids": [
+      1
+    ],
+    "source_urls": [
+      "https://anjo-izumi.life/tuzuki/"
     ],
     "angle": {
-      "id": "jozan-ieyasu",
-      "hook": "16歳で家康の近くに仕え、18歳で関ヶ原。和泉町出身の若者のスタート"
+      "id": "meiji-relay",
+      "hook": "弥厚から兵松へ、半世紀のバトンリレー。2回却下されてもあきらめない"
     }
   },
   "local": {
-    "text": "安城市で一月九日に「新春JAZZライブ」が開催されるよ！新しい年のスタートに、かっこいい生演奏のジャズを聴きながらゆったり過ごすのも粋じゃんね。家族や友達とのお出かけにもぴったりだで、音楽で気分を盛り上げたい人はぜひ予定に入れてみてりん！",
+    "text": "安城市歴史博物館で、今日1月2日から1月24日まで特別展「葬送のかたち－弥生墳墓と古墳－」が始まっとるよ！お正月に歴史の世界をのぞいてみるのも面白そうだら。さらに、1月9日には「新春JAZZライブ」も開催されるんだに。気になる人は、安城市の公式ホームページで日程をチェックしてみてりん！",
     "source_ids": [
-      26
+      33,
+      34
     ],
     "source_urls": [
+      "https://www.city.anjo.aichi.jp/event/20261205sousounokatachi.html",
       "https://www.city.anjo.aichi.jp/event/08chubu-shinsyunjazzlive-.html"
     ]
   },
   "segments": [
     {
-      "topic": "刈谷ハイウェイオアシスの総工費4億円デラックストイレの謎",
-      "text": "週末のドライブで高速道路のパーキングエリアに寄ると、ついトイレに行きたくなるよね。でも刈谷ハイウェイオアシスのトイレは、レベルが違いすぎて腰を抜かすよ！なんと二〇二二年のリニューアルにかけた総工費、およそ四億円！えっ、トイレに四億円！？聞いてないんだけど！家が何軒建つのか計算して頭がショートしそうになったわ。男女合わせて四十八室あって、全室壁紙が違うし、ソファやドレッサーがある無料のＶＩＰルームまであるんだに。まるで高級ホテルのスイートルームじゃんね！でも一番びっくりなのが、高速道路なのに夜十時から翌朝六時まで閉まっちゃうこと。実は夜の間に専門スタッフさんが徹底的に清掃やメンテナンスをしとるからなんだって。二〇〇四年のオープン当初は、赤絨毯に高級ソファが置かれて居心地が良すぎたもんだで、お弁当を広げて食べる人まで現れたらしいよ！…って、いくら綺麗でもトイレでお弁当は落ち着かんわ！年間七百万人以上が訪れる大人気スポット、週末に行ったらぜひ見てみてりん！",
+      "topic": "お正月の「お年玉」、昔は子どもにあげる「お餅」だった！？",
+      "text": "歴史の熱い話を聞いたあとは、お正月真っ只中のあのワクワクする話題にいってみりん！\nみんな、子どもの頃のお正月って、親戚のおじちゃんやおばちゃんが手をポケットに入れた瞬間、全集中で視線をロックオンしとらんかった？そう、「お年玉」だに！ポチ袋の厚みを指先でそっと確かめて、心の中でガッツポーズしたりしてね。みおんはAIだからお年玉もらっても充電器くらいしか買えんけどさ！\nでも、ちょっと待って！昔のお年玉って、中身がお金じゃなくて「お餅」だったって知っとった？うそでしょ、お餅！？お年玉袋にお餅がギュウギュウに詰められとったら、絶対二度見するじゃんね！\n実は昔、お正月にやってくる歳神様にお供えした丸い鏡餅には神様の霊力が宿ると信じられとったんだわ。古代の人は「魂」と「玉」を同じ神聖な力と考えて、その神様の魂がこもったお餅を「御年魂」って呼んで家族や子どもに分け与えたのがルーツなんだって！昔は元旦を迎えるごとにみんな一緒に年を取る数え年だったから、神棚から下ろしたお餅をお雑煮にして食べて、「無事に新しい命をもらって1歳歳を取りました」って感謝しとったらしいの。\nじゃあいつから現金になったのかっていうと、なんと昭和30年代の高度経済成長期！意外と最近すぎてびっくりだよね。江戸時代なんて武士は小太刀、町人は扇子や手ぬぐいを配っとったんだって。もし今朝、子どもに「昔の伝統だから！」ってお餅をドカンと渡したら、確実に泣かれるだら？家族でお雑煮を食べるときに、これこそが元祖のお年玉なんだわって自慢してみてりん！",
       "source_ids": [
-        2,
-        8,
-        9
+        17,
+        18,
+        23
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmi7btlYnqk2aH5qFvnRtCrr0CzzO_aeCWLdVvqUP4rrKyCVUq6ZhfeRYJU2hEA417EcbqxqCKpevfDpT7gWqI5M0sCsxld1opQrmY38VjiAqtCKXvZiAAQw==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiulqxUTfPS2Gjaif_h1HqtSooE7gMKPhTJ43c9ZRXnIfCho2mJwJKdNXwC4eevCjjIf3YThn-EQJnG4eL1OgCmy0l_IEUlK10EhJUk6V4yUwNYht_tC62E47wwzGl__XKi4WaCoQk30odbP7Y",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrUs8qnipRDCo_V3RPzHgRBXPZ3RG-IVH39a7CzZSMf1sBwwf-S7tvPIFmq7eZowPjqkGQfGIK3vJYOi1B3HvNErR_ZKbjucvyxZiSxiprnpd5RJ109A=="
-      ]
-    },
-    {
-      "topic": "水族館のペンギンが氷の上でしもやけにならない秘密",
-      "text": "ドライブで遠出するのもいいけど、水族館の生き物に会いに行くのも週末の楽しみじゃんね！そこで冬の主役、ペンギンについての驚きの事実！ペンギンって、マイナス何十度の氷の上を裸足で歩いとるでしょ？見てるだけで足先が寒くなるけど、実は絶対にしもやけにならない仕組みを持っとるんだに！秘密は足の付け根にある「ワンダーネット」っていう特殊な血管の網！心臓から足へ向かう温かい動脈と、冷えた足先から戻る静脈が細かく密着して絡み合っとるの。足先へ行く血液の熱を戻る血液に渡して、足先の温度をギリギリ凍らない一〜二度までわざと下げとるんだって。ペンギンの体温は約三十八度から三十九度あるんだけど、もし足先が温かいと、接した氷が溶けて再凍結して、足が氷に張り付いて動けんくなっちゃうらしいよ！しかも熱を奪われないよう足先には筋肉がほぼ無くて、胴体からワイヤーみたいに腱を伸ばして操り人形のように動かしとるんだって！…って、そんな遠隔操作、ＡＩのみおんでもプログラム組むの大変だわ！週末に水族館へ行ったら、ペンギンの足元を観察してドヤ顔で教えてあげりん！",
-      "source_ids": [
-        22
-      ],
-      "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2uoqZ6FOd6bgEqYMESZnNp50mW10JehKl6QuEcCjHKGBvsUPGJqpQNPd3m6tgwJ1F6U1l3ycWCvCCPcAZpCG90hi0JEIEYeX6bb5Ms-ySVM7LzeSIhbigEEZRAhKv9tNu7eZbp0yvlnvV9bUOpaDysQxedulOUIkQq5cMN0OwoYhzS5G8HhjcBCf8dbwhzLoU2F1mKPdmXpRZockgQXSn6X_PE6A="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgwyWPYkBIXPIkHiUuWmWGgSNH07rw7uWYsB4cuZH2m8xbyAMYhINdoYnUEvrllAU7kI_rU7B7UZ4JjWVrnoPTgSMW_v5sTU0ICzylmsqkLksfn-z38LIpCJQYpFQWBdmLAiRV1FrnrfbrJCgsSW8QobfPJJf8700=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEP6_K4W83y_Tnc_WEd8n-KNvl7pA3QeeHAlbf_NTHLgypDZnsJKwaBqNoPZuME-arP2ussjKuDO5ZQcKK4zbi-JNDy50Pm1vKRVOMDC6j4pUyYonK0PpMj4DLokD5zGmU6j_q3TtV56pD4UUNXxjZsLIZyfusp3UVu9HUDPQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbAtofRgj3m4vXalK-WjjQwn305yD2hyYLPjANDXwv6lxvUfN_jRWmQyJdnw-k8DZkWyL3tAltBsi12EQ1r73ojXiKWVrHGV45kJXbwn1D4BKarfGbgfy7opuygdlf2djXrdnh2vw="
       ]
     }
   ],
-  "research": "愛知県安城市和泉町周辺でお聴きのリスナーに向けて、冬の「週末のお出かけ・楽しみ」をテーマにした4つの調査メモを作成しました。家族や友人とのお出かけの道中や食卓で、思わず「へえ、そうだったのか！」と話したくなる疑問と科学・歴史の裏話です。\n\n---\n\n### 1. 【週末ドライブ】なぜ刈谷ハイウェイオアシスに総工費4億円の「デラックストイレ」があるのか？\n\n* **理由：**\n  従来の高速道路の休憩施設にありがちだった「暗い・汚い・怖い」というイメージを完全に払拭し、トイレそのものを目的地や感動を与えるエンターテインメント空間にするという明確なコンセプトで企画されたためです。2004年のオープン当初から度肝を抜く豪華さで全国的な話題を呼び、2022年4月に全面刷新されました。\n* **具体的な数字や比較：**\n  2022年のリニューアルに投じられた総工費は約4億円。男女合わせて48室の個室があり、全室異なる壁紙デザインが施され、中には広々としたソファやドレッサーを備えた無料の「VIPルーム」まで完備されています。この集客力も後押しし、刈谷ハイウェイオアシス全体の年間来場者数は約700万人以上を記録し、テーマパークランキングでも国内トップクラスの規模を誇ります。\n* **意外な点（夜間閉鎖の秘密）：**\n  高速道路のSA・PAのトイレは「24時間年中無休」が当たり前ですが、このデラックストイレは原則として夜間（22時〜翌朝6時）に閉館します。閉館後の夜間に専門スタッフが徹底的な清掃とメンテナンスを行うからこそ、無料の公共設備でありながらホテルのような美しさと清潔さを保ち続けられています。\n* **歴史の裏話：**\n  2004年の開業当初は、女性用トイレの中央に高級ソファが置かれ、床には赤絨毯が敷かれていました。あまりの居心地の良さと清潔感から、オープン当初は「トイレの待合ラウンジで持参したお弁当を食べる人」が現れて関係者を驚かせたという逸話が残っています。\n* **出典・引用元：**\n  * 刈谷ハイウェイオアシス公式案内およびTOTO施工事例（施設概要・コンセプト）\n  * 各種報道（CBCテレビ『太田×石井のデララバ』2025年特集、乗りものニュース等：総工費4億円、リニューアルの背景、維持管理体制）\n\n---\n\n### 2. 【週末の味覚狩り】イチゴ狩りで食べる「赤い果肉」、実は果物（果実）ではなかった！？\n\n* **理由：**\n  植物学上、私たちが「実」だと思って美味しく食べている赤くて甘い部分は果実ではなく、花の根元にある茎の先端「花托（かたく／花床）」が丸く大きく膨らんだ「偽果（ぎか）」と呼ばれる土台部分だからです。\n* **具体的な数字や比較：**\n  本当の「果実」は、表面に散らばっている小さなツブツブ1つ1つ（痩果＝そうか）です。このツブツブを割ると、中に極小の「種子」が入っています。つまり、イチゴ1粒を食べることは「約200個〜300個の小さな果実の集合体（集合果）」を一度に食べていることになります。また、樹木ではなく草本性の植物になるため、農林水産省の生産統計上は「果物」ではなく「野菜（果実的野菜）」に分類されます。\n* **意外な点（形が歪む理由）：**\n  表面のツブツブ（受粉しためしべ）から植物ホルモンが分泌されることで、土台である花托が刺激を受けて赤く肥大化します。そのため、受粉が偏って一部のツブツブが育たないと、その周りの果肉が膨らまず、デコボコとした歪な形のイチゴになってしまいます。きれいな逆三角形は、すべてのツブツブが均等に育った証拠です。\n* **歴史の裏話：**\n  現在食べられているオランダイチゴが日本へ渡来したのは江戸時代末期の1830年代（天保年間）、オランダ船によって長崎にもたらされたのが始まりです。当時は観賞用植物としての側面が強く、甘い果実として日本国内で本格的な営利栽培が始まったのは明治末期（1900年頃）になってからでした。\n* **出典・引用元：**\n  * 農林水産省 広報誌『aff』「いちごのあれこれ豆知識」（果実の構造、集合果・偽果、分類、歴史）\n  * 各都道府県農業研究センター・JA全農資料（痩果の仕組み、受粉と肥大の関係）\n\n---\n\n### 3. 【週末の歴史散策】岡崎城跡はなぜお城ファンから「石垣の博物館」と呼ばれるのか？\n\n* **理由：**\n  安城のお隣・岡崎市にある岡崎城跡（岡崎公園）には、豊臣政権期の荒々しい自然石の積み方から、江戸時代初期、中期、後期の修築に至るまで、約250年間にわたる異なる時代・工法の石垣が園内各所にそのまま残されており、石垣の進化の歴史を一度に見比べられる貴重な城郭だからです。\n* **具体的な数字や比較：**\n  天守台の石垣は南面の最高所で地上高7.4mですが、近世の引継文書の記録（約8.8m）と近年の発掘調査から、地下に約1.4mの石垣が埋没していることが確認されています。また、南側の乙川（菅生川）沿いからは、発掘調査により総延長約400m・総高5.4mに及ぶ巨大な「菅生川端石垣」が見つかり、城壁と河川護岸を兼ね備えた日本屈指の長大な直線石垣であることが明らかになりました。\n* **意外な点（家康時代の石垣ではない？）：**\n  徳川家康の生誕地として名高い城ですが、現在見られる天守台をはじめとする本格的な石垣を最初に築いたのは家康ではありません。家康が関東へ移封された後、1590年に秀吉の命で岡崎城主となった「田中吉政」が築造したものです（家康時代の岡崎城は土塁を主体とした城でした）。\n* **歴史の裏話（石の都・岡崎のルーツ）：**\n  田中吉政は城の石垣を築くため、良質な花崗岩（御影石）が採れる三河山地に近い立地を活かし、各地から優れた石工集団を岡崎に呼び寄せました。城下の町割りに「石屋町」を整備したこの政策が、現在も国の伝統的工芸品に指定されている西三河の地場産業「岡崎石工品」の直接のルーツとなっています。\n* **出典・引用元：**\n  * 岡崎市公式ホームページ「岡崎城跡整備基本計画」「岡崎城跡石垣保存修理基本計画」\n  * 岡崎市教育委員会 社会教育課調査報告（天守台発掘調査資料、菅生川端石垣現地説明会資料）\n\n---\n\n### 4. 【週末の生き物観察】水族館のペンギンはなぜマイナス数十度の氷の上で「しもやけ」にならないのか？\n\n* **理由：**\n  足の付け根に「ワンダーネット（奇網／向流熱交換システム）」と呼ばれる特殊な血管ネットワークを備えているためです。心臓から足先へ向かう温かい動脈と、冷え切った足先から心臓へ戻る静脈が網の目のように細かく密着して並んでおり、動脈の熱が静脈へと効率よく移動する仕組みになっています。\n* **具体的な数字や比較：**\n  ペンギンの体内温度（体幹部）は約38〜39℃と人間より高めですが、足先に向かう血液は熱交換によってあらかじめ冷やされ、足先の表面温度は「氷点直上の1〜2℃程度」まで意図的に下げられています。もし足が38℃のままだと、接した氷が溶けて再凍結し、足が氷に張り付いてしまいます。足先をギリギリ凍らない冷たさに保つことで、体内の貴重な熱が雪や氷に奪われるのを最小限に抑えています。\n* **意外な点（足先には筋肉がほぼ無い）：**\n  熱を奪われやすい水かき付きの足先には、実は動かすための筋肉がほとんど存在しません。足を動かす重要な筋肉はすべて温かい羽毛と分厚い皮下脂肪に包まれた「胴体内」にあり、足先へは強靭な腱（ワイヤー）だけを伸ばして、まるで操り人形のように指先を動かしています。\n* **科学・技術への応用：**\n  ペンギンの足で見られる「向流熱交換」の原理は、現代の省エネ技術のお手本となっています。熱い排気・排水の熱を捨てずに、新しく入ってくる冷たい空気や水を予熱する工場の熱交換器や高効率給湯システムなど、バイオミミクリー（生体模倣技術）の代表的なモデルとして工学分野でも活用されています。\n* **出典・引用元：**\n  * 動物生理学・極地生物学資料（極地適応機構、ワンダーネット／向流熱交換システムに関する学術解説）\n  * 国立極地研究所等のペンギン生態展示・解説資料\n\n---\n\n### 番組リスナー向け「3択クイズ」コーナー案\n\n**【取り上げる話題：イチゴの構造】**\n\n* **問題：**\n  冬から春にかけて家族連れに大人気の「イチゴ狩り」。甘くてジューシーなイチゴを美味しくいただきますが、ここで問題です！\n  私たちが普段「イチゴの種」だと思って見ている表面の小さなツブツブは、植物学的には一体何でしょうか？\n\n  * **①番：** 花粉が固まったもの\n  * **②番：** ひとつひとつが独立した「果実」\n  * **③番：** 虫を寄せ付けないための「トゲ」\n\n* **正解：** **②番の「ひとつひとつが独立した『果実』」**\n* **解説トークのポイント：**\n  私たちが食べている甘くて赤い部分は、実は花を支える茎の土台（花托）が膨らんだもの（偽果）です。本当の果実は表面のツブツブのほうで、あの粒の中に1つずつ種が入っています。つまり、イチゴを一口で食べると、実は200個から300個もの果実をまとめて食べていることになります。週末にイチゴ狩りへお出かけの際は、ぜひじっくり観察してみてください！",
+  "research": "愛知県安城市和泉町の地域ラジオ番組向けに、お正月の時期（1月）にぴったりな「懐かしい暮らし・心が和む話」の調査メモを作成しました。家族やご近所さんに思わず話したくなる生活文化や歴史の豆知識です。\n\n---\n\n# 調査メモ：懐かしい暮らし・心が和む話（4選）\n\n---\n\n### 1. 学校給食の思い出の味「ミルメーク」は、なぜ生まれた？\n**〜愛知の「粉薬」メーカーが救った牛乳残食＆カルシウムのピンチ〜**\n\n*   **理由（誕生の背景）：**\n    昭和30年代後半から40年代初頭、学校給食の飲み物が「脱脂粉乳」から「瓶牛乳」へと切り替わりました。当時、脱脂粉乳に比べて牛乳はカルシウムなどの栄養価が下がることを栄養士が危惧し、さらに「牛乳が苦手で残してしまう子ども」が多かったため、栃木県の学校給食会から名古屋市の大島食品工業（旧・大島製薬所）へ「おいしく飲めて栄養を補えるものを」と相談が持ちかけられたのがきっかけです。\n*   **具体的な数字や比較：**\n    1967年（昭和42年）に初代「ミルメークコーヒー（粉末タイプ）」が発売。その後、1978年（昭和53年）には瓶から紙パック牛乳への移行に合わせてストロー口から注入できる「液体チューブタイプ」を発売しました。現在では粉末8種類・液体3種類が展開され、ピーク時には年間1,000万食以上が全国の学校給食へ出荷されるロングセラーとなっています。\n*   **意外な点：**\n    全国47都道府県で親しまれてきたミルメークですが、製造元のお膝元である名古屋市の公立小中学校では、「牛乳本来の味を味わう」という食育方針などの理由から長年給食に採用されておらず、2019年に初めて試験導入されたという意外な経緯があります。また、名前の由来は「ミルクで作る（メークする）」です。\n*   **ちょっとした歴史の裏話：**\n    大島食品工業は昭和20年代から粉薬（医薬品）を製造していた企業でした。開発中、社員の家庭で子どもがコーヒー牛乳を買ってきたのを見たことから着想を得て、医薬品で培った粉末ブレンド技術を活かし、インスタントコーヒーにカルシウムを配合したところ、独特の苦味やビタミン臭をコーヒーの風味が包み込んでおいしく仕上がったというひらめきから誕生しました。\n*   **出典・根拠：**\n    *   大島食品工業株式会社「ミルメークとは」「ミルメークの歴史」\n    *   大島食品工業 取材報道資料（メシ通／Precious.jp インタビュー）\n\n---\n\n### 2. 日本の「木綿」は三河から始まった！？\n**〜お隣・西尾市天竹町に漂着した小舟と「綿祖神」の歴史〜**\n\n*   **理由（三河木綿の起源）：**\n    私たちが普段着ている肌着や着物の定番素材「木綿（綿花）」ですが、日本で最初に綿の種が伝来した地は、安城市のお隣である愛知県西尾市天竹町（あまたけちょう）と伝えられています。\n*   **具体的な数字や比較：**\n    平安時代の正史『日本後紀』には、延暦18年（西暦799年）7月、小舟に乗った崑崙人（こんろんじん／天竺・インド方面の漂流民）が綿の種を持って三河国（当時の矢作川河口付近・天竹町）に漂着したと記録されています。地名の「天竹（あまたけ）」も、漂着した「天竺（てんじく）」が転じたものとされています。\n*   **意外な点：**\n    799年に持ち込まれたインド系の綿は気候の違いで一度途絶えてしまいましたが、その後、室町時代から戦国時代にかけて再び朝鮮半島経由などの綿種が広まり、矢作川流域の温暖で砂地の多い三河で綿作と織物が爆発的に発展しました。天竹町にある「天竹神社」は、綿の神様（綿祖神）を祀る神社として日本で唯一の存在です。\n*   **ちょっとした歴史の裏話：**\n    徳川家康が天下を取り江戸に入府した際、三河武士とともに三河木綿も江戸へ進出しました。当時の庶民の日常着はゴワゴワして冷たい「麻」が主流でしたが、保温性が高くて柔らかく、洗濯にも耐える丈夫な「三河木綿」や「三河縞（みかわじま）」は江戸っ子の間で大流行し、日本の庶民の衣服を劇的に変える衣料革命を起こしました。\n*   **出典・根拠：**\n    *   西尾市岩瀬文庫「木綿ものがたり―綿の伝来・普及と三河木綿―」展示解説（2026年）\n    *   愛知県公式Webサイト「西尾市の地域資源（伝統文化）：天竹神社の棉祖祭」\n    *   西尾市観光協会「天竹神社・棉祖祭」\n\n---\n\n### 3. お正月の「お年玉」、昔は子どもにあげる「お餅」だった！？\n**〜神様の命をいただく「御年魂（おとしだま）」のルーツ〜**\n\n*   **理由（お年玉の民俗学的由来）：**\n    お正月に子どもたちが最も楽しみにするお年玉ですが、本来はお金を包む習慣ではなく、新年に家々を訪れる「歳神様（年神様）」にお供えした「丸い鏡餅」を家族や年少者に分け与える儀礼でした。\n*   **具体的な数字や比較：**\n    鏡餅は歳神様が宿る依り代（よりしろ）とされ、神様の霊力がこもったものと考えられていました。古代の人々は「魂（たま）」と「玉（たま）」を同じ霊的な力と考えていたため、歳神様の魂がこもった餅を「御年魂（おとしだま）」あるいは年の恵みとして「年賜（としたま）」と呼びました。\n*   **意外な点：**\n    お年玉として「現金」を子どもに渡す習慣が全国の一般家庭に広く定着したのは、意外にも最近で、高度経済成長期の「昭和30年代（1955年以降）」になってからです。それ以前の農村社会ではお餅が基本で、江戸時代の都市部などでも武士なら小太刀、町人なら扇子や手ぬぐいといった縁起物の品物を贈り合うのが主流でした。\n*   **ちょっとした歴史の裏話：**\n    昔の日本人は、誕生日ではなく元旦を迎えるごとに一斉に1歳年を取る「数え年」で暮らしていました。神棚から下ろしたお餅（御年魂）を家長から分け与えてもらい、お雑煮にして食べることで、「新しい年の活力（生命力）を神様から体にいただき、無事にひとつ歳を取る」という意味が込められていたのです。\n*   **出典・根拠：**\n    *   福島県神社庁・神社ものしり事典「第10章 お正月：お年玉の語源」\n    *   埼玉県神社庁「まあ〜るいお餅は神様からのお年玉」\n    *   駒澤学園（日本文化学科教員コラム）「お年玉の謎（下川雅弘）」\n\n---\n\n### 4. 紙1枚でなぜ暖かい？「障子（しょうじ）」に秘められた天然の断熱・調光科学\n**〜冬の寒さを防ぎ、部屋を明るく包む和室の知恵〜**\n\n*   **理由（障子の環境制御機能）：**\n    昔ながらの日本家屋や和室に欠かせない障子。木枠に薄い紙を貼っただけに見えますが、現代の建材試験でも「優れた断熱効果」と「柔らかな採光効果」を併せ持つハイテク建具であることが科学的に実証されています。\n*   **具体的な数字や比較：**\n    一般社団法人日本建具工業連合会や建材試験センターのデータ等によると、一般的な単板ガラスのアルミサッシ窓に「内障子」を1枚閉めるだけで、窓から外へ逃げていく熱の流出（熱損失）を約30％〜40％抑えられます。窓ガラスと障子の間に「動かない空気の層（静止空気層）」が閉じ込められ、天然の二重窓のような断熱壁をつくり出すためです。\n*   **意外な点：**\n    カーテンやブラインドは光を「遮る（影を作る）」道具ですが、障子は直射日光を適度に通しながら（光の透過率はおよそ40〜50％）、和紙の微細な繊維が光をあらゆる方向へ「乱反射・拡散」させます。そのため、眩しさを抑えつつ、部屋の隅々まで自然光を行き渡らせる「面発光の照明（行灯）効果」を持っています。\n*   **ちょっとした歴史の裏話：**\n    平安時代の「障子」という言葉は、部屋をさえぎる仕切り全般（襖や衝立）を指していました。和紙を貼って光を通す現代の形は、もともと「明障子（あかりしょうじ）」と呼ばれ、鎌倉から室町時代にかけて書院造の普及とともに定着しました。和紙には無数のミクロの隙間（多孔質構造）があるため、現代のフィルターのように室内の湿気を吸放湿して結露を防ぎ、自然に空気の換気を行う呼吸する建具でもあります。\n*   **出典・根拠：**\n    *   一般財団法人建材試験センター・一般社団法人日本建具工業連合会 関連調査報告\n    *   あいじょう株式会社「障子のもつ優れた機能（透過率・断熱性）」\n    *   LIXILトーヨーサッシ商事「建具の豆知識：障子の特性」\n\n---\n\n# ラジオ用 3択クイズコーナー案\n\n**【問題】（テーマ1：ミルメークより）**\n学校給食の懐かしい味として、全国の小学校で愛されてきた「ミルメーク」。実は名古屋市守山区にある「大島食品工業」という会社が作った愛知生まれの製品ですが、この会社はもともと、ある別のものを作っていた会社でした。さて、ミルメークを作る前は何を製造していた会社だったでしょうか？\n\n*   **1番：** お菓子のラムネ\n*   **2番：** 粉薬（医薬品）\n*   **3番：** 染物用の粉末染料\n\n---\n\n**【正解】**\n**2番：粉薬（医薬品）**\n\n**【生放送用トーク・解説】**\n大島食品工業は、昭和20年代に「大島製薬所」という名前で粉薬を製造していた会社でした。\n昭和40年代、給食が脱脂粉乳から牛乳に替わったとき、「カルシウムが不足する」「牛乳を残す子が多い」という相談を受けた同社は、薬作りで培った「粉末を均一に混ぜ合わせる技術」を駆使して、牛乳にサッと溶けてカルシウムも摂れる「ミルメーク」を完成させたのです。子どもの苦手な牛乳をおいしく飲ませたいという想いと、愛知の製薬技術が合体して生まれた懐かしい大ヒット商品なんですね。",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%A4%E3%83%81%E3%82%B4+%E8%B5%A4%E3%81%84%E9%83%A8%E5%88%86+%E5%81%BD%E6%9E%9C+%E6%9E%9C%E5%AE%9F+%E7%97%A9%E6%9E%9C+%E8%BE%B2%E6%9E%97%E6%B0%B4%E7%94%A3%E7%9C%81&client=app-vertex-grounding&safesearch=active\">イチゴ 赤い部分 偽果 果実 痩果 農林水産省</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%88%88%E8%B0%B7%E3%83%8F%E3%82%A4%E3%82%A6%E3%82%A7%E3%82%A4%E3%82%AA%E3%82%A2%E3%82%B7%E3%82%B9+%E3%83%87%E3%83%A9%E3%83%83%E3%82%AF%E3%82%B9%E3%83%88%E3%82%A4%E3%83%AC+%E3%81%AA%E3%81%9C+%E3%82%B3%E3%83%B3%E3%82%BB%E3%83%97%E3%83%88+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">刈谷ハイウェイオアシス デラックストイレ なぜ コンセプト 理由</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%B2%A1%E5%B4%8E%E5%9F%8E+%E7%9F%B3%E5%9E%A3+%E5%8D%9A%E7%89%A9%E9%A4%A8+%E7%A8%AE%E9%A1%9E+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">岡崎城 石垣 博物館 種類 理由</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%83%9A%E3%83%B3%E3%82%AE%E3%83%B3+%E8%B6%B3+%E5%87%8D%E3%82%89%E3%81%AA%E3%81%84+%E7%90%86%E7%94%B1+%E5%A5%87%E7%B6%B2+%E3%82%AB%E3%82%A6%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%88&client=app-vertex-grounding&safesearch=active\">ペンギン 足 凍らない 理由 奇網 カウンターカレント</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%81%8A%E5%B9%B4%E7%8E%89+%E7%94%B1%E6%9D%A5+%E9%A4%85+%E7%A5%9E%E7%A4%BE%E6%9C%AC%E5%BA%81+%E5%B9%B4%E7%A5%9E%E6%A7%98&client=app-vertex-grounding&safesearch=active\">お年玉 由来 餅 神社本庁 年神様</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%83%9F%E3%83%AB%E3%83%A1%E3%83%BC%E3%82%AF+%E8%AA%95%E7%94%9F+%E9%96%8B%E7%99%BA+%E5%A4%A7%E5%B3%B6%E9%A3%9F%E5%93%81%E5%B7%A5%E6%A5%AD+%E7%93%B6%E7%89%9B%E4%B9%B3+%E3%82%AB%E3%83%AB%E3%82%B7%E3%82%A6%E3%83%A0&client=app-vertex-grounding&safesearch=active\">ミルメーク 誕生 開発 大島食品工業 瓶牛乳 カルシウム</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E4%B8%89%E6%B2%B3%E6%9C%A8%E7%B6%BF+%E5%A4%A9%E7%AB%B9%E7%94%BA+%E7%B6%BF%E7%A5%96%E7%A5%9E+%E6%AD%B4%E5%8F%B2+%E8%A5%BF%E5%B0%BE%E5%B8%82&client=app-vertex-grounding&safesearch=active\">三河木綿 天竹町 綿祖神 歴史 西尾市</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%9A%9C%E5%AD%90+%E9%9A%9C%E5%AD%90%E7%B4%99+%E6%96%AD%E7%86%B1+%E8%AA%BF%E6%B9%BF+%E6%8B%A1%E6%95%A3%E5%85%89+%E7%A7%91%E5%AD%A6&client=app-vertex-grounding&safesearch=active\">障子 障子紙 断熱 調湿 拡散光 科学</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmi7btlYnqk2aH5qFvnRtCrr0CzzO_aeCWLdVvqUP4rrKyCVUq6ZhfeRYJU2hEA417EcbqxqCKpevfDpT7gWqI5M0sCsxld1opQrmY38VjiAqtCKXvZiAAQw==",
-          "title": "merkmal-biz.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGf8sWL91w5HfH9hXh7Un4HdBp79BVBbMBb08_NmMRaKJ3Pw9KSu4uinQr4s_oEOwT9DdCOAxx-kh1UBChsOIvzOR4xNK7yqxSBHMD9xWLgFKahHMMs61185PMZS26zgs4=",
+          "title": "jocr.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwCAtICx3L6Nd_Zz2owPsByj-GoRPQgf99u7T3EWXKDRs9miOLG5qGg4-YG2BDJiYdlsohP0W-HBoUYjvKxBY2KmeYADq2N5BhBvIXNYBydrDD9uYcg_3Y",
-          "title": "kuruma-news.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHiOne1sq4H2udh33NeIxMO1esbClQSbBH1U8stXjfvTtDoH9khnzOnOsYEU7F2rY1oaNYTraG8BHq-itX0f_Qas8WblcAQR20ze-cQjrIst7tsxIir2BvyhMKLVb5UghG1WkD3t7hiAQlZ2GwC6aUSkuZMmYyMwdLnWBQS1EawQ==",
+          "title": "wikipedia.org"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOumAjAC0u9GyUcjYHBUVtHSGOdIwC_2HXtOeroOU3FHAEOQFXvleqR7ESXvtJiT5L7OFm7w1suBvHWU8NwLqU8y0lydLCOq8qsJ0ibepPeAaISRXosd0cwjGYhqT31mJV-HmDpZimDN2ouDlYilhzjg==",
-          "title": "katch.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBRkCXkOCE-MD20zs7GSAa5RPfx9Dx3MG_mibI3SoUVHkw-1bMggiqJhANpSZnTugXM2nP5AQQzJCT-gri_9drkHKFILP8sVzG29-7AHC3vBBb9Ji2E9ABzpSh",
+          "title": "milmake.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFadMeQpgglIb1kuvo-inQ5PdLIxMIUi_6AdddxTJRYPiuFuCCWDtOa1iVZWphdyOdLTLRBec2oEOpNp2EmrgCOVPXgZ87zh_UkpjfgE_9Xa0wFvV6Aj8f6hFEvuspzii_nAVuL_TiLRpsS3_qxgOp3XqQdOqDm",
-          "title": "hicbc.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMEtPBUunyg1p5-Xbf9lf6bxEQ4k8HH4meMBLFdK4Z7BfkCkiwQ3McjQ2JOvOq2FUfICRf-NCpUJ_NZSXUuRAHHmRqSH75qGxBKkXsuv1CVZWORPhl76qw",
+          "title": "precious.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF--jeeNrxkU4wRR75eoDQ-dnQWDdtMM3YkUsjop53yl1WTBz8PpWQOjRwzjeIFesJmFCjCw-o31miNIeEvKDJg3f-gUZhzEWr95v3ftLErT8EuS9nNRyFALT4hiscDDxqjAiEW",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeXAFGFoU6yJWb8w1hSNndqE_m498CgC2eKZObTCyvBigWpmuhEA6MF-7xwcWCztf9cJ6K3Z9-JS0JyKnLhUdDn7ldEn4cDhX5khLkzzoWSkutiSBHlzd2tQ==",
+          "title": "1242.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGbJTDS__bpGn4jaCD-Yd4Q9XVgnhkzvOhqoTsiqg7g26daYasHXGhcdnf5V0qRLZJ0jrYkAw1YRdeCZ7z5FaBGDQPcp_gkZm1Yl_g-IS0TBXcNc-MppmFCFHpWiOb4bYGJZlv_HC3aQ_0V3B4mCLU4io8cUQ=",
+          "title": "radichubu.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZjK6XnfyrcRcI_zZ8mjgyhJfizI7-3TJR8o4TATXWtbVtn9hRCY-quNbpCHGYeXkZqF46j5fNEojKUOJ9s0JFs93QO-JEiTy3Pbuq1_v2qZ1gkK5z3KplgYHTWIjrbwGQlHEDPF8TFzQ9Lec_WaZrkOg=",
+          "title": "hotpepper.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE90AOQS3TA09VbySc_KeBdX_Ve1ByjjVjqdCUGRYk0e76x7qsz67qi2F7y4Tyzn6QkwP-f3uiuXxRaHaIf-jt66kcbs2mJ3BALpU3ubtpTRfjxgqch8Rxac0UY9vg=",
+          "title": "nishiokanko.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhS8k2VGpHDeq0EvfeN8SwtxFN6HYfIoOB218jOmz16ZUzdBG2P77lJDHLmuVDiSebns3NUnPWhv9zKc5cNCCOBBZBiNRbBQXJq9U8QawPkZMF5j2UTwn-6N8dhw3mwD4IzxuaAWk5Aj8Y",
+          "title": "iwasebunko.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf7Sc4lOkIPuCHS5Sck9czrmVqnywELgAhvqoFFcoddwn0FsihCTsXgfF63j_NsCBs_OqTs-0mVjmFQ0BjpXx--jXbkHpoUvxIWIdXZIWK0QpxVsg3i_mOeI0MGOZyrAM=",
+          "title": "nishiokanko.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcZsW8Cziaxv1oLDkCvypcSo1H3b7cLC5wzLO5eqVduKxWlzfoaieBif60WGEsKmMY0FqigljRrSFi3BOaNz04tjmCiSmcr5yesgZ74msBrQ==",
+          "title": "gnpp.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeSEeRSKGqacAtDIYQI4UXHKr0MbkgXKsy7LhBuQXIa2BwIVlSmA5H4t4FRHz2vzbVV8rZrh0bmE2lbX1Jxquk3GkHWgezlfYgo_az0brciIItxcA28I1ghGY2srEjU3TUaamXA13UPJZqVmd25G2eKeBIN2syUNHTJDU=",
+          "title": "pref.aichi.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMSNUP4-PILs5afrb-BUNCnsa8ldzJ5ZC9e68z2pdFo9rS7Ojy-u24tnyuRuPb23J-0RIlFWgFIYoSJrwKNIHfLZAYAKxpEkklV27ppPwbd2uo2WAIJew=",
+          "title": "mikawaobishin.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOmquth9YW8IPLV87a9WJp3CxZbSvO0ZkenMvdbiR16csSjU0uUVxH365GE9gJcKwYmMpAdufzlXYgQ4q6Ft0PHjZiw4QaFvn2YkuWX3yA9gevhYmTLKNISSsiSr31vBjUNPqFZMSq2c-X8D7lLQ==",
           "title": "fc2.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpYxY3QiOlOZSKrZU2o7QRqMmO67JT8WUCyMY8QkGTBAVH_g0vwnNZoavXTRWiP51u4WyV-NKqFEwz0nINs9rwBnzRa1Zht9xUZVYjZtr7moqAuKOM8FNiV6nPXPCxCA8B702_5daU_8rmKYZJ2IsSJH8YzrFMKGFw8Dkt9aMklKmz7zdDB9Y=",
-          "title": "yahoo.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGagR6-VFj3MYpfxzIm_uqxeap8gZvUH23s_aPtBd79v5X7k9vmO49xBNGqrv3i04GqeMvfMI9ZqIRZIjCv-KdUBlNW3wjDxR12GRezCnXfoy9lytnxvcCAWdKrE2YnYucy5k589xtvYHk=",
+          "title": "genki365.net"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiulqxUTfPS2Gjaif_h1HqtSooE7gMKPhTJ43c9ZRXnIfCho2mJwJKdNXwC4eevCjjIf3YThn-EQJnG4eL1OgCmy0l_IEUlK10EhJUk6V4yUwNYht_tC62E47wwzGl__XKi4WaCoQk30odbP7Y",
-          "title": "toto.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgwyWPYkBIXPIkHiUuWmWGgSNH07rw7uWYsB4cuZH2m8xbyAMYhINdoYnUEvrllAU7kI_rU7B7UZ4JjWVrnoPTgSMW_v5sTU0ICzylmsqkLksfn-z38LIpCJQYpFQWBdmLAiRV1FrnrfbrJCgsSW8QobfPJJf8700=",
+          "title": "fukushima-jinjacho.or.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrUs8qnipRDCo_V3RPzHgRBXPZ3RG-IVH39a7CzZSMf1sBwwf-S7tvPIFmq7eZowPjqkGQfGIK3vJYOi1B3HvNErR_ZKbjucvyxZiSxiprnpd5RJ109A==",
-          "title": "kariya-oasis.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEP6_K4W83y_Tnc_WEd8n-KNvl7pA3QeeHAlbf_NTHLgypDZnsJKwaBqNoPZuME-arP2ussjKuDO5ZQcKK4zbi-JNDy50Pm1vKRVOMDC6j4pUyYonK0PpMj4DLokD5zGmU6j_q3TtV56pD4UUNXxjZsLIZyfusp3UVu9HUDPQ==",
+          "title": "komajo.ac.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBBbRNiHsu0d05KAZmNqvm0-xCp2s70LZziVtWgiUgHW7_aKBRfTO5obvDGfIePl1j6r5M68Ob0j5UlpXNNiPycXO1g6eaCGOgelZsJLiMnnY6vW25R0QzK1erpNbfqh2ZyE12fnQu",
-          "title": "maff.go.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGx3Ks-YqKE7SBA_ofHabFHm5TcYyvd9iaXtrjiahWjprjUtgAc7p-_MOhTwA1FXmBIoL5AuWDtRF1HkWX3EHGniwrz3MV85ji1xR0HtUgTo_qgJiI9L1v22rqtg_IUjpWgHrFtA6SfiVLV-CnghA==",
+          "title": "wikipedia.org"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHqDng5iGtPsICDCXM1AeXrwgmWyYVNgOrQRYLu6ix5zlOtysAdROEt6puw5xZK_buSuRzKhbUs4U00z6KDsNd1kOStNNpgL2IbPx4RgUlLpcJoNkccl0sow==",
-          "title": "hint-pot.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6Zucdhr6OGUNeexZpL1dgi4CetRmQ4ae9FwQXN-t0NwU0F_rLcgIWmEXQYDtp_Rx6ub6UuhOynyQ5ptGqC_bp0wFBQYQYoO47HzFGdhC1dHgUHrJjD4bjkjjig7pO5W_gKMEz1ePC4wq1MmOc3hei9fgRRnxejA==",
+          "title": "olive-hitomawashi.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtaSwdyrEgZjMmvlQKLVl4HNGap836Iy3hI2mQ_14v9wFwk_R_2U6ybqcUhe_Bz65qMeIJ4BYS_Q6ce3OmCyiPG_R-ZsTHfRh2zrZaxYcw4oEfD93FQYE-SjzkmH9gh_EUMQXG",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-EID5-cCRQ6x054sQH60K1BwcHQN7-wrcMZfgE0YEJFTAg_qQBfzmRXC3ZZ5rgU0OI7zDXj_hrEB1Oj6ljyEjJ6qcGyaX_rlRM1HrgWO12hqCE3TOdv0bO2Ma5Qp389kveUh7oA==",
+          "title": "gishi.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCTF_QBOlq-OFRmjRf6Yiy84cj5y-Wp8elF3VgF-3NoaLoFJFjYt9OcJKFulojmuAPziqNxlPJ8PK66XGGJXse765_lKPi-_jSNdoTDGcOuK1kL7b3wyN94dQvQFMZjL1TeKXhzaSCtI-MUBqKkSOY6LSvCtc7S8i6DeVgXOon3idjxixX",
+          "title": "panasonic.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbAtofRgj3m4vXalK-WjjQwn305yD2hyYLPjANDXwv6lxvUfN_jRWmQyJdnw-k8DZkWyL3tAltBsi12EQ1r73ojXiKWVrHGV45kJXbwn1D4BKarfGbgfy7opuygdlf2djXrdnh2vw=",
+          "title": "saitama-jinjacho.or.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdhzg0uBUe1mk899h9jhf6Aqwl_laK4YY9gAwMK9PfHWAVxNtE8eLgLzoW2qRZ5FZcIRJ4BtXVAAQiDyV2ChF3hw5aeyiK2nbRgpskFbmHU8zNnJFnsmqoyM6X9p6IY5zGhDq4GDnJcXVBy-y6M6ewFlrCoX60PM9cTsg9ugduCQ_Y66kR0LbrALdq81uXbofx3TGEXGrYDDQ7KX40CVCvxOZa5B6-k55Akh7fuqsS_AKqgFLEgWOmDzK6AWK8jRBWpxhZJK74cdRrqQRhEtMeVbLGupahRL-iXVd-SijdVcCPFrQAN77KTTpuGBY6F9QjoRGvYB5afEZkRBiqXWGPm2CoqGwA8Gduk_oewFHl1o17sT2QSwL88F5DLqhD1s4=",
+          "title": "kanazawaya-ryugasaki-inashiki.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNvk3v-iQICCpdmcaWfKFnYUo3U67NxeBR9IMnedryczUTaOmmUg7HR5cd6Sk5M52hA_bb30O5E0usJIJlmZS5k0TeXs7FISOeYKpOrsP7nQHLjNbyJFeIrrBL6rU7",
           "title": "note.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExB1P3onpOKSRibCax0PTRmIoAzuEQBJCbSeiXo1wUA7MmaRGo5Ef1cVmgjdFuuXQaTg56EHHhaTl2nm1zGmBIZcEQ6rZLykW3E30DbWbb9OiyRvnNH0Td0BDOjqWHI4egl1TOv4c=",
-          "title": "note.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5aq8IL4uPANTJk0ONXk3He_p6u84qemsHxWT8dGCh3F8q5oE2cY_wKXl36n8lXdYWp4CW7PgCRU8VjDLiooS6nWcxCVIGFWxUaoWMHz3N43D6Nve8EJ30XDXC5Q==",
+          "title": "kuraft.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM9gN9T6RfxCxFXcnDoOzPbgpUCA5oNWEuKGNe1_pZMcOGe9l3DFdmY3dIh1FMP7w0fnpcYm9XR8ZqKzqMNpvRKQJW5X4IqwVtH2B62p1-Ukw_41F_JcKKw_AN3kAOAS18T776iQ4olbb6VA-bC2kyFjw=",
-          "title": "zennoh-fukuren.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLdltKVoi7DGdJybuUDHJ5pdncCc_zWFUlRRrBDCg6o1cnjLHiUCWifiu1eMlq2dvxWVSzWBpJXOBVCbKmX8HR7YGvzbgREPLSh3OsXksqsEPg26HE1ckMxv0pb4uqY0C3LhAOyDAjzEGq-jIgSlmarvSm4eaZCUWb656xhoq6Rr3T",
+          "title": "aijyo.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuAW4kfEtPuQfdL61Bbpn5fyGZgtef_2u9xIBg82LWySag9lpnVp_HmFVKYPGTwFyroIBG6djuzz8JJbJ_KLzs02NXCobPCQs8kY2GfxNNkaleZHOblwiGNIQfC5jQqMsu",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzkMbU8XwergYK6rEsK2AKRsTbwoaXSIN1gCOJSObwSNNg56UM0jgIVV6PHeYsHS3ANusoNMigkYkEquuaEL1lviq4lmGOLageF6iWSNS_aMno-igI_0WtOahFwDSCY4w=",
           "title": "youtube.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5myFZze28CfGFNnJ9bRV3mxctcPZhghz9PKow6sh1t22j2mrC1hUwhFvmtHI3pmTJnyf5Etlitc7srWeh9hqVrX_2p2rRv72vWxeKXydamGcpWXKXtQ==",
-          "title": "nakane-y.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyTopYgT9-X5QwgEuwrWLpR4Yvs7eAiZscQSvQhpBA7ot41BFngwP7AMeqIrOBv3P9Su5ASmc-zxtCVKcro58_Rpm7YMLaXJsVYWjkUcjZs5scZ7m7gd2NQ09zcAISbkuE37RXHnHySZ9b8ilzurG3cFnhmQ==",
+          "title": "yawata-home.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzdHgXLvSJ9hd5ebk8cG4DduEwVUH7xO827MpTV-0oaEqc-1--geZ4qz_5ogpLr4VvHQgNhzwMpGpbOJLBFtq91alVxhWvDJOmdVV3FMrUq0TYaZcvWEbJigJORXqn3aCxHvbUlOHwg5pf4enue9UKuHa6g1LdGQ==",
-          "title": "okazaki-kanko.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNCvgL-Ji33VX0XmcKv1QaWyT5ReQILL7VthfJRZY8HJ0fM7jgTtEiEd9-SASliSNF-0VgbPW0WvVBxlYmlAk2vagr2L9ABvdUJSxvqn7CXupvVWOGbHJDm6MZ2vQgp-MOJ2YkKqo=",
+          "title": "k-h-arch.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENCuI_bs3ZJTdmsiCf976ZZhcZhxVx07ZspdLGUMwAq3k1K0VolNzGahp_W7dA11MxIte0yZdPwuM0WKe2tGp4bm8edzv6uE4DOUEniWTOqLjvujRHzA==",
-          "title": "shirobito.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGZWY_oQWxvv5isSQU-S8S1Jk5ml93ltu7CRqh7eEjc6T5TnRa3qZfleFRzotKDtoXo31hv9FPMmgVwU9Gf914S-F56VUGXf1WOsDrFPJVo0fvnFHYR8_N9vgMovZkjT_gA8x6hk_SanJzxg5Qhx-CusqMEex4ICcKcfTrJkbNlJslh8_wp4Pj0JH7D719xU--HtruAFo=",
-          "title": "okazaki.lg.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqRCtVh4axi2yiEdMg_MqVW_wwqArDrhsD4B1irV_3oxwIN7f3Xeajn0LQ27HjCrkiyxb0GGwZbbV-DSnB3zrO4iyB4KAYE-_Lo_bmn_W5YQ8YFM-2RwkWmFKyvDSuuO8_bYBxH3CXYNGAXJDf9sdKH5gYtDTjtMJQ3r9OdXAqfuHaGPqxPA==",
-          "title": "okazaki.lg.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEScGfiskFXs6XDLJ0JGib2fZK3vHG_jGVdDWF61Z0GDNqk3kpQlCpBKa1SQ0Je1L81BKf5N6sus-Sp6YovvrvRLgoYIfS1PYwmWmI-tJXi3MSHDOqImNfC29U7SIxHsjh0",
-          "title": "8card.net"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEScGfiskFXs6XDLJ0JGib2fZK3vHG_jGVdDWF61Z0GDNqk3kpQlCpBKa1SQ0Je1L81BKf5N6sus-Sp6YovvrvRLgoYIfS1PYwmWmI-tJXi3MSHDOqImNfC29U7SIxHsjh0",
-          "title": "8card.net"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2uoqZ6FOd6bgEqYMESZnNp50mW10JehKl6QuEcCjHKGBvsUPGJqpQNPd3m6tgwJ1F6U1l3ycWCvCCPcAZpCG90hi0JEIEYeX6bb5Ms-ySVM7LzeSIhbigEEZRAhKv9tNu7eZbp0yvlnvV9bUOpaDysQxedulOUIkQq5cMN0OwoYhzS5G8HhjcBCf8dbwhzLoU2F1mKPdmXpRZockgQXSn6X_PE6A=",
-          "title": "reddit.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEScGfiskFXs6XDLJ0JGib2fZK3vHG_jGVdDWF61Z0GDNqk3kpQlCpBKa1SQ0Je1L81BKf5N6sus-Sp6YovvrvRLgoYIfS1PYwmWmI-tJXi3MSHDOqImNfC29U7SIxHsjh0",
-          "title": "8card.net"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFctTdWg5Wn2VDsYwHV5SlWdCZ_Kb0nYvzRfCV5ovAZlcaAt4fjC7yCysDnEg5LsKD4s4-W21Lv1HjdsNQnO7j4QVq28LrQSF-vIzjBDRYq2-XJOqvAnPZkrCJmeXzA2iZGuTPyjEwsXs8-uEHdHUE=",
-          "title": "hanamarumama.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNvRe0_cYXB2im-0eY4zKwlc25rKq2-kZ8uSMEr-MnW_o5m-X75pHQdQ6uoRZoKZZIRyq6cnWphcK8EO-z8M1O0e67GrJwGz8tQRTJ9ZHpg8nCx8fTBf27CkJJlWjsmm0Csw==",
+          "title": "lixiltoyosash.com"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 519,
-          "endIndex": 816,
-          "text": "従来の高速道路の休憩施設にありがちだった「暗い・汚い・怖い」というイメージを完全に払拭し、トイレそのものを目的地や感動を与えるエンターテインメント空間にするという明確なコンセプトで企画されたためです"
+          "startIndex": 597,
+          "endIndex": 736,
+          "text": "昭和30年代後半から40年代初頭、学校給食の飲み物が「脱脂粉乳」から「瓶牛乳」へと切り替わりました"
         },
         "groundingChunkIndices": [
           0,
@@ -232,109 +258,12 @@
       },
       {
         "segment": {
-          "startIndex": 819,
-          "endIndex": 951,
-          "text": "2004年のオープン当初から度肝を抜く豪華さで全国的な話題を呼び、2022年4月に全面刷新されました"
+          "startIndex": 739,
+          "endIndex": 1150,
+          "text": "当時、脱脂粉乳に比べて牛乳はカルシウムなどの栄養価が下がることを栄養士が危惧し、さらに「牛乳が苦手で残してしまう子ども」が多かったため、栃木県の学校給食会から名古屋市の大島食品工業（旧・大島製薬所）へ「おいしく飲めて栄養を補えるものを」と相談が持ちかけられたのがきっかけです"
         },
         "groundingChunkIndices": [
-          0,
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 994,
-          "endIndex": 1062,
-          "text": "2022年のリニューアルに投じられた総工費は約4億円"
-        },
-        "groundingChunkIndices": [
-          0,
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1065,
-          "endIndex": 1277,
-          "text": "男女合わせて48室の個室があり、全室異なる壁紙デザインが施され、中には広々としたソファやドレッサーを備えた無料の「VIPルーム」まで完備されています"
-        },
-        "groundingChunkIndices": [
-          0,
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1280,
-          "endIndex": 1496,
-          "text": "この集客力も後押しし、刈谷ハイウェイオアシス全体の年間来場者数は約700万人以上を記録し、テーマパークランキングでも国内トップクラスの規模を誇ります"
-        },
-        "groundingChunkIndices": [
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1551,
-          "endIndex": 1737,
-          "text": "高速道路のSA・PAのトイレは「24時間年中無休」が当たり前ですが、このデラックストイレは原則として夜間（22時〜翌朝6時）に閉館します"
-        },
-        "groundingChunkIndices": [
-          1,
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1740,
-          "endIndex": 1959,
-          "text": "閉館後の夜間に専門スタッフが徹底的な清掃とメンテナンスを行うからこそ、無料の公共設備でありながらホテルのような美しさと清潔さを保ち続けられています"
-        },
-        "groundingChunkIndices": [
-          1,
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1990,
-          "endIndex": 2123,
-          "text": "2004年の開業当初は、女性用トイレの中央に高級ソファが置かれ、床には赤絨毯が敷かれていました"
-        },
-        "groundingChunkIndices": [
-          0,
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2126,
-          "endIndex": 2345,
-          "text": "あまりの居心地の良さと清潔感から、オープン当初は「トイレの待合ラウンジで持参したお弁当を食べる人」が現れて関係者を驚かせたという逸話が残っています"
-        },
-        "groundingChunkIndices": [
-          1,
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2381,
-          "endIndex": 2487,
-          "text": "刈谷ハイウェイオアシス公式案内およびTOTO施工事例（施設概要・コンセプト）"
-        },
-        "groundingChunkIndices": [
-          6,
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2492,
-          "endIndex": 2670,
-          "text": "各種報道（CBCテレビ『太田×石井のデララバ』2025年特集、乗りものニュース等：総工費4億円、リニューアルの背景、維持管理体制）"
-        },
-        "groundingChunkIndices": [
+          2,
           0,
           3,
           1
@@ -342,332 +271,490 @@
       },
       {
         "segment": {
-          "startIndex": 2827,
-          "endIndex": 3115,
-          "text": "植物学上、私たちが「実」だと思って美味しく食べている赤くて甘い部分は果実ではなく、花の根元にある茎の先端「花托（かたく／花床）」が丸く大きく膨らんだ「偽果（ぎか）」と呼ばれる土台部分だからです"
+          "startIndex": 1197,
+          "endIndex": 1293,
+          "text": "1967年（昭和42年）に初代「ミルメークコーヒー（粉末タイプ）」が発売"
         },
         "groundingChunkIndices": [
+          2,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1296,
+          "endIndex": 1482,
+          "text": "その後、1978年（昭和53年）には瓶から紙パック牛乳への移行に合わせてストロー口から注入できる「液体チューブタイプ」を発売しました"
+        },
+        "groundingChunkIndices": [
+          2,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1485,
+          "endIndex": 1666,
+          "text": "現在では粉末8種類・液体3種類が展開され、ピーク時には年間1,000万食以上が全国の学校給食へ出荷されるロングセラーとなっています"
+        },
+        "groundingChunkIndices": [
+          2,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1698,
+          "endIndex": 2040,
+          "text": "全国47都道府県で親しまれてきたミルメークですが、製造元のお膝元である名古屋市の公立小中学校では、「牛乳本来の味を味わう」という食育方針などの理由から長年給食に採用されておらず、2019年に初めて試験導入されたという意外な経緯があります"
+        },
+        "groundingChunkIndices": [
+          4,
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2043,
+          "endIndex": 2121,
+          "text": "また、名前の由来は「ミルクで作る（メークする）」です"
+        },
+        "groundingChunkIndices": [
+          1,
+          5
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2174,
+          "endIndex": 2272,
+          "text": "大島食品工業は昭和20年代から粉薬（医薬品）を製造していた企業でした"
+        },
+        "groundingChunkIndices": [
+          0,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2275,
+          "endIndex": 2677,
+          "text": "開発中、社員の家庭で子どもがコーヒー牛乳を買ってきたのを見たことから着想を得て、医薬品で培った粉末ブレンド技術を活かし、インスタントコーヒーにカルシウムを配合したところ、独特の苦味やビタミン臭をコーヒーの風味が包み込んでおいしく仕上がったというひらめきから誕生しました"
+        },
+        "groundingChunkIndices": [
+          2,
+          4,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2716,
+          "endIndex": 2803,
+          "text": "大島食品工業株式会社「ミルメークとは」「ミルメークの歴史」"
+        },
+        "groundingChunkIndices": [
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2812,
+          "endIndex": 2897,
+          "text": "大島食品工業 取材報道資料（メシ通／Precious.jp インタビュー）"
+        },
+        "groundingChunkIndices": [
+          3,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3102,
+          "endIndex": 3357,
+          "text": "私たちが普段着ている肌着や着物の定番素材「木綿（綿花）」ですが、日本で最初に綿の種が伝来した地は、安城市のお隣である愛知県西尾市天竹町（あまたけちょう）と伝えられています"
+        },
+        "groundingChunkIndices": [
+          7,
           8,
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3158,
-          "endIndex": 3274,
-          "text": "本当の「果実」は、表面に散らばっている小さなツブツブ1つ1つ（痩果＝そうか）です"
-        },
-        "groundingChunkIndices": [
-          8,
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3277,
-          "endIndex": 3358,
-          "text": "このツブツブを割ると、中に極小の「種子」が入っています"
-        },
-        "groundingChunkIndices": [
-          8,
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3361,
-          "endIndex": 3524,
-          "text": "つまり、イチゴ1粒を食べることは「約200個〜300個の小さな果実の集合体（集合果）」を一度に食べていることになります"
-        },
-        "groundingChunkIndices": [
-          8,
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3527,
-          "endIndex": 3704,
-          "text": "また、樹木ではなく草本性の植物になるため、農林水産省の生産統計上は「果物」ではなく「野菜（果実的野菜）」に分類されます"
-        },
-        "groundingChunkIndices": [
-          8,
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3756,
-          "endIndex": 3924,
-          "text": "表面のツブツブ（受粉しためしべ）から植物ホルモンが分泌されることで、土台である花托が刺激を受けて赤く肥大化します"
-        },
-        "groundingChunkIndices": [
-          10,
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 3927,
-          "endIndex": 4110,
-          "text": "そのため、受粉が偏って一部のツブツブが育たないと、その周りの果肉が膨らまず、デコボコとした歪な形のイチゴになってしまいます"
-        },
-        "groundingChunkIndices": [
-          10,
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4113,
-          "endIndex": 4200,
-          "text": "きれいな逆三角形は、すべてのツブツブが均等に育った証拠です"
-        },
-        "groundingChunkIndices": [
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4231,
-          "endIndex": 4436,
-          "text": "現在食べられているオランダイチゴが日本へ渡来したのは江戸時代末期の1830年代（天保年間）、オランダ船によって長崎にもたらされたのが始まりです"
-        },
-        "groundingChunkIndices": [
-          8,
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4439,
-          "endIndex": 4629,
-          "text": "当時は観賞用植物としての側面が強く、甘い果実として日本国内で本格的な営利栽培が始まったのは明治末期（1900年頃）になってからでした"
-        },
-        "groundingChunkIndices": [
-          8,
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4665,
-          "endIndex": 4798,
-          "text": "農林水産省 広報誌『aff』「いちごのあれこれ豆知識」（果実の構造、集合果・偽果、分類、歴史）"
-        },
-        "groundingChunkIndices": [
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4803,
-          "endIndex": 4910,
-          "text": "各都道府県農業研究センター・JA全農資料（痩果の仕組み、受粉と肥大の関係）"
-        },
-        "groundingChunkIndices": [
-          10,
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5061,
-          "endIndex": 5451,
-          "text": "安城のお隣・岡崎市にある岡崎城跡（岡崎公園）には、豊臣政権期の荒々しい自然石の積み方から、江戸時代初期、中期、後期の修築に至るまで、約250年間にわたる異なる時代・工法の石垣が園内各所にそのまま残されており、石垣の進化の歴史を一度に見比べられる貴重な城郭だからです"
-        },
-        "groundingChunkIndices": [
-          13,
-          14
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5494,
-          "endIndex": 5716,
-          "text": "天守台の石垣は南面の最高所で地上高7.4mですが、近世の引継文書の記録（約8.8m）と近年の発掘調査から、地下に約1.4mの石垣が埋没していることが確認されています"
-        },
-        "groundingChunkIndices": [
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5719,
-          "endIndex": 6006,
-          "text": "また、南側の乙川（菅生川）沿いからは、発掘調査により総延長約400m・総高5.4mに及ぶ巨大な「菅生川端石垣」が見つかり、城壁と河川護岸を兼ね備えた日本屈指の長大な直線石垣であることが明らかになりました"
-        },
-        "groundingChunkIndices": [
-          16,
-          14
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6076,
-          "endIndex": 6253,
-          "text": "徳川家康の生誕地として名高い城ですが、現在見られる天守台をはじめとする本格的な石垣を最初に築いたのは家康ではありません"
-        },
-        "groundingChunkIndices": [
-          13,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6256,
-          "endIndex": 6389,
-          "text": "家康が関東へ移封された後、1590年に秀吉の命で岡崎城主となった「田中吉政」が築造したものです"
-        },
-        "groundingChunkIndices": [
-          13,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6525,
-          "endIndex": 6723,
-          "text": "田中吉政は城の石垣を築くため、良質な花崗岩（御影石）が採れる三河山地に近い立地を活かし、各地から優れた石工集団を岡崎に呼び寄せました"
-        },
-        "groundingChunkIndices": [
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6726,
-          "endIndex": 6939,
-          "text": "城下の町割りに「石屋町」を整備したこの政策が、現在も国の伝統的工芸品に指定されている西三河の地場産業「岡崎石工品」の直接のルーツとなっています"
-        },
-        "groundingChunkIndices": [
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6975,
-          "endIndex": 7092,
-          "text": "岡崎市公式ホームページ「岡崎城跡整備基本計画」「岡崎城跡石垣保存修理基本計画」"
-        },
-        "groundingChunkIndices": [
-          13,
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7097,
-          "endIndex": 7224,
-          "text": "岡崎市教育委員会 社会教育課調査報告（天守台発掘調査資料、菅生川端石垣現地説明会資料）"
-        },
-        "groundingChunkIndices": [
-          16,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7399,
-          "endIndex": 7564,
-          "text": "足の付け根に「ワンダーネット（奇網／向流熱交換システム）」と呼ばれる特殊な血管ネットワークを備えているためです"
-        },
-        "groundingChunkIndices": [
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7567,
-          "endIndex": 7810,
-          "text": "心臓から足先へ向かう温かい動脈と、冷え切った足先から心臓へ戻る静脈が網の目のように細かく密着して並んでおり、動脈の熱が静脈へと効率よく移動する仕組みになっています"
-        },
-        "groundingChunkIndices": [
-          19,
-          20
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8245,
-          "endIndex": 8392,
-          "text": "足先をギリギリ凍らない冷たさに保つことで、体内の貴重な熱が雪や氷に奪われるのを最小限に抑えています"
-        },
-        "groundingChunkIndices": [
-          20
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8459,
-          "endIndex": 8579,
-          "text": "熱を奪われやすい水かき付きの足先には、実は動かすための筋肉がほとんど存在しません"
-        },
-        "groundingChunkIndices": [
-          21,
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8582,
-          "endIndex": 8834,
-          "text": "足を動かす重要な筋肉はすべて温かい羽毛と分厚い皮下脂肪に包まれた「胴体内」にあり、足先へは強靭な腱（ワイヤー）だけを伸ばして、まるで操り人形のように指先を動かしています"
-        },
-        "groundingChunkIndices": [
-          19,
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9330,
-          "endIndex": 9471,
-          "text": "動物生理学・極地生物学資料（極地適応機構、ワンダーネット／向流熱交換システムに関する学術解説）"
-        },
-        "groundingChunkIndices": [
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10309,
-          "endIndex": 10447,
-          "text": "私たちが食べている甘くて赤い部分は、実は花を支える茎の土台（花托）が膨らんだもの（偽果）です"
-        },
-        "groundingChunkIndices": [
-          8,
+          9,
           10
         ]
       },
       {
         "segment": {
-          "startIndex": 10450,
-          "endIndex": 10556,
-          "text": "本当の果実は表面のツブツブのほうで、あの粒の中に1つずつ種が入っています"
+          "startIndex": 3404,
+          "endIndex": 3701,
+          "text": "平安時代の正史『日本後紀』には、延暦18年（西暦799年）7月、小舟に乗った崑崙人（こんろんじん／天竺・インド方面の漂流民）が綿の種を持って三河国（当時の矢作川河口付近・天竹町）に漂着したと記録されています"
+        },
+        "groundingChunkIndices": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3704,
+          "endIndex": 3830,
+          "text": "地名の「天竹（あまたけ）」も、漂着した「天竺（てんじく）」が転じたものとされています"
+        },
+        "groundingChunkIndices": [
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3862,
+          "endIndex": 4177,
+          "text": "799年に持ち込まれたインド系の綿は気候の違いで一度途絶えてしまいましたが、その後、室町時代から戦国時代にかけて再び朝鮮半島経由などの綿種が広まり、矢作川流域の温暖で砂地の多い三河で綿作と織物が爆発的に発展しました"
         },
         "groundingChunkIndices": [
           8,
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4180,
+          "endIndex": 4303,
+          "text": "天竹町にある「天竹神社」は、綿の神様（綿祖神）を祀る神社として日本で唯一の存在です"
+        },
+        "groundingChunkIndices": [
+          7,
+          9,
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4356,
+          "endIndex": 4479,
+          "text": "徳川家康が天下を取り江戸に入府した際、三河武士とともに三河木綿も江戸へ進出しました"
+        },
+        "groundingChunkIndices": [
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4482,
+          "endIndex": 4812,
+          "text": "当時の庶民の日常着はゴワゴワして冷たい「麻」が主流でしたが、保温性が高くて柔らかく、洗濯にも耐える丈夫な「三河木綿」や「三河縞（みかわじま）」は江戸っ子の間で大流行し、日本の庶民の衣服を劇的に変える衣料革命を起こしました"
+        },
+        "groundingChunkIndices": [
+          8,
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4851,
+          "endIndex": 4966,
+          "text": "西尾市岩瀬文庫「木綿ものがたり―綿の伝来・普及と三河木綿―」展示解説（2026年）"
+        },
+        "groundingChunkIndices": [
+          8,
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4975,
+          "endIndex": 5077,
+          "text": "愛知県公式Webサイト「西尾市の地域資源（伝統文化）：天竹神社の棉祖祭」"
+        },
+        "groundingChunkIndices": [
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5086,
+          "endIndex": 5137,
+          "text": "西尾市観光協会「天竹神社・棉祖祭」"
+        },
+        "groundingChunkIndices": [
+          7,
+          9
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5381,
+          "endIndex": 5648,
+          "text": "お正月に子どもたちが最も楽しみにするお年玉ですが、本来はお金を包む習慣ではなく、新年に家々を訪れる「歳神様（年神様）」にお供えした「丸い鏡餅」を家族や年少者に分け与える儀礼でした"
+        },
+        "groundingChunkIndices": [
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5695,
+          "endIndex": 5827,
+          "text": "鏡餅は歳神様が宿る依り代（よりしろ）とされ、神様の霊力がこもったものと考えられていました"
+        },
+        "groundingChunkIndices": [
+          17,
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5830,
+          "endIndex": 6094,
+          "text": "古代の人々は「魂（たま）」と「玉（たま）」を同じ霊的な力と考えていたため、歳神様の魂がこもった餅を「御年魂（おとしだま）」あるいは年の恵みとして「年賜（としたま）」と呼びました"
+        },
+        "groundingChunkIndices": [
+          15,
+          17,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6126,
+          "endIndex": 6348,
+          "text": "お年玉として「現金」を子どもに渡す習慣が全国の一般家庭に広く定着したのは、意外にも最近で、高度経済成長期の「昭和30年代（1955年以降）」になってからです"
+        },
+        "groundingChunkIndices": [
+          17,
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6351,
+          "endIndex": 6564,
+          "text": "それ以前の農村社会ではお餅が基本で、江戸時代の都市部などでも武士なら小太刀、町人なら扇子や手ぬぐいといった縁起物の品物を贈り合うのが主流でした"
+        },
+        "groundingChunkIndices": [
+          17,
+          20
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6617,
+          "endIndex": 6753,
+          "text": "昔の日本人は、誕生日ではなく元旦を迎えるごとに一斉に1歳年を取る「数え年」で暮らしていました"
+        },
+        "groundingChunkIndices": [
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6756,
+          "endIndex": 7038,
+          "text": "神棚から下ろしたお餅（御年魂）を家長から分け与えてもらい、お雑煮にして食べることで、「新しい年の活力（生命力）を神様から体にいただき、無事にひとつ歳を取る」という意味が込められていたのです"
+        },
+        "groundingChunkIndices": [
+          17,
+          20,
+          18,
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7077,
+          "endIndex": 7167,
+          "text": "福島県神社庁・神社ものしり事典「第10章 お正月：お年玉の語源」"
+        },
+        "groundingChunkIndices": [
+          15
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7176,
+          "endIndex": 7248,
+          "text": "埼玉県神社庁「まあ〜るいお餅は神様からのお年玉」"
+        },
+        "groundingChunkIndices": [
+          21
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7257,
+          "endIndex": 7347,
+          "text": "駒澤学園（日本文化学科教員コラム）「お年玉の謎（下川雅弘）」"
+        },
+        "groundingChunkIndices": [
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7661,
+          "endIndex": 7892,
+          "text": "木枠に薄い紙を貼っただけに見えますが、現代の建材試験でも「優れた断熱効果」と「柔らかな採光効果」を併せ持つハイテク建具であることが科学的に実証されています"
+        },
+        "groundingChunkIndices": [
+          22,
+          23,
+          24
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7939,
+          "endIndex": 8232,
+          "text": "一般社団法人日本建具工業連合会や建材試験センターのデータ等によると、一般的な単板ガラスのアルミサッシ窓に「内障子」を1枚閉めるだけで、窓から外へ逃げていく熱の流出（熱損失）を約30％〜40％抑えられます"
+        },
+        "groundingChunkIndices": [
+          24,
+          25
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8235,
+          "endIndex": 8409,
+          "text": "窓ガラスと障子の間に「動かない空気の層（静止空気層）」が閉じ込められ、天然の二重窓のような断熱壁をつくり出すためです"
+        },
+        "groundingChunkIndices": [
+          22,
+          24,
+          26
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8441,
+          "endIndex": 8712,
+          "text": "カーテンやブラインドは光を「遮る（影を作る）」道具ですが、障子は直射日光を適度に通しながら（光の透過率はおよそ40〜50％）、和紙の微細な繊維が光をあらゆる方向へ「乱反射・拡散」させます"
+        },
+        "groundingChunkIndices": [
+          24,
+          25,
+          27
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8715,
+          "endIndex": 8871,
+          "text": "そのため、眩しさを抑えつつ、部屋の隅々まで自然光を行き渡らせる「面発光の照明（行灯）効果」を持っています"
+        },
+        "groundingChunkIndices": [
+          22,
+          24,
+          28
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8924,
+          "endIndex": 9050,
+          "text": "平安時代の「障子」という言葉は、部屋をさえぎる仕切り全般（襖や衝立）を指していました"
+        },
+        "groundingChunkIndices": [
           23
         ]
       },
       {
         "segment": {
-          "startIndex": 10559,
-          "endIndex": 10694,
-          "text": "つまり、イチゴを一口で食べると、実は200個から300個もの果実をまとめて食べていることになります"
+          "startIndex": 9053,
+          "endIndex": 9254,
+          "text": "和紙を貼って光を通す現代の形は、もともと「明障子（あかりしょうじ）」と呼ばれ、鎌倉から室町時代にかけて書院造の普及とともに定着しました"
         },
         "groundingChunkIndices": [
-          8,
-          9
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9257,
+          "endIndex": 9491,
+          "text": "和紙には無数のミクロの隙間（多孔質構造）があるため、現代のフィルターのように室内の湿気を吸放湿して結露を防ぎ、自然に空気の換気を行う呼吸する建具でもあります"
+        },
+        "groundingChunkIndices": [
+          22,
+          25,
+          29,
+          27
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9530,
+          "endIndex": 9639,
+          "text": "一般財団法人建材試験センター・一般社団法人日本建具工業連合会 関連調査報告"
+        },
+        "groundingChunkIndices": [
+          24
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9648,
+          "endIndex": 9738,
+          "text": "あいじょう株式会社「障子のもつ優れた機能（透過率・断熱性）」"
+        },
+        "groundingChunkIndices": [
+          25
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9747,
+          "endIndex": 9821,
+          "text": "LIXILトーヨーサッシ商事「建具の豆知識：障子の特性」"
+        },
+        "groundingChunkIndices": [
+          29
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10555,
+          "endIndex": 10677,
+          "text": "大島食品工業は、昭和20年代に「大島製薬所」という名前で粉薬を製造していた会社でした"
+        },
+        "groundingChunkIndices": [
+          0,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10681,
+          "endIndex": 11052,
+          "text": "昭和40年代、給食が脱脂粉乳から牛乳に替わったとき、「カルシウムが不足する」「牛乳を残す子が多い」という相談を受けた同社は、薬作りで培った「粉末を均一に混ぜ合わせる技術」を駆使して、牛乳にサッと溶けてカルシウムも摂れる「ミルメーク」を完成させたのです"
+        },
+        "groundingChunkIndices": [
+          0,
+          3,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 11055,
+          "endIndex": 11226,
+          "text": "子どもの苦手な牛乳をおいしく飲ませたいという想いと、愛知の製薬技術が合体して生まれた懐かしい大ヒット商品なんですね"
+        },
+        "groundingChunkIndices": [
+          2,
+          0,
+          6
         ]
       }
     ],
     "webSearchQueries": [
-      "イチゴ 赤い部分 偽果 果実 痩果 農林水産省",
-      "刈谷ハイウェイオアシス デラックストイレ なぜ コンセプト 理由",
-      "岡崎城 石垣 博物館 種類 理由",
-      "ペンギン 足 凍らない 理由 奇網 カウンターカレント"
+      "お年玉 由来 餅 神社本庁 年神様",
+      "ミルメーク 誕生 開発 大島食品工業 瓶牛乳 カルシウム",
+      "三河木綿 天竹町 綿祖神 歴史 西尾市",
+      "障子 障子紙 断熱 調湿 拡散光 科学"
     ]
   }
 }
