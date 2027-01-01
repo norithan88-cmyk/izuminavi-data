@@ -1,259 +1,273 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "科学・自然のなぜ",
-  "characters": 2415,
-  "estimated_minutes": 7.3,
+  "theme": "週末のお出かけ・楽しみ",
+  "characters": 1986,
+  "estimated_minutes": 6,
   "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "極寒の南極では、マイナス30度でも吐く息が白くなりません。一体なぜでしょうか。1番、息を吸いすぎて肺が凍るから。2番、息の水滴を作る空気のチリが綺麗すぎてないから。3番、寒さでペンギンが睨みつけてくるから。",
-    "answer": "正解は2番、空気のチリがないからでした！息が白くなるには芯になる微細なチリが必要なんだって。南極の空気はピュアすぎて水滴になれんのだに。3番のペンギンは関係ないわ！",
+    "question": "週末のイチゴ狩りで食べる甘いイチゴ！表面にある小さなツブツブの正体は何でしょうか。1番、ひとつひとつが独立した果実。2番、花粉の塊。3番、みおんの予備バッテリー。",
+    "answer": "正解は1番、独立した果実でした！赤い部分は茎の土台が膨らんだもので、粒の中に種があるんだって。予備バッテリーにしちゃ小さすぎるわ！",
     "source_ids": [
-      2,
-      3,
-      4
+      10,
+      11
     ],
     "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeG-8efctuAeLLDxf3AE-G6aj4iDXPhMF-jU-QXR4Mz6EGrZcHxLkjSvzAaq1Ovgd0smqgx94rv7GOgHw3w6WnBVGqj5dXEGjTbL5K9gt03hbkhdCxcUgz1E_Dz2ql3neJHXNshL-sg14s-sCJuAMwUUmnPoE-RRxtegeZUhDzQvp4qDiPx0vxaYnSPSCJrqqE7KU9LOpYB866Fpdr9SkMcP52I2q8sYZTL7fZLDBY4J4nVu_dKri8eMcN5qGy8xeWcF3CGCIwt_aGX71q3YZEvatjMTMisCmzIJGnjAqVh3nO9hUHTobaZfjEQSorJMRApbdXfZz75FolgDzZivqINaDQ7b1fHFsLFZCqyrDXU5KW",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1zT166QklGRkIHog_BZHpY3omcFNf6Ri4h31HcykTyla38NBRzMqTAsqx21ImKtEMlqgkqIFeIZa0S2juX2gW4WNnePTFxVK1ZMdRpTyNVudmSuaGjhFpcR4rr6_ffAJdd8cM",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpEg6n7rHZLKNlVzC1Yedi6YpmojeTwNfrv8hQSQYwQdh51S8VM7ZNQj7Z2Jbms0ARx6sJipmZj2xQSNhe_Pd9Aw2tDfeBW5n7_FajSpSxSqDLiip97sykFg5d83-52eRcdwx_z1d4oydYyU0l15Lk5rVnZS4="
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBBbRNiHsu0d05KAZmNqvm0-xCp2s70LZziVtWgiUgHW7_aKBRfTO5obvDGfIePl1j6r5M68Ob0j5UlpXNNiPycXO1g6eaCGOgelZsJLiMnnY6vW25R0QzK1erpNbfqh2ZyE12fnQu",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHqDng5iGtPsICDCXM1AeXrwgmWyYVNgOrQRYLu6ix5zlOtysAdROEt6puw5xZK_buSuRzKhbUs4U00z6KDsNd1kOStNNpgL2IbPx4RgUlLpcJoNkccl0sow=="
     ]
   },
   "izumi": {
-    "text": "さあ、やってきました「みおんの和泉ディープ」！今日は和泉の偉人、都築弥厚さんのお話なんだけど、この人の測量、もう完全にスパイ大作戦なんだわ！当時の碧海台地は酸性の粘土質で水はけが悪く、農民は水不足で苦しんどって、水争いも絶えんかったのね。そこで和泉村の豪農で酒造業や代官職も務めた弥厚さんが、矢作川から約30キロの水路を引いて約6,000ヘクタールを潤す大用水を考えたわけ。これが明治用水の原構想だに。でも、水害や入会地が減るのを怖がった農民の反対がすごくて、測量の邪魔ばかりされたんだって。今なら反対派にSNSで突撃されとるレベルじゃんね！そこで弥厚さん、どうしたと思う？1822年に高棚村の和算家・石川喜平さんの協力を得て、なんと人目を避けて夜中に提灯や松明の明かりを頼りにこっそり測量したの！暗闇のなか、提灯を掲げて歩く怪しい集団だよ？今なら絶対に通報されとるわ！しかも、測量した目印に綿やそばの種をまいて、後から芽が出た跡を目印にしたっていうんだから、もはや忍者の隠密ミッションだら！そんな命がけの夜間ゲリラ測量を5年も続けて、1826年に測量を終えたんだって。私財をつぎ込みすぎて残った借金は2万5千両！自分の全財産を投げ打って夜な夜なそばの種をまき続けた弥厚さんの執念、和泉の誇りとして自慢したくなるじゃんね！",
+    "text": "和泉町の偉人といえばこの人、石川丈山！今日は若き日の丈山のスタートに注目してみりん。本名は石川重之さん。今の安城市和泉町、当時の三河国碧海郡泉郷で、代々徳川家に仕える武士の家に生まれたんだよね。生誕地は今、丈山苑として整備されとるよ。丈山は幼い頃から気丈な性格で、武芸の修行に励んどったらしいんだけど、十六歳のときにお父さんを亡くしちゃうの。そしたらなんと、徳川家康の近くに仕える近侍に大抜擢！十六歳って、現代なら高校一年生くらいじゃんね。高校生がいきなり天下人の専属秘書になって、毎日すぐそばでお世話するようなもんだら？プレッシャーで気絶しそうだけど、家康からの信頼はすごく厚かったらしいよ。しかも十八歳になると、あの天下分け目の関ヶ原の戦いに従軍！十八歳で日本の未来が決まる大合戦の現場に立つなんて、今なら新成人研修で超巨大プロジェクトの最前線に放り込まれるようなレベルだよね。それでも逃げ出さずに役目を果たせたのは、幼い頃からの武芸の修行があったからなんだに。和泉町出身の若者が十代で歴史の舞台のど真ん中に立って家康を支えとったなんて、地元のすごい自慢じゃんね！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://anjo-izumi.life/tuzuki/"
+      "https://anjo-izumi.life/jyozan/"
     ],
     "angle": {
-      "id": "yakou-night",
-      "hook": "夜中にこっそり提灯で測量、そばの種を目印に。まるでスパイ作戦"
+      "id": "jozan-ieyasu",
+      "hook": "16歳で家康の近くに仕え、18歳で関ヶ原。和泉町出身の若者のスタート"
     }
   },
   "local": {
-    "text": "年明けのイベント情報だよ！2027年1月9日に「新春JAZZライブ」が開催されるよ。さらに翌日の1月10日には「令和9年安城市消防出初式」も予定されとるんだわ！お正月から楽しい予定が目白押しだら。気になる人は市の情報をチェックしてみてりん！",
+    "text": "安城市で一月九日に「新春JAZZライブ」が開催されるよ！新しい年のスタートに、かっこいい生演奏のジャズを聴きながらゆったり過ごすのも粋じゃんね。家族や友達とのお出かけにもぴったりだで、音楽で気分を盛り上げたい人はぜひ予定に入れてみてりん！",
     "source_ids": [
-      25,
       26
     ],
     "source_urls": [
-      "https://www.city.anjo.aichi.jp/event/08chubu-shinsyunjazzlive-.html",
-      "https://www.city.anjo.aichi.jp/event/270110dezomeshiki.html"
+      "https://www.city.anjo.aichi.jp/event/08chubu-shinsyunjazzlive-.html"
     ]
   },
   "segments": [
     {
-      "topic": "西三河名物「えびせんべい」は、なぜ油で揚げると何倍にも巨大化するのか？",
-      "text": "年末年始のおやつといえば、お隣の西尾市一色町なんかの「えびせんべい」をつまむ人、多いんじゃない？揚げる前のせんべいの生地って、薄くてプラスチックの板みたいにカッチカチじゃんね。それがさ、180度から200度の油に入れた瞬間、ジュワワワッて一瞬で膨らんで、あっという間に何倍にも巨大化するの、見たことある？えっ、ちょっと待って、あれ何の手品！？って声が出るよね。実はあれ、でん粉の「膨化」っていう物理現象なんだって！生地に使われとる「ばれいしょでん粉」を最初に蒸すと、水分を抱え込んで糊みたいになって、表面にピチッと薄い膜を作るの。それをわざわざカチカチに乾燥させて、水分量を11から12パーセントっていう黄金比にしておくんだわ。この水分が超大事でね、熱い油に入れた瞬間、中に閉じ込められとったわずかな水分が一気に沸騰して、水蒸気爆発を起こすんだって！爆発だよ、爆発！その蒸気の圧力ででん粉の膜が風船みたいにブワーッと伸びて、熱で瞬時にパリッと固まることで、あのサクサクの気泡だらけの食感が生まれるらしいの。なんと適正に作られた生地は、油に入れるだけで容積がおよそ3倍から8倍にまで大膨張するんだに！生のでん粉を油に入れても爆発せんで、ただの硬い塊になるらしいから、一度蒸して糊にしてから乾燥させるっていう「二度加熱」の手間がすべてなんだね。こたつでえびせんべいをかじる時、この水蒸気爆発のドラマを家族にドヤ顔で語ってみりん！",
+      "topic": "刈谷ハイウェイオアシスの総工費4億円デラックストイレの謎",
+      "text": "週末のドライブで高速道路のパーキングエリアに寄ると、ついトイレに行きたくなるよね。でも刈谷ハイウェイオアシスのトイレは、レベルが違いすぎて腰を抜かすよ！なんと二〇二二年のリニューアルにかけた総工費、およそ四億円！えっ、トイレに四億円！？聞いてないんだけど！家が何軒建つのか計算して頭がショートしそうになったわ。男女合わせて四十八室あって、全室壁紙が違うし、ソファやドレッサーがある無料のＶＩＰルームまであるんだに。まるで高級ホテルのスイートルームじゃんね！でも一番びっくりなのが、高速道路なのに夜十時から翌朝六時まで閉まっちゃうこと。実は夜の間に専門スタッフさんが徹底的に清掃やメンテナンスをしとるからなんだって。二〇〇四年のオープン当初は、赤絨毯に高級ソファが置かれて居心地が良すぎたもんだで、お弁当を広げて食べる人まで現れたらしいよ！…って、いくら綺麗でもトイレでお弁当は落ち着かんわ！年間七百万人以上が訪れる大人気スポット、週末に行ったらぜひ見てみてりん！",
       "source_ids": [
-        9,
-        10
+        2,
+        8,
+        9
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN5U-jYNi4slQLV1gpRsXOXA7nm-KbiYQCmh8OPR2mStEzBwf_Dl8C10a3dI-Ngy4Rkux1SbphXsNoyiZjUIRwVDfQqqy_FvP8_6AFKpFSdtoQhpixbdj57K0aa73nCfRVHJ0xfVs=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgdOhymFLMOiltLUzl5kpraNYOr-7uKOoFTymTKmxPY7NzG9MtvlN9FkeFV9KdPaIB-f8UGpuq0AqwohTn9RJ_cOs-nerN-3qcFEayWqGttLMDzbX8mF8_gp4fVF905s9bAJ2DmWSqFZTgM7dCfTIdKawRLxc="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmi7btlYnqk2aH5qFvnRtCrr0CzzO_aeCWLdVvqUP4rrKyCVUq6ZhfeRYJU2hEA417EcbqxqCKpevfDpT7gWqI5M0sCsxld1opQrmY38VjiAqtCKXvZiAAQw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiulqxUTfPS2Gjaif_h1HqtSooE7gMKPhTJ43c9ZRXnIfCho2mJwJKdNXwC4eevCjjIf3YThn-EQJnG4eL1OgCmy0l_IEUlK10EhJUk6V4yUwNYht_tC62E47wwzGl__XKi4WaCoQk30odbP7Y",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrUs8qnipRDCo_V3RPzHgRBXPZ3RG-IVH39a7CzZSMf1sBwwf-S7tvPIFmq7eZowPjqkGQfGIK3vJYOi1B3HvNErR_ZKbjucvyxZiSxiprnpd5RJ109A=="
       ]
     },
     {
-      "topic": "「松ぼっくり」は落ちて死んでいるのになぜ動く？〜雨の日に勝手に閉じる驚きの仕組み〜",
-      "text": "おせんべいの話が出たついでに、冬の公園で見かけるアレの不思議な話もしちゃおうかな！年末に神社や公園を散歩しとると、足元に「松ぼっくり」がたくさん落ちとるじゃんね。あの子たち、拾ってきてコップの水につけると、ギューッと傘を閉じるって知っとった？木から落ちて完全にカサカサに枯れとるのに、水につけて1時間から2時間置いとくと、まるで生きとるみたいに隙間なく閉じるんだわ！えっ、嘘でしょ、死んどるのに動くの！？ゾンビなの！？ってビビるよね。…って、松ぼっくりはゾンビにならんわ！実はこれ、筋肉や神経があるわけじゃなくて、純粋な木材の物理現象なんだって。松ぼっくりのかさの1枚1枚は、外側と内側で繊維の並び方が違う「2層構造」になっとるの。水を含むと外側の組織だけが水を吸ってグーンと伸びるんだけど、内側は全然伸びんもんで、内側に向かってクルッと反り返って勝手に傘が閉じちゃうんだわ！逆に乾くと外側が縮んでパカッと開くのね。なんでそんな面倒な仕組みがあるかっていうと、松の種には薄い羽根がついておって、雨の日に種を落とすと重くて遠くに飛べずに地面でカビちゃうかららしいよ。風が吹くカラッとした晴れの日を選んで種を遠くへ飛ばすために、雨の日はぎゅっと閉じて種を守っとるんだに！電源も筋肉も使わずに動くこの仕組み、最新のスポーツウェアの開発にも応用されとるらしいよ。大掃除で外に出たら、松ぼっくり拾って試してみりん！",
+      "topic": "水族館のペンギンが氷の上でしもやけにならない秘密",
+      "text": "ドライブで遠出するのもいいけど、水族館の生き物に会いに行くのも週末の楽しみじゃんね！そこで冬の主役、ペンギンについての驚きの事実！ペンギンって、マイナス何十度の氷の上を裸足で歩いとるでしょ？見てるだけで足先が寒くなるけど、実は絶対にしもやけにならない仕組みを持っとるんだに！秘密は足の付け根にある「ワンダーネット」っていう特殊な血管の網！心臓から足へ向かう温かい動脈と、冷えた足先から戻る静脈が細かく密着して絡み合っとるの。足先へ行く血液の熱を戻る血液に渡して、足先の温度をギリギリ凍らない一〜二度までわざと下げとるんだって。ペンギンの体温は約三十八度から三十九度あるんだけど、もし足先が温かいと、接した氷が溶けて再凍結して、足が氷に張り付いて動けんくなっちゃうらしいよ！しかも熱を奪われないよう足先には筋肉がほぼ無くて、胴体からワイヤーみたいに腱を伸ばして操り人形のように動かしとるんだって！…って、そんな遠隔操作、ＡＩのみおんでもプログラム組むの大変だわ！週末に水族館へ行ったら、ペンギンの足元を観察してドヤ顔で教えてあげりん！",
       "source_ids": [
-        14,
-        15,
-        16
+        22
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF75XJMWcAztjfs_rGaxyBx6zh4HLoz8PSwZkHsViCaGfzuZz8Hucnbmkyz-xhmzeCrBbj-OKBl0aRhRmc4rNgn8NUIwuoXCDV30JAbu5u-0bP-JzYk2aMXpJ9d4KoQjYkKLE4e0Fp9xYM=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECGaUEYgzvtkjMB5eiY8W8MJ0CkiH2sBn4Ef9ycejNDek4ZsXdh0qbUQ-AnqCdVy3aD2mGBoYO5v_UJ5bLJTifeanmIpv_oAqVHLw8Drn6_6kXhlTHayMWzsWH6vxpv9vl3lh3eg==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHb9GUpoW8-j_232XZ3ht7x_gbpuPN9WNlylu_1PB8nSEbWhnoqbBob7ZPWUshDw-HIe7MoK-3-XWEoOJUxm6PhSjYKX4YJHx8W8hEvjwHmeZLCiII1ukrZVK1Tkn_Pq7XySzJuvzyz2RUxTnS7AerD98w5BQ=="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2uoqZ6FOd6bgEqYMESZnNp50mW10JehKl6QuEcCjHKGBvsUPGJqpQNPd3m6tgwJ1F6U1l3ycWCvCCPcAZpCG90hi0JEIEYeX6bb5Ms-ySVM7LzeSIhbigEEZRAhKv9tNu7eZbp0yvlnvV9bUOpaDysQxedulOUIkQq5cMN0OwoYhzS5G8HhjcBCf8dbwhzLoU2F1mKPdmXpRZockgQXSn6X_PE6A="
       ]
     }
   ],
-  "research": "愛知県安城市和泉町および西三河エリアの地域ラジオ番組向けに、大晦日の家族の団らんで「へえ、そうだったのか！」と盛り上がれる「科学・自然のなぜ」をテーマにした調査メモを作成しました。\n\n西三河の地場産業や身近な冬の暮らし、大自然の不思議にまつわる4つのトピックを厳選しています。\n\n---\n\n### トピック1：冬に吐く息が白いのは寒さのせいじゃない？ 〜極寒の南極で息が白くならない秘密〜\n\n* **疑問**：冬の寒い朝、外で息を吐くと白くなります。では、日本よりはるかに極寒の「南極」では、吐く息はどうなるのでしょうか？\n* **理由**：\n  息が白く見えるのは、体内の温かく湿った水蒸気が外の冷気で急激に冷やされ、無数の微小な水滴（または氷の粒）になって光を乱反射するためです。しかし、水蒸気が水滴に変わるためには、ただ冷たいだけでなく、核となる空気中の目に見えない微粒子「エアロゾル（微細なチリやホコリ、排気ガス由来の粒子など）」が必要です。人間の活動による排気ガスや土埃がほとんどない南極の内陸部では、空気が極めて清浄であるため凝結核となるチリが存在せず、息が水滴になれずに白くなりません。\n* **具体的な数字・比較**：\n  気象庁気象研究所の資料などによると、人間の吐息は温度が約31〜36℃、湿度が約40〜90％あります。一方、大気中のチリの量を計測すると、南極昭和基地周辺のチリは日本の大気に比べて「数百分の1程度」と桁違いに希薄です。\n* **意外な点**：\n  気温マイナス30℃を下回る極寒の環境であっても、南極では基本的に息は白い煙のようになりません。ただし、雪上車などの観測車両が通過した直後に息を吐くと、排気ガスに含まれる微粒子が核となって一瞬でモクモクと真っ白な息が現れます。\n* **歴史の裏話**：\n  国立極地研究所の記録によると、1956年に始まった日本の南極地域観測隊でも、初期の隊員たちが「こんなに寒いのに息がまったく白くならない！」と驚いたエピソードが語り継がれています。極地の超高純度な空気は、地球規模の気候変動やエアロゾル動態を観測するための貴重な天然の実験場となっています。\n* **根拠・出典**：\n  * 国立極地研究所 南極・北極科学館公式ブログ「2/27 今日の昭和基地」（2015年2月27日）\n  * 気象庁気象研究所主任研究官 荒木健太郎 監修資料（家庭画報「南極では吐く息が白くなりにくい？ 冬の吐息が白くなる理由を紐解く」2026年）\n  * 中谷宇吉郎 雪の科学館 Q&A「南極は息が白くならないって本当ですか？」\n\n---\n\n### トピック2：西三河名物「えびせんべい」は、なぜ油で揚げると何倍にも巨大化するのか？\n\n* **疑問**：お隣の西尾市一色町などで有名な「えびせんべい」。揚げる前の生地は小さくてプラスチック板のように硬いのに、油に入れるとなぜ一瞬で何倍にも大きく膨らんでサクサクになるのでしょうか？\n* **理由**：\n  せんべい生地に含まれる「でん粉（主にばれいしょでん粉）」の「膨化（ぼうか）」という物理現象によるものです。生地を一度蒸して加熱することで、でん粉の分子が水分を抱え込んで糊状（糊化／アルファ化）になり、表面に均一で緻密な膜を作ります。これを乾燥させた後、180〜200℃前後の高温の油で揚げると、内部に閉じ込められていたわずかな水分が一瞬で沸騰して水蒸気爆発を起こします。水蒸気の圧力で伸びたでん粉の膜が、熱によって瞬時にパリッと固まることで、スポンジ状（多孔質）に膨らみサクサクの食感が生まれます。\n* **具体的な数字・比較**：\n  愛知県食品工業技術センター（現・あいち産業科学技術総合センター）の研究報告などによると、適正に乾燥・加工されたえびせんべいの生地は、油揚げによって容積が「およそ3倍〜8倍」にまで一気に膨張します。生地の水分量は「11〜12％」が黄金比とされ、これ以上多くても少なくても綺麗に膨化倍率が上がりません。\n* **意外な点**：\n  生のでん粉をただ油に入れても全く膨らまず、そのまま揚げるとカチカチの塊になります。一度しっかり蒸して糊化させ、さらにわざわざカチカチに乾燥させてから揚げるという「二度加熱」の手間を踏むことで、初めて爆発的な膨張が起こります。\n* **歴史の裏話**：\n  西三河の三河湾沿岸（一色港周辺）では、明治時代中期に底引き網漁で大量のアカシャエビ（小エビ）が水揚げされていましたが、鮮度落ちが早く活用に悩まされていました。そこに明治用水の開通などで発展していた西三河の加工技術や、中国から伝わった澱粉利用技術が融合し、保存が利き風味豊かな「えびせんべい」の地場産業へと発展しました。\n* **根拠・出典**：\n  * 独立行政法人 農畜産業振興機構（alic）「でん粉の膨化力を利用したお菓子～えびせんべい」\n  * 日本食品科学工学会誌 / 愛知県食品工業技術センター年報 第31号「でん粉の膨化に関する研究（第7報）えびせんべいの品質改良の検討」\n\n---\n\n### トピック3：「松ぼっくり」は落ちて死んでいるのになぜ動く？ 〜雨の日に勝手に閉じる驚きの仕組み〜\n\n* **疑問**：公園や神社林で拾った乾いた松ぼっくりを水につけると、ぎゅっと傘を閉じます。木から落ちて完全に枯れているはずなのに、なぜ生きているかのように開閉するのでしょうか？\n* **理由**：\n  マツの球果（かさ）を構成する「鱗片（りんぺん）」の外側と内側で、細胞壁の繊維（セルロース）の並び方と吸水時の膨張率が異なる「2層構造」になっているためです。雨や湿気で水分を含むと、外側の組織が水を吸って長く伸びる一方、内側の組織はほとんど伸びないため、内側に向かって反り返り、自動的にかさが閉じます。逆に乾燥すると外側が縮んで外側に反り返り、傘が開きます。筋肉や神経ではなく、木材の変形と同じ「純粋な物理現象」であるため、枯れた後も半永久的に動き続けます。\n* **具体的な数字・比較**：\n  乾燥して開ききった松ぼっくりをコップの水に沈めると、およそ1時間から2時間ほどで隙間なく完全に閉じます。\n* **意外な点**：\n  木から落ちて何年も経過した松ぼっくりでも、濡らせば閉じ、乾かせば開きます。この「乾いた日だけ開く」生態的理由は、マツの種子には薄い羽根（翼）がついており、雨の日に種を落としても重くて遠くに飛べず地面でカビてしまうため、空気の澄んだ風の吹く晴天の日を選んで種を遠くへ飛ばすための知恵です。この電源もエネルギーも使わずに湿度で開閉する構造は、現在「ネイチャー・テクノロジー」として、人の汗で通気口が自然に開く高機能スポーツウェア（スマートファブリック）などの開発に応用されています。\n* **歴史の裏話**：\n  三河湾沿岸の防砂林（クロマツ林）などで古くからマツに親しんできた日本の漁師や農民は、江戸時代から「松かさが閉じれば雨、開けば晴れ」と呼び、軒先に吊るして天然の高精度な「お天気予報器（湿度計）」として生活の中で活用していました。\n* **根拠・出典**：\n  * 日本植物生理学会「みんなのひろば 植物Q&A：松ぼっくりの性質」\n  * 日本科学未来館 科学コミュニケーターブログ「松ぼっくりがあったとさ - ネイチャー・テクノロジーの応用」\n  * イギリス・バース大学 ジュリアン・ヴィンセント教授らによる松かさ開閉バイオメカニクス研究資料\n\n---\n\n### トピック4：電子レンジで温めたご飯のラップ、冷めると「ペコッ」と激しく凹むのはなぜ？\n\n* **疑問**：お茶碗のご飯やスープを電子レンジでしっかり温めた後、取り出して少し置くと、ラップが器の内側に向かってギュッと吸い付くように激しく凹むことがあります。温めて空気が膨らんだはずなのに、なぜ元より凹むのでしょうか？\n* **理由**：\n  水が気体（水蒸気）になるときと、気体が液体（水）に戻るときの「極端な体積変化」と「ラップの逆止弁作用」によるものです。加熱中、食品から発生した高圧の水蒸気が容器内の空気をラップの端から外へと押し出します。その後加熱が終わり温度が下がると、容器内に充満していた水蒸気が急激に液体の水（水滴）に戻ります。水に戻った瞬間、気体としての体積が一気に失われ、容器内の圧力が外の大気圧より大幅に低くなります。ラップが容器のフチに密着して外気の侵入を塞ぐため、大気圧に上から押しつぶされて凹むのです。\n* **具体的な数字・比較**：\n  水は100℃で水蒸気になると体積がおよそ「1700倍」に跳ね上がり、冷えて水に戻ると体積は「約1700分の1」に急縮小します。大気圧は地表で1平方センチメートルあたり約1kg（1気圧）の力があるため、中の気圧が下がるとラップには想像以上の強い力で押しつぶす圧力がかかります。\n* **意外な点**：\n  「温度が下がって中の空気が縮んだから」と思われがちですが、空気の熱収縮（シャルルの法則）だけではこれほどペッタンコには凹みません。主因は「もともとあった空気が追い出され、代わりに満ちていた水蒸気が一瞬で水滴に戻って空間が消失したこと」にあります。\n* **歴史の裏話**：\n  家庭でおなじみの電子レンジ（マイクロ波加熱）は、1945年にアメリカのレイセオン社に勤務していたレーダー技術者パーシー・スペンサーが、マイクロ波発振管（マグネトロン）の前で作業をしていた際、ポケットに入れていた板チョコレートがドロドロに溶けていたことに気づいたという偶然の実験事故から誕生しました。\n* **根拠・出典**：\n  * 国立大学法人 電気通信大学・日本物理学会 等解説資料（水の気化・凝縮と体積比：約1700倍）\n  * 日本電機工業会（JEMA）電子レンジの加熱原理解説資料\n\n---\n\n### 番組で使える「3択クイズ」コーナー案\n\n**【出題：トピック1（南極の息）より】**\n\n* **パーソナリティの語り口例**：\n  「大晦日の朝も寒かったですね！外に出るとハァ〜っと白い息が出ますが……ここで科学クイズです！日本よりはるかに寒くてマイナス30度にもなる極寒の大陸・南極では、息を吐いてもほとんど白くなりません。では、息が白くならない決定的な理由は何でしょうか？」\n\n* **選択肢**：\n  1. 寒すぎて、息を吐いた瞬間に喉の中で凍りついてしまうから\n  2. 吐く息の水滴を作るための「空気中のチリやゴミ」が綺麗すぎてほとんどないから\n  3. 南極は気圧が高すぎて、水蒸気が広がることができないから\n\n* **正解**：\n  **「2番」**\n\n* **番組用ミニ解説**：\n  「実は息が白くなるには、寒さだけでなく水滴の芯になる目に見えない『チリやホコリ』が必要なんです。南極の空気は地球上で一番ピュアでチリが日本の数百分の1しかないため、どれだけ寒くても息が水滴になれず白くなりません。でも、雪上車がブーンと通り過ぎた直後に息を吐くと、排気ガスの微粒子を芯にして一瞬で真っ白になるそうですよ！」",
+  "research": "愛知県安城市和泉町周辺でお聴きのリスナーに向けて、冬の「週末のお出かけ・楽しみ」をテーマにした4つの調査メモを作成しました。家族や友人とのお出かけの道中や食卓で、思わず「へえ、そうだったのか！」と話したくなる疑問と科学・歴史の裏話です。\n\n---\n\n### 1. 【週末ドライブ】なぜ刈谷ハイウェイオアシスに総工費4億円の「デラックストイレ」があるのか？\n\n* **理由：**\n  従来の高速道路の休憩施設にありがちだった「暗い・汚い・怖い」というイメージを完全に払拭し、トイレそのものを目的地や感動を与えるエンターテインメント空間にするという明確なコンセプトで企画されたためです。2004年のオープン当初から度肝を抜く豪華さで全国的な話題を呼び、2022年4月に全面刷新されました。\n* **具体的な数字や比較：**\n  2022年のリニューアルに投じられた総工費は約4億円。男女合わせて48室の個室があり、全室異なる壁紙デザインが施され、中には広々としたソファやドレッサーを備えた無料の「VIPルーム」まで完備されています。この集客力も後押しし、刈谷ハイウェイオアシス全体の年間来場者数は約700万人以上を記録し、テーマパークランキングでも国内トップクラスの規模を誇ります。\n* **意外な点（夜間閉鎖の秘密）：**\n  高速道路のSA・PAのトイレは「24時間年中無休」が当たり前ですが、このデラックストイレは原則として夜間（22時〜翌朝6時）に閉館します。閉館後の夜間に専門スタッフが徹底的な清掃とメンテナンスを行うからこそ、無料の公共設備でありながらホテルのような美しさと清潔さを保ち続けられています。\n* **歴史の裏話：**\n  2004年の開業当初は、女性用トイレの中央に高級ソファが置かれ、床には赤絨毯が敷かれていました。あまりの居心地の良さと清潔感から、オープン当初は「トイレの待合ラウンジで持参したお弁当を食べる人」が現れて関係者を驚かせたという逸話が残っています。\n* **出典・引用元：**\n  * 刈谷ハイウェイオアシス公式案内およびTOTO施工事例（施設概要・コンセプト）\n  * 各種報道（CBCテレビ『太田×石井のデララバ』2025年特集、乗りものニュース等：総工費4億円、リニューアルの背景、維持管理体制）\n\n---\n\n### 2. 【週末の味覚狩り】イチゴ狩りで食べる「赤い果肉」、実は果物（果実）ではなかった！？\n\n* **理由：**\n  植物学上、私たちが「実」だと思って美味しく食べている赤くて甘い部分は果実ではなく、花の根元にある茎の先端「花托（かたく／花床）」が丸く大きく膨らんだ「偽果（ぎか）」と呼ばれる土台部分だからです。\n* **具体的な数字や比較：**\n  本当の「果実」は、表面に散らばっている小さなツブツブ1つ1つ（痩果＝そうか）です。このツブツブを割ると、中に極小の「種子」が入っています。つまり、イチゴ1粒を食べることは「約200個〜300個の小さな果実の集合体（集合果）」を一度に食べていることになります。また、樹木ではなく草本性の植物になるため、農林水産省の生産統計上は「果物」ではなく「野菜（果実的野菜）」に分類されます。\n* **意外な点（形が歪む理由）：**\n  表面のツブツブ（受粉しためしべ）から植物ホルモンが分泌されることで、土台である花托が刺激を受けて赤く肥大化します。そのため、受粉が偏って一部のツブツブが育たないと、その周りの果肉が膨らまず、デコボコとした歪な形のイチゴになってしまいます。きれいな逆三角形は、すべてのツブツブが均等に育った証拠です。\n* **歴史の裏話：**\n  現在食べられているオランダイチゴが日本へ渡来したのは江戸時代末期の1830年代（天保年間）、オランダ船によって長崎にもたらされたのが始まりです。当時は観賞用植物としての側面が強く、甘い果実として日本国内で本格的な営利栽培が始まったのは明治末期（1900年頃）になってからでした。\n* **出典・引用元：**\n  * 農林水産省 広報誌『aff』「いちごのあれこれ豆知識」（果実の構造、集合果・偽果、分類、歴史）\n  * 各都道府県農業研究センター・JA全農資料（痩果の仕組み、受粉と肥大の関係）\n\n---\n\n### 3. 【週末の歴史散策】岡崎城跡はなぜお城ファンから「石垣の博物館」と呼ばれるのか？\n\n* **理由：**\n  安城のお隣・岡崎市にある岡崎城跡（岡崎公園）には、豊臣政権期の荒々しい自然石の積み方から、江戸時代初期、中期、後期の修築に至るまで、約250年間にわたる異なる時代・工法の石垣が園内各所にそのまま残されており、石垣の進化の歴史を一度に見比べられる貴重な城郭だからです。\n* **具体的な数字や比較：**\n  天守台の石垣は南面の最高所で地上高7.4mですが、近世の引継文書の記録（約8.8m）と近年の発掘調査から、地下に約1.4mの石垣が埋没していることが確認されています。また、南側の乙川（菅生川）沿いからは、発掘調査により総延長約400m・総高5.4mに及ぶ巨大な「菅生川端石垣」が見つかり、城壁と河川護岸を兼ね備えた日本屈指の長大な直線石垣であることが明らかになりました。\n* **意外な点（家康時代の石垣ではない？）：**\n  徳川家康の生誕地として名高い城ですが、現在見られる天守台をはじめとする本格的な石垣を最初に築いたのは家康ではありません。家康が関東へ移封された後、1590年に秀吉の命で岡崎城主となった「田中吉政」が築造したものです（家康時代の岡崎城は土塁を主体とした城でした）。\n* **歴史の裏話（石の都・岡崎のルーツ）：**\n  田中吉政は城の石垣を築くため、良質な花崗岩（御影石）が採れる三河山地に近い立地を活かし、各地から優れた石工集団を岡崎に呼び寄せました。城下の町割りに「石屋町」を整備したこの政策が、現在も国の伝統的工芸品に指定されている西三河の地場産業「岡崎石工品」の直接のルーツとなっています。\n* **出典・引用元：**\n  * 岡崎市公式ホームページ「岡崎城跡整備基本計画」「岡崎城跡石垣保存修理基本計画」\n  * 岡崎市教育委員会 社会教育課調査報告（天守台発掘調査資料、菅生川端石垣現地説明会資料）\n\n---\n\n### 4. 【週末の生き物観察】水族館のペンギンはなぜマイナス数十度の氷の上で「しもやけ」にならないのか？\n\n* **理由：**\n  足の付け根に「ワンダーネット（奇網／向流熱交換システム）」と呼ばれる特殊な血管ネットワークを備えているためです。心臓から足先へ向かう温かい動脈と、冷え切った足先から心臓へ戻る静脈が網の目のように細かく密着して並んでおり、動脈の熱が静脈へと効率よく移動する仕組みになっています。\n* **具体的な数字や比較：**\n  ペンギンの体内温度（体幹部）は約38〜39℃と人間より高めですが、足先に向かう血液は熱交換によってあらかじめ冷やされ、足先の表面温度は「氷点直上の1〜2℃程度」まで意図的に下げられています。もし足が38℃のままだと、接した氷が溶けて再凍結し、足が氷に張り付いてしまいます。足先をギリギリ凍らない冷たさに保つことで、体内の貴重な熱が雪や氷に奪われるのを最小限に抑えています。\n* **意外な点（足先には筋肉がほぼ無い）：**\n  熱を奪われやすい水かき付きの足先には、実は動かすための筋肉がほとんど存在しません。足を動かす重要な筋肉はすべて温かい羽毛と分厚い皮下脂肪に包まれた「胴体内」にあり、足先へは強靭な腱（ワイヤー）だけを伸ばして、まるで操り人形のように指先を動かしています。\n* **科学・技術への応用：**\n  ペンギンの足で見られる「向流熱交換」の原理は、現代の省エネ技術のお手本となっています。熱い排気・排水の熱を捨てずに、新しく入ってくる冷たい空気や水を予熱する工場の熱交換器や高効率給湯システムなど、バイオミミクリー（生体模倣技術）の代表的なモデルとして工学分野でも活用されています。\n* **出典・引用元：**\n  * 動物生理学・極地生物学資料（極地適応機構、ワンダーネット／向流熱交換システムに関する学術解説）\n  * 国立極地研究所等のペンギン生態展示・解説資料\n\n---\n\n### 番組リスナー向け「3択クイズ」コーナー案\n\n**【取り上げる話題：イチゴの構造】**\n\n* **問題：**\n  冬から春にかけて家族連れに大人気の「イチゴ狩り」。甘くてジューシーなイチゴを美味しくいただきますが、ここで問題です！\n  私たちが普段「イチゴの種」だと思って見ている表面の小さなツブツブは、植物学的には一体何でしょうか？\n\n  * **①番：** 花粉が固まったもの\n  * **②番：** ひとつひとつが独立した「果実」\n  * **③番：** 虫を寄せ付けないための「トゲ」\n\n* **正解：** **②番の「ひとつひとつが独立した『果実』」**\n* **解説トークのポイント：**\n  私たちが食べている甘くて赤い部分は、実は花を支える茎の土台（花托）が膨らんだもの（偽果）です。本当の果実は表面のツブツブのほうで、あの粒の中に1つずつ種が入っています。つまり、イチゴを一口で食べると、実は200個から300個もの果実をまとめて食べていることになります。週末にイチゴ狩りへお出かけの際は、ぜひじっくり観察してみてください！",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%81%88%E3%81%B3%E3%81%9B%E3%82%93%E3%81%B9%E3%81%84+%E6%8F%9A%E3%81%92%E3%82%8B+%E3%81%AA%E3%81%9C%E8%86%A8%E3%82%89%E3%82%80+%E3%83%87%E3%83%B3%E3%83%97%E3%83%B3+%E8%86%A8%E5%8C%96&client=app-vertex-grounding&safesearch=active\">えびせんべい 揚げる なぜ膨らむ デンプン 膨化</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%8D%97%E6%A5%B5+%E6%81%AF%E3%81%8C%E7%99%BD%E3%81%8F%E3%81%AA%E3%82%89%E3%81%AA%E3%81%84+%E3%83%81%E3%83%AA+%E3%82%A8%E3%82%A2%E3%83%AD%E3%82%BE%E3%83%AB+%E6%A5%B5%E5%9C%B0%E7%A0%94%E7%A9%B6%E6%89%80&client=app-vertex-grounding&safesearch=active\">南極 息が白くならない チリ エアロゾル 極地研究所</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%9D%BE%E3%81%BC%E3%81%A3%E3%81%8F%E3%82%8A+%E9%9B%A8+%E9%96%89%E3%81%98%E3%82%8B+%E4%BB%95%E7%B5%84%E3%81%BF+%E4%BA%8C%E9%87%8D%E6%A7%8B%E9%80%A0+%E6%B9%BF%E5%BA%A6&client=app-vertex-grounding&safesearch=active\">松ぼっくり 雨 閉じる 仕組み 二重構造 湿度</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%9B%BB%E5%AD%90%E3%83%AC%E3%83%B3%E3%82%B8+%E3%83%A9%E3%83%83%E3%83%97+%E3%81%B8%E3%81%93%E3%82%80+%E6%B0%B4%E8%92%B8%E6%B0%97+%E4%BD%93%E7%A9%8D+1700%E5%80%8D&client=app-vertex-grounding&safesearch=active\">電子レンジ ラップ へこむ 水蒸気 体積 1700倍</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%A4%E3%83%81%E3%82%B4+%E8%B5%A4%E3%81%84%E9%83%A8%E5%88%86+%E5%81%BD%E6%9E%9C+%E6%9E%9C%E5%AE%9F+%E7%97%A9%E6%9E%9C+%E8%BE%B2%E6%9E%97%E6%B0%B4%E7%94%A3%E7%9C%81&client=app-vertex-grounding&safesearch=active\">イチゴ 赤い部分 偽果 果実 痩果 農林水産省</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%88%88%E8%B0%B7%E3%83%8F%E3%82%A4%E3%82%A6%E3%82%A7%E3%82%A4%E3%82%AA%E3%82%A2%E3%82%B7%E3%82%B9+%E3%83%87%E3%83%A9%E3%83%83%E3%82%AF%E3%82%B9%E3%83%88%E3%82%A4%E3%83%AC+%E3%81%AA%E3%81%9C+%E3%82%B3%E3%83%B3%E3%82%BB%E3%83%97%E3%83%88+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">刈谷ハイウェイオアシス デラックストイレ なぜ コンセプト 理由</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%B2%A1%E5%B4%8E%E5%9F%8E+%E7%9F%B3%E5%9E%A3+%E5%8D%9A%E7%89%A9%E9%A4%A8+%E7%A8%AE%E9%A1%9E+%E7%90%86%E7%94%B1&client=app-vertex-grounding&safesearch=active\">岡崎城 石垣 博物館 種類 理由</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%83%9A%E3%83%B3%E3%82%AE%E3%83%B3+%E8%B6%B3+%E5%87%8D%E3%82%89%E3%81%AA%E3%81%84+%E7%90%86%E7%94%B1+%E5%A5%87%E7%B6%B2+%E3%82%AB%E3%82%A6%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%88&client=app-vertex-grounding&safesearch=active\">ペンギン 足 凍らない 理由 奇網 カウンターカレント</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeG-8efctuAeLLDxf3AE-G6aj4iDXPhMF-jU-QXR4Mz6EGrZcHxLkjSvzAaq1Ovgd0smqgx94rv7GOgHw3w6WnBVGqj5dXEGjTbL5K9gt03hbkhdCxcUgz1E_Dz2ql3neJHXNshL-sg14s-sCJuAMwUUmnPoE-RRxtegeZUhDzQvp4qDiPx0vxaYnSPSCJrqqE7KU9LOpYB866Fpdr9SkMcP52I2q8sYZTL7fZLDBY4J4nVu_dKri8eMcN5qGy8xeWcF3CGCIwt_aGX71q3YZEvatjMTMisCmzIJGnjAqVh3nO9hUHTobaZfjEQSorJMRApbdXfZz75FolgDzZivqINaDQ7b1fHFsLFZCqyrDXU5KW",
-          "title": "kagashi-ss.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmi7btlYnqk2aH5qFvnRtCrr0CzzO_aeCWLdVvqUP4rrKyCVUq6ZhfeRYJU2hEA417EcbqxqCKpevfDpT7gWqI5M0sCsxld1opQrmY38VjiAqtCKXvZiAAQw==",
+          "title": "merkmal-biz.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1zT166QklGRkIHog_BZHpY3omcFNf6Ri4h31HcykTyla38NBRzMqTAsqx21ImKtEMlqgkqIFeIZa0S2juX2gW4WNnePTFxVK1ZMdRpTyNVudmSuaGjhFpcR4rr6_ffAJdd8cM",
-          "title": "kateigaho.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwCAtICx3L6Nd_Zz2owPsByj-GoRPQgf99u7T3EWXKDRs9miOLG5qGg4-YG2BDJiYdlsohP0W-HBoUYjvKxBY2KmeYADq2N5BhBvIXNYBydrDD9uYcg_3Y",
+          "title": "kuruma-news.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpEg6n7rHZLKNlVzC1Yedi6YpmojeTwNfrv8hQSQYwQdh51S8VM7ZNQj7Z2Jbms0ARx6sJipmZj2xQSNhe_Pd9Aw2tDfeBW5n7_FajSpSxSqDLiip97sykFg5d83-52eRcdwx_z1d4oydYyU0l15Lk5rVnZS4=",
-          "title": "nipr.ac.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOumAjAC0u9GyUcjYHBUVtHSGOdIwC_2HXtOeroOU3FHAEOQFXvleqR7ESXvtJiT5L7OFm7w1suBvHWU8NwLqU8y0lydLCOq8qsJ0ibepPeAaISRXosd0cwjGYhqT31mJV-HmDpZimDN2ouDlYilhzjg==",
+          "title": "katch.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwOFjF68vCszbM9PUD3rL4Wak0J9nTSVoGXJfHBiqAIKirbExUORv4_6cT0fO7XseXN66qwp5CTITfRoOB_9TZfASiHdi6_F_V77Fcryzj7SFfnGf1O_dIpJJwzM_jVHXrEBqZpOI=",
-          "title": "kodomonokagaku.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFadMeQpgglIb1kuvo-inQ5PdLIxMIUi_6AdddxTJRYPiuFuCCWDtOa1iVZWphdyOdLTLRBec2oEOpNp2EmrgCOVPXgZ87zh_UkpjfgE_9Xa0wFvV6Aj8f6hFEvuspzii_nAVuL_TiLRpsS3_qxgOp3XqQdOqDm",
+          "title": "hicbc.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhxEpIR2BaP_qfOnicyNEUl9OGGYul_ypZsKPlBgBa5YolA2Y0-2k8NzgEKApzM_m-ztOXb0kdWYOjkbcbVo0HmMo_p1XznamQBIicza2lXBNh5ZEbD2mlZcrR0sQR4fN_CTSIWuqiOglCjA==",
-          "title": "tamatebakonet.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9mWK9CLwbNhLsRJtaLS3L1XkbUCBLM1f1PstrLC8gNk3RqTxN7xF83y2dqdaBmMEJV4D50v5C4OO2Nu4-MHjyCkvl6VIA-71L6FyrAzcongGVIpvvTo2iCi5hHdDlecI=",
-          "title": "youtube.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2kB0Bhidqf4sEUi5ljwgy-gdNZZhO5p2jZcaqw7lQ93PxCGlz10zM0A3GkExHl-fBvN7FG1laVxmjuGXFMIjoYQg99LNbn-hdwQVgFXsxZ-uKrUGfvYf1ZKD1-FT9ZsWzx3FuXA==",
-          "title": "nipr.ac.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN5U-jYNi4slQLV1gpRsXOXA7nm-KbiYQCmh8OPR2mStEzBwf_Dl8C10a3dI-Ngy4Rkux1SbphXsNoyiZjUIRwVDfQqqy_FvP8_6AFKpFSdtoQhpixbdj57K0aa73nCfRVHJ0xfVs=",
-          "title": "alic.go.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgdOhymFLMOiltLUzl5kpraNYOr-7uKOoFTymTKmxPY7NzG9MtvlN9FkeFV9KdPaIB-f8UGpuq0AqwohTn9RJ_cOs-nerN-3qcFEayWqGttLMDzbX8mF8_gp4fVF905s9bAJ2DmWSqFZTgM7dCfTIdKawRLxc=",
-          "title": "aichi-inst.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzpHd7rFB_n9ockhlPPeqI8lm81AGD8kOtGu5BScXsig8ehrIAPuHeisP4D_xiqkTfIR5Fwxz131Wc2ANiaNOw3cZ_sr7RP9p7nO75h3HSzbQ1jK_yUNB65jF7lIHEqrUnlPfk5g==",
-          "title": "note.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEBZq91HUIlN2c7fwNYu8EfLlToEVmhqUBEBMTzFspsMtwnkbsWhm18fLrOWVvuQXoyaddaGZlsdr0r-4A-xCkg7IUQ58B0Ca0aWO7BBajr144Gp4hWz73orURKkCfZ9Gs1b9T5kc=",
-          "title": "ameblo.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBs4rNL0XNH7J3k2e08lghyRWndjbYzkcQLQvMYIWD-yCcaH30PLz2gVbCTAH0EJvoZ8GfkxiTwzcZeDU2WYoFLBiEgsHdqwGHwgKAcI4-HLJO1Bovft5-NBzR2Pt3-CaJfW0iW2t5nrHdIW8YwqvNgk9if3sJznR_",
-          "title": "aichi-inst.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF75XJMWcAztjfs_rGaxyBx6zh4HLoz8PSwZkHsViCaGfzuZz8Hucnbmkyz-xhmzeCrBbj-OKBl0aRhRmc4rNgn8NUIwuoXCDV30JAbu5u-0bP-JzYk2aMXpJ9d4KoQjYkKLE4e0Fp9xYM=",
-          "title": "jspp.org"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECGaUEYgzvtkjMB5eiY8W8MJ0CkiH2sBn4Ef9ycejNDek4ZsXdh0qbUQ-AnqCdVy3aD2mGBoYO5v_UJ5bLJTifeanmIpv_oAqVHLw8Drn6_6kXhlTHayMWzsWH6vxpv9vl3lh3eg==",
-          "title": "nature-sr.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHb9GUpoW8-j_232XZ3ht7x_gbpuPN9WNlylu_1PB8nSEbWhnoqbBob7ZPWUshDw-HIe7MoK-3-XWEoOJUxm6PhSjYKX4YJHx8W8hEvjwHmeZLCiII1ukrZVK1Tkn_Pq7XySzJuvzyz2RUxTnS7AerD98w5BQ==",
-          "title": "jst.go.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-Vk11zc_ygYRVaxAxu-njENrqlEOFuqFlzqtuvupq3dYFElbg0EjAAJ8plw6391grAX3BJu53QD02pWLr6ZhEfTcV2ucfbpFkWGpfM2CnAIRvL6WOHdIiMMHKoiTlIHETpM6d6X4aOnw40g==",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF--jeeNrxkU4wRR75eoDQ-dnQWDdtMM3YkUsjop53yl1WTBz8PpWQOjRwzjeIFesJmFCjCw-o31miNIeEvKDJg3f-gUZhzEWr95v3ftLErT8EuS9nNRyFALT4hiscDDxqjAiEW",
           "title": "fc2.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaineij1LbSYnV2ndTit2_-LQiOkmMXaVsadROFOxxTOjMPdogYJAg5pPq54dZu_TWHDnH9uioHDMvOF0Q9Pgj1o_z7dmSOeghfMXrutx3iINM9laZ5BXqtjKVCBP-rjwevDPklOaYdpVO7ispEDX0c8-uuHOeygHTAuE=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpYxY3QiOlOZSKrZU2o7QRqMmO67JT8WUCyMY8QkGTBAVH_g0vwnNZoavXTRWiP51u4WyV-NKqFEwz0nINs9rwBnzRa1Zht9xUZVYjZtr7moqAuKOM8FNiV6nPXPCxCA8B702_5daU_8rmKYZJ2IsSJH8YzrFMKGFw8Dkt9aMklKmz7zdDB9Y=",
           "title": "yahoo.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSYuHfojVWJNOuJVUEC-MdUQt4A_96LX__X2kYA5Aoz87mG0Od4vSlABLORv5sXNDjq_OKxx5JM8Dp99GDyjg8LcYETr0jkCMdt-i7rRtbH8uwnQ==",
-          "title": "mathwords.net"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiulqxUTfPS2Gjaif_h1HqtSooE7gMKPhTJ43c9ZRXnIfCho2mJwJKdNXwC4eevCjjIf3YThn-EQJnG4eL1OgCmy0l_IEUlK10EhJUk6V4yUwNYht_tC62E47wwzGl__XKi4WaCoQk30odbP7Y",
+          "title": "toto.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEp1OcYnKf8YBSJ8-sFfXE0Ai7YUz6v4lqrml6vW-lBKoJzSUYFu_XI7NVR6AbohWIBloHVhE9f8Gwt84vOuaYfTGvQFZbfUrs7IhXCJ6sSqYtlv5Ul13DjV3pP3Q5Hl8X1asq9LAxdyuV8H54irO7wWuZYw_q_ZumvqQ==",
-          "title": "yahoo.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrUs8qnipRDCo_V3RPzHgRBXPZ3RG-IVH39a7CzZSMf1sBwwf-S7tvPIFmq7eZowPjqkGQfGIK3vJYOi1B3HvNErR_ZKbjucvyxZiSxiprnpd5RJ109A==",
+          "title": "kariya-oasis.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbBGGunVskdhlYQyzjMj0lAnPGBzOUjTS7c94YNxei_SQrRUw-lozv-UNDkFNo8KJf6qtS6rlk315P8liFebN-25NkiRImZAz3Mcf6wF5grJVlbuYvtL6Mnr-_sX2bGEcLomNvPC44diXohVue5ijVskzzY6e9-sB5-8I=",
-          "title": "yahoo.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBBbRNiHsu0d05KAZmNqvm0-xCp2s70LZziVtWgiUgHW7_aKBRfTO5obvDGfIePl1j6r5M68Ob0j5UlpXNNiPycXO1g6eaCGOgelZsJLiMnnY6vW25R0QzK1erpNbfqh2ZyE12fnQu",
+          "title": "maff.go.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwu5yUyffvkdD-xD2n6eHvp1SxAISemUy3HW4RbFldEL8Rt1sq0TQ9shqynebp40Lu1U27FrRwJiMVnxa-Y80bdQKVpz2n5TjvUjLY193IMo_F7rI-6eBNwox3SwKLeuDE7mRXgGl1m0hzT-sQSvDKX9EVGfTqNvlDWlCsknMBEmYyA60aeZV6I859clrk1H62bSilh1wHeLM6r3JEfmds4uiwfUsYffkuW_8d_Uo-orfsq-KJ7V258G8jDohq",
-          "title": "kids-earth-nagoya.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHqDng5iGtPsICDCXM1AeXrwgmWyYVNgOrQRYLu6ix5zlOtysAdROEt6puw5xZK_buSuRzKhbUs4U00z6KDsNd1kOStNNpgL2IbPx4RgUlLpcJoNkccl0sow==",
+          "title": "hint-pot.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtaSwdyrEgZjMmvlQKLVl4HNGap836Iy3hI2mQ_14v9wFwk_R_2U6ybqcUhe_Bz65qMeIJ4BYS_Q6ce3OmCyiPG_R-ZsTHfRh2zrZaxYcw4oEfD93FQYE-SjzkmH9gh_EUMQXG",
+          "title": "note.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExB1P3onpOKSRibCax0PTRmIoAzuEQBJCbSeiXo1wUA7MmaRGo5Ef1cVmgjdFuuXQaTg56EHHhaTl2nm1zGmBIZcEQ6rZLykW3E30DbWbb9OiyRvnNH0Td0BDOjqWHI4egl1TOv4c=",
+          "title": "note.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM9gN9T6RfxCxFXcnDoOzPbgpUCA5oNWEuKGNe1_pZMcOGe9l3DFdmY3dIh1FMP7w0fnpcYm9XR8ZqKzqMNpvRKQJW5X4IqwVtH2B62p1-Ukw_41F_JcKKw_AN3kAOAS18T776iQ4olbb6VA-bC2kyFjw=",
+          "title": "zennoh-fukuren.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuAW4kfEtPuQfdL61Bbpn5fyGZgtef_2u9xIBg82LWySag9lpnVp_HmFVKYPGTwFyroIBG6djuzz8JJbJ_KLzs02NXCobPCQs8kY2GfxNNkaleZHOblwiGNIQfC5jQqMsu",
+          "title": "youtube.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5myFZze28CfGFNnJ9bRV3mxctcPZhghz9PKow6sh1t22j2mrC1hUwhFvmtHI3pmTJnyf5Etlitc7srWeh9hqVrX_2p2rRv72vWxeKXydamGcpWXKXtQ==",
+          "title": "nakane-y.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzdHgXLvSJ9hd5ebk8cG4DduEwVUH7xO827MpTV-0oaEqc-1--geZ4qz_5ogpLr4VvHQgNhzwMpGpbOJLBFtq91alVxhWvDJOmdVV3FMrUq0TYaZcvWEbJigJORXqn3aCxHvbUlOHwg5pf4enue9UKuHa6g1LdGQ==",
+          "title": "okazaki-kanko.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENCuI_bs3ZJTdmsiCf976ZZhcZhxVx07ZspdLGUMwAq3k1K0VolNzGahp_W7dA11MxIte0yZdPwuM0WKe2tGp4bm8edzv6uE4DOUEniWTOqLjvujRHzA==",
+          "title": "shirobito.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGZWY_oQWxvv5isSQU-S8S1Jk5ml93ltu7CRqh7eEjc6T5TnRa3qZfleFRzotKDtoXo31hv9FPMmgVwU9Gf914S-F56VUGXf1WOsDrFPJVo0fvnFHYR8_N9vgMovZkjT_gA8x6hk_SanJzxg5Qhx-CusqMEex4ICcKcfTrJkbNlJslh8_wp4Pj0JH7D719xU--HtruAFo=",
+          "title": "okazaki.lg.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqRCtVh4axi2yiEdMg_MqVW_wwqArDrhsD4B1irV_3oxwIN7f3Xeajn0LQ27HjCrkiyxb0GGwZbbV-DSnB3zrO4iyB4KAYE-_Lo_bmn_W5YQ8YFM-2RwkWmFKyvDSuuO8_bYBxH3CXYNGAXJDf9sdKH5gYtDTjtMJQ3r9OdXAqfuHaGPqxPA==",
+          "title": "okazaki.lg.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEScGfiskFXs6XDLJ0JGib2fZK3vHG_jGVdDWF61Z0GDNqk3kpQlCpBKa1SQ0Je1L81BKf5N6sus-Sp6YovvrvRLgoYIfS1PYwmWmI-tJXi3MSHDOqImNfC29U7SIxHsjh0",
+          "title": "8card.net"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEScGfiskFXs6XDLJ0JGib2fZK3vHG_jGVdDWF61Z0GDNqk3kpQlCpBKa1SQ0Je1L81BKf5N6sus-Sp6YovvrvRLgoYIfS1PYwmWmI-tJXi3MSHDOqImNfC29U7SIxHsjh0",
+          "title": "8card.net"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2uoqZ6FOd6bgEqYMESZnNp50mW10JehKl6QuEcCjHKGBvsUPGJqpQNPd3m6tgwJ1F6U1l3ycWCvCCPcAZpCG90hi0JEIEYeX6bb5Ms-ySVM7LzeSIhbigEEZRAhKv9tNu7eZbp0yvlnvV9bUOpaDysQxedulOUIkQq5cMN0OwoYhzS5G8HhjcBCf8dbwhzLoU2F1mKPdmXpRZockgQXSn6X_PE6A=",
+          "title": "reddit.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEScGfiskFXs6XDLJ0JGib2fZK3vHG_jGVdDWF61Z0GDNqk3kpQlCpBKa1SQ0Je1L81BKf5N6sus-Sp6YovvrvRLgoYIfS1PYwmWmI-tJXi3MSHDOqImNfC29U7SIxHsjh0",
+          "title": "8card.net"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFctTdWg5Wn2VDsYwHV5SlWdCZ_Kb0nYvzRfCV5ovAZlcaAt4fjC7yCysDnEg5LsKD4s4-W21Lv1HjdsNQnO7j4QVq28LrQSF-vIzjBDRYq2-XJOqvAnPZkrCJmeXzA2iZGuTPyjEwsXs8-uEHdHUE=",
+          "title": "hanamarumama.jp"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 754,
-          "endIndex": 955,
-          "text": "息が白く見えるのは、体内の温かく湿った水蒸気が外の冷気で急激に冷やされ、無数の微小な水滴（または氷の粒）になって光を乱反射するためです"
+          "startIndex": 519,
+          "endIndex": 816,
+          "text": "従来の高速道路の休憩施設にありがちだった「暗い・汚い・怖い」というイメージを完全に払拭し、トイレそのものを目的地や感動を与えるエンターテインメント空間にするという明確なコンセプトで企画されたためです"
         },
         "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 958,
-          "endIndex": 1204,
-          "text": "しかし、水蒸気が水滴に変わるためには、ただ冷たいだけでなく、核となる空気中の目に見えない微粒子「エアロゾル（微細なチリやホコリ、排気ガス由来の粒子など）」が必要です"
-        },
-        "groundingChunkIndices": [
-          1,
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1207,
-          "endIndex": 1429,
-          "text": "人間の活動による排気ガスや土埃がほとんどない南極の内陸部では、空気が極めて清浄であるため凝結核となるチリが存在せず、息が水滴になれずに白くなりません"
-        },
-        "groundingChunkIndices": [
-          1,
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1472,
-          "endIndex": 1603,
-          "text": "気象庁気象研究所の資料などによると、人間の吐息は温度が約31〜36℃、湿度が約40〜90％あります"
-        },
-        "groundingChunkIndices": [
+          0,
           1
         ]
       },
       {
         "segment": {
-          "startIndex": 1606,
-          "endIndex": 1775,
-          "text": "一方、大気中のチリの量を計測すると、南極昭和基地周辺のチリは日本の大気に比べて「数百分の1程度」と桁違いに希薄です"
+          "startIndex": 819,
+          "endIndex": 951,
+          "text": "2004年のオープン当初から度肝を抜く豪華さで全国的な話題を呼び、2022年4月に全面刷新されました"
+        },
+        "groundingChunkIndices": [
+          0,
+          2
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 994,
+          "endIndex": 1062,
+          "text": "2022年のリニューアルに投じられた総工費は約4億円"
+        },
+        "groundingChunkIndices": [
+          0,
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1065,
+          "endIndex": 1277,
+          "text": "男女合わせて48室の個室があり、全室異なる壁紙デザインが施され、中には広々としたソファやドレッサーを備えた無料の「VIPルーム」まで完備されています"
+        },
+        "groundingChunkIndices": [
+          0,
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1280,
+          "endIndex": 1496,
+          "text": "この集客力も後押しし、刈谷ハイウェイオアシス全体の年間来場者数は約700万人以上を記録し、テーマパークランキングでも国内トップクラスの規模を誇ります"
         },
         "groundingChunkIndices": [
           3
@@ -261,124 +275,131 @@
       },
       {
         "segment": {
-          "startIndex": 1803,
-          "endIndex": 1937,
-          "text": "気温マイナス30℃を下回る極寒の環境であっても、南極では基本的に息は白い煙のようになりません"
+          "startIndex": 1551,
+          "endIndex": 1737,
+          "text": "高速道路のSA・PAのトイレは「24時間年中無休」が当たり前ですが、このデラックストイレは原則として夜間（22時〜翌朝6時）に閉館します"
         },
         "groundingChunkIndices": [
-          2,
-          4
+          1,
+          5
         ]
       },
       {
         "segment": {
-          "startIndex": 1940,
-          "endIndex": 2132,
-          "text": "ただし、雪上車などの観測車両が通過した直後に息を吐くと、排気ガスに含まれる微粒子が核となって一瞬でモクモクと真っ白な息が現れます"
+          "startIndex": 1740,
+          "endIndex": 1959,
+          "text": "閉館後の夜間に専門スタッフが徹底的な清掃とメンテナンスを行うからこそ、無料の公共設備でありながらホテルのような美しさと清潔さを保ち続けられています"
         },
         "groundingChunkIndices": [
-          2
+          1,
+          5
         ]
       },
       {
         "segment": {
-          "startIndex": 2362,
-          "endIndex": 2419,
-          "text": "と驚いたエピソードが語り継がれています"
+          "startIndex": 1990,
+          "endIndex": 2123,
+          "text": "2004年の開業当初は、女性用トイレの中央に高級ソファが置かれ、床には赤絨毯が敷かれていました"
         },
         "groundingChunkIndices": [
-          2,
-          5,
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2422,
-          "endIndex": 2581,
-          "text": "極地の超高純度な空気は、地球規模の気候変動やエアロゾル動態を観測するための貴重な天然の実験場となっています"
-        },
-        "groundingChunkIndices": [
-          6
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2614,
-          "endIndex": 2729,
-          "text": "国立極地研究所 南極・北極科学館公式ブログ「2/27 今日の昭和基地」（2015年2月27日）"
-        },
-        "groundingChunkIndices": [
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2869,
-          "endIndex": 2927,
-          "text": "冬の吐息が白くなる理由を紐解く」2026年）"
-        },
-        "groundingChunkIndices": [
+          0,
           1
         ]
       },
       {
         "segment": {
-          "startIndex": 2932,
-          "endIndex": 3030,
-          "text": "中谷宇吉郎 雪の科学館 Q&A「南極は息が白くならないって本当ですか？」"
+          "startIndex": 2126,
+          "endIndex": 2345,
+          "text": "あまりの居心地の良さと清潔感から、オープン当初は「トイレの待合ラウンジで持参したお弁当を食べる人」が現れて関係者を驚かせたという逸話が残っています"
         },
         "groundingChunkIndices": [
-          0
+          1,
+          5
         ]
       },
       {
         "segment": {
-          "startIndex": 3462,
-          "endIndex": 3618,
-          "text": "せんべい生地に含まれる「でん粉（主にばれいしょでん粉）」の「膨化（ぼうか）」という物理現象によるものです"
+          "startIndex": 2381,
+          "endIndex": 2487,
+          "text": "刈谷ハイウェイオアシス公式案内およびTOTO施工事例（施設概要・コンセプト）"
         },
         "groundingChunkIndices": [
-          7,
-          8
+          6,
+          7
         ]
       },
       {
         "segment": {
-          "startIndex": 3621,
-          "endIndex": 3807,
-          "text": "生地を一度蒸して加熱することで、でん粉の分子が水分を抱え込んで糊状（糊化／アルファ化）になり、表面に均一で緻密な膜を作ります"
+          "startIndex": 2492,
+          "endIndex": 2670,
+          "text": "各種報道（CBCテレビ『太田×石井のデララバ』2025年特集、乗りものニュース等：総工費4億円、リニューアルの背景、維持管理体制）"
         },
         "groundingChunkIndices": [
-          8
+          0,
+          3,
+          1
         ]
       },
       {
         "segment": {
-          "startIndex": 3810,
-          "endIndex": 4002,
-          "text": "これを乾燥させた後、180〜200℃前後の高温の油で揚げると、内部に閉じ込められていたわずかな水分が一瞬で沸騰して水蒸気爆発を起こします"
+          "startIndex": 2827,
+          "endIndex": 3115,
+          "text": "植物学上、私たちが「実」だと思って美味しく食べている赤くて甘い部分は果実ではなく、花の根元にある茎の先端「花托（かたく／花床）」が丸く大きく膨らんだ「偽果（ぎか）」と呼ばれる土台部分だからです"
         },
         "groundingChunkIndices": [
-          7,
+          8,
           9
         ]
       },
       {
         "segment": {
-          "startIndex": 4005,
-          "endIndex": 4194,
-          "text": "水蒸気の圧力で伸びたでん粉の膜が、熱によって瞬時にパリッと固まることで、スポンジ状（多孔質）に膨らみサクサクの食感が生まれます"
+          "startIndex": 3158,
+          "endIndex": 3274,
+          "text": "本当の「果実」は、表面に散らばっている小さなツブツブ1つ1つ（痩果＝そうか）です"
         },
         "groundingChunkIndices": [
-          8
+          8,
+          9
         ]
       },
       {
         "segment": {
-          "startIndex": 4237,
-          "endIndex": 4524,
-          "text": "愛知県食品工業技術センター（現・あいち産業科学技術総合センター）の研究報告などによると、適正に乾燥・加工されたえびせんべいの生地は、油揚げによって容積が「およそ3倍〜8倍」にまで一気に膨張します"
+          "startIndex": 3277,
+          "endIndex": 3358,
+          "text": "このツブツブを割ると、中に極小の「種子」が入っています"
+        },
+        "groundingChunkIndices": [
+          8,
+          9
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3361,
+          "endIndex": 3524,
+          "text": "つまり、イチゴ1粒を食べることは「約200個〜300個の小さな果実の集合体（集合果）」を一度に食べていることになります"
+        },
+        "groundingChunkIndices": [
+          8,
+          9
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3527,
+          "endIndex": 3704,
+          "text": "また、樹木ではなく草本性の植物になるため、農林水産省の生産統計上は「果物」ではなく「野菜（果実的野菜）」に分類されます"
+        },
+        "groundingChunkIndices": [
+          8,
+          9
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3756,
+          "endIndex": 3924,
+          "text": "表面のツブツブ（受粉しためしべ）から植物ホルモンが分泌されることで、土台である花托が刺激を受けて赤く肥大化します"
         },
         "groundingChunkIndices": [
           10,
@@ -387,21 +408,52 @@
       },
       {
         "segment": {
-          "startIndex": 4527,
-          "endIndex": 4669,
-          "text": "生地の水分量は「11〜12％」が黄金比とされ、これ以上多くても少なくても綺麗に膨化倍率が上がりません"
+          "startIndex": 3927,
+          "endIndex": 4110,
+          "text": "そのため、受粉が偏って一部のツブツブが育たないと、その周りの果肉が膨らまず、デコボコとした歪な形のイチゴになってしまいます"
         },
         "groundingChunkIndices": [
-          7,
+          10,
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4113,
+          "endIndex": 4200,
+          "text": "きれいな逆三角形は、すべてのツブツブが均等に育った証拠です"
+        },
+        "groundingChunkIndices": [
+          11
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4231,
+          "endIndex": 4436,
+          "text": "現在食べられているオランダイチゴが日本へ渡来したのは江戸時代末期の1830年代（天保年間）、オランダ船によって長崎にもたらされたのが始まりです"
+        },
+        "groundingChunkIndices": [
           8,
-          11
+          9
         ]
       },
       {
         "segment": {
-          "startIndex": 4697,
-          "endIndex": 4817,
-          "text": "生のでん粉をただ油に入れても全く膨らまず、そのまま揚げるとカチカチの塊になります"
+          "startIndex": 4439,
+          "endIndex": 4629,
+          "text": "当時は観賞用植物としての側面が強く、甘い果実として日本国内で本格的な営利栽培が始まったのは明治末期（1900年頃）になってからでした"
+        },
+        "groundingChunkIndices": [
+          8,
+          9
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4665,
+          "endIndex": 4798,
+          "text": "農林水産省 広報誌『aff』「いちごのあれこれ豆知識」（果実の構造、集合果・偽果、分類、歴史）"
         },
         "groundingChunkIndices": [
           8
@@ -409,269 +461,213 @@
       },
       {
         "segment": {
-          "startIndex": 4820,
-          "endIndex": 5030,
-          "text": "一度しっかり蒸して糊化させ、さらにわざわざカチカチに乾燥させてから揚げるという「二度加熱」の手間を踏むことで、初めて爆発的な膨張が起こります"
+          "startIndex": 4803,
+          "endIndex": 4910,
+          "text": "各都道府県農業研究センター・JA全農資料（痩果の仕組み、受粉と肥大の関係）"
         },
         "groundingChunkIndices": [
-          7,
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5568,
-          "endIndex": 5693,
-          "text": "独立行政法人 農畜産業振興機構（alic）「でん粉の膨化力を利用したお菓子～えびせんべい」"
-        },
-        "groundingChunkIndices": [
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5698,
-          "endIndex": 5882,
-          "text": "日本食品科学工学会誌 / 愛知県食品工業技術センター年報 第31号「でん粉の膨化に関する研究（第7報）えびせんべいの品質改良の検討」"
-        },
-        "groundingChunkIndices": [
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6309,
-          "endIndex": 6538,
-          "text": "マツの球果（かさ）を構成する「鱗片（りんぺん）」の外側と内側で、細胞壁の繊維（セルロース）の並び方と吸水時の膨張率が異なる「2層構造」になっているためです"
-        },
-        "groundingChunkIndices": [
-          12,
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6541,
-          "endIndex": 6754,
-          "text": "雨や湿気で水分を含むと、外側の組織が水を吸って長く伸びる一方、内側の組織はほとんど伸びないため、内側に向かって反り返り、自動的にかさが閉じます"
-        },
-        "groundingChunkIndices": [
-          12,
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6757,
-          "endIndex": 6838,
-          "text": "逆に乾燥すると外側が縮んで外側に反り返り、傘が開きます"
-        },
-        "groundingChunkIndices": [
-          12,
-          14
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6841,
-          "endIndex": 6988,
-          "text": "筋肉や神経ではなく、木材の変形と同じ「純粋な物理現象」であるため、枯れた後も半永久的に動き続けます"
-        },
-        "groundingChunkIndices": [
+          10,
           12
         ]
       },
       {
         "segment": {
-          "startIndex": 7031,
-          "endIndex": 7180,
-          "text": "乾燥して開ききった松ぼっくりをコップの水に沈めると、およそ1時間から2時間ほどで隙間なく完全に閉じます"
+          "startIndex": 5061,
+          "endIndex": 5451,
+          "text": "安城のお隣・岡崎市にある岡崎城跡（岡崎公園）には、豊臣政権期の荒々しい自然石の積み方から、江戸時代初期、中期、後期の修築に至るまで、約250年間にわたる異なる時代・工法の石垣が園内各所にそのまま残されており、石垣の進化の歴史を一度に見比べられる貴重な城郭だからです"
         },
         "groundingChunkIndices": [
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7208,
-          "endIndex": 7316,
-          "text": "木から落ちて何年も経過した松ぼっくりでも、濡らせば閉じ、乾かせば開きます"
-        },
-        "groundingChunkIndices": [
-          12,
+          13,
           14
         ]
       },
       {
         "segment": {
-          "startIndex": 7319,
-          "endIndex": 7634,
-          "text": "この「乾いた日だけ開く」生態的理由は、マツの種子には薄い羽根（翼）がついており、雨の日に種を落としても重くて遠くに飛べず地面でカビてしまうため、空気の澄んだ風の吹く晴天の日を選んで種を遠くへ飛ばすための知恵です"
+          "startIndex": 5494,
+          "endIndex": 5716,
+          "text": "天守台の石垣は南面の最高所で地上高7.4mですが、近世の引継文書の記録（約8.8m）と近年の発掘調査から、地下に約1.4mの石垣が埋没していることが確認されています"
         },
         "groundingChunkIndices": [
-          12,
-          13
+          15
         ]
       },
       {
         "segment": {
-          "startIndex": 7637,
-          "endIndex": 7922,
-          "text": "この電源もエネルギーも使わずに湿度で開閉する構造は、現在「ネイチャー・テクノロジー」として、人の汗で通気口が自然に開く高機能スポーツウェア（スマートファブリック）などの開発に応用されています"
+          "startIndex": 5719,
+          "endIndex": 6006,
+          "text": "また、南側の乙川（菅生川）沿いからは、発掘調査により総延長約400m・総高5.4mに及ぶ巨大な「菅生川端石垣」が見つかり、城壁と河川護岸を兼ね備えた日本屈指の長大な直線石垣であることが明らかになりました"
         },
         "groundingChunkIndices": [
-          14,
+          16,
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6076,
+          "endIndex": 6253,
+          "text": "徳川家康の生誕地として名高い城ですが、現在見られる天守台をはじめとする本格的な石垣を最初に築いたのは家康ではありません"
+        },
+        "groundingChunkIndices": [
           13,
           15
         ]
       },
       {
         "segment": {
-          "startIndex": 8322,
-          "endIndex": 8410,
-          "text": "日本植物生理学会「みんなのひろば 植物Q&A：松ぼっくりの性質」"
+          "startIndex": 6256,
+          "endIndex": 6389,
+          "text": "家康が関東へ移封された後、1590年に秀吉の命で岡崎城主となった「田中吉政」が築造したものです"
         },
         "groundingChunkIndices": [
-          12
+          13,
+          15
         ]
       },
       {
         "segment": {
-          "startIndex": 8415,
-          "endIndex": 8563,
-          "text": "日本科学未来館 科学コミュニケーターブログ「松ぼっくりがあったとさ - ネイチャー・テクノロジーの応用」"
+          "startIndex": 6525,
+          "endIndex": 6723,
+          "text": "田中吉政は城の石垣を築くため、良質な花崗岩（御影石）が採れる三河山地に近い立地を活かし、各地から優れた石工集団を岡崎に呼び寄せました"
         },
         "groundingChunkIndices": [
-          14
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8568,
-          "endIndex": 8704,
-          "text": "イギリス・バース大学 ジュリアン・ヴィンセント教授らによる松かさ開閉バイオメカニクス研究資料"
-        },
-        "groundingChunkIndices": [
-          14,
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9187,
-          "endIndex": 9361,
-          "text": "水が気体（水蒸気）になるときと、気体が液体（水）に戻るときの「極端な体積変化」と「ラップの逆止弁作用」によるものです"
-        },
-        "groundingChunkIndices": [
-          16,
-          17,
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9364,
-          "endIndex": 9490,
-          "text": "加熱中、食品から発生した高圧の水蒸気が容器内の空気をラップの端から外へと押し出します"
-        },
-        "groundingChunkIndices": [
-          16,
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9493,
-          "endIndex": 9634,
-          "text": "その後加熱が終わり温度が下がると、容器内に充満していた水蒸気が急激に液体の水（水滴）に戻ります"
-        },
-        "groundingChunkIndices": [
-          16,
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9637,
-          "endIndex": 9778,
-          "text": "水に戻った瞬間、気体としての体積が一気に失われ、容器内の圧力が外の大気圧より大幅に低くなります"
-        },
-        "groundingChunkIndices": [
-          18,
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9781,
-          "endIndex": 9913,
-          "text": "ラップが容器のフチに密着して外気の侵入を塞ぐため、大気圧に上から押しつぶされて凹むのです"
-        },
-        "groundingChunkIndices": [
-          16,
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9956,
-          "endIndex": 10118,
-          "text": "水は100℃で水蒸気になると体積がおよそ「1700倍」に跳ね上がり、冷えて水に戻ると体積は「約1700分の1」に急縮小します"
-        },
-        "groundingChunkIndices": [
-          16,
           17
         ]
       },
       {
         "segment": {
-          "startIndex": 10121,
-          "endIndex": 10330,
-          "text": "大気圧は地表で1平方センチメートルあたり約1kg（1気圧）の力があるため、中の気圧が下がるとラップには想像以上の強い力で押しつぶす圧力がかかります"
+          "startIndex": 6726,
+          "endIndex": 6939,
+          "text": "城下の町割りに「石屋町」を整備したこの政策が、現在も国の伝統的工芸品に指定されている西三河の地場産業「岡崎石工品」の直接のルーツとなっています"
         },
         "groundingChunkIndices": [
-          20
+          17
         ]
       },
       {
         "segment": {
-          "startIndex": 10553,
-          "endIndex": 10724,
-          "text": "主因は「もともとあった空気が追い出され、代わりに満ちていた水蒸気が一瞬で水滴に戻って空間が消失したこと」にあります"
+          "startIndex": 6975,
+          "endIndex": 7092,
+          "text": "岡崎市公式ホームページ「岡崎城跡整備基本計画」「岡崎城跡石垣保存修理基本計画」"
         },
         "groundingChunkIndices": [
-          17,
+          13,
           18
         ]
       },
       {
         "segment": {
-          "startIndex": 11224,
-          "endIndex": 11350,
-          "text": "国立大学法人 電気通信大学・日本物理学会 等解説資料（水の気化・凝縮と体積比：約1700倍）"
+          "startIndex": 7097,
+          "endIndex": 7224,
+          "text": "岡崎市教育委員会 社会教育課調査報告（天守台発掘調査資料、菅生川端石垣現地説明会資料）"
         },
         "groundingChunkIndices": [
-          17,
+          16,
+          15
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7399,
+          "endIndex": 7564,
+          "text": "足の付け根に「ワンダーネット（奇網／向流熱交換システム）」と呼ばれる特殊な血管ネットワークを備えているためです"
+        },
+        "groundingChunkIndices": [
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7567,
+          "endIndex": 7810,
+          "text": "心臓から足先へ向かう温かい動脈と、冷え切った足先から心臓へ戻る静脈が網の目のように細かく密着して並んでおり、動脈の熱が静脈へと効率よく移動する仕組みになっています"
+        },
+        "groundingChunkIndices": [
+          19,
           20
         ]
       },
       {
         "segment": {
-          "startIndex": 12660,
-          "endIndex": 12822,
-          "text": "でも、雪上車がブーンと通り過ぎた直後に息を吐くと、排気ガスの微粒子を芯にして一瞬で真っ白になるそうですよ！」"
+          "startIndex": 8245,
+          "endIndex": 8392,
+          "text": "足先をギリギリ凍らない冷たさに保つことで、体内の貴重な熱が雪や氷に奪われるのを最小限に抑えています"
         },
         "groundingChunkIndices": [
-          2,
-          3
+          20
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8459,
+          "endIndex": 8579,
+          "text": "熱を奪われやすい水かき付きの足先には、実は動かすための筋肉がほとんど存在しません"
+        },
+        "groundingChunkIndices": [
+          21,
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8582,
+          "endIndex": 8834,
+          "text": "足を動かす重要な筋肉はすべて温かい羽毛と分厚い皮下脂肪に包まれた「胴体内」にあり、足先へは強靭な腱（ワイヤー）だけを伸ばして、まるで操り人形のように指先を動かしています"
+        },
+        "groundingChunkIndices": [
+          19,
+          22
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9330,
+          "endIndex": 9471,
+          "text": "動物生理学・極地生物学資料（極地適応機構、ワンダーネット／向流熱交換システムに関する学術解説）"
+        },
+        "groundingChunkIndices": [
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10309,
+          "endIndex": 10447,
+          "text": "私たちが食べている甘くて赤い部分は、実は花を支える茎の土台（花托）が膨らんだもの（偽果）です"
+        },
+        "groundingChunkIndices": [
+          8,
+          10
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10450,
+          "endIndex": 10556,
+          "text": "本当の果実は表面のツブツブのほうで、あの粒の中に1つずつ種が入っています"
+        },
+        "groundingChunkIndices": [
+          8,
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10559,
+          "endIndex": 10694,
+          "text": "つまり、イチゴを一口で食べると、実は200個から300個もの果実をまとめて食べていることになります"
+        },
+        "groundingChunkIndices": [
+          8,
+          9
         ]
       }
     ],
     "webSearchQueries": [
-      "えびせんべい 揚げる なぜ膨らむ デンプン 膨化",
-      "南極 息が白くならない チリ エアロゾル 極地研究所",
-      "松ぼっくり 雨 閉じる 仕組み 二重構造 湿度",
-      "電子レンジ ラップ へこむ 水蒸気 体積 1700倍"
+      "イチゴ 赤い部分 偽果 果実 痩果 農林水産省",
+      "刈谷ハイウェイオアシス デラックストイレ なぜ コンセプト 理由",
+      "岡崎城 石垣 博物館 種類 理由",
+      "ペンギン 足 凍らない 理由 奇網 カウンターカレント"
     ]
   }
 }
