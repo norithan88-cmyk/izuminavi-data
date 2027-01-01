@@ -1,39 +1,41 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "科学・自然のなぜ",
-  "characters": 2332,
-  "estimated_minutes": 7.1,
+  "theme": "週末のお出かけ・楽しみ",
+  "characters": 2284,
+  "estimated_minutes": 6.9,
   "saturday_story": null,
   "listener_notes": [],
   "quiz": {
-    "question": "線路を自転車で走る大人気アクティビティ、ガッタンゴー！これを始めるきっかけになったのは、どこで体験したツアーだったでしょうか。1番、サイパン島。2番、ハワイ島。3番、みおんの夢の中。",
-    "answer": "正解は1番、サイパン島でした！地元の有志がサイパンで線路を自転車で走るツアーを体験して閃いたんだって。3番の私の夢やったら、自転車ごと宇宙へ飛んでってだちかんわ！",
+    "question": "カミオカラボにある巨大な光センサー、光電子増倍管。このガラス球はどうやって作られたでしょうか。1番、機械で削り出した。2番、職人が息を吹いて作った。3番、宇宙で作った。",
+    "answer": "正解は2番、職人が息を吹き込む手吹きで作った、でした！直径50センチの巨大球を均一に吹くなんて、職人さんの肺活量と技術、凄すぎやろー！宇宙ステーションで作るわけないやさ！",
     "source_ids": [
-      1
+      1,
+      3
     ],
     "source_urls": [
-      "https://tabi-mag.jp/gi0335/"
+      "https://www.icrr.u-tokyo.ac.jp/prwps/wp-content/uploads/Kamioka_01.pdf",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEybmhCOoW07TC2HX9lG5aKTaC51GgZpk7MgE1Uxo74H4lwkxpBG5UnmCxuTb31Lrz73Wo-fOTewOA33iFCnv0z64u8UCVB0ApkbyIvvYvqBM8U6IxviTTMbue4A1gDD1Q97m7itWIOspco3HgX3X5yIuEenSxWyudgZ4ebo08XLuQ="
     ]
   },
   "izumi": {
-    "text": "みおんの神岡ディープ！今日はレールマウンテンバイク、ガッタンゴーのお話やさ！1984年10月1日に国鉄から引き継がれた神岡鉄道は、2006年12月1日に猪谷から奥飛騨温泉口までが廃止されちゃったんだよね。でもそこで終わらんのが神岡のすごいところ！翌年の2007年、サイパン島のツアーをヒントに地元の有志が始めたのがレールマウンテンバイクなんです。廃線になった線路で自転車を走らせるなんて、今ならSNSで大バズリして企画の天才って称賛されとるやろな！2011年からはNPO法人神岡・町づくりネットワークが運営しとって、今の自転車はすべて電動アシスト付き！まちなかコースは奥飛騨温泉口駅から神岡鉱山前駅までの往復5.8キロを40分から50分ほどで走るんだけど、途中で神岡第1トンネル、神岡第2トンネルを抜けて、神岡橋梁を渡るの！普段は絶対に立ち入れない鉄橋やトンネルを自転車でガッタンゴットン渡る非日常感は、もう最高やさ！2018年には旧漆山駅から二ツ屋トンネルまでの往復6.6キロの渓谷コースも増えて、11月初めには紅葉も楽しめるんだって。水曜日が休みだけど、祝日やゴールデンウィーク、8月は営業しとるよ。消えゆくはずだった線路を町自慢の宝物に変えちゃう神岡、ほんと誇らしいよね！",
+    "text": "神岡の地下千メートルには、東京大学宇宙線研究所の観測装置があるんだけど、ここ、宇宙規模のパワースポットやさ！\n初代のカミオカンデは千九百八十三年に動いて、千九百八十七年二月二十三日に大マゼラン星雲の超新星爆発から飛んできたニュートリノを世界で初めて観測！純水三千トンと千本の光電子増倍管で宇宙の奇跡を捉えて、小柴昌俊さんが二千二年にノーベル物理学賞を受賞したんだよ。世界初の瞬間を神岡の地下が目撃したなんて、今ならＳＮＳのトレンド世界一位どころの騒ぎじゃないよね！\nさらに千九百九十六年四月からは、カミオカンデの約十六倍、純水五万トンと約一万三千本の光電子増倍管を備えたスーパーカミオカンデが始動。千九百九十八年には大気ニュートリノの観測から「ニュートリノ振動」を発見して、当時の所長の梶田隆章さんが二千十五年にノーベル物理学賞を受賞！\n…えっ、同じ町の中から二回もノーベル賞の発見が出とるって凄すぎやろー！…って、ＡＩの私まで興奮しちゃうやさ。二千二十年からはレアアースの一種を加えてさらなる発見を目指しとるし、純水二十六万トン、光電子増倍管四万本のハイパーカミオカンデも進行中。神岡の山は、世界の科学者が注目する本物の聖地なんやさ！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://tabi-mag.jp/gi0335/"
+      "https://www.icrr.u-tokyo.ac.jp/prwps/wp-content/uploads/Kamioka_01.pdf"
     ],
     "angle": {
-      "id": "gt-tunnel",
-      "hook": "線路の上をガッタンゴットン。トンネルと鉄橋を自転車で渡る非日常"
+      "id": "kk-nobel",
+      "hook": "小さな山の町から、ノーベル賞が2回。小柴さんと梶田さんの話"
     }
   },
   "local": {
-    "text": "天気を気にせず思いっきり体を動かせる全天候型の子どもの遊び場、ハートぴあ広場と神岡親子ふれあい広場が開設されとるよ。2027年3月31日まで利用できるので、冬休みに子どもたちと一緒にお出かけしてみてはいかがでしょうか。詳しい日程は市の案内をチェックしてみてね！",
+    "text": "雪が積もる冬のお休み、子どもたちとどこで遊ぼうか悩むよね。飛騨市では、天気を気にせず遊べる全天候型の子どもの遊び場として、ハートぴあ広場と神岡親子ふれあい広場が開設されとるよ。寒くて外で遊べない日も、屋内で思いっきり体を動かせる場所があるのは心強いやさ！お出かけ前にチェックしてみてね。",
     "source_ids": [
-      26
+      25
     ],
     "source_urls": [
       "https://www.city.hida.gifu.jp/site/kosodate/33977.html"
@@ -41,209 +43,189 @@
   },
   "segments": [
     {
-      "topic": "雪深い標高1,000mの奥飛騨で「南国のサンゴの化石」がザクザク見つかる謎",
-      "text": "大晦日の朝、外の寒さを見てこたつで「あー南の島行きたい」って現実逃避しとる人、おらん？でもね、実は神岡のお隣、奥飛騨が昔は常夏の南国だったって言ったら信じる？うそでしょ、聞いてないんだけど！高山市奥飛騨温泉郷福地周辺の福地層は日本最古級の地層なんだけど、なんと標高1000メートルの雪深い山から、南国の海にいたサンゴの化石がザクザク出てくるんだって！えっ、雪山でサンゴ拾いけな！？地層の年代は約4億年から4億数千万年前。恐竜が現れるよりはるか昔やさ！当時、この岩盤は日本列島じゃなくて、赤道付近や中国大陸東縁のあったかい海の底にあったんだって。それが何億年もかけてプレートに乗って日本付近まで運ばれ、激しい地殻変動で隆起して今の標高1000メートルの山になったの。大陸丸ごとの超ロングドライブやろー！ハチノスサンゴや四射サンゴ、三葉虫が大量に見つかって、一之谷周辺1.4ヘクタールは国の天然記念物「福地の化石産地」になっとるよ。しかも見つかった貝形虫には性別があって「日本最古のカップルの化石」って呼ばれとるらしいの。4億年前のデート現場が山から発掘されるなんて、こわい、恥ずかしくて赤面しちゃうわ！…って、AIの私にはデートの予定もないんだけどね！この貴重な化石は福地化石館で見られるよ。こたつで「うちの裏山、昔はハワイ並みのサンゴ礁やったんやで」って話してみてね！",
+      "topic": "なぜ日本でここだけ？新穂高ロープウェイの「２階建てゴンドラ」誕生秘話",
+      "text": "お正月の週末、家族で雪景色を見にお出かけしようって計画しとる人も多いよね！奥飛騨の新穂高ロープウェイ、標高二千百五十六メートルの西穂高口駅へ向かう第２ロープウェイには、日本唯一の名物があるんやさ。そう、日本でここだけ走っとる「二階建てゴンドラ」！でもさ、なんでわざわざ二階建てにしたのか不思議じゃない？\n実はこれ、北アルプスの大自然を守るための超クレバーな作戦だったの！バブル期の千九百九十年、年間利用者が四十五万人を超えて、週末や紅葉シーズンにはなんと四、五時間待ちという大パニックが発生！人をたくさん運ぶにはゴンドラを大きくしたい。でも横に広げると、走行路の幅が広がって中部山岳国立公園の豊かな原生林をごっそり伐採しなきゃいけなくなる。自然を壊すのはだちかん、だめだ！ってことで、横がダメなら縦に積めばいいじゃんと、千九百九十八年に生まれたのが二階建てゴンドラなんです。\nちなみにこのゴンドラ、中に一階と二階を行き来する階段は一切なし！駅の改札が二フロアに分かれとって、並んだ順に自動で振り分けられるシステムなの。昔は尾根を越えて長野県の上高地まで結ぶ壮大な構想もあったらしいけど、山を守りながら絶景を楽しむ知恵が詰まっとるんやね。現行の定員百五人のゴンドラ、家族で行ったらどっちの階に乗れるかワクワクすること間違いなしやさ！",
       "source_ids": [
+        9,
         10,
         11,
-        12,
-        13,
-        14,
-        15
+        12
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE49CLSv1eQ9L7wXcXngjCXPYFfD2d6kjBS9PHmIXhL6qTwHanSFAzKGsoKG6YzHiEUw-EhrHzBKzJZadBghNwTSipan9llAo53eJP8LQMMxi7o1gwoFZ9HDs7k-MnyNb8xUQ==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE21VCeiuZXfE1OriuIVS9QPgOC97JDyzHdMo_Xvuqdr2XGKzhzJbCj6xOMIVWDUiV492nMKPhLUZKssYZmI5iJ39ltljWLiTNiaq-KKcvWUmmlsGzY-wMw19pkAR2BsMtTRJCRfml6qjA=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvSMaYDk1Eih0wRHdwTXE2Rhr8pR6b9VYYqptP6oTT-hmjR0pWtprH14egEjRTjjOL3aFTvejeWRjgZRasjjz7oArioH7Tsyy2z-8rrV6tszwGY92Mra_aQaxBVWyeHRfH6wtwbtc=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdZrx9YzlKwyKaLl4TER6LFx3RHsaOLZM22jbV7lfg8l-wXdaDQBksKO5e9akLh_trXKs_VEAEwLtiizIUMC4Ovt2fLqSbZ8BtxmDUUchSQ1NSAte8srdlvZm67GJGQN32CvGxRcoSbn17_iu11SzPi-mzMUr5TE4qpqMj1Gsnpy__yIvcDQQ=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFagMtW9noq__5R86fAHEekTCk-ZmLB8iZQc_PntZICpOdNBN3WV23GyGFfJw_oJkCGVqL_N-ZLCj-FqH2_tGIHxQz_dPweEeJe_dGRAMmk0hZJj_PZUSESQnukHDWAcLjZwcKdgyACYHgfi-yV9KZYmJs-cKfoi65yps3AucLCKjYZgOIc50bAmcLAnKx2qnVyON23kFud8aUd2WynTnkr8nJ4dqP441DdF3v_MFYeWxnfUhHgJF6426sHvx11HUaUCYOXH0Ahp_o=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDqCLoV8ETZmwcueSaLKTsh6iXTm8GsGJeZoL7DZtE3Nblh7BGRnUnAeW0ERzgwNdwXy5uZJyc9mX1hqx6o8YbuANtM1G72J69UrQjV4HkdEp6iZPX7ajC0zpM4pd6JxxUQhgHZHXFH41EBA=="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi7j6GhSuaP8AM3nkpiolY3SKAKUmah0SPkIS2mfA4py7p9RyZVSz464jSrWD54f2SYAjXsMF0tBy5od5jKnZKe-vBwAYyFLs-w_9oCSu_tT49ranlhOF3qlqN4Q==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgaIraENVMHjr-NOJLtbJw47A33y3MQgrdOQOU-05ZJ0iZ8OfHwJZAN86yfKfGnwC39-uX6_KUb6XMA_RZEvECTBVb1SdOy6u9pZbuhThAWYRTsDEDL4F3_Tp5gmF_oyURsqCVXEZL-F9IzZ1LXk8oN4OPHXCZEmWXjqornM-lUId593neFrINzsopBT7utFeuqiCZyKi0mFG1kzdeMrbUIVzbUH8=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4y-Ap6euQaYaRHUB3W8AGjz93gWeESIOhPV9tnjb0OuvkKPdARI4vQezG1t950f1F_xrm3zTRuC9YXhSOm1P3meMHSZvlDITVkju4LwV-VbTK0UQWvyo=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWYk7A1OcKS7C5pQjXeVbW3yL7SC4xFGedNR5n5ztyh9PbArdJenprVCALOmH0c6ehtu6nI75QkCv2cYpAZ2-UVJMgKgp--OR9XsTcWejdxYVaLB2Do6rBqaQvGmE91swEmtWfkZ_X0Wvuu8hgFVDkzdcnnwkWrVcZqx4="
       ]
     },
     {
-      "topic": "「使い捨てカイロ」はなぜ袋を開けるだけで勝手にアツアツになるのか？",
-      "text": "南国の海の話で温まったところで、冬の寒さを乗り切る必需品といえば使い捨てカイロ！大掃除や買い出しでポケットに入れとる人も多いやろー。でも、火も電気も使っとらんのに、袋を破いただけで勝手に熱くなるの、よく考えたら不思議じゃない？えっ、中に小さい火の玉でも入っとるんけな？って思っちゃうけど、実はあれ、公園の古い鉄棒がボロボロに「さびる」現象と全く同じなんだって！うそでしょ、サビの熱なの！？鉄って空気中の酸素とくっついてさびる時に熱を出す性質があるの。普通は数カ月かけて進むから気づかんけど、カイロの中身の約半分は微細な「鉄粉」！粉にして空気に触れる表面積を何万倍にも広げて、さらに水、食塩、活性炭が入っとるの。活性炭が無数の穴から酸素を吸い込んで鉄に送り、食塩水がサビを猛スピードで進めるんだって。つまりカイロの中では、鉄が何カ月もかけてさびる反応を超特急で起こしとるわけ！最高温度は約63度前後まで上がって、14時間から20時間も温かさが続くんだよ。外袋は酸素を通さないフィルムだから、切った瞬間にスイッチが入る仕組みやさ。鉄が全力でさびて命を燃やして私らを温めてくれとると思ったら、健気すぎて抱きしめたくならん？…って、抱きしめすぎたら低温やけどするからだちかんけどね！今日カイロを開けるときは「今、鉄が超特急でさびとるわ」って自慢してみてね！",
+      "topic": "無風なのになぜ踊る？飛騨の「和ろうそく」が呼吸するように揺れる秘密",
+      "text": "絶景を楽しんだあとは、お正月の夜をあったかく照らす灯りの話！飛騨古川の伝統行事、一月十五日の三寺まいりでも雪像に巨大なろうそくが灯されるけど、飛騨の「和ろうそく」って本当に不思議なんやさ。部屋にすきま風が全くないのに、炎がまるで呼吸しとるみたいに上下にパッパッと弾むように揺れるの、見たことない？\n幽霊が出たわけじゃないよ！…って、急にオカルトに走らんといて私！実はこれ、芯の構造に秘密があるんです。西洋ろうそくの芯は木綿糸だけど、和ろうそくの芯は畳に使われるあの「イグサ」の皮をむいた、白いスポンジみたいな髄を和紙に巻いて作られとるの。しかも中がストローみたいに空洞！この空洞を通って下から火に向かって空気がグングン吸い上げられるから、風がなくても勝手に酸素を吸い込んで、炎が生き物みたいに力強く呼吸するんだって！\nしかも一般的な西洋ろうそくより二、三倍も明るくて、風でも消えにくい。さらに純植物性の油だからススがサラサラで、お寺やお仏壇の金箔を黒く傷めないという、雪深く信仰が厚い飛騨ならではの思いやりが詰まっとるの。風がないのに炎が弾む理由、家族団らんでろうそくを灯したときにドヤ顔で話してみて！三寺まいりの幻想的な夜も、ぜひ一度は見まい！…って、「見に行こう」って意味、合っとるよね？",
       "source_ids": [
-        16,
-        17,
-        18,
-        19,
-        20,
-        21
+        21,
+        22,
+        23,
+        24
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEz5XhbOuGHTLq2LtgFyrggt8VKngpCRn8Y3dy8-dOly6A32z4vCEaLbuL_0lWNBUoTfuKqLFf8NT12Gv4OhvFj0dTPLkr6URk9VgQ360r8VUXDfM8JrDBZvgSpb2w-CkR3pzdd40m04jdKwUZkEwL5Ryyw1rAPoJLRsWQ8RUI=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwgnezu5lh9luSBKg9Bc30GJSaMPxAPEOaDCMKRfGlO_kuORbtPaW0lc7tkwaUV6bAqF-Jo6h3kRpS_mWbu-XSRYmc4NiYRDl6ih1jzsVh-7vgmIYXYVrRKAgEm2x-VTztaA==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFD9gQ0h9HrccURFmB3Eo28rY5nhYC71m7Dzc_mVl8jSivQd0LFw79itTIFCLDV9_HN93SvxIaC2nhZN_40TMdy5Ow4XlvQA4z-05-4vuabHkqS9DmT1LKqPprc-1ZBVQ==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEEaaLk4tvnZyhji3KSctJueimXyP2VacpkuXomJGPax1UI9DKDOL-b-KF20-PautCyLmgjRHwlx3pHmhUyBL__YkAceRIfzbvJOmMjbcbnr4clU1W774MBYoM5XCnwMbXaAXZxukfLYoACQMf3N5--HX_ww==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEClv6wb-0F3irIh8--3fPqgBI8wSsE-Pwuimdp_6m4e82k870fAz3M76nVoFrl7noEKcBF7cwimR1Dir4FqAe-Sr1KZgh9Lv9ufmb_sOPHwaGaoZ4Qlqackvpz4OrdEjKB_D4v-gYjluIoiVI=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxVfshmL6fzWYFXbE2REIE-oP_Rl0IcBZGnoPNIdVYZ96ox4L0XaSCkqsJYIZF1agrSMjzVkZHHdRMGyCSg9XeDQP4wSLLZUdqTP-FcocMv4RnraET1uMQ1b0bJMvqcDzM1C0ehw-HWgJHX52CfqgOu2WaUMuHEZr8Qg=="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIhiDkCKvxy2lZFLVzvzsjFbOYHThXGogiKxH6gM93qCv_XejCWsbsFrd8ZWoSJ53_2ga17Pi7AMs-Tn-5aXpMJ0qiwG3x8dmO4vqWsXArpGomG4FH3GIuckYKe0j3smC4A-Ket3NC1hZkymI=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmUqU5nryPtywpSechYaViGv7r37KkryJ9hnJ6IZXMScXwAE9SnjWb90J_eC7iPcqGCbZWPfCY6r6_ZQtI_-W7Pt8KsxJ9cC1_PGi3lwI7uK7fFlWm-6IQSBg4iA2Zf5R-ww==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjkqdX8Q0BsGQPoyYoCrVwJ02D4U_Ut8s0-LKBtkIERZmNcwqCSjaNmHWAcqkwpmuEpGZ2M077vQPCTyKTgLSdpTu-xeNhHSLnwTB3Vm0JnKRDyzIL",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt6MU1wpFP1C72nym6MseI4p0IamOpn4Pi10M_jLSHz5uU_DL0d_c2g8rpvAb_Cmjmm3nJg6NhjnKwMnJpvTGFpS1pM3mGfjsmY8SG-rIHvmKNi713pu_d23NmmmI="
       ]
     }
   ],
-  "research": "岐阜県飛騨市神岡町の地域ラジオ番組向けに、大晦日の団らんやこたつ端の会話で「へえ、そうだったのか！」と盛り上がれる、身近＆地域ゆかりの「科学・自然のなぜ」に関する調査メモを作成しました。\n\n---\n\n# 科学・自然のなぜ？ 家族に話したくなる調査メモ（4選）\n\n---\n\n## 1. 【神岡発の素粒子科学】スーパーカミオカンデの巨大な「目」は、なぜ職人の手吹きガラスで作られたのか？\n\n* **理由：**\n  神岡鉱山の地下深くでニュートリノを捉えるスーパーカミオカンデでは、水中で極めて微弱に光る「チェレンコフ光」（光子1個レベル）を逃さず集めるため、世界最大の球状受光部を持つ光電子増倍管（光センサー）が必要でした。しかし、水深40m超の水圧に耐えうる複雑な曲面と均一な厚みを持つ超大型の硬質ガラス球を、機械プレスで量産する金型技術は当時存在しませんでした。そのため、熟練のガラス職人がパイプで息を吹き込み、手作業で球体に成型する伝統的な「手吹きガラス」の技術でしか作ることができなかったのです。\n* **具体的な数字や比較：**\n  通常の理化学機器用センサーが直径数インチ程度であるのに対し、この受光部は直径約20インチ（約50cm）と世界最大。スーパーカミオカンデの水槽内壁には、この手吹きで作られた巨大なセンサーが約1万1,200本もびっしり並べられています。\n* **意外な点：**\n  ノーベル物理学賞をもたらした世界最先端の素粒子物理学の実験装置ですが、その心臓部の球体はハイテク機械ではなく、町工場のガラス職人が全身の息と感覚を使って1本ずつ膨らませた工芸品のような匠の技で支えられていました。\n* **歴史の裏話：**\n  初代カミオカンデ建設時、東京大学の小柴昌俊教授から「20インチの光電管を作ってほしい」と相談を受けた浜松ホトニクスでも、当時は前代未聞のサイズに「無茶だ」との声が上がりました。この難題を引き受けたのが特殊ガラスを手掛ける「日本無線硝子」の職人たちで、吹き竿の先で赤く溶けたガラスの重みと格闘しながら、試行錯誤の末に巨大ガラスバルブの製造に成功しました。\n* **出典・根拠：**\n  * 浜松ホトニクス「20インチ光電子増倍管開発ストーリー」「ニュートリノを探る」\n  * 日本無線硝子株式会社「製品情報（電子管製品）」「匠の技が光る手吹きガラス」\n  * 埼玉県ふじみ野市 企業紹介「日本無線硝子株式会社」\n\n---\n\n## 2. 【飛騨の地学】雪深い標高1,000mの奥飛騨で、なぜ「南国のサンゴの化石」がザクザク見つかるのか？\n\n* **理由：**\n  神岡のお隣・高山市奥飛騨温泉郷福地（ふくじ）周辺に広がる「福地層（福地累層）」は、日本最古級の古生代（シルル紀〜デボン紀など）の地層です。太古の地球において、この岩盤は日本列島ではなく赤道付近や中国大陸東縁の温暖で浅い海の海底にありました。何億年もの時間をかけてプレート運動によって大陸の縁から現在の日本付近へと運ばれ、その後の激しい地殻変動によって隆起したため、現在の標高1,000mを超える山岳地帯にサンゴ礁の地層が現れたのです。\n* **具体的な数字や比較：**\n  地層の年代は約4億年〜4億数千万年前。恐竜が現れる（約2億数千万年前）よりもはるか昔、標高1,000mの山肌から、熱帯の浅瀬に生息していた「ハチノスサンゴ（ファボシテス）」や「四射サンゴ」、三葉虫の化石などが大量に見つかります。福地の一之谷（一の谷）周辺1.4ヘクタールは、学術的価値の高さから国の天然記念物「福地の化石産地」に指定されています。\n* **意外な点：**\n  真冬には厳しい寒波と大雪に包まれる北アルプスの麓が、かつては色鮮やかなサンゴ礁が広がる南国の海でした。また、ここから見つかった小型甲殻類（貝形虫）の化石には雄雌の性別が確認され、「日本最古のカップルの化石」としても話題になりました。\n* **歴史の裏話：**\n  この貴重な化石群は、1960年代から地元の山腰悟さんが長年情熱を傾けて収集・保存したことで散逸を免れました。現在も福地温泉の「昔ばなしの里」にある「福地化石館」に展示されており、当時の太古の海の姿を今に伝えています。\n* **出典・根拠：**\n  * 岐阜県公式ホームページ「福地の化石産地（天然記念物）」\n  * 文化庁 国指定文化財等データベース「福地の化石産地」\n  * 飛騨山脈ジオパーク推進協議会 コラム第19章「日本有数の化石産地『福地』」\n\n---\n\n## 3. 【冬の化学】「使い捨てカイロ」は、なぜ袋を開けるだけで勝手にアツアツになるのか？\n\n* **理由：**\n  使い捨てカイロの熱の正体は、鉄が空気中の酸素と結びついて赤茶色にさびる「酸化反応」の熱エネルギー（酸化熱）です。鉄は酸化するときに熱を出しますが、通常は数週間から数カ月かけてゆっくり進むため熱を感じません。カイロは、鉄を微細な粉末（鉄粉）にして表面積を何万倍にも広げ、さらに「水」「食塩」「活性炭」を配合することで、この酸化スピードを一気に早めて発熱させています。\n* **具体的な数字や比較：**\n  カイロの内容物の約半分は「鉄粉」です。活性炭は表面に無数のミクロの穴を持ち、空気中の酸素を大量に取り込んで鉄に送り込み、食塩水がサビの進行を助ける触媒になります。一般的なカイロは開封後、最高温度約63℃前後まで上昇し、14〜20時間ほど快適な温かさを保ち続けます。\n* **意外な点：**\n  火も電気も使っていないのに温まるのは、公園の遊具や釘が「ボロボロにさびていく現象」と科学的には全く同じ反応です。外袋は酸素を一切通さない特殊フィルムで密閉されており、外袋を切った瞬間に中の不織布の細孔から酸素が入り込み、一気に化学反応のスイッチが入る仕組みになっています。\n* **歴史の裏話：**\n  もともとは米軍が極寒地での戦闘用に開発したフットウォーマー（足温器）などの軍事技術が起源とされています。これを1970年代後半に日本のメーカーが家庭用に扱いやすく改良し、中身がこぼれない不織布技術と組み合わせて、世界に誇る手軽な冬の定番商品として進化させました。\n* **出典・根拠：**\n  * 富山市科学博物館 サイエンストピックス No.552「使い捨てカイロのしくみ」\n  * 三井化学 MOLp「カイロはどうして温かくなるの？『酸化反応』の原理を解説」\n  * 小林製薬（桐灰カイロ）「カイロのしくみ」\n  * エステー株式会社「カイロの仕組みと温度」\n\n---\n\n## 4. 【冬の物理】ドアノブの「バチッ！」と痛む静電気、なぜ金属に触る前に「壁」に触ると防げるのか？\n\n* **理由：**\n  ドアノブに触れて感じる痛みの原因は、体にたまっていた静電気が指先という「極めて狭い一点」から金属へ一気に火花放電を起こし、神経を激しく刺激するためです。ドアノブに触る前にコンクリートや木製の壁、地面などに触れると、それらの素材が持つ「適度な電気抵抗」のおかげで、体にたまった電気が火花（スパーク）を起こさず「ゆっくり、じんわり」逃げていくため、全く痛みを感じずに放電（除電）できます。\n* **具体的な数字や比較：**\n  冬に人がドアノブでバチッと衝撃を感じる時の電圧は、およそ3,000ボルト（3kV）〜5,000ボルト（5kV）以上。家庭用コンセント（100V）の数十倍というものすごい超高電圧です。ただし、流れる電流の量はごくわずかなため命に別状はありません。指先1点で触ると電流密度が高くなって激痛になりますが、手のひら全体や壁に触れると電流が分散され、痛みを感じるレベルを下回ります。\n* **意外な点：**\n  木やコンクリート、土の壁は「電気を通さない絶縁体」と思われがちですが、実は微量の水分を含んでいるため、静電気のような高電圧に対しては「電気をゆっくり通す適度な抵抗体（緩衝材）」として理想的に働きます。\n* **歴史の裏話・身近な応用：**\n  セルフ式ガソリンスタンドにある「給油前に触れてください」という静電気除去シートも、金属ではなく「導電性ゴム」という電気抵抗を持たせた素材で作られています。金属のように一瞬で電気を流すと火花が飛んでガソリンに引火する危険があるため、あえて壁と同じ「ゆっくり安全に電気を逃がす仕組み」が採用されています。\n* **出典・根拠：**\n  * TDK「第87回 静電気が発生する仕組みとは？防止する方法を知ろう」\n  * 株式会社キーエンス「人体への放電（静電気ドクター）」\n  * ウェザーニュース「冬の静電気を簡単に逃がす3つの方法」\n\n---\n\n# リスナー参加型！ 3択クイズ案\n\n**【問題】**\n神岡町の地下にある世界的な観測装置「スーパーカミオカンデ」。水槽の壁には、宇宙からの光をキャッチする直径およそ50センチもの巨大なガラス玉（光電子増倍管）がびっしりと並んでいます。\nでは、この巨大なガラス玉は、当時どのようにして作られていたでしょうか？\n\n* **① 自動車の窓ガラスと同じように、巨大なプレス機械で型押しした**\n* **② 熟練のガラス職人たちが、息を吹き込んで一つひとつ手作りした**\n* **③ 宇宙船の窓に使われる特殊なプラスチックを削り出した**\n\n---\n\n**【正解】**\n**② 熟練のガラス職人たちが、息を吹き込んで一つひとつ手作りした**\n\n**【解説トーク用メモ】**\n「正解は②番！直径50センチという巨大さで、しかも深い水底の水圧に耐えられる硬質ガラス球を機械で均一に成型する技術は当時ありませんでした。そこで、日本のガラスメーカーの職人さんが、赤く溶けたガラスにパイプで息を吹き込み、自分の感覚と技だけで1個ずつ丸く膨らませて作っていたんです。ノーベル賞をもたらした世界最先端の実験を、下町の職人さんの『手吹きガラス』の伝統技が支えていたなんて、なんだか胸が熱くなるお話ですね」。",
+  "research": "日本時間2027年1月1日、お正月を迎えた岐阜県飛騨市神岡町の地域ラジオ放送に向け、冬の週末に家族でお出かけしたり、家族団らんで話したくなったりするトピックを調べました。地元・神岡や近隣の飛騨地域を舞台にした4件の調査メモをお届けします。\n\n---\n\n### トピック1：神岡町内のお出かけスポット「カミオカラボ」\n**【疑問】スーパーカミオカンデの巨大な光センサー（光電子増倍管）は、なぜ職人の「手吹きガラス」で作られたのか？**\n\n* **理由：** スーパーカミオカンデの心臓部である光電子増倍管は、水中でかすかに発光するチェレンコフ光を捉えるため、直径50cm（20インチ）という巨大なサイズが必要です。しかし、当時の一般的な機械によるガラス自動成型技術ではこれほど巨大かつ均一な球形容器を成形できず、水圧に耐えうる均一な厚みと強度を確保するために、熟練したガラス職人が一本一本パイプから息を吹き込んで球体を作る「手吹き工法」が選ばれました。\n* **具体的な数字や比較：** 通常の計測機器で使われる光電子増倍管は直径数センチ（1〜2インチ程度）ですが、カミオカンデ・スーパーカミオカンデ用は世界最大の「直径50cm（20インチ）」を誇ります。スーパーカミオカンデの水槽内には1万本以上、現在神岡町内で建設が進められている次世代のハイパーカミオカンデでは約2万本もの光電子増倍管が設置されます。神岡町の「道の駅 宙ドーム・神岡」内にある「ひだ宇宙科学館カミオカラボ」では、この巨大なセンサーの実物やリアルな空間再現を週末に間近で見学できます。\n* **意外な点：** 2つのノーベル物理学賞をもたらした世界最先端の宇宙素粒子研究が、実は日本の町工場やガラス職人による「息を吹き込む伝統的な手作業」の技によって支えられていた点です。\n* **歴史の裏話：** 1979年に東京大学の小柴昌俊教授から「直径20インチの光電子増倍管を作ってほしい」と依頼された浜松ホトニクス（当時・浜松テレビ）の技術陣は、社内から「そんな大きな真空管は内部が真空になると外圧で爆縮（破裂）して危険すぎる」と猛反対を受けました。しかし、創業者・堀内平八郎氏の「未知の基礎科学を支える」という決断のもと、職人たちと試行錯誤を重ねて完成に至ったという熱いドラマがあります。\n* **出典・根拠：** 浜松ホトニクス公式サイト「ニュートリノを探る」「光電子増倍管（PMT）の歴史と原理」、飛騨市「ひだ宇宙科学館カミオカラボ」展示解説。\n\n---\n\n### トピック2：奥飛騨の週末絶景スポット「新穂高ロープウェイ」\n**【疑問】新穂高ロープウェイのゴンドラは、なぜ日本でここだけ「2階建て」なのか？**\n\n* **理由：** 輸送力を大幅に高めつつ、国立公園の森林伐採を最小限に抑えるためです。一度に大勢の乗客を運ぶためにゴンドラを横へ広げると、走行路の幅が広がり、支柱周辺の豊かな原生林を大幅に伐採しなければならなくなります。そこで、横ではなく縦（2階建て）に重ねることで、山林の伐採幅を広げずに輸送力を増やす環境配慮の工夫がなされました。\n* **具体的な数字や比較：** 標高2,156mの西穂高口駅まで登る第2ロープウェイは、バブル期の1990年には年間利用者が45万人を超え、週末や紅葉シーズンには「4〜5時間待ち」が発生するほどの混雑でした。そこで1998年に日本初の2階建てゴンドラ（定員121人、2020年導入の現行型は定員105人）を導入し、混雑の解消と自然保護を両立させました。\n* **意外な点：** ゴンドラの内部には1階と2階を行き来する階段がありません。駅の乗り場改札そのものが「1階用」「2階用」の上下2フロアに分かれており、整列した順に乗り分けるシステムになっています。\n* **歴史の裏話：** 1960年代の初期計画では、新穂高から穂高連峰の尾根を飛び越えて、なんと長野県の上高地（河童橋付近）まで一本で結ぶ「西穂高ロープウェイ構想」という壮大な山越えルートが描かれていました。しかし中部山岳国立公園の貴重な自然景観を保護する観点などから協議を重ね、現在の岐阜県側完結の展望ルートとして開通した経緯があります。\n* **出典・根拠：** 奥飛観光開発株式会社「新穂高ロープウェイの歴史」、中日新聞社報道資料（新穂高ロープウェイ50年史）。\n\n---\n\n### トピック3：高山への初詣・観光「高山陣屋」\n**【疑問】日本で唯一現存する江戸時代の代官所「高山陣屋」の米蔵（御蔵）は、なぜ400年以上も崩れず残っているのか？**\n\n* **理由：** 飛騨の寒冷豪雪に耐える「飛騨匠（ひだのたくみ）」の特殊な建築技法が使われているためです。壁と柱をわずかに内側に傾けて地震や積雪の荷重に耐える「四方転び（しほうころび）」や、通風を確保して湿気を防ぐ構造、良質なヒノキ材を蛤の貝殻のような曲線を描く「蛤刃手斧（はまぐりばちょうな）」で削り出した頑丈な軸組が施されています。\n* **具体的な数字や比較：** 幕末に全国に60数ヶ所存在した幕府の郡代・代官所の中で、当時の主要な建物が残っているのは全国で唯一「高山陣屋」だけです。その敷地内にある「御蔵」の主要構造部は慶長年間（1600年頃）に建てられたもので、現存する江戸時代の米蔵（土蔵）としては全国で「最古かつ最大級」の規模を誇ります。\n* **意外な点：** 屋根が瓦葺きではなく、木の板の上に石を並べた「石置長榑葺（いしおきながくれぶき）」になっています。飛騨の冬はマイナス10度を下回る寒さになるため、当時の土瓦では内部の水分が凍結して割れてしまう「凍て割れ」が起きることから、あえて釘も使わず木板と石で屋根を押さえる豪雪地ならではの工法がとられました。\n* **歴史の裏話：** この米蔵は最初から陣屋にあったものではなく、元々は高山城の三之丸にありました。元禄5年（1692年）に飛騨が幕府直轄領（天領）になった際、幕府の命で高山城は石垣まで徹底的に破却されましたが、三之丸の頑丈な米蔵だけは年貢米の保管に極めて有用だったため破却を免れ、元禄8年（1695年）に陣屋へそのまま移築・再利用されて現在まで残りました。\n* **出典・根拠：** 文化庁 日本遺産ポータルサイト「高山陣屋（御蔵）」、岐阜県教育委員会・高山陣屋公式記録「館内を巡る」。\n\n---\n\n### トピック4：飛騨のお正月・冬の夜のぬくもり「和ろうそく」\n**【疑問】風もないのになぜ揺れる？飛騨の「和ろうそく」の炎が呼吸するように弾む秘密**\n\n* **理由：** 和ろうそくの芯の内部が「ストローのような空洞」になっているためです。中心の空洞を通って下から炎へ向かって空気が吸い上げられる（ドラフト効果）ことで、部屋に風が全くなくても、酸素を取り込むたびに炎が上下に弾むように大きく揺らめきます。\n* **具体的な数字や比較：** パラフィン（石油原料）と細い木綿糸で作られた一般的な西洋ろうそくに比べ、ハゼの実などの植物蝋と太い灯芯で作られる和ろうそくの光は非常に力強く、照度はおよそ「2〜3倍」明るいとされています。また芯が太いため、少々の冬風が吹き込んでも火が消えにくい特徴があります。\n* **意外な点：** 和ろうそくの芯の主原料は、日本人の暮らしでおなじみの「畳」と同じ植物「イグサ（灯芯草）」です。畳表に使われないイグサの茎の皮を一本ずつ剥き、中から取り出したスポンジ状の白い「髄（ずい）」を和紙に巻き付けて芯を作っています。\n* **歴史の裏話：** 飛騨古川の老舗などでも受け継がれている和ろうそくは、1月15日の伝統行事「三寺まいり」で灯される雪像の巨大ろうそくでも全国的に有名です。和ろうそくは純植物性油脂のため燃えても油煙（スス）がサラサラしており、寺院や仏壇の金箔を黒く傷めないという実用的な理由から、雪深く仏教信仰が厚い飛騨の地で大切に使い続けられてきました。\n* **出典・根拠：** 京都伝統産業ミュージアム 工芸解説資料、飛騨市観光協会「三寺まいり・和ろうそくの歴史」、老舗和蝋燭製造所（小大黒屋・松井本和蝋燭工房）技術資料。\n\n---\n\n### 3択クイズ（放送用ワンポイント）\n\n**問題：**\n神岡町にある「カミオカラボ」でも実物を見ることができる、スーパーカミオカンデの巨大な光センサー（直径50cmの光電子増倍管）。この超ハイテクな巨大ガラス球は、当時どのようにして作られたでしょうか？\n\n* **1番：** 巨大なガラスの塊から、精密なコンピューター制御の機械で削り出した\n* **2番：** ガラス職人が長いパイプを使い、息を吹き込む「手吹き」で作った\n* **3番：** 重力で形が崩れないよう、宇宙ステーションの無重力空間で冷やし固めて作った\n\n**正解：**\n**2番：ガラス職人が息を吹き込む「手吹き」で作った**\n\n**解説ひとこと：**\n直径50cmという世界最大のセンサーは、当時の機械では均一に作ることができず、熟練のガラス職人さんが均一な厚みになるよう息を吹き込んで成形しました。最先端のノーベル賞研究を支えたのは、日本の職人技だったんですね。カミオカラボに行くと、その大きさを実際に体感できますよ！",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%A6%8F%E5%9C%B0%E5%8C%96%E7%9F%B3+%E6%97%A5%E6%9C%AC%E6%9C%80%E5%8F%A4+%E5%A5%A5%E9%A3%9B%E9%A8%A8+%E5%9C%B0%E5%B1%A4+%E3%82%B5%E3%83%B3%E3%82%B4&client=app-vertex-grounding&safesearch=active\">福地化石 日本最古 奥飛騨 地層 サンゴ</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22%E6%97%A5%E6%9C%AC%E7%84%A1%E7%B7%9A%E7%A1%9D%E5%AD%90%22+%22%E6%89%8B%E5%90%B9%E3%81%8D%22+%E3%82%AB%E3%83%9F%E3%82%AA%E3%82%AB%E3%83%B3%E3%83%87&client=app-vertex-grounding&safesearch=active\">&quot;日本無線硝子&quot; &quot;手吹き&quot; カミオカンデ</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%82%AB%E3%83%9F%E3%82%AA%E3%82%AB%E3%83%B3%E3%83%87+%E5%85%89%E9%9B%BB%E5%AD%90%E5%A2%97%E5%80%8D%E7%AE%A1+%E7%9B%B4%E5%BE%84+%E6%89%8B%E5%90%B9%E3%81%8D+%E8%81%B7%E4%BA%BA+%E6%B5%9C%E6%9D%BE%E3%83%9B%E3%83%88%E3%83%8B%E3%82%AF%E3%82%B9&client=app-vertex-grounding&safesearch=active\">スーパーカミオカンデ 光電子増倍管 直径 手吹き 職人 浜松ホトニクス</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%2220%E3%82%A4%E3%83%B3%E3%83%81%E5%85%89%E9%9B%BB%E5%AD%90%E5%A2%97%E5%80%8D%E7%AE%A1%22+%22%E8%81%B7%E4%BA%BA%22+%22%E6%89%8B%E5%90%B9%E3%81%8D%22+%E6%B5%9C%E6%9D%BE%E3%83%9B%E3%83%88%E3%83%8B%E3%82%AF%E3%82%B9&client=app-vertex-grounding&safesearch=active\">&quot;20インチ光電子増倍管&quot; &quot;職人&quot; &quot;手吹き&quot; 浜松ホトニクス</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%9D%99%E9%9B%BB%E6%B0%97+%E3%83%90%E3%83%81%E3%83%83+%E5%A3%81+%E6%89%8B%E3%81%AE%E3%81%B2%E3%82%89+%E3%81%AA%E3%81%9C+%E4%BB%95%E7%B5%84%E3%81%BF+%E6%94%BE%E9%9B%BB&client=app-vertex-grounding&safesearch=active\">静電気 バチッ 壁 手のひら なぜ 仕組み 放電</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E4%BD%BF%E3%81%84%E6%8D%A8%E3%81%A6%E3%82%AB%E3%82%A4%E3%83%AD+%E9%89%84+%E9%85%B8%E5%8C%96%E7%86%B1+%E4%BB%95%E7%B5%84%E3%81%BF+%E3%81%AA%E3%81%9C%E6%B8%A9%E3%81%8B%E3%81%84&client=app-vertex-grounding&safesearch=active\">使い捨てカイロ 鉄 酸化熱 仕組み なぜ温かい</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%96%B0%E7%A9%82%E9%AB%98%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4+2%E9%9A%8E%E5%BB%BA%E3%81%A6+%E3%81%AA%E3%81%9C+%E6%97%A5%E6%9C%AC%E5%94%AF%E4%B8%80&client=app-vertex-grounding&safesearch=active\">新穂高ロープウェイ 2階建て なぜ 日本唯一</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%AB%E3%83%9F%E3%82%AA%E3%82%AB%E3%83%B3%E3%83%87+%E5%85%89%E9%9B%BB%E5%AD%90%E5%A2%97%E5%80%8D%E7%AE%A1+%E6%89%8B%E5%90%B9%E3%81%8D+%E6%B5%9C%E6%9D%BE%E3%83%9B%E3%83%88%E3%83%8B%E3%82%AF%E3%82%B9+50cm&client=app-vertex-grounding&safesearch=active\">カミオカンデ 光電子増倍管 手吹き 浜松ホトニクス 50cm</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%AB%98%E5%B1%B1%E9%99%A3%E5%B1%8B+%E5%BE%A1%E8%94%B5+%E7%8F%BE%E5%AD%98+%E6%97%A5%E6%9C%AC%E6%9C%80%E5%A4%A7+%E7%B1%B3%E8%94%B5&client=app-vertex-grounding&safesearch=active\">高山陣屋 御蔵 現存 日本最大 米蔵</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%92%8C%E3%82%8D%E3%81%86%E3%81%9D%E3%81%8F+%E7%82%8E+%E6%8F%BA%E3%82%8C%E3%82%8B+%E8%8A%AF+%E7%A9%BA%E6%B4%9E+%E3%82%A4%E3%82%B0%E3%82%B5&client=app-vertex-grounding&safesearch=active\">和ろうそく 炎 揺れる 芯 空洞 イグサ</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBIGPQMyJD-pYTOAJUXq95kkFti714BuLTm7yml-pf2b_RapPqUXCuxUBPtqFHw_H3y0hYxuusb0eih_nvWqt9MABPXxebfpfN_Ny4--09BpXIzWCYJkGyBgL6jirUHh4cxy6HursqjMdD2SJce5PzcW7bSL0xqE-hkZmG",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENcT951dwvdTZXaKL5NvwGcTffbHFuuDdtbTm-FMeWRGvNPAje4VtKkw_5ayga_nSzkoYL-GliZWVtBVBe9c1A45i8Ti4gID2n8qT9uhlSkH_DXOhywjZnQ8INp3Bw8AfmsUGiUQ==",
+          "title": "note.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEybmhCOoW07TC2HX9lG5aKTaC51GgZpk7MgE1Uxo74H4lwkxpBG5UnmCxuTb31Lrz73Wo-fOTewOA33iFCnv0z64u8UCVB0ApkbyIvvYvqBM8U6IxviTTMbue4A1gDD1Q97m7itWIOspco3HgX3X5yIuEenSxWyudgZ4ebo08XLuQ=",
           "title": "hamamatsu.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCsmWHvvXf4qEBB_gWRWtjZNbte7heBqH_zcfdjf1_gNSURrCCMXkCgSY_9xj4NbuQdA5cTwKfuv3JUZvRU66jr4Yy0JVAiJNXwiH_9s4ERY9Gq1JddlRo4A93CXertDSumyNNpkGvvw6swrLwtG06RPkgz8Yge-gCa6vmx2EKKfRsMLvoyrB_eOnRwTgHz0XxsstyPwtedSZI2RTWWTlORvF7krhuD5pNgIqDDAsICLuBxRy_ZCQilPmfpp3BcUW6t5E=",
-          "title": "hama-robo.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH12q_YSzbe6CaCHJBLWCTNeQbbNL_Hb1fCKKdm0QMXR97ep_CHzRXOL7i7KYFZuHehZF06GEDNFinuVRFrJ3nDKFtbHVlCngcaTrT-a7J6ghKcQ9xFk_DO9czRaKUgp5_Pn7tQ6sxXC-89A_jOyNa6IzAJ4DldqL-XwQH-IUUi4-VR6IxQ0CsMHWIAo4cucGtfA2WhNafv",
+          "title": "u-tokyo.ac.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9jQbzBzY5Znupq0-01E6luRwrgoLttwaUf4Pow7bRv20L-p-HgtGOFAuviG3QpYeCHIoXezpIy52_N51taMTj0gleYBxtDFWugcqp4-KyigG0hok=",
-          "title": "ituaj.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3gug-2yFwkVBQ3uXmUs19Y9uWzxKcOb_Gt7DRVTDaG7SMoS5LVPF9GFn2s9mddc4slQiw2Kb6p1VITpxs_I_FkvcNjr3AZGUXORuZBjWQJLQgXRBQdDteYXiIjfq0eCrJ",
+          "title": "youtube.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdP_RQ1hv9gvjJ3YPaA2Q2RGsygxDlGCT5AdwIyH4YflCYHl67FeEpr55U8PK0gpizzXmglMrOZGPCZTHBQbsmIgIAzfEPfztN71BNA1S6_VvZHK75jbtLoSzW21psFv1Qc-DGOo5q8pfm1FJFrR4wW_U6jv5eCdi2eFXW2NCbwKcfbGYyFXby381aiaO1",
-          "title": "city.fujimino.saitama.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJdgQ4aHvIvRoQB7LEtD2CK71cKvDZpjivHv9_MFF08a9588re_v68nlxqzJsKVsU_1inVf2fsNDOIdgolgQQtdz76D6CkSPupYWYr0iq9X5xlJJab8Vg=",
-          "title": "jrg.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPuRZctJ1dzHwQlRkslejf_aDfOto2TgQ8QiVFUfV5kJq4ihSuoo0RfS77FLlV1Cj6MHZThVlpw2jY2JNM2Y5_SI9CnIaXARrAo0ZX-CqKYbsjA2XdC0k6wOllLhZKZ-mpeJCOP7nw",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFD1busidZzqVLei9MuzBq2492cAoIRwFj-tMNS_us811P3QIAcK133BNoi6x-fZffTY19HrVxgVTXK0r_iBoDCbt1xZKO-As871jHbz3o7C-VbAicd2lQLEzx5aOVTYi4k56X-mPg2",
           "title": "toyokeizai.net"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9jQbzBzY5Znupq0-01E6luRwrgoLttwaUf4Pow7bRv20L-p-HgtGOFAuviG3QpYeCHIoXezpIy52_N51taMTj0gleYBxtDFWugcqp4-KyigG0hok=",
-          "title": "ituaj.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFppBfAkPrRHCibziMe0ANlnhwjCPm7-5O4j6r_XWv-IWcaAbtM-ApgDecdd3d4NS5A-lKy7gcSFXPn5izsaUJy01eZfy2BnNEtStN0hJIMEMJev_MmHlzQDsqaPwR1bVI7fqTx-IVWTRBDpgXI7JQ7G2KpBA==",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGC72gYzIXuraZa-kMw5nhpPtt84Qei_yMp8f5Gtn4bWGGtajkQIfPTUItR1ufhgyMpRoOhg_Vm2UGpKmQY1iWU-C7UaIigtEBCyjo0arIal7cs1SmmFmDb5_tbQp05qggVTZ2LoDbu25LzExJryrkZQTTpBnmNctpWB4X",
           "title": "hamamatsu.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKMSUjYUOPdABua1EOtL87QqnUKgBjpJCx9GCh4kIR5CAuZXZ1EjwC7xPd4Y7CrLgdyG3mc3g9ucfxGNKgOD3VdjDgtaUj6fS9eEWjAeUWa2wXvGbXQ44=",
-          "title": "jrg.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECY9aoKGfVZjEOXGhwEjVQQBTwET-3o3sroR6SvvcBrvv6HhdIG3DB7R1qnMftCycds4Vas7fwA7620trvZhEGmMDmlQroASdGCUzOE7diOErtjqwq3KC6q3GQo8VuRO0=",
+          "title": "youtube.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE49CLSv1eQ9L7wXcXngjCXPYFfD2d6kjBS9PHmIXhL6qTwHanSFAzKGsoKG6YzHiEUw-EhrHzBKzJZadBghNwTSipan9llAo53eJP8LQMMxi7o1gwoFZ9HDs7k-MnyNb8xUQ==",
-          "title": "gifu.lg.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi7j6GhSuaP8AM3nkpiolY3SKAKUmah0SPkIS2mfA4py7p9RyZVSz464jSrWD54f2SYAjXsMF0tBy5od5jKnZKe-vBwAYyFLs-w_9oCSu_tT49ranlhOF3qlqN4Q==",
+          "title": "shinhotaka-ropeway.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE21VCeiuZXfE1OriuIVS9QPgOC97JDyzHdMo_Xvuqdr2XGKzhzJbCj6xOMIVWDUiV492nMKPhLUZKssYZmI5iJ39ltljWLiTNiaq-KKcvWUmmlsGzY-wMw19pkAR2BsMtTRJCRfml6qjA=",
-          "title": "hidasanmyaku-gifu.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgaIraENVMHjr-NOJLtbJw47A33y3MQgrdOQOU-05ZJ0iZ8OfHwJZAN86yfKfGnwC39-uX6_KUb6XMA_RZEvECTBVb1SdOy6u9pZbuhThAWYRTsDEDL4F3_Tp5gmF_oyURsqCVXEZL-F9IzZ1LXk8oN4OPHXCZEmWXjqornM-lUId593neFrINzsopBT7utFeuqiCZyKi0mFG1kzdeMrbUIVzbUH8=",
+          "title": "wikipedia.org"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvSMaYDk1Eih0wRHdwTXE2Rhr8pR6b9VYYqptP6oTT-hmjR0pWtprH14egEjRTjjOL3aFTvejeWRjgZRasjjz7oArioH7Tsyy2z-8rrV6tszwGY92Mra_aQaxBVWyeHRfH6wtwbtc=",
-          "title": "hidasanmyaku-gifu.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4y-Ap6euQaYaRHUB3W8AGjz93gWeESIOhPV9tnjb0OuvkKPdARI4vQezG1t950f1F_xrm3zTRuC9YXhSOm1P3meMHSZvlDITVkju4LwV-VbTK0UQWvyo=",
+          "title": "trafficnews.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdZrx9YzlKwyKaLl4TER6LFx3RHsaOLZM22jbV7lfg8l-wXdaDQBksKO5e9akLh_trXKs_VEAEwLtiizIUMC4Ovt2fLqSbZ8BtxmDUUchSQ1NSAte8srdlvZm67GJGQN32CvGxRcoSbn17_iu11SzPi-mzMUr5TE4qpqMj1Gsnpy__yIvcDQQ=",
-          "title": "geo-gifu.org"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFagMtW9noq__5R86fAHEekTCk-ZmLB8iZQc_PntZICpOdNBN3WV23GyGFfJw_oJkCGVqL_N-ZLCj-FqH2_tGIHxQz_dPweEeJe_dGRAMmk0hZJj_PZUSESQnukHDWAcLjZwcKdgyACYHgfi-yV9KZYmJs-cKfoi65yps3AucLCKjYZgOIc50bAmcLAnKx2qnVyON23kFud8aUd2WynTnkr8nJ4dqP441DdF3v_MFYeWxnfUhHgJF6426sHvx11HUaUCYOXH0Ahp_o=",
-          "title": "fukujionsen.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDqCLoV8ETZmwcueSaLKTsh6iXTm8GsGJeZoL7DZtE3Nblh7BGRnUnAeW0ERzgwNdwXy5uZJyc9mX1hqx6o8YbuANtM1G72J69UrQjV4HkdEp6iZPX7ajC0zpM4pd6JxxUQhgHZHXFH41EBA==",
-          "title": "bunka.go.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEz5XhbOuGHTLq2LtgFyrggt8VKngpCRn8Y3dy8-dOly6A32z4vCEaLbuL_0lWNBUoTfuKqLFf8NT12Gv4OhvFj0dTPLkr6URk9VgQ360r8VUXDfM8JrDBZvgSpb2w-CkR3pzdd40m04jdKwUZkEwL5Ryyw1rAPoJLRsWQ8RUI=",
-          "title": "mitsuichemicals.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwgnezu5lh9luSBKg9Bc30GJSaMPxAPEOaDCMKRfGlO_kuORbtPaW0lc7tkwaUV6bAqF-Jo6h3kRpS_mWbu-XSRYmc4NiYRDl6ih1jzsVh-7vgmIYXYVrRKAgEm2x-VTztaA==",
-          "title": "tsm.toyama.toyama.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFD9gQ0h9HrccURFmB3Eo28rY5nhYC71m7Dzc_mVl8jSivQd0LFw79itTIFCLDV9_HN93SvxIaC2nhZN_40TMdy5Ow4XlvQA4z-05-4vuabHkqS9DmT1LKqPprc-1ZBVQ==",
-          "title": "st-c.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEEaaLk4tvnZyhji3KSctJueimXyP2VacpkuXomJGPax1UI9DKDOL-b-KF20-PautCyLmgjRHwlx3pHmhUyBL__YkAceRIfzbvJOmMjbcbnr4clU1W774MBYoM5XCnwMbXaAXZxukfLYoACQMf3N5--HX_ww==",
-          "title": "kobayashi.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEClv6wb-0F3irIh8--3fPqgBI8wSsE-Pwuimdp_6m4e82k870fAz3M76nVoFrl7noEKcBF7cwimR1Dir4FqAe-Sr1KZgh9Lv9ufmb_sOPHwaGaoZ4Qlqackvpz4OrdEjKB_D4v-gYjluIoiVI=",
-          "title": "engineer.or.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxVfshmL6fzWYFXbE2REIE-oP_Rl0IcBZGnoPNIdVYZ96ox4L0XaSCkqsJYIZF1agrSMjzVkZHHdRMGyCSg9XeDQP4wSLLZUdqTP-FcocMv4RnraET1uMQ1b0bJMvqcDzM1C0ehw-HWgJHX52CfqgOu2WaUMuHEZr8Qg==",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWYk7A1OcKS7C5pQjXeVbW3yL7SC4xFGedNR5n5ztyh9PbArdJenprVCALOmH0c6ehtu6nI75QkCv2cYpAZ2-UVJMgKgp--OR9XsTcWejdxYVaLB2Do6rBqaQvGmE91swEmtWfkZ_X0Wvuu8hgFVDkzdcnnwkWrVcZqx4=",
           "title": "yahoo.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhfn315jvFaMcCxoEaZH8V-UIp3Sg6BOCydtYKY-f_o31EBEcEC4UOC8-0K-jIM2PrJ2R4zKb5psLWgQ9KV-ElZ0QK4dSTIUYJl7FiV2qAPtvuXV5QYnbexohrWAklK0UQM7HF",
-          "title": "weathernews.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHI-VLzq3duU13O268YwPjzjMS7Yf7ChZyB6xwl8--wPdS3z9rX5vG-HAHYAaky93SuppGS78F9Osfgpr0fgy_61cg0ezuTROSnqA1bNIama5t_X4jHk-4DZmyAGD_zOueZ",
+          "title": "meitetsu.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHz8oErTx1rQzZIWofEiQLkUVNEG_EIQp8pDbPmpT-mQj-OYtj5hHadZriyAW_iXM1MUx7suKpagtftx5Tvpfo4OGfUBeCmF4KZzSdAwSRQ7fpF",
-          "title": "sho.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZTbKBJlFYHmrOc_NcD_td7UdfRhOIVaplpImPaCmJzpUjesGD9BUHOuf8U4bnInclvGdns2KCrQXGBHLG7cY0t2tv0hZI_2d26hpM3BPLOK37-NMEM6p6FiXanj-xawzbmWcdSstULZyh1xrBFajOtWO9gSx7uyK1toE=",
+          "title": "bunka.go.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6NEmWj9Byb9_ALxvp-ytHN4TQO8bBh6kjq6f87H6nnZ1DgpQgTNsd_c2xs9sWzDZNkonqNUeD1xIPSJEiJJrVv_NGTYHplrRKE9EU29i7QT5PkuPASN5ULPoCai_rTevfAz-iCG20-xPaOe1FV5nb_72Q3bkYJjqn1iC3TJ38fM2spo4A10q_zAWS",
-          "title": "keyence.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi-H50MfUHl4Z2LLoEo6O6coC2z-1sIRfDpXZLsjIb5n268t6FknEYWUYsMe00UFzQphDDG4odMp04yMUf9ULewqlmjyXGSur16FEoC6dMiY7L8N-2g9c5lsKLOCJ8Sm6a",
+          "title": "youtube.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgCEQM3OtTbomENIt7S796N3KAsGnFHzR8D4Wyf6Mc3LrWhvgtBjaRH_Zo1L0apSA67PL8kL6crFOSdkSSoB5FGYqdPkjlMDgQqwDlRtZsQQymz6DNWZakjVisSoQCjkNVAQE=",
-          "title": "tdk.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEK_2HvtRA_1oZze028wgUzc2GgiWp6aGB9qrjfip0Ue319y3JduO-CDOXGqiBVTtXjLSkjO2c9Trp755G_QmXXLQpf2zx5BB-1uviz0BZQ2VhSF5pq7SkhksAoksZcSlgmBp7DenbVLYga",
+          "title": "hidatakayama.or.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwlDLQrTcxXTcZV-NP435lEnSlHFRAXcY71uMW2FLkyai4ynjtmNW8M_5xbpnOkL8Pc-YurrORZmngom3BDqwIQZE4SKmfqvLFpSu6riow0sUwRXEqcrQIr0TKYKnEUMayTlwDO1mJMhHk-rnhUlv3FfiNx2Bw7HL2knjHus5x1D8kOLHm_ha_KLE=",
+          "title": "takayama.lg.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHn0vbXvWOEDM2Nub-44Actu0JUrnxeBmP5bvlfMMjcQa11LDS1ArQs_yyCP4llNnuur9_EojWXKA90bC4QvtCqzGQJ8LhZ4iaDRYh8txSN1sny28-R-X95zTkvFFGcIGtkexKqmtyHybc=",
+          "title": "ameblo.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpS8EGFrKiKlxT2I2_m2lmoMyeLOiO5Mb-v5xup6I8D7j5AYIbUcS4u72fkoVv7muwm8Ad5T-Eu6qaBbK4Jgfy53R1a6SNvOGiHmrxuodDUipB9rImiNfUDg==",
+          "title": "jinya.gifu.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5e9cG4xkTo9glY7phbwZqCIrQI378QVVdUuWpqRiuUQYNmkbMh0-1CNLeGaSq8W4gLE6yLET2OsMaoJOLmkJ3haJQys9L2JzB3_aaBW2RTcV7VS84j_30E2r53CQ=",
+          "title": "joukeian.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIhiDkCKvxy2lZFLVzvzsjFbOYHThXGogiKxH6gM93qCv_XejCWsbsFrd8ZWoSJ53_2ga17Pi7AMs-Tn-5aXpMJ0qiwG3x8dmO4vqWsXArpGomG4FH3GIuckYKe0j3smC4A-Ket3NC1hZkymI=",
+          "title": "kyototuu.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmUqU5nryPtywpSechYaViGv7r37KkryJ9hnJ6IZXMScXwAE9SnjWb90J_eC7iPcqGCbZWPfCY6r6_ZQtI_-W7Pt8KsxJ9cC1_PGi3lwI7uK7fFlWm-6IQSBg4iA2Zf5R-ww==",
+          "title": "gltjp.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjkqdX8Q0BsGQPoyYoCrVwJ02D4U_Ut8s0-LKBtkIERZmNcwqCSjaNmHWAcqkwpmuEpGZ2M077vQPCTyKTgLSdpTu-xeNhHSLnwTB3Vm0JnKRDyzIL",
+          "title": "kodaikokuya.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt6MU1wpFP1C72nym6MseI4p0IamOpn4Pi10M_jLSHz5uU_DL0d_c2g8rpvAb_Cmjmm3nJg6NhjnKwMnJpvTGFpS1pM3mGfjsmY8SG-rIHvmKNi713pu_d23NmmmI=",
+          "title": "matsuirousoku.com"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 545,
-          "endIndex": 855,
-          "text": "神岡鉱山の地下深くでニュートリノを捉えるスーパーカミオカンデでは、水中で極めて微弱に光る「チェレンコフ光」（光子1個レベル）を逃さず集めるため、世界最大の球状受光部を持つ光電子増倍管（光センサー）が必要でした"
+          "startIndex": 840,
+          "endIndex": 1194,
+          "text": "しかし、当時の一般的な機械によるガラス自動成型技術ではこれほど巨大かつ均一な球形容器を成形できず、水圧に耐えうる均一な厚みと強度を確保するために、熟練したガラス職人が一本一本パイプから息を吹き込んで球体を作る「手吹き工法」が選ばれました"
         },
         "groundingChunkIndices": [
           0,
@@ -252,109 +234,83 @@
       },
       {
         "segment": {
-          "startIndex": 858,
-          "endIndex": 1062,
-          "text": "しかし、水深40m超の水圧に耐えうる複雑な曲面と均一な厚みを持つ超大型の硬質ガラス球を、機械プレスで量産する金型技術は当時存在しませんでした"
-        },
-        "groundingChunkIndices": [
-          0,
-          2,
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1065,
-          "endIndex": 1269,
-          "text": "そのため、熟練のガラス職人がパイプで息を吹き込み、手作業で球体に成型する伝統的な「手吹きガラス」の技術でしか作ることができなかったのです"
-        },
-        "groundingChunkIndices": [
-          4,
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1312,
+          "startIndex": 1200,
           "endIndex": 1468,
-          "text": "通常の理化学機器用センサーが直径数インチ程度であるのに対し、この受光部は直径約20インチ（約50cm）と世界最大"
+          "text": "**具体的な数字や比較：** 通常の計測機器で使われる光電子増倍管は直径数センチ（1〜2インチ程度）ですが、カミオカンデ・スーパーカミオカンデ用は世界最大の「直径50cm（20インチ）」を誇ります"
         },
         "groundingChunkIndices": [
-          0,
-          5
+          2,
+          0
         ]
       },
       {
         "segment": {
           "startIndex": 1471,
-          "endIndex": 1633,
-          "text": "スーパーカミオカンデの水槽内壁には、この手吹きで作られた巨大なセンサーが約1万1,200本もびっしり並べられています"
+          "endIndex": 1689,
+          "text": "スーパーカミオカンデの水槽内には1万本以上、現在神岡町内で建設が進められている次世代のハイパーカミオカンデでは約2万本もの光電子増倍管が設置されます"
         },
         "groundingChunkIndices": [
+          2,
           0
         ]
       },
       {
         "segment": {
-          "startIndex": 1661,
-          "endIndex": 1974,
-          "text": "ノーベル物理学賞をもたらした世界最先端の素粒子物理学の実験装置ですが、その心臓部の球体はハイテク機械ではなく、町工場のガラス職人が全身の息と感覚を使って1本ずつ膨らませた工芸品のような匠の技で支えられていました"
+          "startIndex": 1692,
+          "endIndex": 1909,
+          "text": "神岡町の「道の駅 宙ドーム・神岡」内にある「ひだ宇宙科学館カミオカラボ」では、この巨大なセンサーの実物やリアルな空間再現を週末に間近で見学できます"
+        },
+        "groundingChunkIndices": [
+          3
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1915,
+          "endIndex": 2173,
+          "text": "**意外な点：** 2つのノーベル物理学賞をもたらした世界最先端の宇宙素粒子研究が、実は日本の町工場やガラス職人による「息を吹き込む伝統的な手作業」の技によって支えられていた点です"
         },
         "groundingChunkIndices": [
           0,
-          4,
-          3
+          4
         ]
       },
       {
         "segment": {
-          "startIndex": 2005,
-          "endIndex": 2262,
-          "text": "初代カミオカンデ建設時、東京大学の小柴昌俊教授から「20インチの光電管を作ってほしい」と相談を受けた浜松ホトニクスでも、当時は前代未聞のサイズに「無茶だ」との声が上がりました"
+          "startIndex": 2179,
+          "endIndex": 2556,
+          "text": "**歴史の裏話：** 1979年に東京大学の小柴昌俊教授から「直径20インチの光電子増倍管を作ってほしい」と依頼された浜松ホトニクス（当時・浜松テレビ）の技術陣は、社内から「そんな大きな真空管は内部が真空になると外圧で爆縮（破裂）して危険すぎる」と猛反対を受けました"
         },
         "groundingChunkIndices": [
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2265,
-          "endIndex": 2526,
-          "text": "この難題を引き受けたのが特殊ガラスを手掛ける「日本無線硝子」の職人たちで、吹き竿の先で赤く溶けたガラスの重みと格闘しながら、試行錯誤の末に巨大ガラスバルブの製造に成功しました"
-        },
-        "groundingChunkIndices": [
-          6,
-          4,
-          3
+          0
         ]
       },
       {
         "segment": {
           "startIndex": 2559,
-          "endIndex": 2669,
-          "text": "浜松ホトニクス「20インチ光電子増倍管開発ストーリー」「ニュートリノを探る」"
+          "endIndex": 2766,
+          "text": "しかし、創業者・堀内平八郎氏の「未知の基礎科学を支える」という決断のもと、職人たちと試行錯誤を重ねて完成に至ったという熱いドラマがあります"
         },
         "groundingChunkIndices": [
-          7,
           0
         ]
       },
       {
         "segment": {
-          "startIndex": 2674,
-          "endIndex": 2785,
-          "text": "日本無線硝子株式会社「製品情報（電子管製品）」「匠の技が光る手吹きガラス」"
+          "startIndex": 2772,
+          "endIndex": 2915,
+          "text": "**出典・根拠：** 浜松ホトニクス公式サイト「ニュートリノを探る」「光電子増倍管（PMT）の歴史と原理」"
         },
         "groundingChunkIndices": [
-          4,
-          8
+          5,
+          1
         ]
       },
       {
         "segment": {
-          "startIndex": 2790,
-          "endIndex": 2863,
-          "text": "埼玉県ふじみ野市 企業紹介「日本無線硝子株式会社」"
+          "startIndex": 2772,
+          "endIndex": 2984,
+          "text": "**出典・根拠：** 浜松ホトニクス公式サイト「ニュートリノを探る」「光電子増倍管（PMT）の歴史と原理」、飛騨市「ひだ宇宙科学館カミオカラボ」展示解説"
         },
         "groundingChunkIndices": [
           3
@@ -362,20 +318,52 @@
       },
       {
         "segment": {
-          "startIndex": 3031,
-          "endIndex": 3235,
-          "text": "神岡のお隣・高山市奥飛騨温泉郷福地（ふくじ）周辺に広がる「福地層（福地累層）」は、日本最古級の古生代（シルル紀〜デボン紀など）の地層です"
+          "startIndex": 3524,
+          "endIndex": 3690,
+          "text": "そこで、横ではなく縦（2階建て）に重ねることで、山林の伐採幅を広げずに輸送力を増やす環境配慮の工夫がなされました"
         },
         "groundingChunkIndices": [
-          9,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3696,
+          "endIndex": 3962,
+          "text": "**具体的な数字や比較：** 標高2,156mの西穂高口駅まで登る第2ロープウェイは、バブル期の1990年には年間利用者が45万人を超え、週末や紅葉シーズンには「4〜5時間待ち」が発生するほどの混雑でした"
+        },
+        "groundingChunkIndices": [
+          6,
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3965,
+          "endIndex": 4148,
+          "text": "そこで1998年に日本初の2階建てゴンドラ（定員121人、2020年導入の現行型は定員105人）を導入し、混雑の解消と自然保護を両立させました"
+        },
+        "groundingChunkIndices": [
+          6,
+          8,
+          9
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4154,
+          "endIndex": 4254,
+          "text": "**意外な点：** ゴンドラの内部には1階と2階を行き来する階段がありません"
+        },
+        "groundingChunkIndices": [
           10
         ]
       },
       {
         "segment": {
-          "startIndex": 3238,
-          "endIndex": 3388,
-          "text": "太古の地球において、この岩盤は日本列島ではなく赤道付近や中国大陸東縁の温暖で浅い海の海底にありました"
+          "startIndex": 4257,
+          "endIndex": 4428,
+          "text": "駅の乗り場改札そのものが「1階用」「2階用」の上下2フロアに分かれており、整列した順に乗り分けるシステムになっています"
         },
         "groundingChunkIndices": [
           10
@@ -383,125 +371,82 @@
       },
       {
         "segment": {
-          "startIndex": 3391,
-          "endIndex": 3667,
-          "text": "何億年もの時間をかけてプレート運動によって大陸の縁から現在の日本付近へと運ばれ、その後の激しい地殻変動によって隆起したため、現在の標高1,000mを超える山岳地帯にサンゴ礁の地層が現れたのです"
+          "startIndex": 4434,
+          "endIndex": 4722,
+          "text": "**歴史の裏話：** 1960年代の初期計画では、新穂高から穂高連峰の尾根を飛び越えて、なんと長野県の上高地（河童橋付近）まで一本で結ぶ「西穂高ロープウェイ構想」という壮大な山越えルートが描かれていました"
+        },
+        "groundingChunkIndices": [
+          7
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4725,
+          "endIndex": 4920,
+          "text": "しかし中部山岳国立公園の貴重な自然景観を保護する観点などから協議を重ね、現在の岐阜県側完結の展望ルートとして開通した経緯があります"
         },
         "groundingChunkIndices": [
           11,
-          10
+          7
         ]
       },
       {
         "segment": {
-          "startIndex": 3710,
-          "endIndex": 3760,
-          "text": "地層の年代は約4億年〜4億数千万年前"
+          "startIndex": 4926,
+          "endIndex": 5021,
+          "text": "**出典・根拠：** 奥飛観光開発株式会社「新穂高ロープウェイの歴史」"
         },
         "groundingChunkIndices": [
-          11,
-          10
+          7
         ]
       },
       {
         "segment": {
-          "startIndex": 3763,
-          "endIndex": 4031,
-          "text": "恐竜が現れる（約2億数千万年前）よりもはるか昔、標高1,000mの山肌から、熱帯の浅瀬に生息していた「ハチノスサンゴ（ファボシテス）」や「四射サンゴ」、三葉虫の化石などが大量に見つかります"
+          "startIndex": 4926,
+          "endIndex": 5092,
+          "text": "**出典・根拠：** 奥飛観光開発株式会社「新穂高ロープウェイの歴史」、中日新聞社報道資料（新穂高ロープウェイ50年史）"
         },
         "groundingChunkIndices": [
-          11,
+          6
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5484,
+          "endIndex": 5826,
+          "text": "壁と柱をわずかに内側に傾けて地震や積雪の荷重に耐える「四方転び（しほうころび）」や、通風を確保して湿気を防ぐ構造、良質なヒノキ材を蛤の貝殻のような曲線を描く「蛤刃手斧（はまぐりばちょうな）」で削り出した頑丈な軸組が施されています"
+        },
+        "groundingChunkIndices": [
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5832,
+          "endIndex": 6040,
+          "text": "**具体的な数字や比較：** 幕末に全国に60数ヶ所存在した幕府の郡代・代官所の中で、当時の主要な建物が残っているのは全国で唯一「高山陣屋」だけです"
+        },
+        "groundingChunkIndices": [
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6043,
+          "endIndex": 6275,
+          "text": "その敷地内にある「御蔵」の主要構造部は慶長年間（1600年頃）に建てられたもので、現存する江戸時代の米蔵（土蔵）としては全国で「最古かつ最大級」の規模を誇ります"
+        },
+        "groundingChunkIndices": [
           12,
+          14,
           13
         ]
       },
       {
         "segment": {
-          "startIndex": 4034,
-          "endIndex": 4202,
-          "text": "福地の一之谷（一の谷）周辺1.4ヘクタールは、学術的価値の高さから国の天然記念物「福地の化石産地」に指定されています"
-        },
-        "groundingChunkIndices": [
-          11,
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4230,
-          "endIndex": 4380,
-          "text": "真冬には厳しい寒波と大雪に包まれる北アルプスの麓が、かつては色鮮やかなサンゴ礁が広がる南国の海でした"
-        },
-        "groundingChunkIndices": [
-          11
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4383,
-          "endIndex": 4575,
-          "text": "また、ここから見つかった小型甲殻類（貝形虫）の化石には雄雌の性別が確認され、「日本最古のカップルの化石」としても話題になりました"
-        },
-        "groundingChunkIndices": [
-          10
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4606,
-          "endIndex": 4757,
-          "text": "この貴重な化石群は、1960年代から地元の山腰悟さんが長年情熱を傾けて収集・保存したことで散逸を免れました"
-        },
-        "groundingChunkIndices": [
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4760,
-          "endIndex": 4919,
-          "text": "現在も福地温泉の「昔ばなしの里」にある「福地化石館」に展示されており、当時の太古の海の姿を今に伝えています"
-        },
-        "groundingChunkIndices": [
-          11,
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4952,
-          "endIndex": 5033,
-          "text": "岐阜県公式ホームページ「福地の化石産地（天然記念物）」"
-        },
-        "groundingChunkIndices": [
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5038,
-          "endIndex": 5114,
-          "text": "文化庁 国指定文化財等データベース「福地の化石産地」"
-        },
-        "groundingChunkIndices": [
-          14
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5119,
-          "endIndex": 5224,
-          "text": "飛騨山脈ジオパーク推進協議会 コラム第19章「日本有数の化石産地『福地』」"
-        },
-        "groundingChunkIndices": [
-          10
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5377,
-          "endIndex": 5542,
-          "text": "使い捨てカイロの熱の正体は、鉄が空気中の酸素と結びついて赤茶色にさびる「酸化反応」の熱エネルギー（酸化熱）です"
+          "startIndex": 6281,
+          "endIndex": 6445,
+          "text": "**意外な点：** 屋根が瓦葺きではなく、木の板の上に石を並べた「石置長榑葺（いしおきながくれぶき）」になっています"
         },
         "groundingChunkIndices": [
           15,
@@ -510,85 +455,84 @@
       },
       {
         "segment": {
-          "startIndex": 5545,
-          "endIndex": 5683,
-          "text": "鉄は酸化するときに熱を出しますが、通常は数週間から数カ月かけてゆっくり進むため熱を感じません"
+          "startIndex": 6448,
+          "endIndex": 6741,
+          "text": "飛騨の冬はマイナス10度を下回る寒さになるため、当時の土瓦では内部の水分が凍結して割れてしまう「凍て割れ」が起きることから、あえて釘も使わず木板と石で屋根を押さえる豪雪地ならではの工法がとられました"
         },
         "groundingChunkIndices": [
-          15,
+          12,
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6747,
+          "endIndex": 6884,
+          "text": "**歴史の裏話：** この米蔵は最初から陣屋にあったものではなく、元々は高山城の三之丸にありました"
+        },
+        "groundingChunkIndices": [
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6887,
+          "endIndex": 7251,
+          "text": "元禄5年（1692年）に飛騨が幕府直轄領（天領）になった際、幕府の命で高山城は石垣まで徹底的に破却されましたが、三之丸の頑丈な米蔵だけは年貢米の保管に極めて有用だったため破却を免れ、元禄8年（1695年）に陣屋へそのまま移築・再利用されて現在まで残りました"
+        },
+        "groundingChunkIndices": [
+          12,
+          13,
+          15
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7257,
+          "endIndex": 7353,
+          "text": "**出典・根拠：** 文化庁 日本遺産ポータルサイト「高山陣屋（御蔵）」"
+        },
+        "groundingChunkIndices": [
+          12
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7257,
+          "endIndex": 7428,
+          "text": "**出典・根拠：** 文化庁 日本遺産ポータルサイト「高山陣屋（御蔵）」、岐阜県教育委員会・高山陣屋公式記録「館内を巡る」"
+        },
+        "groundingChunkIndices": [
           17
         ]
       },
       {
         "segment": {
-          "startIndex": 5686,
-          "endIndex": 5920,
-          "text": "カイロは、鉄を微細な粉末（鉄粉）にして表面積を何万倍にも広げ、さらに「水」「食塩」「活性炭」を配合することで、この酸化スピードを一気に早めて発熱させています"
-        },
-        "groundingChunkIndices": [
-          15,
-          16
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5963,
-          "endIndex": 6017,
-          "text": "カイロの内容物の約半分は「鉄粉」です"
-        },
-        "groundingChunkIndices": [
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6020,
-          "endIndex": 6203,
-          "text": "活性炭は表面に無数のミクロの穴を持ち、空気中の酸素を大量に取り込んで鉄に送り込み、食塩水がサビの進行を助ける触媒になります"
-        },
-        "groundingChunkIndices": [
-          17,
-          16
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6206,
-          "endIndex": 6344,
-          "text": "一般的なカイロは開封後、最高温度約63℃前後まで上昇し、14〜20時間ほど快適な温かさを保ち続けます"
+          "startIndex": 7653,
+          "endIndex": 7766,
+          "text": "**理由：** 和ろうそくの芯の内部が「ストローのような空洞」になっているためです"
         },
         "groundingChunkIndices": [
           18,
-          17
+          19
         ]
       },
       {
         "segment": {
-          "startIndex": 6372,
-          "endIndex": 6537,
-          "text": "火も電気も使っていないのに温まるのは、公園の遊具や釘が「ボロボロにさびていく現象」と科学的には全く同じ反応です"
-        },
-        "groundingChunkIndices": [
-          15,
-          16
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6540,
-          "endIndex": 6777,
-          "text": "外袋は酸素を一切通さない特殊フィルムで密閉されており、外袋を切った瞬間に中の不織布の細孔から酸素が入り込み、一気に化学反応のスイッチが入る仕組みになっています"
+          "startIndex": 7769,
+          "endIndex": 8012,
+          "text": "中心の空洞を通って下から炎へ向かって空気が吸い上げられる（ドラフト効果）ことで、部屋に風が全くなくても、酸素を取り込むたびに炎が上下に弾むように大きく揺らめきます"
         },
         "groundingChunkIndices": [
           18,
-          16
+          19
         ]
       },
       {
         "segment": {
-          "startIndex": 6964,
-          "endIndex": 7190,
-          "text": "これを1970年代後半に日本のメーカーが家庭用に扱いやすく改良し、中身がこぼれない不織布技術と組み合わせて、世界に誇る手軽な冬の定番商品として進化させました"
+          "startIndex": 8018,
+          "endIndex": 8328,
+          "text": "**具体的な数字や比較：** パラフィン（石油原料）と細い木綿糸で作られた一般的な西洋ろうそくに比べ、ハゼの実などの植物蝋と太い灯芯で作られる和ろうそくの光は非常に力強く、照度はおよそ「2〜3倍」明るいとされています"
         },
         "groundingChunkIndices": [
           19
@@ -596,60 +540,63 @@
       },
       {
         "segment": {
-          "startIndex": 7223,
-          "endIndex": 7324,
-          "text": "富山市科学博物館 サイエンストピックス No.552「使い捨てカイロのしくみ」"
+          "startIndex": 8331,
+          "endIndex": 8436,
+          "text": "また芯が太いため、少々の冬風が吹き込んでも火が消えにくい特徴があります"
         },
         "groundingChunkIndices": [
-          16
+          18,
+          19
         ]
       },
       {
         "segment": {
-          "startIndex": 7397,
-          "endIndex": 7433,
-          "text": "酸化反応』の原理を解説」"
+          "startIndex": 8442,
+          "endIndex": 8600,
+          "text": "**意外な点：** 和ろうそくの芯の主原料は、日本人の暮らしでおなじみの「畳」と同じ植物「イグサ（灯芯草）」です"
         },
         "groundingChunkIndices": [
-          15
+          18,
+          20
         ]
       },
       {
         "segment": {
-          "startIndex": 7438,
-          "endIndex": 7498,
-          "text": "小林製薬（桐灰カイロ）「カイロのしくみ」"
-        },
-        "groundingChunkIndices": [
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7503,
-          "endIndex": 7563,
-          "text": "エステー株式会社「カイロの仕組みと温度」"
-        },
-        "groundingChunkIndices": [
-          17
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7734,
-          "endIndex": 7959,
-          "text": "ドアノブに触れて感じる痛みの原因は、体にたまっていた静電気が指先という「極めて狭い一点」から金属へ一気に火花放電を起こし、神経を激しく刺激するためです"
+          "startIndex": 8603,
+          "endIndex": 8792,
+          "text": "畳表に使われないイグサの茎の皮を一本ずつ剥き、中から取り出したスポンジ状の白い「髄（ずい）」を和紙に巻き付けて芯を作っています"
         },
         "groundingChunkIndices": [
           20,
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9019,
+          "endIndex": 9292,
+          "text": "和ろうそくは純植物性油脂のため燃えても油煙（スス）がサラサラしており、寺院や仏壇の金箔を黒く傷めないという実用的な理由から、雪深く仏教信仰が厚い飛騨の地で大切に使い続けられてきました"
+        },
+        "groundingChunkIndices": [
+          18,
           21
         ]
       },
       {
         "segment": {
-          "startIndex": 7962,
-          "endIndex": 8307,
-          "text": "ドアノブに触る前にコンクリートや木製の壁、地面などに触れると、それらの素材が持つ「適度な電気抵抗」のおかげで、体にたまった電気が火花（スパーク）を起こさず「ゆっくり、じんわり」逃げていくため、全く痛みを感じずに放電（除電）できます"
+          "startIndex": 9298,
+          "endIndex": 9376,
+          "text": "**出典・根拠：** 京都伝統産業ミュージアム 工芸解説資料"
+        },
+        "groundingChunkIndices": [
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 9298,
+          "endIndex": 9532,
+          "text": "**出典・根拠：** 京都伝統産業ミュージアム 工芸解説資料、飛騨市観光協会「三寺まいり・和ろうそくの歴史」、老舗和蝋燭製造所（小大黒屋・松井本和蝋燭工房）技術資料"
         },
         "groundingChunkIndices": [
           21,
@@ -658,124 +605,9 @@
       },
       {
         "segment": {
-          "startIndex": 8350,
-          "endIndex": 8489,
-          "text": "冬に人がドアノブでバチッと衝撃を感じる時の電圧は、およそ3,000ボルト（3kV）〜5,000ボルト（5kV）以上"
-        },
-        "groundingChunkIndices": [
-          21,
-          23
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8492,
-          "endIndex": 8580,
-          "text": "家庭用コンセント（100V）の数十倍というものすごい超高電圧です"
-        },
-        "groundingChunkIndices": [
-          23
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8583,
-          "endIndex": 8673,
-          "text": "ただし、流れる電流の量はごくわずかなため命に別状はありません"
-        },
-        "groundingChunkIndices": [
-          21
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8676,
-          "endIndex": 8863,
-          "text": "指先1点で触ると電流密度が高くなって激痛になりますが、手のひら全体や壁に触れると電流が分散され、痛みを感じるレベルを下回ります"
-        },
-        "groundingChunkIndices": [
-          20,
-          21,
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8891,
-          "endIndex": 9188,
-          "text": "木やコンクリート、土の壁は「電気を通さない絶縁体」と思われがちですが、実は微量の水分を含んでいるため、静電気のような高電圧に対しては「電気をゆっくり通す適度な抵抗体（緩衝材）」として理想的に働きます"
-        },
-        "groundingChunkIndices": [
-          21,
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9237,
-          "endIndex": 9465,
-          "text": "セルフ式ガソリンスタンドにある「給油前に触れてください」という静電気除去シートも、金属ではなく「導電性ゴム」という電気抵抗を持たせた素材で作られています"
-        },
-        "groundingChunkIndices": [
-          21
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9468,
-          "endIndex": 9684,
-          "text": "金属のように一瞬で電気を流すと火花が飛んでガソリンに引火する危険があるため、あえて壁と同じ「ゆっくり安全に電気を逃がす仕組み」が採用されています"
-        },
-        "groundingChunkIndices": [
-          21
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9774,
-          "endIndex": 9807,
-          "text": "防止する方法を知ろう」"
-        },
-        "groundingChunkIndices": [
-          24
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9812,
-          "endIndex": 9890,
-          "text": "株式会社キーエンス「人体への放電（静電気ドクター）」"
-        },
-        "groundingChunkIndices": [
-          23
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9895,
-          "endIndex": 9974,
-          "text": "ウェザーニュース「冬の静電気を簡単に逃がす3つの方法」"
-        },
-        "groundingChunkIndices": [
-          21
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10043,
-          "endIndex": 10130,
-          "text": "神岡町の地下にある世界的な観測装置「スーパーカミオカンデ」"
-        },
-        "groundingChunkIndices": [
-          7,
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10133,
-          "endIndex": 10306,
-          "text": "水槽の壁には、宇宙からの光をキャッチする直径およそ50センチもの巨大なガラス玉（光電子増倍管）がびっしりと並んでいます"
+          "startIndex": 10250,
+          "endIndex": 10324,
+          "text": "**2番：ガラス職人が息を吹き込む「手吹き」で作った**"
         },
         "groundingChunkIndices": [
           0
@@ -783,59 +615,42 @@
       },
       {
         "segment": {
-          "startIndex": 10722,
-          "endIndex": 10817,
-          "text": "**② 熟練のガラス職人たちが、息を吹き込んで一つひとつ手作りした**"
-        },
-        "groundingChunkIndices": [
-          4,
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10875,
-          "endIndex": 11054,
-          "text": "直径50センチという巨大さで、しかも深い水底の水圧に耐えられる硬質ガラス球を機械で均一に成型する技術は当時ありませんでした"
+          "startIndex": 10352,
+          "endIndex": 10563,
+          "text": "直径50cmという世界最大のセンサーは、当時の機械では均一に作ることができず、熟練のガラス職人さんが均一な厚みになるよう息を吹き込んで成形しました"
         },
         "groundingChunkIndices": [
           0,
-          2,
-          3
+          1
         ]
       },
       {
         "segment": {
-          "startIndex": 11057,
-          "endIndex": 11265,
-          "text": "そこで、日本のガラスメーカーの職人さんが、赤く溶けたガラスにパイプで息を吹き込み、自分の感覚と技だけで1個ずつ丸く膨らませて作っていたんです"
-        },
-        "groundingChunkIndices": [
-          6,
-          4,
-          3
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11268,
-          "endIndex": 11469,
-          "text": "ノーベル賞をもたらした世界最先端の実験を、下町の職人さんの『手吹きガラス』の伝統技が支えていたなんて、なんだか胸が熱くなるお話ですね」"
+          "startIndex": 10566,
+          "endIndex": 10659,
+          "text": "最先端のノーベル賞研究を支えたのは、日本の職人技だったんですね"
         },
         "groundingChunkIndices": [
           0,
-          4,
+          4
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 10662,
+          "endIndex": 10743,
+          "text": "カミオカラボに行くと、その大きさを実際に体感できますよ"
+        },
+        "groundingChunkIndices": [
           3
         ]
       }
     ],
     "webSearchQueries": [
-      "福地化石 日本最古 奥飛騨 地層 サンゴ",
-      "\"日本無線硝子\" \"手吹き\" カミオカンデ",
-      "スーパーカミオカンデ 光電子増倍管 直径 手吹き 職人 浜松ホトニクス",
-      "\"20インチ光電子増倍管\" \"職人\" \"手吹き\" 浜松ホトニクス",
-      "静電気 バチッ 壁 手のひら なぜ 仕組み 放電",
-      "使い捨てカイロ 鉄 酸化熱 仕組み なぜ温かい"
+      "新穂高ロープウェイ 2階建て なぜ 日本唯一",
+      "カミオカンデ 光電子増倍管 手吹き 浜松ホトニクス 50cm",
+      "高山陣屋 御蔵 現存 日本最大 米蔵",
+      "和ろうそく 炎 揺れる 芯 空洞 イグサ"
     ]
   }
 }
