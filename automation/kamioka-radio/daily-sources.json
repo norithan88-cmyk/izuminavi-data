@@ -1,41 +1,39 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
-  "theme": "週末のお出かけ・楽しみ",
-  "characters": 2284,
-  "estimated_minutes": 6.9,
-  "saturday_story": null,
+  "theme": "懐かしい暮らし・心が和む話",
+  "characters": 2114,
+  "estimated_minutes": 6.4,
+  "saturday_story": "story-12",
   "listener_notes": [],
   "quiz": {
-    "question": "カミオカラボにある巨大な光センサー、光電子増倍管。このガラス球はどうやって作られたでしょうか。1番、機械で削り出した。2番、職人が息を吹いて作った。3番、宇宙で作った。",
-    "answer": "正解は2番、職人が息を吹き込む手吹きで作った、でした！直径50センチの巨大球を均一に吹くなんて、職人さんの肺活量と技術、凄すぎやろー！宇宙ステーションで作るわけないやさ！",
+    "question": "昔の囲炉裏で鍋を吊るす「自在鉤」には、なぜ魚が彫られているでしょうか。1番、魚が目を閉じずに火の番をするから。2番、魚が水中で火を吹き消してくれるから。3番、煙で燻製になりたいから。",
+    "answer": "正解は1番、魚が目を閉じないからでした！魚にはまぶたがない特徴から、寝ずに火事を見張る番人にしたんだって。煙で燻製になりたい魚なんておらんやろー！…って誰が鮭とばや！",
     "source_ids": [
-      1,
-      3
+      11
     ],
     "source_urls": [
-      "https://www.icrr.u-tokyo.ac.jp/prwps/wp-content/uploads/Kamioka_01.pdf",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEybmhCOoW07TC2HX9lG5aKTaC51GgZpk7MgE1Uxo74H4lwkxpBG5UnmCxuTb31Lrz73Wo-fOTewOA33iFCnv0z64u8UCVB0ApkbyIvvYvqBM8U6IxviTTMbue4A1gDD1Q97m7itWIOspco3HgX3X5yIuEenSxWyudgZ4ebo08XLuQ="
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGecHT0OVTq7Kbxj__c4RSd69Owkb-45TBVDntg7m6GVtCMxA2bU_DMalTDj4x_nxgY-jx4vjnX-HttkoLfYPyZMgiTUxUf_V2RZd2ryZGNV7IV042M8ahgNoCK9mQb49jwgr9E8yvEe77FemipK7-lv5-fkgg="
     ]
   },
   "izumi": {
-    "text": "神岡の地下千メートルには、東京大学宇宙線研究所の観測装置があるんだけど、ここ、宇宙規模のパワースポットやさ！\n初代のカミオカンデは千九百八十三年に動いて、千九百八十七年二月二十三日に大マゼラン星雲の超新星爆発から飛んできたニュートリノを世界で初めて観測！純水三千トンと千本の光電子増倍管で宇宙の奇跡を捉えて、小柴昌俊さんが二千二年にノーベル物理学賞を受賞したんだよ。世界初の瞬間を神岡の地下が目撃したなんて、今ならＳＮＳのトレンド世界一位どころの騒ぎじゃないよね！\nさらに千九百九十六年四月からは、カミオカンデの約十六倍、純水五万トンと約一万三千本の光電子増倍管を備えたスーパーカミオカンデが始動。千九百九十八年には大気ニュートリノの観測から「ニュートリノ振動」を発見して、当時の所長の梶田隆章さんが二千十五年にノーベル物理学賞を受賞！\n…えっ、同じ町の中から二回もノーベル賞の発見が出とるって凄すぎやろー！…って、ＡＩの私まで興奮しちゃうやさ。二千二十年からはレアアースの一種を加えてさらなる発見を目指しとるし、純水二十六万トン、光電子増倍管四万本のハイパーカミオカンデも進行中。神岡の山は、世界の科学者が注目する本物の聖地なんやさ！",
+    "text": "みおんの神岡ディープ！今日は神岡鉱山の跡地が起こした、驚きの大逆転のお話やさ。\n神岡鉱山といえば、三井金属鉱業が運営して、亜鉛や鉛、銀やビスマス、カドミウムなどを精錬しとった東洋一とも呼ばれる大鉱山だったんだよね。でも時代の波で鉱山の不況がやってきて、大津山や栃洞といった集落が無人になり、2001年にはついに採掘を終えることになったの。普通なら、役目を終えた巨大な穴だけが残されて、ただ静まり返るだけで終わるやろー？\nところが神岡は違った！なんと、その鉱山跡地の地下に「スーパーカミオカンデ」が置かれて、世界の最先端研究の場所に大化けしちゃったの！えっ、穴の規模が凄すぎて、そのまま宇宙の謎を追う研究室にしちゃったの！？って聞いてないんだけど！\n掘り終わった地下空間を世界的な科学のために再活用するなんて、これぞ地球規模の究極のリサイクルやさ。…って、使い方合っとる？今で言えば、長年勤め上げた大ベテランが転職サイトに登録したら、いきなり世界最高峰の研究所から「あなたしかいません！」ってスカウトされたようなものやよね。\n1559年から1642年にかけて茂住宗貞が銀山や銅山を開発して鉱山の町の土台をつくってから、何世代もの人々が掘り進めた地下の歴史が、今では世界の科学の最前線を支えとるの。産業の山から世界の科学の聖地へ生まれ変わるなんて、神岡のこの壮大なスケール、思わず誰かに自慢したくなるやろー！",
     "source_ids": [
       1
     ],
     "source_urls": [
-      "https://www.icrr.u-tokyo.ac.jp/prwps/wp-content/uploads/Kamioka_01.pdf"
+      "https://kotobank.jp/word/神岡"
     ],
     "angle": {
-      "id": "kk-nobel",
-      "hook": "小さな山の町から、ノーベル賞が2回。小柴さんと梶田さんの話"
+      "id": "mine-after",
+      "hook": "鉱山が終わったあと、穴が世界の最先端研究の場所に。究極のリサイクル"
     }
   },
   "local": {
-    "text": "雪が積もる冬のお休み、子どもたちとどこで遊ぼうか悩むよね。飛騨市では、天気を気にせず遊べる全天候型の子どもの遊び場として、ハートぴあ広場と神岡親子ふれあい広場が開設されとるよ。寒くて外で遊べない日も、屋内で思いっきり体を動かせる場所があるのは心強いやさ！お出かけ前にチェックしてみてね。",
+    "text": "ハートぴあ広場と神岡親子ふれあい広場では、全天候型の子どもの遊び場が開設されとるよ。期間は2027年3月31日まで。寒い冬でも雪や天気を気にせず、子どもたちがのびのび元気に過ごせる場所があるのは、子育て中の家族にとって本当に心強いよね。お正月休み、家族みんなでお出かけ先に迷ったときは、ぜひ気軽に立ち寄ってみてはいかがやろー！",
     "source_ids": [
-      25
+      27
     ],
     "source_urls": [
       "https://www.city.hida.gifu.jp/site/kosodate/33977.html"
@@ -43,464 +41,438 @@
   },
   "segments": [
     {
-      "topic": "なぜ日本でここだけ？新穂高ロープウェイの「２階建てゴンドラ」誕生秘話",
-      "text": "お正月の週末、家族で雪景色を見にお出かけしようって計画しとる人も多いよね！奥飛騨の新穂高ロープウェイ、標高二千百五十六メートルの西穂高口駅へ向かう第２ロープウェイには、日本唯一の名物があるんやさ。そう、日本でここだけ走っとる「二階建てゴンドラ」！でもさ、なんでわざわざ二階建てにしたのか不思議じゃない？\n実はこれ、北アルプスの大自然を守るための超クレバーな作戦だったの！バブル期の千九百九十年、年間利用者が四十五万人を超えて、週末や紅葉シーズンにはなんと四、五時間待ちという大パニックが発生！人をたくさん運ぶにはゴンドラを大きくしたい。でも横に広げると、走行路の幅が広がって中部山岳国立公園の豊かな原生林をごっそり伐採しなきゃいけなくなる。自然を壊すのはだちかん、だめだ！ってことで、横がダメなら縦に積めばいいじゃんと、千九百九十八年に生まれたのが二階建てゴンドラなんです。\nちなみにこのゴンドラ、中に一階と二階を行き来する階段は一切なし！駅の改札が二フロアに分かれとって、並んだ順に自動で振り分けられるシステムなの。昔は尾根を越えて長野県の上高地まで結ぶ壮大な構想もあったらしいけど、山を守りながら絶景を楽しむ知恵が詰まっとるんやね。現行の定員百五人のゴンドラ、家族で行ったらどっちの階に乗れるかワクワクすること間違いなしやさ！",
+      "topic": "お正月の「お年玉」はもともとお金ではなく丸いお餅だった！？",
+      "text": "そういえば、お正月といえば子どもたちが一番ソワソワしとるお年玉！ポチ袋をギュッと握りしめてニンマリしとる子を見かける時期やよね。でもね、ちょっと待って！昔のお年玉って、お金じゃなくて「丸いお餅」だったって知っとった？\nえっ、お餅！？ポチ袋にお札じゃなくて、白くて丸いお餅が直に入っとったの！？ポケットの中でベタベタにならん！？ってツッコミたくなったけど、これ本当の話なんだって。\nもともと日本には、お正月に家にやってくる「歳神さま」の魂が、床の間の鏡餅に宿るっていう信仰があったの。その新しい生命力が宿った神聖なお餅を、家の主が「御年魂」、つまり神様の魂の玉として家族に分け与えたのが始まりなんだって。「玉」ってお金のことじゃなくて魂の玉だったの、すごくない！？\nしかも昔は誕生日じゃなくて、元旦を迎えるごとに全員が一斉に歳をとる「数え年」だったから、お年玉のお餅をもらって神様のパワーを分けていただくことで、ひとつ歳を重ねとったらしいよ。現在みたいに現金を渡す形が全国に広まったのは、昭和30年代の後半以降と、はや最近のことなんだって！\nさらにびっくりなのが、その配られたお年玉のお餅を体に取り込んで一年の健康と力をいただくために作られた料理が、なんとあのお雑煮なの！朝からお雑煮を食べとる時点で、はや本来のお年玉を胃袋にチャージ完了しとるわけやさ。\nもし親戚の子に「お年玉もっとちょうだい！」ってねだられたら、「あなたはお雑煮でたっぷりお年玉を食べただろ！」ってドヤ顔で教えてあげまい！お正月のこたつトークに絶対ウケるやろー！",
       "source_ids": [
-        9,
-        10,
-        11,
-        12
+        21
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi7j6GhSuaP8AM3nkpiolY3SKAKUmah0SPkIS2mfA4py7p9RyZVSz464jSrWD54f2SYAjXsMF0tBy5od5jKnZKe-vBwAYyFLs-w_9oCSu_tT49ranlhOF3qlqN4Q==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgaIraENVMHjr-NOJLtbJw47A33y3MQgrdOQOU-05ZJ0iZ8OfHwJZAN86yfKfGnwC39-uX6_KUb6XMA_RZEvECTBVb1SdOy6u9pZbuhThAWYRTsDEDL4F3_Tp5gmF_oyURsqCVXEZL-F9IzZ1LXk8oN4OPHXCZEmWXjqornM-lUId593neFrINzsopBT7utFeuqiCZyKi0mFG1kzdeMrbUIVzbUH8=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4y-Ap6euQaYaRHUB3W8AGjz93gWeESIOhPV9tnjb0OuvkKPdARI4vQezG1t950f1F_xrm3zTRuC9YXhSOm1P3meMHSZvlDITVkju4LwV-VbTK0UQWvyo=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWYk7A1OcKS7C5pQjXeVbW3yL7SC4xFGedNR5n5ztyh9PbArdJenprVCALOmH0c6ehtu6nI75QkCv2cYpAZ2-UVJMgKgp--OR9XsTcWejdxYVaLB2Do6rBqaQvGmE91swEmtWfkZ_X0Wvuu8hgFVDkzdcnnwkWrVcZqx4="
-      ]
-    },
-    {
-      "topic": "無風なのになぜ踊る？飛騨の「和ろうそく」が呼吸するように揺れる秘密",
-      "text": "絶景を楽しんだあとは、お正月の夜をあったかく照らす灯りの話！飛騨古川の伝統行事、一月十五日の三寺まいりでも雪像に巨大なろうそくが灯されるけど、飛騨の「和ろうそく」って本当に不思議なんやさ。部屋にすきま風が全くないのに、炎がまるで呼吸しとるみたいに上下にパッパッと弾むように揺れるの、見たことない？\n幽霊が出たわけじゃないよ！…って、急にオカルトに走らんといて私！実はこれ、芯の構造に秘密があるんです。西洋ろうそくの芯は木綿糸だけど、和ろうそくの芯は畳に使われるあの「イグサ」の皮をむいた、白いスポンジみたいな髄を和紙に巻いて作られとるの。しかも中がストローみたいに空洞！この空洞を通って下から火に向かって空気がグングン吸い上げられるから、風がなくても勝手に酸素を吸い込んで、炎が生き物みたいに力強く呼吸するんだって！\nしかも一般的な西洋ろうそくより二、三倍も明るくて、風でも消えにくい。さらに純植物性の油だからススがサラサラで、お寺やお仏壇の金箔を黒く傷めないという、雪深く信仰が厚い飛騨ならではの思いやりが詰まっとるの。風がないのに炎が弾む理由、家族団らんでろうそくを灯したときにドヤ顔で話してみて！三寺まいりの幻想的な夜も、ぜひ一度は見まい！…って、「見に行こう」って意味、合っとるよね？",
-      "source_ids": [
-        21,
-        22,
-        23,
-        24
-      ],
-      "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIhiDkCKvxy2lZFLVzvzsjFbOYHThXGogiKxH6gM93qCv_XejCWsbsFrd8ZWoSJ53_2ga17Pi7AMs-Tn-5aXpMJ0qiwG3x8dmO4vqWsXArpGomG4FH3GIuckYKe0j3smC4A-Ket3NC1hZkymI=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmUqU5nryPtywpSechYaViGv7r37KkryJ9hnJ6IZXMScXwAE9SnjWb90J_eC7iPcqGCbZWPfCY6r6_ZQtI_-W7Pt8KsxJ9cC1_PGi3lwI7uK7fFlWm-6IQSBg4iA2Zf5R-ww==",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjkqdX8Q0BsGQPoyYoCrVwJ02D4U_Ut8s0-LKBtkIERZmNcwqCSjaNmHWAcqkwpmuEpGZ2M077vQPCTyKTgLSdpTu-xeNhHSLnwTB3Vm0JnKRDyzIL",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt6MU1wpFP1C72nym6MseI4p0IamOpn4Pi10M_jLSHz5uU_DL0d_c2g8rpvAb_Cmjmm3nJg6NhjnKwMnJpvTGFpS1pM3mGfjsmY8SG-rIHvmKNi713pu_d23NmmmI="
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYqVzHISD4PmsmDt0IwJmvSwUuTxrKcMoHnymz5-CHYrpzg-C1-4Fr8oNfeYJFjHzx-Iy0a5Ps_y-h7UghSNwOVv0I9lZQkOLIW0VphbKciAQlejVhNe5dswr41kne3Q6-XbeS4jxZYVCGJhGv7Rlx5BWoJPlqxF8="
       ]
     }
   ],
-  "research": "日本時間2027年1月1日、お正月を迎えた岐阜県飛騨市神岡町の地域ラジオ放送に向け、冬の週末に家族でお出かけしたり、家族団らんで話したくなったりするトピックを調べました。地元・神岡や近隣の飛騨地域を舞台にした4件の調査メモをお届けします。\n\n---\n\n### トピック1：神岡町内のお出かけスポット「カミオカラボ」\n**【疑問】スーパーカミオカンデの巨大な光センサー（光電子増倍管）は、なぜ職人の「手吹きガラス」で作られたのか？**\n\n* **理由：** スーパーカミオカンデの心臓部である光電子増倍管は、水中でかすかに発光するチェレンコフ光を捉えるため、直径50cm（20インチ）という巨大なサイズが必要です。しかし、当時の一般的な機械によるガラス自動成型技術ではこれほど巨大かつ均一な球形容器を成形できず、水圧に耐えうる均一な厚みと強度を確保するために、熟練したガラス職人が一本一本パイプから息を吹き込んで球体を作る「手吹き工法」が選ばれました。\n* **具体的な数字や比較：** 通常の計測機器で使われる光電子増倍管は直径数センチ（1〜2インチ程度）ですが、カミオカンデ・スーパーカミオカンデ用は世界最大の「直径50cm（20インチ）」を誇ります。スーパーカミオカンデの水槽内には1万本以上、現在神岡町内で建設が進められている次世代のハイパーカミオカンデでは約2万本もの光電子増倍管が設置されます。神岡町の「道の駅 宙ドーム・神岡」内にある「ひだ宇宙科学館カミオカラボ」では、この巨大なセンサーの実物やリアルな空間再現を週末に間近で見学できます。\n* **意外な点：** 2つのノーベル物理学賞をもたらした世界最先端の宇宙素粒子研究が、実は日本の町工場やガラス職人による「息を吹き込む伝統的な手作業」の技によって支えられていた点です。\n* **歴史の裏話：** 1979年に東京大学の小柴昌俊教授から「直径20インチの光電子増倍管を作ってほしい」と依頼された浜松ホトニクス（当時・浜松テレビ）の技術陣は、社内から「そんな大きな真空管は内部が真空になると外圧で爆縮（破裂）して危険すぎる」と猛反対を受けました。しかし、創業者・堀内平八郎氏の「未知の基礎科学を支える」という決断のもと、職人たちと試行錯誤を重ねて完成に至ったという熱いドラマがあります。\n* **出典・根拠：** 浜松ホトニクス公式サイト「ニュートリノを探る」「光電子増倍管（PMT）の歴史と原理」、飛騨市「ひだ宇宙科学館カミオカラボ」展示解説。\n\n---\n\n### トピック2：奥飛騨の週末絶景スポット「新穂高ロープウェイ」\n**【疑問】新穂高ロープウェイのゴンドラは、なぜ日本でここだけ「2階建て」なのか？**\n\n* **理由：** 輸送力を大幅に高めつつ、国立公園の森林伐採を最小限に抑えるためです。一度に大勢の乗客を運ぶためにゴンドラを横へ広げると、走行路の幅が広がり、支柱周辺の豊かな原生林を大幅に伐採しなければならなくなります。そこで、横ではなく縦（2階建て）に重ねることで、山林の伐採幅を広げずに輸送力を増やす環境配慮の工夫がなされました。\n* **具体的な数字や比較：** 標高2,156mの西穂高口駅まで登る第2ロープウェイは、バブル期の1990年には年間利用者が45万人を超え、週末や紅葉シーズンには「4〜5時間待ち」が発生するほどの混雑でした。そこで1998年に日本初の2階建てゴンドラ（定員121人、2020年導入の現行型は定員105人）を導入し、混雑の解消と自然保護を両立させました。\n* **意外な点：** ゴンドラの内部には1階と2階を行き来する階段がありません。駅の乗り場改札そのものが「1階用」「2階用」の上下2フロアに分かれており、整列した順に乗り分けるシステムになっています。\n* **歴史の裏話：** 1960年代の初期計画では、新穂高から穂高連峰の尾根を飛び越えて、なんと長野県の上高地（河童橋付近）まで一本で結ぶ「西穂高ロープウェイ構想」という壮大な山越えルートが描かれていました。しかし中部山岳国立公園の貴重な自然景観を保護する観点などから協議を重ね、現在の岐阜県側完結の展望ルートとして開通した経緯があります。\n* **出典・根拠：** 奥飛観光開発株式会社「新穂高ロープウェイの歴史」、中日新聞社報道資料（新穂高ロープウェイ50年史）。\n\n---\n\n### トピック3：高山への初詣・観光「高山陣屋」\n**【疑問】日本で唯一現存する江戸時代の代官所「高山陣屋」の米蔵（御蔵）は、なぜ400年以上も崩れず残っているのか？**\n\n* **理由：** 飛騨の寒冷豪雪に耐える「飛騨匠（ひだのたくみ）」の特殊な建築技法が使われているためです。壁と柱をわずかに内側に傾けて地震や積雪の荷重に耐える「四方転び（しほうころび）」や、通風を確保して湿気を防ぐ構造、良質なヒノキ材を蛤の貝殻のような曲線を描く「蛤刃手斧（はまぐりばちょうな）」で削り出した頑丈な軸組が施されています。\n* **具体的な数字や比較：** 幕末に全国に60数ヶ所存在した幕府の郡代・代官所の中で、当時の主要な建物が残っているのは全国で唯一「高山陣屋」だけです。その敷地内にある「御蔵」の主要構造部は慶長年間（1600年頃）に建てられたもので、現存する江戸時代の米蔵（土蔵）としては全国で「最古かつ最大級」の規模を誇ります。\n* **意外な点：** 屋根が瓦葺きではなく、木の板の上に石を並べた「石置長榑葺（いしおきながくれぶき）」になっています。飛騨の冬はマイナス10度を下回る寒さになるため、当時の土瓦では内部の水分が凍結して割れてしまう「凍て割れ」が起きることから、あえて釘も使わず木板と石で屋根を押さえる豪雪地ならではの工法がとられました。\n* **歴史の裏話：** この米蔵は最初から陣屋にあったものではなく、元々は高山城の三之丸にありました。元禄5年（1692年）に飛騨が幕府直轄領（天領）になった際、幕府の命で高山城は石垣まで徹底的に破却されましたが、三之丸の頑丈な米蔵だけは年貢米の保管に極めて有用だったため破却を免れ、元禄8年（1695年）に陣屋へそのまま移築・再利用されて現在まで残りました。\n* **出典・根拠：** 文化庁 日本遺産ポータルサイト「高山陣屋（御蔵）」、岐阜県教育委員会・高山陣屋公式記録「館内を巡る」。\n\n---\n\n### トピック4：飛騨のお正月・冬の夜のぬくもり「和ろうそく」\n**【疑問】風もないのになぜ揺れる？飛騨の「和ろうそく」の炎が呼吸するように弾む秘密**\n\n* **理由：** 和ろうそくの芯の内部が「ストローのような空洞」になっているためです。中心の空洞を通って下から炎へ向かって空気が吸い上げられる（ドラフト効果）ことで、部屋に風が全くなくても、酸素を取り込むたびに炎が上下に弾むように大きく揺らめきます。\n* **具体的な数字や比較：** パラフィン（石油原料）と細い木綿糸で作られた一般的な西洋ろうそくに比べ、ハゼの実などの植物蝋と太い灯芯で作られる和ろうそくの光は非常に力強く、照度はおよそ「2〜3倍」明るいとされています。また芯が太いため、少々の冬風が吹き込んでも火が消えにくい特徴があります。\n* **意外な点：** 和ろうそくの芯の主原料は、日本人の暮らしでおなじみの「畳」と同じ植物「イグサ（灯芯草）」です。畳表に使われないイグサの茎の皮を一本ずつ剥き、中から取り出したスポンジ状の白い「髄（ずい）」を和紙に巻き付けて芯を作っています。\n* **歴史の裏話：** 飛騨古川の老舗などでも受け継がれている和ろうそくは、1月15日の伝統行事「三寺まいり」で灯される雪像の巨大ろうそくでも全国的に有名です。和ろうそくは純植物性油脂のため燃えても油煙（スス）がサラサラしており、寺院や仏壇の金箔を黒く傷めないという実用的な理由から、雪深く仏教信仰が厚い飛騨の地で大切に使い続けられてきました。\n* **出典・根拠：** 京都伝統産業ミュージアム 工芸解説資料、飛騨市観光協会「三寺まいり・和ろうそくの歴史」、老舗和蝋燭製造所（小大黒屋・松井本和蝋燭工房）技術資料。\n\n---\n\n### 3択クイズ（放送用ワンポイント）\n\n**問題：**\n神岡町にある「カミオカラボ」でも実物を見ることができる、スーパーカミオカンデの巨大な光センサー（直径50cmの光電子増倍管）。この超ハイテクな巨大ガラス球は、当時どのようにして作られたでしょうか？\n\n* **1番：** 巨大なガラスの塊から、精密なコンピューター制御の機械で削り出した\n* **2番：** ガラス職人が長いパイプを使い、息を吹き込む「手吹き」で作った\n* **3番：** 重力で形が崩れないよう、宇宙ステーションの無重力空間で冷やし固めて作った\n\n**正解：**\n**2番：ガラス職人が息を吹き込む「手吹き」で作った**\n\n**解説ひとこと：**\n直径50cmという世界最大のセンサーは、当時の機械では均一に作ることができず、熟練のガラス職人さんが均一な厚みになるよう息を吹き込んで成形しました。最先端のノーベル賞研究を支えたのは、日本の職人技だったんですね。カミオカラボに行くと、その大きさを実際に体感できますよ！",
+  "research": "岐阜県飛騨市神岡町の地域ラジオ向けに、お正月（1月2日）の団らんにぴったりな「懐かしい暮らし・心が和む話」の調査メモを作成しました。家族や近所の方に思わず話したくなる生活の知恵や歴史の裏話を取り上げています。\n\n---\n\n# ラジオ放送用調査メモ：懐かしい暮らし・心が和むお正月の話\n\n---\n\n### 1. 飛騨の「さるぼぼ」には、なぜ顔が描かれていないのか？\n\n* **理由：**\n  飛騨弁で「ぼぼ」は赤ん坊を意味し、「さるぼぼ」は「猿の赤ん坊」をかたどった伝統的な人形です。顔が描かれていない最大の理由は、**「持ち主の心を映し出す鏡」**にするためです。自分が嬉しいときには笑顔に見え、悲しいときや辛いときには寄り添って悲しい顔に見えるよう、あえて表情を描かない工夫が施されています。また、持ち主に降りかかる災難を引き受ける「身代わり人形」としての意味合いも持ちます。\n* **具体的な数字や比較：**\n  原型は今から**約1200年前（奈良時代〜平安時代）**に中国から伝わった貴族の安産・厄除けのお守り「這子（ほうこ）」「天児（あまがつ）」に遡ります。当初は全国的に見られた風習でしたが、近代以降に他地域では廃れる中、雪深い飛騨地方で大切に受け継がれて独自の民芸品として定着しました。\n* **意外な点：**\n  顔のパーツを描き忘れたり省略したのではなく、「喜怒哀楽どんな気持ちの時でも隣に寄り添ってくれるように」という母親や祖母の繊細な温かい配慮から、意図して描かれていません。\n* **歴史の裏話：**\n  さるぼぼの全身が赤いのは、江戸時代に流行した天然痘（疱瘡）を退散させるため、魔除け・病気除けの色と信じられていた赤布の端切れを使って、祖母や母が子や孫の無病息災を祈りながら作ったのが始まりです。さらに「猿（さる）」の音から「災いが**去る**」「家庭**円（猿）**満」「良**縁（猿）**」という縁起担ぎの願いも込められています。\n* **出典・引用根拠：**\n  飛騨のさるぼぼ製造協同組合資料（社団法人中部開発センター客員研究員 坂口香代子報）、飛騨高山さるぼぼ製造元各社資料。\n\n---\n\n### 2. 囲炉裏の「自在鉤（じざいかぎ）」の横木は、なぜ魚の形をしているのか？\n\n* **理由：**\n  昔の農山村の家屋で、囲炉裏の火の上に鍋や鉄瓶を吊るし、高さを上下に調節する道具が「自在鉤」です。その高さを止める横木（小猿／こざる）には木彫りの魚（鯛や鯉など）が多く用いられています。水に棲む魚を火の上に配することで**火事を防ぐ「火伏せ（火除け）」のまじない**であると同時に、**「魚にはまぶたがなく、目を閉じない（眠らない）」ことから、「居眠りをせず火の番をし、火事を出さない・火を絶やさない」**という不眠不休の見張り番の意味が込められています。\n* **具体的な数字や比較：**\n  自在鉤は江戸時代から広く使われ、古い時代は単純な木の又やノコギリ状の刻み板でした。横木の仕組みが開発された当初はただの板切れでしたが、次第に暮らしの祈りを込めて魚や扇の形に彫刻されるようになりました。\n* **意外な点：**\n  「魚を焼く場所だから魚の形」「ただの可愛い飾り」と思われがちですが、実際は「魚は寝ている時も目を閉じない」という生物の特徴に目をつけて、火災という最大の災難から家を守るための切実な生活の知恵・見張り役として据えられていました。\n* **歴史の裏話：**\n  地域によっては、自在鉤の先端の鉤を「カギツケサマ」と呼び、お正月の朝に鉤が自然と向いた方角でその年の恵方（正月の神様がやってくる方角）を占ったり、落とし物をした時に布を結んで祈願するなど、家庭の火の神様・歳神様が宿る神聖な依り代としても敬われていました。\n* **出典・引用根拠：**\n  水巻町歴史資料館「収蔵品（民俗資料・自在鉤）」解説資料、民具・民俗学資料（佐藤健一郎・田村善次郎『藁の力―民具の心と形』）。\n\n---\n\n### 3. 飛騨の伝統工芸「一位一刀彫」の木は、なぜ「一位」と呼ばれるのか？\n\n* **理由：**\n  岐阜県の県木でもあり、飛騨の木彫工芸に使われる銘木「イチイ（一位）」。この名前は、天皇の即位の折に、飛騨からこの木で作った「笏（しゃく：神職や貴族が右手に持つ平たい板）」を献上したところ、他の木材よりも木目が美しく材質が優れていたことから、**官位の最高位である「正一位（しょういちい）」を賜った**という伝承に由来します。\n* **具体的な数字や比較：**\n  伝承の年代は約**800年前**（平安時代末期・平治元年など）と伝えられます。材料には、北国の厳しい風雪に耐えてゆっくり育った**樹齢400年〜500年**の貴重な銘木が用いられます。外側の白い部分「白太（しらた）」と中心部の赤褐色「赤太（あかた）」の鮮やかなコントラストが特徴です。\n* **意外な点：**\n  「一刀彫（いっとうぼり）」という名前ですが、実際には「1本の刃物だけで一気に彫り上げる」わけではありません。実際には職人が約50本もの彫刻刀を使い分けながら、**「一刀一刀に魂を込め、彩色（色塗り）を一切せずにノミ跡の力強さと木目の美しさだけで表現する」**という意味が込められています。\n* **歴史の裏話：**\n  現在でもその伝統は続いており、天皇陛下の御即位や伊勢神宮の式年遷宮の際には、飛騨一宮水無神社（高山市一之宮町）の御神体山である「位山（くらいやま）」のイチイの原生林から切り出された笏木が献上される慣例が続いています。\n* **出典・引用根拠：**\n  岐阜県高山市商工振興課「伝統的工芸品・一位一刀彫」公式解説、経済産業省指定伝統的工芸品資料。\n\n---\n\n### 4. お正月の「お年玉」は、もともとお金ではなく「丸いお餅」だった！？\n\n* **理由：**\n  お正月の「お年玉」のルーツは、お金ではなく、神棚や床の間にお供えした**「丸い鏡餅」**でした。お正月に家にやってくる新年の神様「歳神（年神）さま」の御魂（みたま：新しい一年の生命力・活力）が鏡餅に宿ると信じられており、正月行事の節目にそのお餅を家長が家族や子どもに「御年魂（おとしだま）」「年魂」として分け与えたことが始まりです。「玉」はお金（硬貨）のことではなく、「神様の魂の玉」を意味していました。\n* **具体的な数字や比較：**\n  かつて日本人は、誕生日ではなく正月元旦を迎えるごとに全員が一斉に歳をとる「数え年」で年齢を数えていました。これは「お正月に歳神さまから一年分の魂（生命力）を新しく分けていただき、歳を1つ重ねる」という信仰に基づいています。現在のように子どもへ「現金」を渡す形が全国の主流になったのは、高度経済成長期である**昭和30年代（1955年〜）後半以降**と比較的新しい変化です。\n* **意外な点：**\n  家族に配られた神聖な「お年玉（お餅）」を、体内に取り込んで一年の健康と力をいただくために作られた料理が、実はお正月に欠かせない**「お雑煮（おぞうに）」**です。つまり、お雑煮を食べる行為そのものが、本来のお年玉をいただく儀式でした。\n* **歴史の裏話：**\n  中世から江戸時代にかけて、武士は太刀、町人は扇、医者は丸薬を新年に贈るなど、品物を贈る習慣へと広がりを見せました。昭和の高度経済成長期に都市化が進み、各家庭で年末に餅をついて神棚にお供えする習慣が減ったことで、便利な現金へと急速に置き換わっていきました。\n* **出典・引用根拠：**\n  神社本庁・各県神社庁（福島県神社庁「神社ものしり事典 お年玉」）、民俗学行事解説資料。\n\n---\n\n## 家族で盛り上がる！3択クイズ（囲炉裏の自在鉤編）\n\n**【問題】**\n昔の日本家屋の囲炉裏（いろり）で、鍋を吊るす「自在鉤（じざいかぎ）」の横木には、よく木彫りの「魚」がついています。魚が選ばれた理由には「水に棲むため火事を防ぐ」という意味のほかに、魚のある特徴が「火の番（見張り番）」にぴったりだったからと言われています。その特徴とは何でしょう？\n\n* ① 魚は水中で火を吹き消すから\n* ② 魚にはまぶたがなく、目を閉じない（眠らない）から\n* ③ 魚は煙の匂いが好きだから\n\n**【正解】**\n**② 魚にはまぶたがなく、目を閉じない（眠らない）から**\n\n**【解説】**\n魚には人間のようなまぶたがなく、眠っているときでも目を開けたままに見えます。そのため昔の人々は、「居眠りをして火を絶やしたり、目を離して火事を起こしたりしないように」と、昼夜を問わず目を光らせてくれる頼もしい火の番として、自在鉤に魚の姿を彫り込みました。古くからの暮らしの安全を願う、温かな生活の知恵ですね。",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E6%96%B0%E7%A9%82%E9%AB%98%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4+2%E9%9A%8E%E5%BB%BA%E3%81%A6+%E3%81%AA%E3%81%9C+%E6%97%A5%E6%9C%AC%E5%94%AF%E4%B8%80&client=app-vertex-grounding&safesearch=active\">新穂高ロープウェイ 2階建て なぜ 日本唯一</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%AB%E3%83%9F%E3%82%AA%E3%82%AB%E3%83%B3%E3%83%87+%E5%85%89%E9%9B%BB%E5%AD%90%E5%A2%97%E5%80%8D%E7%AE%A1+%E6%89%8B%E5%90%B9%E3%81%8D+%E6%B5%9C%E6%9D%BE%E3%83%9B%E3%83%88%E3%83%8B%E3%82%AF%E3%82%B9+50cm&client=app-vertex-grounding&safesearch=active\">カミオカンデ 光電子増倍管 手吹き 浜松ホトニクス 50cm</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%AB%98%E5%B1%B1%E9%99%A3%E5%B1%8B+%E5%BE%A1%E8%94%B5+%E7%8F%BE%E5%AD%98+%E6%97%A5%E6%9C%AC%E6%9C%80%E5%A4%A7+%E7%B1%B3%E8%94%B5&client=app-vertex-grounding&safesearch=active\">高山陣屋 御蔵 現存 日本最大 米蔵</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%92%8C%E3%82%8D%E3%81%86%E3%81%9D%E3%81%8F+%E7%82%8E+%E6%8F%BA%E3%82%8C%E3%82%8B+%E8%8A%AF+%E7%A9%BA%E6%B4%9E+%E3%82%A4%E3%82%B0%E3%82%B5&client=app-vertex-grounding&safesearch=active\">和ろうそく 炎 揺れる 芯 空洞 イグサ</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E8%87%AA%E5%9C%A8%E9%89%A4+%E9%AD%9A+%E7%90%86%E7%94%B1+%E5%9B%B2%E7%82%89%E8%A3%8F&client=app-vertex-grounding&safesearch=active\">自在鉤 魚 理由 囲炉裏</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%81%95%E3%82%8B%E3%81%BC%E3%81%BC+%E9%A1%94%E3%81%8C%E3%81%AA%E3%81%84+%E7%90%86%E7%94%B1+%E9%A3%9B%E9%A8%A8+%E5%8E%84%E9%99%A4%E3%81%91&client=app-vertex-grounding&safesearch=active\">さるぼぼ 顔がない 理由 飛騨 厄除け</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E4%B8%80%E4%BD%8D%E4%B8%80%E5%88%80%E5%BD%AB+%E7%AC%8F+%E6%AD%A3%E4%B8%80%E4%BD%8D+%E7%94%B1%E6%9D%A5+%E9%A3%9B%E9%A8%A8&client=app-vertex-grounding&safesearch=active\">一位一刀彫 笏 正一位 由来 飛騨</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%81%8A%E5%B9%B4%E7%8E%89+%E7%94%B1%E6%9D%A5+%E9%A4%85+%E5%BE%A1%E9%AD%82+%E7%A5%9E%E7%A4%BE%E6%9C%AC%E5%BA%81&client=app-vertex-grounding&safesearch=active\">お年玉 由来 餅 御魂 神社本庁</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENcT951dwvdTZXaKL5NvwGcTffbHFuuDdtbTm-FMeWRGvNPAje4VtKkw_5ayga_nSzkoYL-GliZWVtBVBe9c1A45i8Ti4gID2n8qT9uhlSkH_DXOhywjZnQ8INp3Bw8AfmsUGiUQ==",
-          "title": "note.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG1jmKiq5diB29HGWSpgDUMYEL-dyw_gmLTB4YPtNtXmMT72tF0ErYmgYcYMmIsY6fZCCRlcDgRn-6aWsqrjNxUldPHnFgEqaU8OtVswqP4x1oSIOyz2xQ9BMGvvnXHFoGVsS4DoA=",
+          "title": "criser.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEybmhCOoW07TC2HX9lG5aKTaC51GgZpk7MgE1Uxo74H4lwkxpBG5UnmCxuTb31Lrz73Wo-fOTewOA33iFCnv0z64u8UCVB0ApkbyIvvYvqBM8U6IxviTTMbue4A1gDD1Q97m7itWIOspco3HgX3X5yIuEenSxWyudgZ4ebo08XLuQ=",
-          "title": "hamamatsu.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMV0tSg4usv8AdLQ9RdNK1VnvwO4oWmjJfhub81oJva5oQR1BVxOrbwG67zB7YJVBd2anmZCBPjwKejr0oUizUCirlKImFcaWNVuH4m8ZXRGcaIhWqRYLJ5Yo5ikqJ7Ztrl5olgDmD-oFFxPPFeCLM0LavwYCckXi7PXKA",
+          "title": "enakawakamiya.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH12q_YSzbe6CaCHJBLWCTNeQbbNL_Hb1fCKKdm0QMXR97ep_CHzRXOL7i7KYFZuHehZF06GEDNFinuVRFrJ3nDKFtbHVlCngcaTrT-a7J6ghKcQ9xFk_DO9czRaKUgp5_Pn7tQ6sxXC-89A_jOyNa6IzAJ4DldqL-XwQH-IUUi4-VR6IxQ0CsMHWIAo4cucGtfA2WhNafv",
-          "title": "u-tokyo.ac.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVk9IR7btuKmRcQnB_4oh38auVAV1NBC0ecDp5GvEwijTSVPOaisdEMxktcW6q8x75QgnVC3E5gfg3roNXGugdCGpHRhIz6A3lM4rU9o3u5C10OoF2-PEDKydq",
+          "title": "narunavi.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3gug-2yFwkVBQ3uXmUs19Y9uWzxKcOb_Gt7DRVTDaG7SMoS5LVPF9GFn2s9mddc4slQiw2Kb6p1VITpxs_I_FkvcNjr3AZGUXORuZBjWQJLQgXRBQdDteYXiIjfq0eCrJ",
-          "title": "youtube.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNc8RRczcd3INcBSli96SR4WnZb2G272QyGhvU_EaIwhtS9bI0nPpJfAjiW5yVblkxIORNPh5niVvb7eiClTjGMQsMwd0MxTqEQghGm2DmVhGNEuDiKjXLgaSzQWQyg-O71r4eOj0_6Jy2",
+          "title": "theshop.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFD1busidZzqVLei9MuzBq2492cAoIRwFj-tMNS_us811P3QIAcK133BNoi6x-fZffTY19HrVxgVTXK0r_iBoDCbt1xZKO-As871jHbz3o7C-VbAicd2lQLEzx5aOVTYi4k56X-mPg2",
-          "title": "toyokeizai.net"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1l6LCxB6M7NZ1T3IaaRwEylDAsuCE7pwAAFgZ7I9ZeqJ2vxYj6nwc353v5m7V_G8AwrMtD54pQcweVJjo0su7PG911xbnh1zIpyZUWwnP2wlStO0hUDkOVLOsYQg0SirDVx7QoQ_eu2Zsm6-_iAo=",
+          "title": "hatenablog.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGC72gYzIXuraZa-kMw5nhpPtt84Qei_yMp8f5Gtn4bWGGtajkQIfPTUItR1ufhgyMpRoOhg_Vm2UGpKmQY1iWU-C7UaIigtEBCyjo0arIal7cs1SmmFmDb5_tbQp05qggVTZ2LoDbu25LzExJryrkZQTTpBnmNctpWB4X",
-          "title": "hamamatsu.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQ9o-Hf47gvTJ5tjKwVBw0ZX9GQggMhV2m_rXGJ-bDJiKXYWb2uAHVom4szhdtgK5Rg6UJTuVnEksVo4hrKRZEqA_MlFOMiIuktoKNmDZPGhIOvJwdbVkM_7hdYBGXpqSr",
+          "title": "hidanosarubobo.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECY9aoKGfVZjEOXGhwEjVQQBTwET-3o3sroR6SvvcBrvv6HhdIG3DB7R1qnMftCycds4Vas7fwA7620trvZhEGmMDmlQroASdGCUzOE7diOErtjqwq3KC6q3GQo8VuRO0=",
-          "title": "youtube.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi7j6GhSuaP8AM3nkpiolY3SKAKUmah0SPkIS2mfA4py7p9RyZVSz464jSrWD54f2SYAjXsMF0tBy5od5jKnZKe-vBwAYyFLs-w_9oCSu_tT49ranlhOF3qlqN4Q==",
-          "title": "shinhotaka-ropeway.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgaIraENVMHjr-NOJLtbJw47A33y3MQgrdOQOU-05ZJ0iZ8OfHwJZAN86yfKfGnwC39-uX6_KUb6XMA_RZEvECTBVb1SdOy6u9pZbuhThAWYRTsDEDL4F3_Tp5gmF_oyURsqCVXEZL-F9IzZ1LXk8oN4OPHXCZEmWXjqornM-lUId593neFrINzsopBT7utFeuqiCZyKi0mFG1kzdeMrbUIVzbUH8=",
-          "title": "wikipedia.org"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4y-Ap6euQaYaRHUB3W8AGjz93gWeESIOhPV9tnjb0OuvkKPdARI4vQezG1t950f1F_xrm3zTRuC9YXhSOm1P3meMHSZvlDITVkju4LwV-VbTK0UQWvyo=",
-          "title": "trafficnews.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWYk7A1OcKS7C5pQjXeVbW3yL7SC4xFGedNR5n5ztyh9PbArdJenprVCALOmH0c6ehtu6nI75QkCv2cYpAZ2-UVJMgKgp--OR9XsTcWejdxYVaLB2Do6rBqaQvGmE91swEmtWfkZ_X0Wvuu8hgFVDkzdcnnwkWrVcZqx4=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEW_arpGTyg_Nb6guhuYikChEBTmjFT0yoI16RiBsYKoTWPPTV_MqZJ2uotWeJ6Pk98FeR_qdPxPhyDPqXZ-SVH8Om8W9Rf_G6Kfp1u4K1aufD_KQIc8m12UDqD3wruhijvAxl35yWpkAxTDmPJ5bGSNtfUyM5_iZqr",
           "title": "yahoo.co.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHI-VLzq3duU13O268YwPjzjMS7Yf7ChZyB6xwl8--wPdS3z9rX5vG-HAHYAaky93SuppGS78F9Osfgpr0fgy_61cg0ezuTROSnqA1bNIama5t_X4jHk-4DZmyAGD_zOueZ",
-          "title": "meitetsu.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9BDc8ML3vOz5W0l9zMTJkMU2TJIG5lS5JbwWt83nw4Qn5dStiUtta1fqE5Mw9Es0geIPS0jQqU-GFuQ-pYGUzZAFY0zUy_NHL-sI0f863TDD03lUj369C2RLwL6RNX-p1XipugQ==",
+          "title": "mcfjapan.net"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZTbKBJlFYHmrOc_NcD_td7UdfRhOIVaplpImPaCmJzpUjesGD9BUHOuf8U4bnInclvGdns2KCrQXGBHLG7cY0t2tv0hZI_2d26hpM3BPLOK37-NMEM6p6FiXanj-xawzbmWcdSstULZyh1xrBFajOtWO9gSx7uyK1toE=",
-          "title": "bunka.go.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwuj3LN-rwVE2-RlrzENf4cxBf7I16cbt-SSB1O3XP6KbtKh09zcicqtY9ZYgk0tRR0bB-ugOKGQCfHPsVk32AZ1KtKHcRYNi0KUoNViB0Ypnp_qIPxezvroZfF_-dYPc5O58tx0dorQOAFowDbQ==",
+          "title": "jalan.net"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi-H50MfUHl4Z2LLoEo6O6coC2z-1sIRfDpXZLsjIb5n268t6FknEYWUYsMe00UFzQphDDG4odMp04yMUf9ULewqlmjyXGSur16FEoC6dMiY7L8N-2g9c5lsKLOCJ8Sm6a",
-          "title": "youtube.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGecHT0OVTq7Kbxj__c4RSd69Owkb-45TBVDntg7m6GVtCMxA2bU_DMalTDj4x_nxgY-jx4vjnX-HttkoLfYPyZMgiTUxUf_V2RZd2ryZGNV7IV042M8ahgNoCK9mQb49jwgr9E8yvEe77FemipK7-lv5-fkgg=",
+          "title": "mizumaki.lg.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEK_2HvtRA_1oZze028wgUzc2GgiWp6aGB9qrjfip0Ue319y3JduO-CDOXGqiBVTtXjLSkjO2c9Trp755G_QmXXLQpf2zx5BB-1uviz0BZQ2VhSF5pq7SkhksAoksZcSlgmBp7DenbVLYga",
-          "title": "hidatakayama.or.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL2CQm7qOft0NVYFpAfiA0YtDLiJ94yFz6HE2vyS2uveBebW1HDB88aC3BEH8Uxx7MVf7SyOfVj6x2wc0O5qHC8sKoGqrRGaUF9FxX_mVIGWnFKAxP5KvVHilZEzSEGWKB8xY=",
+          "title": "note.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwlDLQrTcxXTcZV-NP435lEnSlHFRAXcY71uMW2FLkyai4ynjtmNW8M_5xbpnOkL8Pc-YurrORZmngom3BDqwIQZE4SKmfqvLFpSu6riow0sUwRXEqcrQIr0TKYKnEUMayTlwDO1mJMhHk-rnhUlv3FfiNx2Bw7HL2knjHus5x1D8kOLHm_ha_KLE=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1tpyzpmqFeFW98wEWuNzI1DkLYq1JvBUsr54I2bSYZ-uOarqHcLfn2511gNRIeZx9ecHbTdxDD_FyMttNL7byhtngAZO7HzFg4syVboeiLnL6RYpKGBGppsigIi5-zQ4mIjYfn1UC5h_fQ3bT",
+          "title": "fc2.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuSfOFZo1d6bZsJW5cQ73cgyEFWbw20xf6_zMSsi2D5cTtEl9OrwmjRidDcmYeVSfr-Jmy7aIxL2Xwy9hjIO69UU9tx3YMFXqWXn1x6NES8W4m3uWokkFLEMUI5AQpzY38G37xOAg7dT3jIceCCcdV_8X_HE2VB7WfrfzykVpsT05LZrNX0Grl",
           "title": "takayama.lg.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHn0vbXvWOEDM2Nub-44Actu0JUrnxeBmP5bvlfMMjcQa11LDS1ArQs_yyCP4llNnuur9_EojWXKA90bC4QvtCqzGQJ8LhZ4iaDRYh8txSN1sny28-R-X95zTkvFFGcIGtkexKqmtyHybc=",
-          "title": "ameblo.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGev2CdxRUYpILP-zLwiqFBwJ5VYrcdIRcJm-IQLo9d9TS5EXtzoVqT3K7aeeQxLFp-vkxdYy8zbTFWA4XY78KuGBUv9Ilx0w3bnvHuTIwOFh0mJcWDXmkNyMjMyW7P76IBHBE=",
+          "title": "hotel-around.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpS8EGFrKiKlxT2I2_m2lmoMyeLOiO5Mb-v5xup6I8D7j5AYIbUcS4u72fkoVv7muwm8Ad5T-Eu6qaBbK4Jgfy53R1a6SNvOGiHmrxuodDUipB9rImiNfUDg==",
-          "title": "jinya.gifu.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiUjNoMbSI2nRQRrT3fU13na0UacI4rZnxzbOWcpH-jKh-29LrJvR-z460XiIjutSHhJ34EE2jfOvR8-IeNoFfVkxZiIQpOV5HX-S1Y7-OLH-aTf3VslQzE_KE1YbO9FnMHvshdQ8DQA==",
+          "title": "gifutaishi.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5e9cG4xkTo9glY7phbwZqCIrQI378QVVdUuWpqRiuUQYNmkbMh0-1CNLeGaSq8W4gLE6yLET2OsMaoJOLmkJ3haJQys9L2JzB3_aaBW2RTcV7VS84j_30E2r53CQ=",
-          "title": "joukeian.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGAOvUiVi9KXmjqhg1TBfHMN-2RmXDvemR3IrUb2vSYfUAakTdabSNo1usEie_FOLDZq52yZCK-h1qYTJWsjFC-ijE2JBi33WV7v3enZbyyzRc35ZoR9q67v0XfspGg7ZRUpY=",
+          "title": "hidatakayama.ne.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIhiDkCKvxy2lZFLVzvzsjFbOYHThXGogiKxH6gM93qCv_XejCWsbsFrd8ZWoSJ53_2ga17Pi7AMs-Tn-5aXpMJ0qiwG3x8dmO4vqWsXArpGomG4FH3GIuckYKe0j3smC4A-Ket3NC1hZkymI=",
-          "title": "kyototuu.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_9zijcTSZ4De3k1TfMoADKfvIgh86lm6hUDVxRV2tE38mZH2XCs0UFPtjYVdjEya6MINVXi4Pkcjk2MAZl1BbG2Y8AVWKt8BTJWMF2MNkrKQIcIxHbA==",
+          "title": "hida-tabi.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmUqU5nryPtywpSechYaViGv7r37KkryJ9hnJ6IZXMScXwAE9SnjWb90J_eC7iPcqGCbZWPfCY6r6_ZQtI_-W7Pt8KsxJ9cC1_PGi3lwI7uK7fFlWm-6IQSBg4iA2Zf5R-ww==",
-          "title": "gltjp.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFL4dNkUrWInzL-Hv0zI2mb6D0U3aGhdSP0KIeD4dRiX7mVlK2d9nKcIiTAg8IIfSCESih2OZoZ6OgQDHi3I2hnaxQ77jrfR9yAquM9bOyowfGtP7FxOPXm5nkEnjBVsjExyFmMzR-Ow==",
+          "title": "taniguchi-choukoku.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjkqdX8Q0BsGQPoyYoCrVwJ02D4U_Ut8s0-LKBtkIERZmNcwqCSjaNmHWAcqkwpmuEpGZ2M077vQPCTyKTgLSdpTu-xeNhHSLnwTB3Vm0JnKRDyzIL",
-          "title": "kodaikokuya.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMCCYzPZsDk-4HZTLbCvwtSdQiuYlx1zNdeAsaqzWkVEbwYhRh1Axo_aKcO0oGBWhX4MkQwOvsIswLuVBZcBD6Y_Kop8TzaoeSGcxjlRcFqbM_1NTHKzQ27KD_T5Y2wT-jGmmeWO9T3kQvtX8RY7xN",
+          "title": "prtimes.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt6MU1wpFP1C72nym6MseI4p0IamOpn4Pi10M_jLSHz5uU_DL0d_c2g8rpvAb_Cmjmm3nJg6NhjnKwMnJpvTGFpS1pM3mGfjsmY8SG-rIHvmKNi713pu_d23NmmmI=",
-          "title": "matsuirousoku.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYqVzHISD4PmsmDt0IwJmvSwUuTxrKcMoHnymz5-CHYrpzg-C1-4Fr8oNfeYJFjHzx-Iy0a5Ps_y-h7UghSNwOVv0I9lZQkOLIW0VphbKciAQlejVhNe5dswr41kne3Q6-XbeS4jxZYVCGJhGv7Rlx5BWoJPlqxF8=",
+          "title": "fukushima-jinjacho.or.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3umLufKm41H2ID_gzm13K2c5D3FscGY0mgr4lA6Gq5KKuSMARreZNlQJQA-gWboMun_fNWBYPx89jGuImSgxbBriVoYF-Old4cPLYvKqxb4P2EAc34ZdbNzfEE7UI5jOIgriAr8tuEgS0pddMz1ZrnCcI61sf9jbxl0aWuTYHNdf4ZDzu",
+          "title": "tokiwa-ss.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsdiScoKceKN_voPBOAJiufYU8-Teuy6sKcnb6Yh8pSY0RiyQseiIf-H3wURrEjswBLDbIXrdoEBqLJAfdHH34MEkRaFAdE2ZT2i-NlmyXe1GBeAep9yxUVzuIW4UhQUD5E4RrRSFFagWYwQ==",
+          "title": "kuromiya.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqZOd9Os4wy4jbMdDOlegCW2K031exuHtVRQsIpULxr1Y0XmTX3pdeaBXduy1-YRBFOgjnxvh503ygQtBjOsz6cMJ66ne9Ows1XBEbhpafEdyzjn2o5pDl",
+          "title": "iseyashouten.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHK3-_FzfWF1qbm64skjFmvrd-hZSUGOzbBuLcZpLYXJ_w6xqtzRLuI8tXZfxx-Q10Y-XTAdlGslUEOpupWqrBZMJCi2Q10d2oYwKcyrlyNjosSM1f3XbWL8bqHY332FqaJfdQa_E7UTAE=",
+          "title": "i-nekko.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3bBLcjgpXttQJbKU4jYAMhGGJRUWC68Ew-LSaqZhcGV_gDcjgAHKJI0rKLz3fp5aEHOvfrznqiE90Cqn3crvfGvrJlv4Yvj73HajxT17X5ffQHU99B5SjmH2flb1wuXiXuJa5ieghOXLnv6Gb4w==",
+          "title": "wikipedia.org"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 840,
-          "endIndex": 1194,
-          "text": "しかし、当時の一般的な機械によるガラス自動成型技術ではこれほど巨大かつ均一な球形容器を成形できず、水圧に耐えうる均一な厚みと強度を確保するために、熟練したガラス職人が一本一本パイプから息を吹き込んで球体を作る「手吹き工法」が選ばれました"
+          "startIndex": 513,
+          "endIndex": 648,
+          "text": "飛騨弁で「ぼぼ」は赤ん坊を意味し、「さるぼぼ」は「猿の赤ん坊」をかたどった伝統的な人形です"
         },
         "groundingChunkIndices": [
-          0,
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1200,
-          "endIndex": 1468,
-          "text": "**具体的な数字や比較：** 通常の計測機器で使われる光電子増倍管は直径数センチ（1〜2インチ程度）ですが、カミオカンデ・スーパーカミオカンデ用は世界最大の「直径50cm（20インチ）」を誇ります"
-        },
-        "groundingChunkIndices": [
-          2,
           0
         ]
       },
       {
         "segment": {
-          "startIndex": 1471,
-          "endIndex": 1689,
-          "text": "スーパーカミオカンデの水槽内には1万本以上、現在神岡町内で建設が進められている次世代のハイパーカミオカンデでは約2万本もの光電子増倍管が設置されます"
+          "startIndex": 651,
+          "endIndex": 763,
+          "text": "顔が描かれていない最大の理由は、**「持ち主の心を映し出す鏡」**にするためです"
         },
         "groundingChunkIndices": [
-          2,
-          0
+          1,
+          2
         ]
       },
       {
         "segment": {
-          "startIndex": 1692,
-          "endIndex": 1909,
-          "text": "神岡町の「道の駅 宙ドーム・神岡」内にある「ひだ宇宙科学館カミオカラボ」では、この巨大なセンサーの実物やリアルな空間再現を週末に間近で見学できます"
+          "startIndex": 766,
+          "endIndex": 958,
+          "text": "自分が嬉しいときには笑顔に見え、悲しいときや辛いときには寄り添って悲しい顔に見えるよう、あえて表情を描かない工夫が施されています"
         },
         "groundingChunkIndices": [
-          3
+          3,
+          1,
+          2
         ]
       },
       {
         "segment": {
-          "startIndex": 1915,
-          "endIndex": 2173,
-          "text": "**意外な点：** 2つのノーベル物理学賞をもたらした世界最先端の宇宙素粒子研究が、実は日本の町工場やガラス職人による「息を吹き込む伝統的な手作業」の技によって支えられていた点です"
+          "startIndex": 961,
+          "endIndex": 1084,
+          "text": "また、持ち主に降りかかる災難を引き受ける「身代わり人形」としての意味合いも持ちます"
         },
         "groundingChunkIndices": [
-          0,
+          3,
+          1,
           4
         ]
       },
       {
         "segment": {
-          "startIndex": 2179,
-          "endIndex": 2556,
-          "text": "**歴史の裏話：** 1979年に東京大学の小柴昌俊教授から「直径20インチの光電子増倍管を作ってほしい」と依頼された浜松ホトニクス（当時・浜松テレビ）の技術陣は、社内から「そんな大きな真空管は内部が真空になると外圧で爆縮（破裂）して危険すぎる」と猛反対を受けました"
+          "startIndex": 1127,
+          "endIndex": 1333,
+          "text": "原型は今から**約1200年前（奈良時代〜平安時代）**に中国から伝わった貴族の安産・厄除けのお守り「這子（ほうこ）」「天児（あまがつ）」に遡ります"
         },
         "groundingChunkIndices": [
-          0
+          5
         ]
       },
       {
         "segment": {
-          "startIndex": 2559,
-          "endIndex": 2766,
-          "text": "しかし、創業者・堀内平八郎氏の「未知の基礎科学を支える」という決断のもと、職人たちと試行錯誤を重ねて完成に至ったという熱いドラマがあります"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2772,
-          "endIndex": 2915,
-          "text": "**出典・根拠：** 浜松ホトニクス公式サイト「ニュートリノを探る」「光電子増倍管（PMT）の歴史と原理」"
+          "startIndex": 1336,
+          "endIndex": 1531,
+          "text": "当初は全国的に見られた風習でしたが、近代以降に他地域では廃れる中、雪深い飛騨地方で大切に受け継がれて独自の民芸品として定着しました"
         },
         "groundingChunkIndices": [
           5,
-          1
+          0
         ]
       },
       {
         "segment": {
-          "startIndex": 2772,
-          "endIndex": 2984,
-          "text": "**出典・根拠：** 浜松ホトニクス公式サイト「ニュートリノを探る」「光電子増倍管（PMT）の歴史と原理」、飛騨市「ひだ宇宙科学館カミオカラボ」展示解説"
+          "startIndex": 1559,
+          "endIndex": 1808,
+          "text": "顔のパーツを描き忘れたり省略したのではなく、「喜怒哀楽どんな気持ちの時でも隣に寄り添ってくれるように」という母親や祖母の繊細な温かい配慮から、意図して描かれていません"
         },
         "groundingChunkIndices": [
-          3
+          5,
+          2
         ]
       },
       {
         "segment": {
-          "startIndex": 3524,
-          "endIndex": 3690,
-          "text": "そこで、横ではなく縦（2階建て）に重ねることで、山林の伐採幅を広げずに輸送力を増やす環境配慮の工夫がなされました"
+          "startIndex": 1839,
+          "endIndex": 2127,
+          "text": "さるぼぼの全身が赤いのは、江戸時代に流行した天然痘（疱瘡）を退散させるため、魔除け・病気除けの色と信じられていた赤布の端切れを使って、祖母や母が子や孫の無病息災を祈りながら作ったのが始まりです"
         },
         "groundingChunkIndices": [
-          6
+          1,
+          5,
+          0
         ]
       },
       {
         "segment": {
-          "startIndex": 3696,
-          "endIndex": 3962,
-          "text": "**具体的な数字や比較：** 標高2,156mの西穂高口駅まで登る第2ロープウェイは、バブル期の1990年には年間利用者が45万人を超え、週末や紅葉シーズンには「4〜5時間待ち」が発生するほどの混雑でした"
+          "startIndex": 2130,
+          "endIndex": 2310,
+          "text": "さらに「猿（さる）」の音から「災いが**去る**」「家庭**円（猿）**満」「良**縁（猿）**」という縁起担ぎの願いも込められています"
+        },
+        "groundingChunkIndices": [
+          3,
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2347,
+          "endIndex": 2516,
+          "text": "飛騨のさるぼぼ製造協同組合資料（社団法人中部開発センター客員研究員 坂口香代子報）、飛騨高山さるぼぼ製造元各社資料"
+        },
+        "groundingChunkIndices": [
+          5,
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2655,
+          "endIndex": 2796,
+          "text": "昔の農山村の家屋で、囲炉裏の火の上に鍋や鉄瓶を吊るし、高さを上下に調節する道具が「自在鉤」です"
         },
         "groundingChunkIndices": [
           6,
-          7
+          7,
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 3965,
-          "endIndex": 4148,
-          "text": "そこで1998年に日本初の2階建てゴンドラ（定員121人、2020年導入の現行型は定員105人）を導入し、混雑の解消と自然保護を両立させました"
+          "startIndex": 2799,
+          "endIndex": 2928,
+          "text": "その高さを止める横木（小猿／こざる）には木彫りの魚（鯛や鯉など）が多く用いられています"
         },
         "groundingChunkIndices": [
-          6,
+          7,
           8,
           9
         ]
       },
       {
         "segment": {
-          "startIndex": 4154,
-          "endIndex": 4254,
-          "text": "**意外な点：** ゴンドラの内部には1階と2階を行き来する階段がありません"
+          "startIndex": 2931,
+          "endIndex": 3317,
+          "text": "水に棲む魚を火の上に配することで**火事を防ぐ「火伏せ（火除け）」のまじない**であると同時に、**「魚にはまぶたがなく、目を閉じない（眠らない）」ことから、「居眠りをせず火の番をし、火事を出さない・火を絶やさない」**という不眠不休の見張り番の意味が込められています"
         },
         "groundingChunkIndices": [
-          10
+          6,
+          10,
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 4257,
-          "endIndex": 4428,
-          "text": "駅の乗り場改札そのものが「1階用」「2階用」の上下2フロアに分かれており、整列した順に乗り分けるシステムになっています"
+          "startIndex": 3360,
+          "endIndex": 3480,
+          "text": "自在鉤は江戸時代から広く使われ、古い時代は単純な木の又やノコギリ状の刻み板でした"
         },
         "groundingChunkIndices": [
-          10
+          7,
+          9
         ]
       },
       {
         "segment": {
-          "startIndex": 4434,
-          "endIndex": 4722,
-          "text": "**歴史の裏話：** 1960年代の初期計画では、新穂高から穂高連峰の尾根を飛び越えて、なんと長野県の上高地（河童橋付近）まで一本で結ぶ「西穂高ロープウェイ構想」という壮大な山越えルートが描かれていました"
-        },
-        "groundingChunkIndices": [
-          7
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4725,
-          "endIndex": 4920,
-          "text": "しかし中部山岳国立公園の貴重な自然景観を保護する観点などから協議を重ね、現在の岐阜県側完結の展望ルートとして開通した経緯があります"
+          "startIndex": 3483,
+          "endIndex": 3657,
+          "text": "横木の仕組みが開発された当初はただの板切れでしたが、次第に暮らしの祈りを込めて魚や扇の形に彫刻されるようになりました"
         },
         "groundingChunkIndices": [
           11,
-          7
+          9
         ]
       },
       {
         "segment": {
-          "startIndex": 4926,
-          "endIndex": 5021,
-          "text": "**出典・根拠：** 奥飛観光開発株式会社「新穂高ロープウェイの歴史」"
+          "startIndex": 3685,
+          "endIndex": 4021,
+          "text": "「魚を焼く場所だから魚の形」「ただの可愛い飾り」と思われがちですが、実際は「魚は寝ている時も目を閉じない」という生物の特徴に目をつけて、火災という最大の災難から家を守るための切実な生活の知恵・見張り役として据えられていました"
         },
         "groundingChunkIndices": [
-          7
+          6,
+          10,
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 4926,
-          "endIndex": 5092,
-          "text": "**出典・根拠：** 奥飛観光開発株式会社「新穂高ロープウェイの歴史」、中日新聞社報道資料（新穂高ロープウェイ50年史）"
+          "startIndex": 4052,
+          "endIndex": 4430,
+          "text": "地域によっては、自在鉤の先端の鉤を「カギツケサマ」と呼び、お正月の朝に鉤が自然と向いた方角でその年の恵方（正月の神様がやってくる方角）を占ったり、落とし物をした時に布を結んで祈願するなど、家庭の火の神様・歳神様が宿る神聖な依り代としても敬われていました"
         },
         "groundingChunkIndices": [
-          6
+          11
         ]
       },
       {
         "segment": {
-          "startIndex": 5484,
-          "endIndex": 5826,
-          "text": "壁と柱をわずかに内側に傾けて地震や積雪の荷重に耐える「四方転び（しほうころび）」や、通風を確保して湿気を防ぐ構造、良質なヒノキ材を蛤の貝殻のような曲線を描く「蛤刃手斧（はまぐりばちょうな）」で削り出した頑丈な軸組が施されています"
+          "startIndex": 4467,
+          "endIndex": 4650,
+          "text": "水巻町歴史資料館「収蔵品（民俗資料・自在鉤）」解説資料、民具・民俗学資料（佐藤健一郎・田村善次郎『藁の力―民具の心と形』）"
         },
         "groundingChunkIndices": [
-          12
+          11,
+          9
         ]
       },
       {
         "segment": {
-          "startIndex": 5832,
-          "endIndex": 6040,
-          "text": "**具体的な数字や比較：** 幕末に全国に60数ヶ所存在した幕府の郡代・代官所の中で、当時の主要な建物が残っているのは全国で唯一「高山陣屋」だけです"
-        },
-        "groundingChunkIndices": [
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6043,
-          "endIndex": 6275,
-          "text": "その敷地内にある「御蔵」の主要構造部は慶長年間（1600年頃）に建てられたもので、現存する江戸時代の米蔵（土蔵）としては全国で「最古かつ最大級」の規模を誇ります"
-        },
-        "groundingChunkIndices": [
-          12,
-          14,
-          13
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6281,
-          "endIndex": 6445,
-          "text": "**意外な点：** 屋根が瓦葺きではなく、木の板の上に石を並べた「石置長榑葺（いしおきながくれぶき）」になっています"
-        },
-        "groundingChunkIndices": [
-          15,
-          16
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6448,
-          "endIndex": 6741,
-          "text": "飛騨の冬はマイナス10度を下回る寒さになるため、当時の土瓦では内部の水分が凍結して割れてしまう「凍て割れ」が起きることから、あえて釘も使わず木板と石で屋根を押さえる豪雪地ならではの工法がとられました"
-        },
-        "groundingChunkIndices": [
-          12,
-          16
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6747,
-          "endIndex": 6884,
-          "text": "**歴史の裏話：** この米蔵は最初から陣屋にあったものではなく、元々は高山城の三之丸にありました"
-        },
-        "groundingChunkIndices": [
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6887,
-          "endIndex": 7251,
-          "text": "元禄5年（1692年）に飛騨が幕府直轄領（天領）になった際、幕府の命で高山城は石垣まで徹底的に破却されましたが、三之丸の頑丈な米蔵だけは年貢米の保管に極めて有用だったため破却を免れ、元禄8年（1695年）に陣屋へそのまま移築・再利用されて現在まで残りました"
+          "startIndex": 4783,
+          "endIndex": 4885,
+          "text": "岐阜県の県木でもあり、飛騨の木彫工芸に使われる銘木「イチイ（一位）」"
         },
         "groundingChunkIndices": [
           12,
           13,
-          15
+          14
         ]
       },
       {
         "segment": {
-          "startIndex": 7257,
-          "endIndex": 7353,
-          "text": "**出典・根拠：** 文化庁 日本遺産ポータルサイト「高山陣屋（御蔵）」"
+          "startIndex": 4888,
+          "endIndex": 5258,
+          "text": "この名前は、天皇の即位の折に、飛騨からこの木で作った「笏（しゃく：神職や貴族が右手に持つ平たい板）」を献上したところ、他の木材よりも木目が美しく材質が優れていたことから、**官位の最高位である「正一位（しょういちい）」を賜った**という伝承に由来します"
         },
         "groundingChunkIndices": [
-          12
+          12,
+          15,
+          13
         ]
       },
       {
         "segment": {
-          "startIndex": 7257,
-          "endIndex": 7428,
-          "text": "**出典・根拠：** 文化庁 日本遺産ポータルサイト「高山陣屋（御蔵）」、岐阜県教育委員会・高山陣屋公式記録「館内を巡る」"
+          "startIndex": 5301,
+          "endIndex": 5401,
+          "text": "伝承の年代は約**800年前**（平安時代末期・平治元年など）と伝えられます"
+        },
+        "groundingChunkIndices": [
+          15,
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5404,
+          "endIndex": 5540,
+          "text": "材料には、北国の厳しい風雪に耐えてゆっくり育った**樹齢400年〜500年**の貴重な銘木が用いられます"
+        },
+        "groundingChunkIndices": [
+          13,
+          16
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5543,
+          "endIndex": 5690,
+          "text": "外側の白い部分「白太（しらた）」と中心部の赤褐色「赤太（あかた）」の鮮やかなコントラストが特徴です"
+        },
+        "groundingChunkIndices": [
+          12,
+          13
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5718,
+          "endIndex": 5875,
+          "text": "「一刀彫（いっとうぼり）」という名前ですが、実際には「1本の刃物だけで一気に彫り上げる」わけではありません"
         },
         "groundingChunkIndices": [
           17
@@ -508,85 +480,165 @@
       },
       {
         "segment": {
-          "startIndex": 7653,
-          "endIndex": 7766,
-          "text": "**理由：** 和ろうそくの芯の内部が「ストローのような空洞」になっているためです"
+          "startIndex": 5878,
+          "endIndex": 5946,
+          "text": "実際には職人が約50本もの彫刻刀を使い分けながら"
         },
         "groundingChunkIndices": [
-          18,
-          19
+          18
         ]
       },
       {
         "segment": {
-          "startIndex": 7769,
-          "endIndex": 8012,
-          "text": "中心の空洞を通って下から炎へ向かって空気が吸い上げられる（ドラフト効果）ことで、部屋に風が全くなくても、酸素を取り込むたびに炎が上下に弾むように大きく揺らめきます"
+          "startIndex": 5878,
+          "endIndex": 6133,
+          "text": "実際には職人が約50本もの彫刻刀を使い分けながら、**「一刀一刀に魂を込め、彩色（色塗り）を一切せずにノミ跡の力強さと木目の美しさだけで表現する」**という意味が込められています"
         },
         "groundingChunkIndices": [
-          18,
-          19
+          12,
+          17,
+          13
         ]
       },
       {
         "segment": {
-          "startIndex": 8018,
-          "endIndex": 8328,
-          "text": "**具体的な数字や比較：** パラフィン（石油原料）と細い木綿糸で作られた一般的な西洋ろうそくに比べ、ハゼの実などの植物蝋と太い灯芯で作られる和ろうそくの光は非常に力強く、照度はおよそ「2〜3倍」明るいとされています"
+          "startIndex": 6164,
+          "endIndex": 6485,
+          "text": "現在でもその伝統は続いており、天皇陛下の御即位や伊勢神宮の式年遷宮の際には、飛騨一宮水無神社（高山市一之宮町）の御神体山である「位山（くらいやま）」のイチイの原生林から切り出された笏木が献上される慣例が続いています"
         },
         "groundingChunkIndices": [
-          19
+          16,
+          14
         ]
       },
       {
         "segment": {
-          "startIndex": 8331,
-          "endIndex": 8436,
-          "text": "また芯が太いため、少々の冬風が吹き込んでも火が消えにくい特徴があります"
+          "startIndex": 6522,
+          "endIndex": 6657,
+          "text": "岐阜県高山市商工振興課「伝統的工芸品・一位一刀彫」公式解説、経済産業省指定伝統的工芸品資料"
         },
         "groundingChunkIndices": [
-          18,
-          19
+          12,
+          15
         ]
       },
       {
         "segment": {
-          "startIndex": 8442,
-          "endIndex": 8600,
-          "text": "**意外な点：** 和ろうそくの芯の主原料は、日本人の暮らしでおなじみの「畳」と同じ植物「イグサ（灯芯草）」です"
+          "startIndex": 6790,
+          "endIndex": 6923,
+          "text": "お正月の「お年玉」のルーツは、お金ではなく、神棚や床の間にお供えした**「丸い鏡餅」**でした"
         },
         "groundingChunkIndices": [
-          18,
-          20
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 8603,
-          "endIndex": 8792,
-          "text": "畳表に使われないイグサの茎の皮を一本ずつ剥き、中から取り出したスポンジ状の白い「髄（ずい）」を和紙に巻き付けて芯を作っています"
-        },
-        "groundingChunkIndices": [
+          19,
           20,
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9019,
-          "endIndex": 9292,
-          "text": "和ろうそくは純植物性油脂のため燃えても油煙（スス）がサラサラしており、寺院や仏壇の金箔を黒く傷めないという実用的な理由から、雪深く仏教信仰が厚い飛騨の地で大切に使い続けられてきました"
-        },
-        "groundingChunkIndices": [
-          18,
           21
         ]
       },
       {
         "segment": {
-          "startIndex": 9298,
-          "endIndex": 9376,
-          "text": "**出典・根拠：** 京都伝統産業ミュージアム 工芸解説資料"
+          "startIndex": 6926,
+          "endIndex": 7277,
+          "text": "お正月に家にやってくる新年の神様「歳神（年神）さま」の御魂（みたま：新しい一年の生命力・活力）が鏡餅に宿ると信じられており、正月行事の節目にそのお餅を家長が家族や子どもに「御年魂（おとしだま）」「年魂」として分け与えたことが始まりです"
+        },
+        "groundingChunkIndices": [
+          19,
+          22,
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7283,
+          "endIndex": 7385,
+          "text": "玉」はお金（硬貨）のことではなく、「神様の魂の玉」を意味していました"
+        },
+        "groundingChunkIndices": [
+          19,
+          22,
+          21
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7428,
+          "endIndex": 7584,
+          "text": "かつて日本人は、誕生日ではなく正月元旦を迎えるごとに全員が一斉に歳をとる「数え年」で年齢を数えていました"
+        },
+        "groundingChunkIndices": [
+          22,
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7587,
+          "endIndex": 7756,
+          "text": "これは「お正月に歳神さまから一年分の魂（生命力）を新しく分けていただき、歳を1つ重ねる」という信仰に基づいています"
+        },
+        "groundingChunkIndices": [
+          22,
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7759,
+          "endIndex": 7961,
+          "text": "現在のように子どもへ「現金」を渡す形が全国の主流になったのは、高度経済成長期である**昭和30年代（1955年〜）後半以降**と比較的新しい変化です"
+        },
+        "groundingChunkIndices": [
+          22,
+          24
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7989,
+          "endIndex": 8221,
+          "text": "家族に配られた神聖な「お年玉（お餅）」を、体内に取り込んで一年の健康と力をいただくために作られた料理が、実はお正月に欠かせない**「お雑煮（おぞうに）」**です"
+        },
+        "groundingChunkIndices": [
+          22,
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8224,
+          "endIndex": 8329,
+          "text": "つまり、お雑煮を食べる行為そのものが、本来のお年玉をいただく儀式でした"
+        },
+        "groundingChunkIndices": [
+          22,
+          23
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8360,
+          "endIndex": 8528,
+          "text": "中世から江戸時代にかけて、武士は太刀、町人は扇、医者は丸薬を新年に贈るなど、品物を贈る習慣へと広がりを見せました"
+        },
+        "groundingChunkIndices": [
+          24
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8531,
+          "endIndex": 8738,
+          "text": "昭和の高度経済成長期に都市化が進み、各家庭で年末に餅をついて神棚にお供えする習慣が減ったことで、便利な現金へと急速に置き換わっていきました"
+        },
+        "groundingChunkIndices": [
+          20,
+          24
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8775,
+          "endIndex": 8899,
+          "text": "神社本庁・各県神社庁（福島県神社庁「神社ものしり事典 お年玉」）、民俗学行事解説資料"
         },
         "groundingChunkIndices": [
           19
@@ -594,63 +646,54 @@
       },
       {
         "segment": {
-          "startIndex": 9298,
-          "endIndex": 9532,
-          "text": "**出典・根拠：** 京都伝統産業ミュージアム 工芸解説資料、飛騨市観光協会「三寺まいり・和ろうそくの歴史」、老舗和蝋燭製造所（小大黒屋・松井本和蝋燭工房）技術資料"
+          "startIndex": 9606,
+          "endIndex": 9686,
+          "text": "**② 魚にはまぶたがなく、目を閉じない（眠らない）から**"
         },
         "groundingChunkIndices": [
-          21,
-          22
+          6,
+          10,
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 10250,
-          "endIndex": 10324,
-          "text": "**2番：ガラス職人が息を吹き込む「手吹き」で作った**"
+          "startIndex": 9705,
+          "endIndex": 9816,
+          "text": "魚には人間のようなまぶたがなく、眠っているときでも目を開けたままに見えます"
         },
         "groundingChunkIndices": [
-          0
+          6,
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 10352,
-          "endIndex": 10563,
-          "text": "直径50cmという世界最大のセンサーは、当時の機械では均一に作ることができず、熟練のガラス職人さんが均一な厚みになるよう息を吹き込んで成形しました"
+          "startIndex": 9819,
+          "endIndex": 10083,
+          "text": "そのため昔の人々は、「居眠りをして火を絶やしたり、目を離して火事を起こしたりしないように」と、昼夜を問わず目を光らせてくれる頼もしい火の番として、自在鉤に魚の姿を彫り込みました"
         },
         "groundingChunkIndices": [
-          0,
-          1
+          6,
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 10566,
-          "endIndex": 10659,
-          "text": "最先端のノーベル賞研究を支えたのは、日本の職人技だったんですね"
+          "startIndex": 10086,
+          "endIndex": 10164,
+          "text": "古くからの暮らしの安全を願う、温かな生活の知恵ですね"
         },
         "groundingChunkIndices": [
-          0,
-          4
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10662,
-          "endIndex": 10743,
-          "text": "カミオカラボに行くと、その大きさを実際に体感できますよ"
-        },
-        "groundingChunkIndices": [
-          3
+          7
         ]
       }
     ],
     "webSearchQueries": [
-      "新穂高ロープウェイ 2階建て なぜ 日本唯一",
-      "カミオカンデ 光電子増倍管 手吹き 浜松ホトニクス 50cm",
-      "高山陣屋 御蔵 現存 日本最大 米蔵",
-      "和ろうそく 炎 揺れる 芯 空洞 イグサ"
+      "自在鉤 魚 理由 囲炉裏",
+      "さるぼぼ 顔がない 理由 飛騨 厄除け",
+      "一位一刀彫 笏 正一位 由来 飛騨",
+      "お年玉 由来 餅 御魂 神社本庁"
     ]
   }
 }
