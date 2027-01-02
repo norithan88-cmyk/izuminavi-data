@@ -3,24 +3,24 @@
   "mode": "search-grounded",
   "model": "gemini-3.8-flash",
   "theme": "懐かしい暮らし・心が和む話",
-  "characters": 2062,
-  "estimated_minutes": 6.2,
+  "characters": 1960,
+  "estimated_minutes": 5.9,
   "saturday_story": "story-12",
   "listener_notes": [],
   "quiz": {
-    "question": "日本の夏の風物詩、蚊取り線香。明治時代に創業者の奥さんが渦巻きの形をひらめいたヒントは何でしょうか。1番、とぐろを巻いたヘビ。2番、丸まったダンゴムシ。3番、みおんの配線コード。",
-    "answer": "正解は1番、とぐろを巻いたヘビでした！棒状だと40分で燃え尽きちゃうもんで、ヘビを見て渦巻きにしたら約7時間もつようになったんだって！みおんのコードを巻いても蚊は退治できんよ！",
+    "question": "日本庭園の「ししおどし」は和泉町出身の石川丈山が広めたんだけど、もともとは何だったでしょうか。1番、鳥獣を追う農具。2番、修行用の水時計。3番、自動たこ焼きひっくり返し機。",
+    "answer": "正解は1番の農具でした！畑を荒らす鹿やイノシシを音でビビらせる実用品だったんだに！たこ焼き機なわけないじゃんね！",
     "source_ids": [
-      24,
-      26
+      4,
+      8
     ],
     "source_urls": [
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEXO-xTd2OHkToY8Plw3kb4Ts__pm2zBJep9G6Nzmdl-CTO4rwJiLNuFqrqRACTJLooFVRiPFEIsyxYy4m6IVa0ekrPsqmPUCyYaUvsXLACLn8KRabIxjzaMm_hMFO73ASBsRgMwkVPQ==",
-      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFn88LnZUB6X_c5lLJ-l3SapeRBlYP1mnxxwscu8Jj8ojrVuxj6JJ31fItOU2xcBfjvpo0EazkT-RDuqZIDA4c4kq3i4Kx-ygEAEZpXhvxEKyhQI9_jPFLS_BaMcjFGdGQZAGQ_n50hCQ=="
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFod0nzHeFS2ybO1k8QG4_GY_jsXeiEAVYLonlOQqY_Q6RZgFdTnsmSWkigQhDT-aTv_GTj68P_wxLXo_0Sj4g4MTtuGyAL_vByhlTTFsjj",
+      "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2A2tTLXOS8GSGKU4Ktb66MJM1VzHzOg-SNgOQLSU5uYqmeXQ00I7IY6CATyzkhnl1kqu-ttfC3n23jVfQDajLhXQ6t5eKCxPHLcUmOtuqKlPi3Ge7feUup9WLcwUGiVQTAI6Xskgb0T7c3d-zS-QykVyqRr45D96sHLgjzTFWo5Z9sVU74v6zgOJ-rIfqzAq4"
     ]
   },
   "izumi": {
-    "text": "さあ、やってきました「みおんの和泉ディープ」！今日はお正月にふさわしい、諦めない男たちの熱すぎるバトンリレーのお話だに！明治用水の生みの親といえば都築弥厚だけど、その遺志を受け継いで完成させたのが、今の碧南市出身の岡本兵松。背が高くて厳格な人だったらしいんだけど、この人の粘り強さが尋常じゃないの！千八百五十三年ごろ、弥厚の子孫から原野を買って開墾を始めた兵松は、そこで弥厚の用水計画を知って「オレが継ぐ！」と決意したんだわ。でもね、千八百五十八年と千八百六十八年に計画を申請したのに、なんと二回とも却下！うそでしょ、二回も！？今なら「二度もダメなら転職サイトに登録だわ」って諦めるところじゃんね？でも兵松は全く折れんかった！阿弥陀堂村の庄屋・伊予田与八郎と計画を合わせて手を組み、伊予田が出資者と交渉し、兵松は足で農民を説得する最強の役割分担を作ったんだわ。その熱意が実って千八百七十六年に愛知県から認可！千八百七十九年に工事が始まって、千八百八十年の四月十八日に水源地で通水式、千八百八十一年には『明治用水』と名付けられたの。弥厚の構想から実現まで半世紀近く！最大一万七百六十ヘクタールを潤し、安城が『日本デンマーク』と呼ばれる大発展の土台になったんだに。兵松は私財を投じて晩年は経済的に苦しく、千八百九十七年に七十六歳で亡くなったんだけど、この不屈のバトンリレー、和泉の誇りとして自慢したくなるよね！",
+    "text": "さあ、やってまいりました「みおんの和泉ディープ」！今日はお正月ののんびりムードを吹き飛ばす、とんでもなく熱い男たちのバトンリレーのお話だに！かつて水不足でカラカラだった安城の大地を救おうと、都築弥厚さんが立ち上がった話は有名じゃんね。でもね、弥厚さんが亡くなったあと、その壮大な夢を誰が引き継いだか知っとる？そこで登場するのが、碧南生まれの岡本兵松さん！背が高くて超がつくほど厳格な人だったらしいんだけど、千八百五十三年ごろに弥厚さんの子孫から原野を買い取って開墾を始めたときに、用水計画の存在を知っちゃったわけ。「これ、俺がやらなかんやつだ！」って魂に火がついちゃったんだよね。でもここからがもう、現代なら心が折れて転職サイトを開くレベルの苦難の連続！千八百五十八年と千八百六十八年、愛知県の前身とかお上に計画を出したんだけど、なんと二回も却下！「無理ですダメです」って門前払い。普通なら「もう知らんわ！」ってグレるじゃん？でも兵松さんは諦めんかった！阿弥陀堂村の庄屋、伊予田与八郎さんとタッグを組んで、兵松さんは農民を説得しまくり、与八郎さんは出資者と交渉！この最強バッテリーで千八百七十六年にやっと認可を勝ち取って、千八百七十九年に工事スタート！弥厚さんの構想から半世紀近くかけて、千八百八十年に通水、翌年に「明治用水」と名付けられたんだに。最大一万七百六十ヘクタールを潤す大用水を作った兵松さんたちのド根性、和泉の誇りだらけで胸が熱くなるよね！",
     "source_ids": [
       1
     ],
@@ -33,234 +33,187 @@
     }
   },
   "local": {
-    "text": "一月十日に「令和九年安城市消防出初式」が開催されるよ。そして前日の一月九日には「新春JAZZライブ」も開催されるんだって！お正月気分からキリッと引き締まる消防出初式に、新春を彩る音楽ライブと、年明けから安城の行事が目白押しだに。気になる人は安城市の公式情報をチェックしてみてりん！",
+    "text": "一月九日の土曜日に中部公民館で「新春JAZZライブ」が開催されるよ。新しい年の始まりをかっこいい生演奏で過ごすのも良さそうだら！気になる人はぜひチェックしてみてりんね！",
     "source_ids": [
-      32,
-      33
+      28
     ],
     "source_urls": [
-      "https://www.city.anjo.aichi.jp/event/08chubu-shinsyunjazzlive-.html",
-      "https://www.city.anjo.aichi.jp/event/270110dezomeshiki.html"
+      "https://www.city.anjo.aichi.jp/event/08chubu-shinsyunjazzlive-.html"
     ]
   },
   "segments": [
     {
-      "topic": "招き猫の右手と左手、招いているものが全然違う秘密",
-      "text": "お正月、お店や玄関でよく見かける縁起物の招き猫！可愛くて見てるだけで癒やされるよね。みおんも真似して片手をピッと上げてみたんだけど…って、AIだから関節がギシギシ言うだけで全然可愛くないわ！ところでみんな、招き猫がどっちの手を挙げとるか、じっくり気にしたことある？実は右手と左手で、招いとるものが全然違うんだって！基本はね、「右手を挙げとる猫はお金」で、「左手を挙げとる猫は人、つまりお客さんや良縁」を招くらしいの。だから一般の家庭は金運アップを願って右手、お店屋さんは千客万来を願って左手を置くことが多いんだわ。「えっ、じゃあ欲張って両方挙げとるやつにすればいいじゃん！」って思うでしょ？両手を挙げとる猫も実際におるんだけど、昔の商人からは「両手を挙げるのはお手上げ、万歳や降参に通じる」って敬遠されることもあったんだに。何事も欲張りすぎはダメってことだら？しかもね、あのふっくらした丸顔で小判を抱えた招き猫、実は愛知県の常滑焼が全国シェアの約八十パーセントを占めとるの！日本の招き猫の十匹中八匹は愛知生まれって、すごくない！？抱えとる小判の「千万両」なんて、今の価値で約六千億円相当なんだって。東京ドーム何個分のお札か想像もつかんわ！さらに手の高さにも秘密があって、耳より高く挙げとると「遠くの福」、耳より低いと「身近な福」を招くんだとか。今日もし招き猫を見かけたら、どっちの手をどの高さまで挙げとるか、まじまじと見比べてみてりん！家族に話したら「へぇ〜！」って絶対ウケるよ！",
+      "topic": "軒先に吊るす「干し柿」が砂糖の1.5倍も甘くなる秘密",
+      "text": "冬の懐かしい景色といえば、軒先にずらーっと吊るされた干し柿じゃんね！あれ見て「あんなに舌が痺れるほど激渋の渋柿が、なんで干すだけで羊羹みたいに甘くなるのん？」って不思議に思ったことない？みおん、ずっと「風に吹かれて渋みがどっかへ蒸発して飛んでっとるんだわ」って信じ込んどったんだけど、科学の事実を知って顎が外れそうになったに！なんとね、渋柿を干しても、渋みの正体であるカキタンニンは一粒も減っとらんし、消えてもいないんだって！えっ、うそでしょ！？渋みがそのまま残っとるのに甘いってどういうこと！？実はね、皮をむいて風に当てると、柿の表面に薄い膜ができて中が息苦しい酸欠状態になるんだわ。すると柿の細胞が「うわっ苦しい、窒息する！」って必死に呼吸して、内部でアセトアルデヒドっていう物質を作り出すの。このアセトアルデヒドが暴れん坊のタンニンとがっちり手を組むと、なんと唾液に溶けない性質に大変化しちゃうんだに！つまり、渋みが消えたんじゃなくて、舌の味覚センサーに溶け出さないようにカチッと鍵をかけとるだけ！だから渋さを感じなくなって、隠れとった甘みだけが爆発するわけ！しかも驚くのがその甘さ。生の状態でも渋柿って糖度がおよそ二十度あって、甘柿の十六度より元々甘いんだって。それが干されて水分が抜けたら、糖度はなんと五十度前後にまで跳ね上がるらしいよ！砂糖水の約一点五倍だに！あんなのどかな見た目して、中では決死の窒息バトルと大化学変化が起きとったなんて、誰かにドヤ顔で話したくなるじゃんね！",
       "source_ids": [
-        2,
-        8
+        21,
+        22,
+        24
       ],
       "source_urls": [
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG617iPCcv5b4Rkpc1l7KXIp5tMUjy2A7-aSwGmDRdeqkeo-hOV6cyTewwRPWOK0mRUeG4LyPBSE1skt7f673FDI70rKLtAmKryh-H8k1BCnuMO_sou-q3oDq1TPikQ6iCN5HUoHZagBPo=",
-        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEuqmp1G0HnHZCdVoNSC-eB-OYC_-PVbk6mp6j9DoX559-YGWRiLYNT841czYxWC3DQAQClFMqm1FQIzhSaEdPHv4lTaMbj5dv3pluSUtu5AOH9CxEW_Sw"
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_0PbLxRCk9zhjBlRnV_y8IRe82cfG79BbUXvExP23884g4ih7SXAqwaR9yoyvt03J2p7Myw9Uui1TY8ahSxpkUksaByv03GX4Qxzrodgv2ZYPdBQxXhvz_knu7jV2mNW83sXg",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUmfIbyc9sQ6DwK9V87F4BDGN6sHs5mP6UGKx05GyY1bQwrHDoAMFcYagsvDXwut1iSMOkbf1rf0n556IjHVcYfSV9glUw_DAG2E6btYkhnvN0O1aGzjHdNhMWDgoXd2_of1rUQj44TxVJoQ==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEApYZE32dgZZz8I28_YTemrUs2mnhfMRd2AUheuSkYjbqqWsvfckDpWdJOeATf1a-vweNSAFdIANrRimvPEh13f5uZg4okehjVQCGnocvr9YfD4KWWsXMkHTYFznlQIWhU9ypyCj5H"
       ]
     }
   ],
-  "research": "愛知県安城市和泉町の地域ラジオに向けて、お正月の団らんで家族やご近所さんに思わず話したくなる「懐かしい暮らしと道具」にまつわる4つの疑問と調査メモを作成しました。地元・西三河や愛知県にゆかりの深い話題を優先し、公的機関や博物館、メーカー等の公式資料をもとにまとめています。\n\n---\n\n### 調査メモ1：招き猫の右手と左手、招いているものが全然違う！？\n**〜全国シェア約8割を誇る「常滑焼」のふっくら招き猫〜**\n\n* **理由（なぜ右と左があるのか）：**\n  一般的に、**「右手を挙げている猫はお金（金運）」**を招き、**「左手を挙げている猫は人（お客・良縁）」**を招くとされています。そのため、一般家庭では金運を願って右手上げ、飲食店や商店では千客万来を願って左手上げが多く選ばれます。\n* **具体的な数字や比較：**\n  愛知県は日本を代表する招き猫の産地で、中でも常滑焼（常滑市）の招き猫は**全国シェアの約80％**を占めています。細身で上品な磁器の「瀬戸系」に対し、「常滑系」は丸顔・二頭身・大きな垂れ目で、小判をがっちり抱えているのが特徴です。抱えている小判に書かれた「千万両」は、現在の貨幣価値に換算するとなんと約6,000億円相当とも言われます。\n* **意外な点：**\n  「お金も人も両方招きたい」と両手を挙げた招き猫も存在しますが、昔は「両手を上げる＝お手上げ（万歳・降参）」に通じるとして、縁起を担ぐ商人からは敬遠されることもありました。また、手の高さにも意味があり、耳より高く手を挙げているものは「遠くの福や遠方からの客」、耳より低いものは「身近な福」を招くとされています。\n* **歴史の裏話：**\n  招き猫の発祥は江戸時代の東京（浅草や世田谷）とされますが、やきものとして全国に広めたのは愛知県です。明治30年代に瀬戸が日本初の工業生産を始め、常滑はそれから約50年遅れて昭和20年代から本格参入しました。しかし、常滑の親しみやすいぽっちゃり体型が高度経済成長期の日本中の商店や飲食店に愛され、後発だった常滑が生産量日本一へと駆け上がりました。\n* **根拠・出典：**\n  愛知県公式観光ガイド『Aichi Now』「招き猫の二大産地 常滑・瀬戸へ行こう！」／株式会社中外陶園「知れば開運！しあわせ招く、招き猫のカタチの秘密」／レファレンス協同データベース（愛知県図書館照会事例）。\n\n---\n\n### 調査メモ2：矢作川に100隻も浮かんでいた！？ 明治の知恵「ガラ紡（がらぼう）」\n**〜西三河の川と水車が育んだ、ぬくもりある布の原点〜**\n\n* **理由（ガラ紡とは何か・なぜ三河で栄えたのか）：**\n  明治初期に日本で独自に発明された紡績機です。綿を詰めた筒（坪）が回転しながら糸を引き出す際、機械が「ガラガラ」と音を立てることから「ガラ紡」と呼ばれました。伝統的な綿作地帯（三河木綿）であり、矢作川とその支流の豊かな水流（水車動力）に恵まれていた西三河（岡崎・豊田・安城周辺）で爆発的に普及しました。\n* **具体的な数字や比較：**\n  信州の元僧侶・臥雲辰致（がうんたっち）が1873年（明治6年）に考案し、1877年の第1回内国勧業博覧会で最高賞「鳳紋褒賞」を受賞しました。手回し式の糸車に比べて生産効率が大幅に向上し、山間部では谷川沿いに水車小屋が林立したほか、矢作川や矢作古川の平野部では役目を終えた廃船に水車を取り付けた「船紡績（ふなぼうせき）」が**最盛期には約100隻**も川に浮かんで操業していました。\n* **意外な点：**\n  近代的な西洋式紡績機はスピンドル（軸）を高速回転させて均一な細い糸を作りますが、ガラ紡は綿を入れた容器そのものをゆっくり回して糸を引き出します。このため、西洋の機械では弾かれてしまう繊維の短い和綿や余り綿（落綿）でも無駄なく紡ぐことができ、手紡ぎのように空気を含んだ柔らかく吸水性の高い「ふっくらした糸」ができるという独自の強みがありました。\n* **歴史の裏話：**\n  発明当時は日本にまだ特許法（専売特許条例）がなく、臥雲辰致の設計を真似た模造機が全国に広まってしまいました。臥雲自身は巨額の利益を得られず苦労しましたが、そのおかげで農家の副業や零細工場でも安価に導入でき、西三河の庶民の暮らしと繊維産業の近代化を力強く支える原動力となりました。（2022年に日本機械学会の「機械遺産」に認定）。\n* **根拠・出典：**\n  愛知大学文学部資料『日本が誇る産業遺産・三河ガラ紡』／文化庁 文化遺産オンライン「動力駆動のガラ紡機（トヨタ産業技術記念館）」／一般社団法人日本機械学会「機械遺産 第115号 ガラ紡機」。\n\n---\n\n### 調査メモ3：和ろうそくの炎は、なぜ風もないのに呼吸するように揺らぐのか？\n**〜お仏壇の金箔を守り、煤が出ない「三州岡崎和蝋燭」の構造〜**\n\n* **理由（なぜ炎が揺らめき、煙が少ないのか）：**\n  和ろうそくは、芯の中心が**「空洞（ストロー状）」**になっているためです。火を灯すと、芯の下の空洞から空気が自然に吸い上げられて炎に酸素が供給される「煙突効果」が起き、完全燃焼しやすくなります。この上昇気流と空気の流れによって、風がない静かな室内でも炎がまるで生き物が呼吸しているかのようにゆらゆらと大きく揺らめきます。\n* **具体的な数字や比較：**\n  一般的な「洋ろうそく」は石油由来のパラフィンとタコ糸で作られますが、伝統的な「和ろうそく」は100％植物性（ハゼの実から搾る木蝋とい草の髄・和紙）です。燃えたときに出る油煙やススが非常に少なく、植物性でサラッとしているため、金箔を傷めません。そのため、金箔仏壇に和ろうそくを使っていると、洋ろうそくに比べて金箔の輝きが**5年〜10年も長持ちする**と言われています。\n* **意外な点：**\n  和ろうそくは型に流し込んで固めるのではなく、職人が竹串に芯を刺し、溶かした木蝋を素手ですくいながら何十回も塗り重ねて乾かす「生掛け（きがけ）」という製法で作られます。完成後に中央の竹串をスポッと抜き取ることで、芯の中に自然な空洞が生まれます。断面を切ると、まるで樹木の年輪やバウムクーヘンのように美しい同心円の層が見られます。\n* **歴史の裏話：**\n  徳川家康公の生誕地である西三河・岡崎は、寺院や武家屋敷が集中したことから三河仏壇とともに和ろうそくの製造が盛んになりました。石油系ろうそくの普及により全国で和ろうそくの工房は20軒ほどに激減しましたが、岡崎市には現在も3軒の老舗が残り、伝統の技を守り続けて愛知県の郷土伝統的工芸品に指定されています。\n* **根拠・出典：**\n  愛知県公式Webサイト「三州岡崎和蝋燭」／岡崎匠の会「岡崎の伝統産業 和ろうそく」／松井本和蝋燭工房「和ろうそくの炎のしくみ」／磯部ろうそく店。\n\n---\n\n### 調査メモ4：蚊取り線香はなぜ渦巻き型？ まっすぐ伸ばすと驚きの長さ！\n**〜夏の風物詩を救った「内助の功」と7時間の秘密〜**\n\n* **理由（なぜ渦巻きの形になったのか）：**\n  誕生当初の蚊取り線香はお仏壇の線香と同じ**「まっすぐな棒状（スティック型）」**でした。しかし、人間が寝ている一晩中効果を持続させようとすると何本も取り替えなければならず、「長さを保ちつつ場所をとらずに置ける形」を追求した結果、渦巻き型に行き着きました。\n* **具体的な数字や比較：**\n  1890年（明治23年）に発売された棒状蚊取り線香は長さ約20cmで、燃焼時間はたったの**約40分**でした。細いため折れやすく煙の量も不足していました。これを渦巻き型に改良したところ、まっすぐ引き伸ばした長さは**約75cm**になり、大人が夜眠る平均睡眠時間とほぼ同じ**約7時間燃え続ける**ようになりました。\n* **意外な点：**\n  この画期的な渦巻き型を発案したのは、「金鳥」創業者（上山英一郎）の妻・**ゆきさん**でした。夜間に火を焚き続ける方法に夫が頭を抱えていたある日、庭や蔵で**「とぐろを巻いたヘビ」**を見かけ、「棒を長くするのではなく、ヘビのようにぐるぐる巻けば、倒れにくく場所もとらずに長時間燃やせるのでは」と提案したのが誕生のきっかけです（見事な内助の功として知られます）。\n* **歴史の裏話：**\n  発売当初はすべて職人が2本を手作業で巻いていたため、巻きやすい「右巻き（時計回り）」で作られていました。しかし昭和32年（1957年）に機械による型抜き製造へ移行した際、すでに市場に出ていた他社製品が右巻きばかりだったため、元祖である自社製品をひと目で見分けられるよう、金鳥はあえて**「左巻き（反時計回り）」**に変更しました。現在も金鳥の渦巻は左巻きです。\n* **根拠・出典：**\n  大日本除虫菊株式会社（KINCHO）公式「害虫コラム：1世紀以上経っても、渦巻きです。」／KINCHO公式「工場長に聞く かんたんなお話コース（なぜうずまきがたをしているの？）」／国立科学博物館 産業技術史資料データベース（未来技術遺産登録資料）。\n\n---\n\n### 【ラジオ番組用 3択クイズコーナー】\n\n**ピックアップ話題：蚊取り線香の渦巻き型**\n\n* **問題：**\n  「日本の夏の風物詩、ぐるぐる巻きの『蚊取り線香』。明治時代、金鳥の創業者の奥さんが『ある生き物』を見て渦巻きの形を思いついたと言われています。そのヒントになった生き物とは次のうちどれでしょう？」\n  * ① 殻を背負って進む「カタツムリ」\n  * ② とぐろを巻いて休む「ヘビ」\n  * ③ 丸まって身を守る「ダンゴムシ」\n\n* **正解：**\n  **② とぐろを巻いて休む「ヘビ」**\n\n* **解説トークの例：**\n  「正解はなんと『ヘビ』なんです！ 最初の蚊取り線香は棒状のお線香の形で、たった40分で燃え尽きてしまい、寝ている途中で蚊に刺されるのが悩みでした。もっと長く燃える線香が作れないかと悩む夫を見ていた奥さんが、とぐろを巻いたヘビを見て『ヘビのようにぐるぐる巻けば、場所を取らずに一晩中もつのでは！』と閃いたそうです。まっすぐ伸ばすと約75センチもあり、ちょうど人の睡眠時間と同じ約7時間燃え続けます。身近な生き物の姿から生まれた、昔の人の素晴らしい暮らしの知恵ですね。」",
+  "research": "日本時間2027年のお正月の時期に合わせ、愛知県安城市和泉町の地域ラジオでリスナーが家族団らんの際に「へえ、そうだったのか！」と話したくなる、懐かしい暮らしと心和む話の調査メモを作成しました。\n\n地元・和泉町ゆかりの話題をはじめ、愛知県の伝統工芸や郷土おやつ、冬の軒先で見かける暮らしの知恵から4件を選定しています。\n\n---\n\n### 1. 日本庭園の風流な「ししおどし」は、なぜ安城・和泉町と深いつながりがあるのか？\n\n* **疑問の核心**  \n  日本庭園で「カコーン」と静かに響く竹の仕掛け「ししおどし（添水）」。風雅の象徴のようなこの道具を、世界で初めて庭園の鑑賞用として取り入れた人物が、実は安城市和泉町出身の文人・武将「石川丈山（いしかわ じょうざん）」だったことをご存じでしょうか。\n* **理由と意外な点**  \n  「ししおどし（鹿威し）」は、文字どおり田畑を荒らす鹿や猪などの鳥獣を大きな音で威嚇して追い払うための「素朴な農具」でした。実用本位の農具だった竹筒の反転装置を、「静寂の中に響く心地よい一音によって、かえって庭の静けさを引き立たせる」という芸術的な仕掛けへと昇華させたのが丈山です。\n* **具体的な数字と歴史の裏話**  \n  石川丈山は天正11年（1583年）、三河国碧海郡泉郷（現在の安城市和泉町）の譜代武士の家に生まれました。徳川家康の近習として仕えましたが、33歳の「大坂夏の陣」で抜け駆け（軍令違反の一番乗り）をした責任を問われて武士を引退。その後、学問や詩作を極め、59歳のときに京都・一乗寺に終の棲家「詩仙堂（凹凸窠）」を建てました。現在、詩仙堂の庭園に響くししおどしの景観は世界中から愛されていますが、その精神を今に伝える庭園「丈山苑」が生誕の地である和泉町に再現されています。90歳という当時としては驚異的な長寿を全うし、煎茶の開祖としても名を残しています。\n* **根拠・出典**  \n  * 安城市公式ウェブサイト「石川丈山邸跡」\n  * 丈山苑公式ウェブサイト「丈山苑について」「石川丈山について」\n  * 詩仙堂丈山寺公式案内「詩仙堂丈山寺について」\n\n---\n\n### 2. 常滑焼の「朱泥急須」でお茶を淹れると、なぜ角が取れてまろやかになるのか？\n\n* **疑問の核心**  \n  昔の茶の間でよく見かけた、赤茶色の「常滑焼（とこなめやき）の急須」。ガラスや金属のティーポットで淹れるよりも、なぜか渋みが和らぎ、お茶が美味しくなると言われますが、これには明確な化学的理由があります。\n* **理由と具体的な数字・比較**  \n  常滑焼の朱色の原料は、鉄分を豊富に含んだ知多半島の「田土（でんど）」です。これを酸素を多く含ませて焼き上げる（酸化焼成）ことで、土の中の鉄分が「酸化鉄（赤サビと同質のもの）」になり朱色に発色します。  \n  お茶を注ぐと、この酸化鉄が茶葉の苦味・渋味成分である「タンニン（カテキン）」と化学反応を起こして適度に結合・吸着します。地方独立行政法人等の実験比較でも、金属やガラスの急須では緑茶の渋味成分がほぼ減少しないのに対し、常滑焼などの朱泥急須では渋味が適度に吸着・低減し、旨味が際立つことが科学的に証明されています。\n* **意外な点・歴史の裏話**  \n  常滑焼の急須には釉薬（ガラス質のうわぐすり）が塗られておらず（焼締）、内部は無数のミクロの気孔がある「多孔質」です。また職人が本体と蓋に研磨剤を挟んで手作業で擦り合わせる「蓋すり（すりあわせ）」という伝統技術により、密閉性が極限まで高められています。そのため蒸気が逃げず、最後の一滴（最も旨味が凝縮されたゴールデンドロップ）までキレよく注ぎ切ることができます。\n* **根拠・出典**  \n  * 愛知県陶磁器工業協同組合 / とこなめ焼協同組合 資料\n  * 一般財団法人材料科学技術振興財団（MST）「急須の材質による緑茶成分の変化」（2010年）\n  * 常滑市観光協会公式「常滑焼ポータルサイト：急須の魅力」\n\n---\n\n### 3. 愛知の素朴なおやつ「鬼まんじゅう」は、なぜ恐ろしい“鬼”の名がついたのか？\n\n* **疑問の核心**  \n  愛知県民にとって冬やお正月の団らんに親しみ深い、ゴロゴロとサツマイモが入った蒸し菓子「鬼まんじゅう」。あんなに甘くて優しい素朴な味わいなのに、なぜ「鬼」という少し怖い名前で呼ばれているのでしょうか。\n* **理由と意外な点**  \n  名前の由来は、生地のあちこちから角切りのサツマイモの角がゴツゴツと飛び出している見た目が、「鬼のツノ」や「鬼の金棒」を連想させるためです。また、厄災を鬼に見立て、「鬼を食べて災厄を吹き飛ばす（厄除け）」という意味が込められたという伝承もあります。\n* **具体的な数字と歴史の裏話**  \n  農林水産省の調査によると、鬼まんじゅうが定着した大きな契機は戦中・戦後の食糧難の時代でした。当時、米の代用として推奨されたのは、味よりも収穫量が優先された「護国芋（ごこくいも）」というサツマイモの品種でした。現在の紅はるか等の糖度の高い芋と違って水っぽく旨味が少なかったため、「どうにか美味しく、腹持ち良く食べられないか」と小麦粉やわずかな砂糖と混ぜて蒸し上げたのが普及の原点です。高度経済成長期には農家の手軽で安価なおやつとして西三河を含む愛知全域に深く根付きました。\n* **根拠・出典**  \n  * 農林水産省「うちの郷土料理：鬼まんじゅう 愛知県」\n  * 名古屋市・愛知県郷土食関連資料\n\n---\n\n### 4. 軒先に吊るす「干し柿」は、なぜ激渋の渋柿から作ると“砂糖の1.5倍”も甘くなるのか？\n\n* **疑問の核心**  \n  冬の日本の原風景である、軒下に吊るされた「干し柿」。そのままかじると舌が痺れるほど渋い「渋柿」を使うのに、干し上がると驚くほど甘くなるのはなぜでしょうか。「渋みがどこかへ蒸発して消えた」と思われがちですが、実は違います。\n* **理由と意外な点（科学の仕組み）**  \n  渋柿を干しても、渋みの正体である「タンニン（カキタンニン）」は減ったり消えたりしていません。  \n  渋柿の皮をむいて風に当てると、表面に薄い皮膜ができ、果実の内部が酸欠（嫌気的条件）になります。すると柿自身の細胞が窒息を防ごうと呼吸し、内部で微量のエタノールから「アセトアルデヒド」という物質を作り出します。このアセトアルデヒドが水溶性のタンニンと手をつなぐ（結合・不溶化する）ことで、唾液に溶けない構造に変化します。舌の味覚センサーに触れても溶けないため渋みを感じなくなり、隠れていた本来の甘みだけを感じるようになります。\n* **具体的な数字と歴史の比較**  \n  実は、生の状態でも渋柿は甘柿より糖度が高いものが多く、一般的な甘柿の糖度がおよそ16度前後であるのに対し、渋柿はもともと20度前後あります（強烈な渋みで甘みがかき消されているだけです）。干して水分が抜けることで糖分が濃縮され、完成した干し柿の糖度はなんと「50度前後」に達し、生の甘柿の約3〜4倍、砂糖水（約35度換算）の約1.5倍もの強烈な天然の甘さになります。\n* **根拠・出典**  \n  * 東京農業大学「大人の味、親の味 渋柿は甘い」\n  * 市田柿ブランド推進協議会「干し柿と脱渋の仕組み」\n  * 三菱商事ライフサイエンス「味な話：干し柿はなぜ渋柿から作られるか？」\n\n---\n\n### 番組内で使える3択リスナーリスナークイズ（第1件より）\n\n**【問題】**  \n日本庭園で「カコーン」と風情ある音を響かせる「ししおどし」。実は安城市和泉町出身の江戸時代の文人・石川丈山が初めて庭園に取り入れたものですが、もともとは一体何のために使われていた道具だったでしょうか？\n\n* **第1問（A）**：畑を荒らす鹿やイノシシを音で追い払うための「農具」\n* **第2問（B）**：お寺のお坊さんが修行の時間を計るための「水時計」\n* **第3問（C）**：武家屋敷に忍び込んだ泥棒を知らせる「防犯ベル」\n\n---\n\n**【正解】**  \n**第1問（A）：畑を荒らす鹿やイノシシを音で追い払うための「農具」**\n\n**【プチ解説トーク例】**  \n「正解はAの『農具』でした！漢字で書くと『鹿威し（ししおどし）』。文字通り、田畑にやってくる鹿やイノシシを大きな音で威嚇して追い払うための素朴な田舎の道具だったんですね。それを『この音が響くことで、かえって庭の静けさが際立つ』と風流な日本庭園の仕掛けに大抜擢したのが、ここ和泉町生まれの石川丈山さんでした。身近な道具の見方を変えて楽しむ、昔の人の豊かな感性を感じますね。」",
   "grounding": {
     "searchEntryPoint": {
-      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E8%9A%8A%E5%8F%96%E3%82%8A%E7%B7%9A%E9%A6%99+%E6%B8%A6%E5%B7%BB%E3%81%8D+%E8%AA%95%E7%94%9F+%E7%90%86%E7%94%B1+%E9%87%91%E9%B3%A5+%E6%99%82%E9%96%93&client=app-vertex-grounding&safesearch=active\">蚊取り線香 渦巻き 誕生 理由 金鳥 時間</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E3%82%AC%E3%83%A9%E7%B4%A1+%E8%87%A5%E9%9B%B2%E8%BE%B0%E8%87%B4+%E6%84%9B%E7%9F%A5+%E4%B8%89%E6%B2%B3+%E6%B0%B4%E8%BB%8A+%E7%89%B9%E5%BE%B4+%E7%B3%B8&client=app-vertex-grounding&safesearch=active\">ガラ紡 臥雲辰致 愛知 三河 水車 特徴 糸</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%B8%B8%E6%BB%91+%E6%8B%9B%E3%81%8D%E7%8C%AB+%E7%94%9F%E7%94%A3%E9%87%8F+%E6%97%A5%E6%9C%AC%E4%B8%80+%E5%8F%B3%E6%89%8B+%E5%B7%A6%E6%89%8B+%E9%81%95%E3%81%84+%E7%94%B1%E6%9D%A5&client=app-vertex-grounding&safesearch=active\">常滑 招き猫 生産量 日本一 右手 左手 違い 由来</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E4%B8%89%E6%B2%B3+%E5%92%8C%E3%82%8D%E3%81%86%E3%81%9D%E3%81%8F+%E3%83%8F%E3%82%BC%E3%81%AE%E5%AE%9F+%E5%B2%A1%E5%B4%8E+%E7%89%B9%E5%BE%B4+%E7%85%99+%E8%8A%AF&client=app-vertex-grounding&safesearch=active\">三河 和ろうそく ハゼの実 岡崎 特徴 煙 芯</a>\n  </div>\n</div>"
+      "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%B8%B8%E6%BB%91%E7%84%BC+%E6%9C%B1%E6%B3%A5+%E6%80%A5%E9%A0%88+%E3%81%8A%E8%8C%B6+%E7%BE%8E%E5%91%B3%E3%81%97%E3%81%84+%E7%90%86%E7%94%B1+%E9%85%B8%E5%8C%96%E9%89%84&client=app-vertex-grounding&safesearch=active\">常滑焼 朱泥 急須 お茶 美味しい 理由 酸化鉄</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E7%9F%B3%E5%B7%9D%E4%B8%88%E5%B1%B1+%E5%AE%89%E5%9F%8E%E5%B8%82+%E5%92%8C%E6%B3%89%E7%94%BA+%E3%81%97%E3%81%97%E3%81%8A%E3%81%A9%E3%81%97+%E8%A9%A9%E4%BB%99%E5%A0%82&client=app-vertex-grounding&safesearch=active\">石川丈山 安城市 和泉町 ししおどし 詩仙堂</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E9%AC%BC%E3%81%BE%E3%82%93%E3%81%98%E3%82%85%E3%81%86+%E7%94%B1%E6%9D%A5+%E6%84%9B%E7%9F%A5%E7%9C%8C+%E8%BE%B2%E6%9E%97%E6%B0%B4%E7%94%A3%E7%9C%81&client=app-vertex-grounding&safesearch=active\">鬼まんじゅう 由来 愛知県 農林水産省</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%E5%B9%B2%E3%81%97%E6%9F%BF+%E6%B8%8B%E6%9F%BF+%E3%81%AA%E3%81%9C%E7%94%98%E3%81%8F%E3%81%AA%E3%82%8B+%E3%82%BF%E3%83%B3%E3%83%8B%E3%83%B3+%E7%B3%96%E5%BA%A6&client=app-vertex-grounding&safesearch=active\">干し柿 渋柿 なぜ甘くなる タンニン 糖度</a>\n  </div>\n</div>"
     },
     "groundingChunks": [
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG617iPCcv5b4Rkpc1l7KXIp5tMUjy2A7-aSwGmDRdeqkeo-hOV6cyTewwRPWOK0mRUeG4LyPBSE1skt7f673FDI70rKLtAmKryh-H8k1BCnuMO_sou-q3oDq1TPikQ6iCN5HUoHZagBPo=",
-          "title": "pref.aichi.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUD5i31oCpWqB0Ag-vakbAYz5h08py7M7ud_cfFOshtq4b14q71MzgcvAEn0Q3ZGnMMHCD_rkWHWJ-JX4Sq9tsUtCQFg6KPX8loHFNFQvVUrZg0n52DlgER4o_0Q8vhRxXNeYicm0-K5Mtm0P6",
+          "title": "smartmagazine.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_2P9atQ0fqS-fGAwWweHXQoJjMwLhUSs8QWdhehrN76VHy3xRtHtp5wNgM0MI67OWmMR8oySnfvgJ5TN5k9UCwJZ7Q0qquDoJuBUI8RLYvI1ZTSj9tDKhSbBwYW6zjV4qsfG90W0=",
-          "title": "japanesecrafts.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4GlkGZ73srtYV3rTwQNm1-J1CtYvsP0FPN2g2vdUvj7alUrBahRI97JazBds48kEo3nGqdN2HaAOAJgd1x-TgqiqJBLJFrkbHhGca09Y-tQ_CCRlhQGM=",
+          "title": "kyoto-shisendo.net"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFC4nQXn6N1jsDS76X0aHc4xYQJTIJ5yGOcxzsKFjOyUirtz0nWSNI6szqDkZllp2QGGwkFxAI4fvl5vcEuJKtwcViWG8hsNZtCXGw5gIrpHMLAcrIqQs4pxKscT6N5BVMGbEMKDqeAJh8XxG0os_rAbktGG3HaigOsngjbkQQg0fI=",
-          "title": "ndl.go.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFod0nzHeFS2ybO1k8QG4_GY_jsXeiEAVYLonlOQqY_Q6RZgFdTnsmSWkigQhDT-aTv_GTj68P_wxLXo_0Sj4g4MTtuGyAL_vByhlTTFsjj",
+          "title": "jozanen.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHq_NPr_wj3cQgGrt5txePyy6Gr55wwbEhs5JcvcOv1pAKD0ezkSizo0GE0gXKTEonbv2PZJqI4fw1eXuMbFstRzFEPEp6_uUgAqPr90wjfgI7PG_D2uBtK9SVj7sHbv7QztluWGpymbSQnQ1Sl15aUU7QkIlYRy1ZmiPKOxXlZoie3TbJMwgbViolT8naLiOgkohx-RcZxo7QRWdRXxS53_-JoxEd84H_dWiYmRkYtTGqOvjyYXsnSxthsANHOSRopwC6oQxXG4J_F-N6vt3kzOyoqlI42TTnonB0O4HeQDZKygBY8o0WWjp5qqgphD5Q_C94t6Q8K1A0FHwjTOSztYpdReRcs4R_GPV-tbQkZUHPAnjyhvyAVM6oTvxHH-WYLArpEPQbmlz7tXkzWOEOEGrs5crtTTFBn7OaYuKexPKr6qSz9n9QG5GK9C9ef-DsFZ5u1jfIB3RdRMMCraHTYlvDBuly-k7VpG8zW5ZpIoHkE2BM6SklL6Bc3_6FrFSVVlEN3xy0z7_bsIRLrna8xGwuGFGtwUe4HX2_R0Yabj94oX-Bk",
-          "title": "omatsurijapan.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2Umt46ipPmm_7t335DtR6KaHPNzq34lqouY0rawT4s3O3-48HdqWkFhaaozS2yIoDtfgJKg1MoyFvUUoenfVdmiTr0qYF7h7zyF9Pz5dR98OCk0fTYqo=",
+          "title": "kyotolove.kyoto"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE65nhXfxYKVkyWvy0rbmUHCO9yB-8c4j4oFZdRFzeVVskUOZTctTVPaDLo4FUjlOq7nbjs-3MrUBIhh5X5M0V6y4qeXYVmGsKOODxcbfV4uPkXcvwPCsuJNSS877xWknf1YWEO",
-          "title": "yuraku-group.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY0pzg1EpSsFbYPrZkidEe097QAp2yrwDNgYLdbHNOvjXKRr_bxG38ooS_Dif-xirJj6-rbW1CYAZFjJ77SprV5yF4nL9p5rpJ2hWobbQ9hSudwjwhQtnY0xpy-MtckACAEyJfLKM=",
+          "title": "note.com"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERouX5IiGFHCVT7xh2cKcaa3lGzGsrtZa_DrwSK_lD-Q4OmvA3yDyW_Z6rAxlDCx5POtPQ_-04yln6rXWjFTKrBU8j3d-iNHbYa9HmArpFRXaRX1U6mN5JQAcmjLhm",
-          "title": "asahi.com"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFC-0OENhf0bFWh5ggJikjYKvSFz-5xDdlQ2FU2XbK2Sg0ImBs7Y39ASv3IQZAIR_B74RWxgiqS8Sf1U2YXz98ViNSZJuVeH4XhHLnaAxbSlGYE3RC3rdEr7APf_41XRKl61RZARpZt7DIrqXVuooM=",
+          "title": "oniwa.garden"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEuqmp1G0HnHZCdVoNSC-eB-OYC_-PVbk6mp6j9DoX559-YGWRiLYNT841czYxWC3DQAQClFMqm1FQIzhSaEdPHv4lTaMbj5dv3pluSUtu5AOH9CxEW_Sw",
-          "title": "chugaitoen.co.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2A2tTLXOS8GSGKU4Ktb66MJM1VzHzOg-SNgOQLSU5uYqmeXQ00I7IY6CATyzkhnl1kqu-ttfC3n23jVfQDajLhXQ6t5eKCxPHLcUmOtuqKlPi3Ge7feUup9WLcwUGiVQTAI6Xskgb0T7c3d-zS-QykVyqRr45D96sHLgjzTFWo5Z9sVU74v6zgOJ-rIfqzAq4",
+          "title": "city.anjo.aichi.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExOd7Lzo5TR_cwy8a2ix5kTjmX2LbxTC9D6F6qyFmaLwNh5i3fLZzXQhni9Ls6vLPRJ7b6jf-QbKgM8dkNBwW0Re11ReQMUbt5sFF8AxRhTdAZ2cEHnoG54lnKGVnkkS6lHuwxsQ2kF1WIRtaP-s14VwgZf95iXmunrKubHFo7Frxu50YoAQuuPj14PirZ6gvcVqadJNn5u4SAGoC-95t0q2wFMabQRFq7Y1Qgn4N-S6Ewc3s=",
-          "title": "tcp-ip.or.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGS0dxn3oPC_XrguO0dQ8G5SDekrwdn5Sq-eqjbliuKwhNR1CM7YrhbaZcz21cVo8TVmTgaGJ2airjxuig4kiD8qssi4r-UhrHrABx7aD5_K8gynNLVoYV_CwqLfuK7UOENVA==",
+          "title": "ukou.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFw9RIklMtlsM5yM5Axos-spGXBm7N87pB1FoAwgMfubyDQHb7_UN5205sM_zBIunKByNrDLvvoL3Fqjc-efHm3fqDz2t1I5m0u1WkWkOWusdDJjwXOTvzC6y7Cm3BSRQ_7WJ7p9Bsev0gpItO6dU4=",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvksuSoix9w4NZvzLlpkeP1B1A5SpvqMER78eXfrecou_FSD4f1hLw2o5CakNtexQLeGXp8Xfj24aS-1VxY1x9biF77mViqa_v43H8sei8kI5yfgaNVFtTSpOzXF6JHg==",
+          "title": "mac.or.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDaz8Qu7g_V85aZjUSaBmtecmrERmv7Pjs0iOBzQlEllsSyNR-azBcwnXAh_lExL6tU9mk1j2jkkZyI4adyZUYPe4eUnLUSeH3H_IKBPkD0u0I7qEaXEtwddYK",
+          "title": "nihoncha-magazine.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHazBS9hVyzDqeQiAniC7DDRLB3kyReonwi69Lzf5ZO7tFVAAOG-BOQtsd9HfzQhh6VoTKChDGld44QEVX29Hu5blgR6McDuY0roq3hcP5jFgC9SGxXy-7Lxw==",
+          "title": "shinryokuen.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSZ-9dvegqI3TEbO62DJaOndCwoe3Py5EwroSHEjjmXTvZwzqT2cdtmVCQfXzb1kMG8YF9Nx9FSfSCjhyL5KJQbsccBcBQ8gwda4dESCV9uUfQhdfAkpBu--xiCcwQtlfxlrwggKFpnUYfbUWdDzQ=",
+          "title": "seikatsuclub.coop"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGROg8TBR0ePPaBdZM-aB0IaKzzvQ6PUCf6QMsaMhsAbIRLq1wLYfZvzehv2xPCbclNy_3OJk5Xmdi5pNS0EfgE-Egdvz_hNoUTXe8FvbVuItn0v0TMfCJTFqpysWDwEWqGhmQUAYavmybMhv1QZqrExBC5QJBuxPqgcU6E73VyIJmVAbbtYn77aOx4M5naFCY_VyAom2uatwQI5iey5-v1TwoyKbhEAqmVoWvOsc5cRCKeDEJWleEC0f2FViWxnSKDFl1jycL9P0CpReMIoL3QfmxJ_5S-Fitdf_w9qeDpPIA1YKY=",
+          "title": "sayamaen-japanesetea.com"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQivpWQQk40qZdx4jwgZRUJhoi9hvuIsMxWFZqZD5TwyrpkU3nAMDnSalQqw_UEuXsj74giqUAdzCdSJQsuQ4gNrQRIu3gFUVKyB-BJYExFTjf_sm9vKJYZ6Epp5ZiJq8eqpVi02ZFhZBDGw==",
+          "title": "tokoname-kankou.net"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlj-r86k_McUkibibqj30dIPNyVP6DS0tcd2a6eRhlaIP7_h7azIPhgd_8Zpe0Y6m3phBLgh-wkcL-EB6N2hBkIXUlRR8F1QRMFpuBuww31dm5bW53ttNIqn2AI7iQFXmzJ-7By71dOgw07HJtEKUVP6bPtgTEfsU2UbVlX_ExW98YX_hUtOKo4pn9JOQmMw==",
+          "title": "maff.go.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1XP3GhakVIv7zoA9SRRj8_9A_7uBlIgdOB6D5JA0ykCR7w96eqWQip3bMf1J-Y8B01W5fLaT4tIRi-L1l-fd5cZBQvg4NQho9VubVMFRFjWJaLv2UGMuaS-bGdenMlzdL12DU2B3geWpKo65Fz1nTQ7Mu6u1C8A338AUHxke-GVaRyOqal_HbZDY=",
           "title": "wikipedia.org"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSDCQQBSobMwfVWLQzqcjNstYEA3aIGEnbSyQn51JYXKHu82D2bBnFed-CVp80YwUKMffL-uBHFdN2L9eUpy4OIEzzIn0OVEuqIhYTQvGg9Py9wm135gVl1wWHV553t_ShRnvFhMLBIA==",
-          "title": "bunka.go.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE38VFizgLEM4m_4JJ_IXYbVlFaRmUT41YYMiz3UBo3tfr64DU_CHbAe1FE4gAQ80Gla0LonWqQS_k7iRZHskybqMv1ID7aGpAIzRH_mOrFkZwc29pQ4GtGdls2S64=",
+          "title": "nskitchen.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYa79YXo-cfHabY8Hu8OVqkAzS-Q57OSfp2-pQihg9GmKB4sU9N8-U1jB09fv64H282euGjNzz-07IMN2QgRXjpUnZR1Q5-KVPovKHw50_Vldw-DOnXWR_OoboeZ66paOhWluzv0PFhYVZxKEjWUwIiIcCgVLWSifr2juhzGps6dg=",
-          "title": "aichi-u.ac.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvjuc70fduXnbDrFywDar1rSHKDQFnNUO88ywtdO6_537gJTJi1cJvMDFennb18358B6apCTgmytwNkXxgkdX40GBDg6J0iFCzkaeRJPpB822rxApcFUPoIQZ0YteMGhEb8rU=",
+          "title": "nagoya-meshi.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1QYY3uGJcvwxV4zoCNNeljzcWrIhV4Zt5wlAOFFLu93mvVRL16uHa_pGqLvsN8oiE-5Ze7qdAsTxDvld03lPzChEAh3Gk934Fbv6EpLi4Ks8ZhkvAFh68ihyXVfhCs1UYGvDKeO4=",
-          "title": "sakura.ne.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZr0Gjdbb5Rqe0yXWBl3gaaPVHU1HKfUnzZw23EAfYTJ58rtRlKD0hITKtwkvbi5R5SFA4Y4YKmTUnHh3iuAO3BG0mzlR2OTrrlcQWORTlm53HomE=",
+          "title": "ajibana.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbS1NKgu-PpKNn-gvNmQpl9Xfe_Ws-8lz3YbdJzHooTUhtkZqrKS6MEDchs01oOWHd1PDerafeMcUbw1CdjlcW09lDJzWn5eiz3Gt1clRlsVkf2kZEUzgQInVNF3wDZpmmFMOGeZsd",
-          "title": "note.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHf64qDuhVALgu-FPEpz43eqGFTiHWWRC3eRy9Q8oemkbFCrhbyE1XrDtQgy-xMhJkc742hO80cIa9FNS8bf9WYuWdDonz3M8EqAUvV2GgklrzP8AlyYtcFgFnShnhuDaUKigiwgfygYgZKQgrvO6gwKv_urD_b3TpfZ0OVQA==",
-          "title": "majigire.net"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDM3u3TbFm4GlX8C_dmjp970j9wgv38ycUpBaMEptA6gkqBBvDoiEE5hDaNUa_C73Dx3YAlkT6eZy_IXlt7WQDYPpQDtDlbCiS4uFub-uyfdBYhgmi9NvSpvYq5Mvl",
-          "title": "matsuirousoku.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeg5matCgd_Npg9AM1iMK-y-M4_lbVf1kRFYlGxqf17euWyXAOdMrV32gccuRbsJxz08SUMpiEH2c3aM-Wde772ikknS91-eaaRcD_Dvds2ydk2S4CVFtzuzvxJE0toCDKv6gGvw==",
-          "title": "note.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2fSRJExY3eyGnOcntljBR31a-oyyg2ROIzgX7NDw2i5AVIDvEBWyIgkitHuxqVIQ_mDtWbBquk84f27YK0yK8aYKMhqD3lBLx0iXYfKHrmhPp3BD22bw3AzG_IW7GBHZdGQlr394VgZA=",
-          "title": "okazakitakuminokai.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSH-Lw1Tqpts1AJsqvJRag1RLE_3gb-cI4iAVy35gqp48s9marYiYBpqrl6YQUnHEhxVVvARO-iHCvoRLzzwheGdbCMeTlwcQGzYKpf0xWEt1ig-seKjsCbkwGMrGQ6oFtOOLH9g==",
-          "title": "bunshun.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGw5PLmmuGc2XdrnTCnQUHE5t7iADsj_w8cUsitvgm5OWRA2qyCK5LkLPbZE_uf_wp-4o_JIiorMWpR03jtP7wJMojDxk-y-g5KvKbeKqW_0q9Sq4if",
-          "title": "kodaikokuya.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbCWRfKrQ9vlv--Ept9DiexIOIZ0_jSMn7p1INAzaxbbwnaaMhGS3RyvnR_l5jRn6DyTyLuYEHiqUGM81I0wQCqQYvnAFEjbUor72YN-YBe-S2i3Q8XQdTAvHAYny1z-zuzIIEiF3eDbOpsxwC",
-          "title": "pref.aichi.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFV216a-EHSc07DGDUf9Rym1tfrKoCAAxRJmdz7dN5iSbZx9hRVwyIAlgWdFuKKIUxzQhQTjXLRxSx65mFwIdHvGtq4jkKR7xBxnctFnYDGBBNrSa9NlT8LzTEFq5ZMGsCKyZzMAQ==",
-          "title": "yesterday-japan.com"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsopm0wnUqM4GdnvepBVsnAFv1NCnFmMCbK71ptRHC3k6rlpppDX0LSx20rFYOQhaCy8FUGmLxWPomug0K6wgBrwi8Vb9fzX0zXWRB7SVLmzhLdGzeLg==",
-          "title": "isobe-r.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEXO-xTd2OHkToY8Plw3kb4Ts__pm2zBJep9G6Nzmdl-CTO4rwJiLNuFqrqRACTJLooFVRiPFEIsyxYy4m6IVa0ekrPsqmPUCyYaUvsXLACLn8KRabIxjzaMm_hMFO73ASBsRgMwkVPQ==",
-          "title": "kincho.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDZNllkIh9JOAdbdY5SI2W7Tx_TCmqS8oEGZZNEv_0T2lsOAR-7FZF7p-jXHWlHnGFPfmCKb_ifRJsa6HWhIT-R4NUTXIiGgSc37MHIELn_khzshoRyj3L39vGAgxhpOdt8Spm7EMhIfaK_XQARSUwUA==",
-          "title": "newsweekjapan.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFn88LnZUB6X_c5lLJ-l3SapeRBlYP1mnxxwscu8Jj8ojrVuxj6JJ31fItOU2xcBfjvpo0EazkT-RDuqZIDA4c4kq3i4Kx-ygEAEZpXhvxEKyhQI9_jPFLS_BaMcjFGdGQZAGQ_n50hCQ==",
-          "title": "kincho.co.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkWkhYaytjcHtwW5yRnRamo5U9nIHr9hWEv1ocIb3hMn4gMdSNp2c_Em5wf6ait8gu14rdwJZeeukAdpPuVLnH5JGDj7quZJ_oqooUbdJd6bMdEgzweklk0BsXtcuLx1Xr_fGE0WMzzeg__MymGk9XMAI=",
-          "title": "tenki.jp"
-        }
-      },
-      {
-        "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4_xGmhle-p-7xLHAuVp8f2gg-a-t6eRKGi-imf6GCg7FgZXzCrH3w-kGp9sBlcZhoKKQ-R9B6WbpP-6Q3pOqW_AOFTiO8uSOxReQilGRDKqHJ_JNCoAti3OmE7LpRwDW4tHCy",
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_0PbLxRCk9zhjBlRnV_y8IRe82cfG79BbUXvExP23884g4ih7SXAqwaR9yoyvt03J2p7Myw9Uui1TY8ahSxpkUksaByv03GX4Qxzrodgv2ZYPdBQxXhvz_knu7jV2mNW83sXg",
           "title": "weathernews.jp"
         }
       },
       {
         "web": {
-          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV2VO6dlatTFHbSjhKgkp-sOw4009gqLagN97ER2jOhvsPw-PK0rlnuhQtVr8RyjfHzk4P0DG71hOO3klObFXJt5pzJ_cETjPEijxpqaRuJMzJgG4s9PUmlxroo-mDpcZVrg==",
-          "title": "president.jp"
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUmfIbyc9sQ6DwK9V87F4BDGN6sHs5mP6UGKx05GyY1bQwrHDoAMFcYagsvDXwut1iSMOkbf1rf0n556IjHVcYfSV9glUw_DAG2E6btYkhnvN0O1aGzjHdNhMWDgoXd2_of1rUQj44TxVJoQ==",
+          "title": "nodai.ac.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlLhPLMuV6Rj_OLLDu1dy734ogNj2z2bZrDT7ZXFMj6KAWADlJYPDn8156PMDO1bOK7eCBOI4k7J0ZBWYwFYX5WyCiQRgj85zg7pz_ODAyA29UVgfsYLH5N93YSY7RKyW4W5LfRpV7fbY-ebqXcxoGAj4bAuKl2ELDJ4Q=",
+          "title": "yahoo.co.jp"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEApYZE32dgZZz8I28_YTemrUs2mnhfMRd2AUheuSkYjbqqWsvfckDpWdJOeATf1a-vweNSAFdIANrRimvPEh13f5uZg4okehjVQCGnocvr9YfD4KWWsXMkHTYFznlQIWhU9ypyCj5H",
+          "title": "ichidagaki.org"
+        }
+      },
+      {
+        "web": {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZEUjA1RWHrdWApRT8pFlPXJhd6EVnpdcWz5EXJkguP4QZiqtfT1brVw4_x19tEtcF7YzpV9jkxEAPzo0yn3frKkRawuntPDMaRmL1PWAY6t4TdCnyVcyuis93ABkw0JFW-0XXCJbvxSNSVrXq9t8cP0dJ9gsrhE7-gw==",
+          "title": "science-kido.com"
         }
       }
     ],
     "groundingSupports": [
       {
         "segment": {
-          "startIndex": 642,
-          "endIndex": 821,
-          "text": "一般的に、**「右手を挙げている猫はお金（金運）」**を招き、**「左手を挙げている猫は人（お客・良縁）」**を招くとされています"
-        },
-        "groundingChunkIndices": [
-          0,
-          1,
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 824,
-          "endIndex": 974,
-          "text": "そのため、一般家庭では金運を願って右手上げ、飲食店や商店では千客万来を願って左手上げが多く選ばれます"
-        },
-        "groundingChunkIndices": [
-          1,
-          2
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 1017,
-          "endIndex": 1173,
-          "text": "愛知県は日本を代表する招き猫の産地で、中でも常滑焼（常滑市）の招き猫は**全国シェアの約80％**を占めています"
+          "startIndex": 1013,
+          "endIndex": 1193,
+          "text": "「ししおどし（鹿威し）」は、文字どおり田畑を荒らす鹿や猪などの鳥獣を大きな音で威嚇して追い払うための「素朴な農具」でした"
         },
         "groundingChunkIndices": [
           0
@@ -268,113 +221,75 @@
       },
       {
         "segment": {
-          "startIndex": 1176,
-          "endIndex": 1347,
-          "text": "細身で上品な磁器の「瀬戸系」に対し、「常滑系」は丸顔・二頭身・大きな垂れ目で、小判をがっちり抱えているのが特徴です"
+          "startIndex": 1196,
+          "endIndex": 1430,
+          "text": "実用本位の農具だった竹筒の反転装置を、「静寂の中に響く心地よい一音によって、かえって庭の静けさを引き立たせる」という芸術的な仕掛けへと昇華させたのが丈山です"
         },
         "groundingChunkIndices": [
-          0,
+          1,
+          0
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 1481,
+          "endIndex": 1622,
+          "text": "石川丈山は天正11年（1583年）、三河国碧海郡泉郷（現在の安城市和泉町）の譜代武士の家に生まれました"
+        },
+        "groundingChunkIndices": [
+          2,
           3
         ]
       },
       {
         "segment": {
-          "startIndex": 1350,
-          "endIndex": 1496,
-          "text": "抱えている小判に書かれた「千万両」は、現在の貨幣価値に換算するとなんと約6,000億円相当とも言われます"
+          "startIndex": 1625,
+          "endIndex": 1798,
+          "text": "徳川家康の近習として仕えましたが、33歳の「大坂夏の陣」で抜け駆け（軍令違反の一番乗り）をした責任を問われて武士を引退"
         },
         "groundingChunkIndices": [
+          2,
           3
         ]
       },
       {
         "segment": {
-          "startIndex": 1524,
-          "endIndex": 1776,
-          "text": "「お金も人も両方招きたい」と両手を挙げた招き猫も存在しますが、昔は「両手を上げる＝お手上げ（万歳・降参）」に通じるとして、縁起を担ぐ商人からは敬遠されることもありました"
+          "startIndex": 1801,
+          "endIndex": 1938,
+          "text": "その後、学問や詩作を極め、59歳のときに京都・一乗寺に終の棲家「詩仙堂（凹凸窠）」を建てました"
         },
         "groundingChunkIndices": [
+          2,
           4
         ]
       },
       {
         "segment": {
-          "startIndex": 1779,
-          "endIndex": 1983,
-          "text": "また、手の高さにも意味があり、耳より高く手を挙げているものは「遠くの福や遠方からの客」、耳より低いものは「身近な福」を招くとされています"
+          "startIndex": 1941,
+          "endIndex": 2157,
+          "text": "現在、詩仙堂の庭園に響くししおどしの景観は世界中から愛されていますが、その精神を今に伝える庭園「丈山苑」が生誕の地である和泉町に再現されています"
         },
         "groundingChunkIndices": [
-          4
+          2,
+          5
         ]
       },
       {
         "segment": {
-          "startIndex": 2014,
-          "endIndex": 2098,
-          "text": "招き猫の発祥は江戸時代の東京（浅草や世田谷）とされますが"
+          "startIndex": 2160,
+          "endIndex": 2276,
+          "text": "90歳という当時としては驚異的な長寿を全うし、煎茶の開祖としても名を残しています"
         },
         "groundingChunkIndices": [
-          1
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2014,
-          "endIndex": 2161,
-          "text": "招き猫の発祥は江戸時代の東京（浅草や世田谷）とされますが、やきものとして全国に広めたのは愛知県です"
-        },
-        "groundingChunkIndices": [
+          2,
           0
         ]
       },
       {
         "segment": {
-          "startIndex": 2164,
-          "endIndex": 2223,
-          "text": "明治30年代に瀬戸が日本初の工業生産を始め"
-        },
-        "groundingChunkIndices": [
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2164,
-          "endIndex": 2308,
-          "text": "明治30年代に瀬戸が日本初の工業生産を始め、常滑はそれから約50年遅れて昭和20年代から本格参入しました"
-        },
-        "groundingChunkIndices": [
-          0,
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2311,
-          "endIndex": 2515,
-          "text": "しかし、常滑の親しみやすいぽっちゃり体型が高度経済成長期の日本中の商店や飲食店に愛され、後発だった常滑が生産量日本一へと駆け上がりました"
-        },
-        "groundingChunkIndices": [
-          0,
-          6,
-          5
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2546,
-          "endIndex": 2652,
-          "text": "愛知県公式観光ガイド『Aichi Now』「招き猫の二大産地 常滑・瀬戸へ行こう！」"
-        },
-        "groundingChunkIndices": [
-          0
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 2700,
-          "endIndex": 2754,
-          "text": "しあわせ招く、招き猫のカタチの秘密」"
+          "startIndex": 2308,
+          "endIndex": 2365,
+          "text": "安城市公式ウェブサイト「石川丈山邸跡」"
         },
         "groundingChunkIndices": [
           6
@@ -382,9 +297,9 @@
       },
       {
         "segment": {
-          "startIndex": 2700,
-          "endIndex": 2835,
-          "text": "しあわせ招く、招き猫のカタチの秘密」／レファレンス協同データベース（愛知県図書館照会事例）"
+          "startIndex": 2370,
+          "endIndex": 2460,
+          "text": "丈山苑公式ウェブサイト「丈山苑について」「石川丈山について」"
         },
         "groundingChunkIndices": [
           2
@@ -392,33 +307,51 @@
       },
       {
         "segment": {
-          "startIndex": 3185,
-          "endIndex": 3350,
-          "text": "綿を詰めた筒（坪）が回転しながら糸を引き出す際、機械が「ガラガラ」と音を立てることから「ガラ紡」と呼ばれました"
+          "startIndex": 2465,
+          "endIndex": 2531,
+          "text": "詩仙堂丈山寺公式案内「詩仙堂丈山寺について」"
+        },
+        "groundingChunkIndices": [
+          1
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 2783,
+          "endIndex": 2978,
+          "text": "ガラスや金属のティーポットで淹れるよりも、なぜか渋みが和らぎ、お茶が美味しくなると言われますが、これには明確な化学的理由があります"
         },
         "groundingChunkIndices": [
           7,
-          8,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3029,
+          "endIndex": 3137,
+          "text": "常滑焼の朱色の原料は、鉄分を豊富に含んだ知多半島の「田土（でんど）」です"
+        },
+        "groundingChunkIndices": [
           9
         ]
       },
       {
         "segment": {
-          "startIndex": 3353,
-          "endIndex": 3566,
-          "text": "伝統的な綿作地帯（三河木綿）であり、矢作川とその支流の豊かな水流（水車動力）に恵まれていた西三河（岡崎・豊田・安城周辺）で爆発的に普及しました"
+          "startIndex": 3140,
+          "endIndex": 3323,
+          "text": "これを酸素を多く含ませて焼き上げる（酸化焼成）ことで、土の中の鉄分が「酸化鉄（赤サビと同質のもの）」になり朱色に発色します"
         },
         "groundingChunkIndices": [
-          7,
           10,
-          11
+          8
         ]
       },
       {
         "segment": {
-          "startIndex": 3609,
-          "endIndex": 3796,
-          "text": "信州の元僧侶・臥雲辰致（がうんたっち）が1873年（明治6年）に考案し、1877年の第1回内国勧業博覧会で最高賞「鳳紋褒賞」を受賞しました"
+          "startIndex": 3331,
+          "endIndex": 3508,
+          "text": "お茶を注ぐと、この酸化鉄が茶葉の苦味・渋味成分である「タンニン（カテキン）」と化学反応を起こして適度に結合・吸着します"
         },
         "groundingChunkIndices": [
           7,
@@ -427,9 +360,20 @@
       },
       {
         "segment": {
-          "startIndex": 3799,
-          "endIndex": 4142,
-          "text": "手回し式の糸車に比べて生産効率が大幅に向上し、山間部では谷川沿いに水車小屋が林立したほか、矢作川や矢作古川の平野部では役目を終えた廃船に水車を取り付けた「船紡績（ふなぼうせき）」が**最盛期には約100隻**も川に浮かんで操業していました"
+          "startIndex": 3511,
+          "endIndex": 3793,
+          "text": "地方独立行政法人等の実験比較でも、金属やガラスの急須では緑茶の渋味成分がほぼ減少しないのに対し、常滑焼などの朱泥急須では渋味が適度に吸着・低減し、旨味が際立つことが科学的に証明されています"
+        },
+        "groundingChunkIndices": [
+          9,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 3838,
+          "endIndex": 4009,
+          "text": "常滑焼の急須には釉薬（ガラス質のうわぐすり）が塗られておらず（焼締）、内部は無数のミクロの気孔がある「多孔質」です"
         },
         "groundingChunkIndices": [
           7,
@@ -438,97 +382,50 @@
       },
       {
         "segment": {
-          "startIndex": 4170,
-          "endIndex": 4383,
-          "text": "近代的な西洋式紡績機はスピンドル（軸）を高速回転させて均一な細い糸を作りますが、ガラ紡は綿を入れた容器そのものをゆっくり回して糸を引き出します"
+          "startIndex": 4012,
+          "endIndex": 4210,
+          "text": "また職人が本体と蓋に研磨剤を挟んで手作業で擦り合わせる「蓋すり（すりあわせ）」という伝統技術により、密閉性が極限まで高められています"
         },
         "groundingChunkIndices": [
-          8,
+          12,
+          9
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4213,
+          "endIndex": 4375,
+          "text": "そのため蒸気が逃げず、最後の一滴（最も旨味が凝縮されたゴールデンドロップ）までキレよく注ぎ切ることができます"
+        },
+        "groundingChunkIndices": [
           12
         ]
       },
       {
         "segment": {
-          "startIndex": 4386,
-          "endIndex": 4680,
-          "text": "このため、西洋の機械では弾かれてしまう繊維の短い和綿や余り綿（落綿）でも無駄なく紡ぐことができ、手紡ぎのように空気を含んだ柔らかく吸水性の高い「ふっくらした糸」ができるという独自の強みがありました"
+          "startIndex": 4485,
+          "endIndex": 4606,
+          "text": "一般財団法人材料科学技術振興財団（MST）「急須の材質による緑茶成分の変化」（2010年）"
         },
         "groundingChunkIndices": [
-          10,
-          8,
-          11,
+          8
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 4611,
+          "endIndex": 4692,
+          "text": "常滑市観光協会公式「常滑焼ポータルサイト：急須の魅力」"
+        },
+        "groundingChunkIndices": [
           13
         ]
       },
       {
         "segment": {
-          "startIndex": 4711,
-          "endIndex": 4870,
-          "text": "発明当時は日本にまだ特許法（専売特許条例）がなく、臥雲辰致の設計を真似た模造機が全国に広まってしまいました"
-        },
-        "groundingChunkIndices": [
-          10,
-          8,
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 4873,
-          "endIndex": 5125,
-          "text": "臥雲自身は巨額の利益を得られず苦労しましたが、そのおかげで農家の副業や零細工場でも安価に導入でき、西三河の庶民の暮らしと繊維産業の近代化を力強く支える原動力となりました"
-        },
-        "groundingChunkIndices": [
-          8,
-          11,
-          12
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5131,
-          "endIndex": 5189,
-          "text": "2022年に日本機械学会の「機械遺産」に認定"
-        },
-        "groundingChunkIndices": [
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5223,
-          "endIndex": 5301,
-          "text": "愛知大学文学部資料『日本が誇る産業遺産・三河ガラ紡』"
-        },
-        "groundingChunkIndices": [
-          10
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5223,
-          "endIndex": 5410,
-          "text": "愛知大学文学部資料『日本が誇る産業遺産・三河ガラ紡』／文化庁 文化遺産オンライン「動力駆動のガラ紡機（トヨタ産業技術記念館）」"
-        },
-        "groundingChunkIndices": [
-          9
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5223,
-          "endIndex": 5490,
-          "text": "愛知大学文学部資料『日本が誇る産業遺産・三河ガラ紡』／文化庁 文化遺産オンライン「動力駆動のガラ紡機（トヨタ産業技術記念館）」／一般社団法人日本機械学会「機械遺産 第115号 ガラ紡機」"
-        },
-        "groundingChunkIndices": [
-          8
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 5776,
-          "endIndex": 5879,
-          "text": "和ろうそくは、芯の中心が**「空洞（ストロー状）」**になっているためです"
+          "startIndex": 4845,
+          "endIndex": 4995,
+          "text": "愛知県民にとって冬やお正月の団らんに親しみ深い、ゴロゴロとサツマイモが入った蒸し菓子「鬼まんじゅう」"
         },
         "groundingChunkIndices": [
           14,
@@ -537,144 +434,20 @@
       },
       {
         "segment": {
-          "startIndex": 5882,
-          "endIndex": 6059,
-          "text": "火を灯すと、芯の下の空洞から空気が自然に吸い上げられて炎に酸素が供給される「煙突効果」が起き、完全燃焼しやすくなります"
-        },
-        "groundingChunkIndices": [
-          14,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6062,
-          "endIndex": 6248,
-          "text": "この上昇気流と空気の流れによって、風がない静かな室内でも炎がまるで生き物が呼吸しているかのようにゆらゆらと大きく揺らめきます"
+          "startIndex": 4998,
+          "endIndex": 5139,
+          "text": "あんなに甘くて優しい素朴な味わいなのに、なぜ「鬼」という少し怖い名前で呼ばれているのでしょうか"
         },
         "groundingChunkIndices": [
           16,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6291,
-          "endIndex": 6510,
-          "text": "一般的な「洋ろうそく」は石油由来のパラフィンとタコ糸で作られますが、伝統的な「和ろうそく」は100％植物性（ハゼの実から搾る木蝋とい草の髄・和紙）です"
-        },
-        "groundingChunkIndices": [
-          14,
-          16,
-          17,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6513,
-          "endIndex": 6645,
-          "text": "燃えたときに出る油煙やススが非常に少なく、植物性でサラッとしているため、金箔を傷めません"
-        },
-        "groundingChunkIndices": [
-          16,
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6648,
-          "endIndex": 6820,
-          "text": "そのため、金箔仏壇に和ろうそくを使っていると、洋ろうそくに比べて金箔の輝きが**5年〜10年も長持ちする**と言われています"
-        },
-        "groundingChunkIndices": [
-          18
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 6848,
-          "endIndex": 7094,
-          "text": "和ろうそくは型に流し込んで固めるのではなく、職人が竹串に芯を刺し、溶かした木蝋を素手ですくいながら何十回も塗り重ねて乾かす「生掛け（きがけ）」という製法で作られます"
-        },
-        "groundingChunkIndices": [
-          16,
-          19,
-          17,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7097,
-          "endIndex": 7208,
-          "text": "完成後に中央の竹串をスポッと抜き取ることで、芯の中に自然な空洞が生まれます"
-        },
-        "groundingChunkIndices": [
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7211,
-          "endIndex": 7334,
-          "text": "断面を切ると、まるで樹木の年輪やバウムクーヘンのように美しい同心円の層が見られます"
-        },
-        "groundingChunkIndices": [
-          17,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7365,
-          "endIndex": 7548,
-          "text": "徳川家康公の生誕地である西三河・岡崎は、寺院や武家屋敷が集中したことから三河仏壇とともに和ろうそくの製造が盛んになりました"
-        },
-        "groundingChunkIndices": [
-          16,
-          19,
-          15
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7551,
-          "endIndex": 7806,
-          "text": "石油系ろうそくの普及により全国で和ろうそくの工房は20軒ほどに激減しましたが、岡崎市には現在も3軒の老舗が残り、伝統の技を守り続けて愛知県の郷土伝統的工芸品に指定されています"
-        },
-        "groundingChunkIndices": [
-          16,
-          20,
-          19,
           17
         ]
       },
       {
         "segment": {
-          "startIndex": 7837,
-          "endIndex": 7891,
-          "text": "愛知県公式Webサイト「三州岡崎和蝋燭」"
-        },
-        "groundingChunkIndices": [
-          19
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7837,
-          "endIndex": 7952,
-          "text": "愛知県公式Webサイト「三州岡崎和蝋燭」／岡崎匠の会「岡崎の伝統産業 和ろうそく」"
-        },
-        "groundingChunkIndices": [
-          16
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 7837,
-          "endIndex": 8018,
-          "text": "愛知県公式Webサイト「三州岡崎和蝋燭」／岡崎匠の会「岡崎の伝統産業 和ろうそく」／松井本和蝋燭工房「和ろうそくの炎のしくみ」"
+          "startIndex": 5175,
+          "endIndex": 5379,
+          "text": "名前の由来は、生地のあちこちから角切りのサツマイモの角がゴツゴツと飛び出している見た目が、「鬼のツノ」や「鬼の金棒」を連想させるためです"
         },
         "groundingChunkIndices": [
           14
@@ -682,73 +455,187 @@
       },
       {
         "segment": {
-          "startIndex": 7837,
-          "endIndex": 8042,
-          "text": "愛知県公式Webサイト「三州岡崎和蝋燭」／岡崎匠の会「岡崎の伝統産業 和ろうそく」／松井本和蝋燭工房「和ろうそくの炎のしくみ」／磯部ろうそく店"
+          "startIndex": 5382,
+          "endIndex": 5541,
+          "text": "また、厄災を鬼に見立て、「鬼を食べて災厄を吹き飛ばす（厄除け）」という意味が込められたという伝承もあります"
         },
         "groundingChunkIndices": [
-          21,
+          17
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5592,
+          "endIndex": 5727,
+          "text": "農林水産省の調査によると、鬼まんじゅうが定着した大きな契機は戦中・戦後の食糧難の時代でした"
+        },
+        "groundingChunkIndices": [
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5730,
+          "endIndex": 5901,
+          "text": "当時、米の代用として推奨されたのは、味よりも収穫量が優先された「護国芋（ごこくいも）」というサツマイモの品種でした"
+        },
+        "groundingChunkIndices": [
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 5904,
+          "endIndex": 6162,
+          "text": "現在の紅はるか等の糖度の高い芋と違って水っぽく旨味が少なかったため、「どうにか美味しく、腹持ち良く食べられないか」と小麦粉やわずかな砂糖と混ぜて蒸し上げたのが普及の原点です"
+        },
+        "groundingChunkIndices": [
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6165,
+          "endIndex": 6294,
+          "text": "高度経済成長期には農家の手軽で安価なおやつとして西三河を含む愛知全域に深く根付きました"
+        },
+        "groundingChunkIndices": [
+          14,
+          15
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6326,
+          "endIndex": 6399,
+          "text": "農林水産省「うちの郷土料理：鬼まんじゅう 愛知県」"
+        },
+        "groundingChunkIndices": [
+          14
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6611,
+          "endIndex": 6686,
+          "text": "冬の日本の原風景である、軒下に吊るされた「干し柿」"
+        },
+        "groundingChunkIndices": [
+          18
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6689,
+          "endIndex": 6839,
+          "text": "そのままかじると舌が痺れるほど渋い「渋柿」を使うのに、干し上がると驚くほど甘くなるのはなぜでしょうか"
+        },
+        "groundingChunkIndices": [
+          19,
           20
         ]
       },
       {
         "segment": {
-          "startIndex": 8294,
-          "endIndex": 8418,
-          "text": "誕生当初の蚊取り線香はお仏壇の線香と同じ**「まっすぐな棒状（スティック型）」**でした"
+          "startIndex": 6845,
+          "endIndex": 6938,
+          "text": "渋みがどこかへ蒸発して消えた」と思われがちですが、実は違います"
         },
         "groundingChunkIndices": [
-          22,
+          20,
+          21
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 6998,
+          "endIndex": 7133,
+          "text": "渋柿を干しても、渋みの正体である「タンニン（カキタンニン）」は減ったり消えたりしていません"
+        },
+        "groundingChunkIndices": [
+          20,
+          21
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7141,
+          "endIndex": 7279,
+          "text": "渋柿の皮をむいて風に当てると、表面に薄い皮膜ができ、果実の内部が酸欠（嫌気的条件）になります"
+        },
+        "groundingChunkIndices": [
+          18,
+          22
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 7282,
+          "endIndex": 7450,
+          "text": "すると柿自身の細胞が窒息を防ごうと呼吸し、内部で微量のエタノールから「アセトアルデヒド」という物質を作り出します"
+        },
+        "groundingChunkIndices": [
           23,
-          24,
-          25,
-          26
+          22
         ]
       },
       {
         "segment": {
-          "startIndex": 8421,
-          "endIndex": 8667,
-          "text": "しかし、人間が寝ている一晩中効果を持続させようとすると何本も取り替えなければならず、「長さを保ちつつ場所をとらずに置ける形」を追求した結果、渦巻き型に行き着きました"
+          "startIndex": 7453,
+          "endIndex": 7615,
+          "text": "このアセトアルデヒドが水溶性のタンニンと手をつなぐ（結合・不溶化する）ことで、唾液に溶けない構造に変化します"
         },
         "groundingChunkIndices": [
-          22,
-          27,
-          26
+          18,
+          22
         ]
       },
       {
         "segment": {
-          "startIndex": 8710,
-          "endIndex": 8843,
-          "text": "1890年（明治23年）に発売された棒状蚊取り線香は長さ約20cmで、燃焼時間はたったの**約40分**でした"
+          "startIndex": 7618,
+          "endIndex": 7774,
+          "text": "舌の味覚センサーに触れても溶けないため渋みを感じなくなり、隠れていた本来の甘みだけを感じるようになります"
         },
         "groundingChunkIndices": [
-          22,
-          23,
-          24,
-          25,
-          26
+          19,
+          18
         ]
       },
       {
         "segment": {
-          "startIndex": 8846,
-          "endIndex": 8909,
-          "text": "細いため折れやすく煙の量も不足していました"
+          "startIndex": 7825,
+          "endIndex": 8093,
+          "text": "実は、生の状態でも渋柿は甘柿より糖度が高いものが多く、一般的な甘柿の糖度がおよそ16度前後であるのに対し、渋柿はもともと20度前後あります（強烈な渋みで甘みがかき消されているだけです）"
         },
         "groundingChunkIndices": [
-          22,
-          27,
-          24,
-          26
+          19
         ]
       },
       {
         "segment": {
-          "startIndex": 8912,
-          "endIndex": 9126,
-          "text": "これを渦巻き型に改良したところ、まっすぐ引き伸ばした長さは**約75cm**になり、大人が夜眠る平均睡眠時間とほぼ同じ**約7時間燃え続ける**ようになりました"
+          "startIndex": 8096,
+          "endIndex": 8342,
+          "text": "干して水分が抜けることで糖分が濃縮され、完成した干し柿の糖度はなんと「50度前後」に達し、生の甘柿の約3〜4倍、砂糖水（約35度換算）の約1.5倍もの強烈な天然の甘さになります"
+        },
+        "groundingChunkIndices": [
+          19
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8374,
+          "endIndex": 8438,
+          "text": "東京農業大学「大人の味、親の味 渋柿は甘い」"
+        },
+        "groundingChunkIndices": [
+          20
+        ]
+      },
+      {
+        "segment": {
+          "startIndex": 8443,
+          "endIndex": 8515,
+          "text": "市田柿ブランド推進協議会「干し柿と脱渋の仕組み」"
         },
         "groundingChunkIndices": [
           22
@@ -756,159 +643,52 @@
       },
       {
         "segment": {
-          "startIndex": 9154,
-          "endIndex": 9284,
-          "text": "この画期的な渦巻き型を発案したのは、「金鳥」創業者（上山英一郎）の妻・**ゆきさん**でした"
+          "startIndex": 8520,
+          "endIndex": 8622,
+          "text": "三菱商事ライフサイエンス「味な話：干し柿はなぜ渋柿から作られるか？」"
         },
         "groundingChunkIndices": [
-          22,
-          26
+          18
         ]
       },
       {
         "segment": {
-          "startIndex": 9287,
-          "endIndex": 9627,
-          "text": "夜間に火を焚き続ける方法に夫が頭を抱えていたある日、庭や蔵で**「とぐろを巻いたヘビ」**を見かけ、「棒を長くするのではなく、ヘビのようにぐるぐる巻けば、倒れにくく場所もとらずに長時間燃やせるのでは」と提案したのが誕生のきっかけです"
+          "startIndex": 9346,
+          "endIndex": 9442,
+          "text": "**第1問（A）：畑を荒らす鹿やイノシシを音で追い払うための「農具」**"
         },
         "groundingChunkIndices": [
-          26
+          0
         ]
       },
       {
         "segment": {
-          "startIndex": 9287,
-          "endIndex": 9675,
-          "text": "夜間に火を焚き続ける方法に夫が頭を抱えていたある日、庭や蔵で**「とぐろを巻いたヘビ」**を見かけ、「棒を長くするのではなく、ヘビのようにぐるぐる巻けば、倒れにくく場所もとらずに長時間燃やせるのでは」と提案したのが誕生のきっかけです（見事な内助の功として知られます"
+          "startIndex": 9578,
+          "endIndex": 9731,
+          "text": "文字通り、田畑にやってくる鹿やイノシシを大きな音で威嚇して追い払うための素朴な田舎の道具だったんですね"
         },
         "groundingChunkIndices": [
-          25
+          0
         ]
       },
       {
         "segment": {
-          "startIndex": 9709,
-          "endIndex": 9860,
-          "text": "発売当初はすべて職人が2本を手作業で巻いていたため、巻きやすい「右巻き（時計回り）」で作られていました"
+          "startIndex": 9734,
+          "endIndex": 9935,
+          "text": "それを『この音が響くことで、かえって庭の静けさが際立つ』と風流な日本庭園の仕掛けに大抜擢したのが、ここ和泉町生まれの石川丈山さんでした"
         },
         "groundingChunkIndices": [
-          22,
-          24,
-          26
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 9863,
-          "endIndex": 10179,
-          "text": "しかし昭和32年（1957年）に機械による型抜き製造へ移行した際、すでに市場に出ていた他社製品が右巻きばかりだったため、元祖である自社製品をひと目で見分けられるよう、金鳥はあえて**「左巻き（反時計回り）」**に変更しました"
-        },
-        "groundingChunkIndices": [
-          24,
-          26
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10182,
-          "endIndex": 10224,
-          "text": "現在も金鳥の渦巻は左巻きです"
-        },
-        "groundingChunkIndices": [
-          24,
-          26
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10255,
-          "endIndex": 10373,
-          "text": "大日本除虫菊株式会社（KINCHO）公式「害虫コラム：1世紀以上経っても、渦巻きです。」"
-        },
-        "groundingChunkIndices": [
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10373,
-          "endIndex": 10494,
-          "text": "／KINCHO公式「工場長に聞く かんたんなお話コース（なぜうずまきがたをしているの？）」"
-        },
-        "groundingChunkIndices": [
-          24
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 10494,
-          "endIndex": 10594,
-          "text": "／国立科学博物館 産業技術史資料データベース（未来技術遺産登録資料）"
-        },
-        "groundingChunkIndices": [
-          22
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11208,
-          "endIndex": 11255,
-          "text": "**② とぐろを巻いて休む「ヘビ」**"
-        },
-        "groundingChunkIndices": [
-          26
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11290,
-          "endIndex": 11338,
-          "text": "「正解はなんと『ヘビ』なんです！"
-        },
-        "groundingChunkIndices": [
-          26
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11339,
-          "endIndex": 11500,
-          "text": "最初の蚊取り線香は棒状のお線香の形で、たった40分で燃え尽きてしまい、寝ている途中で蚊に刺されるのが悩みでした"
-        },
-        "groundingChunkIndices": [
-          22,
-          23,
-          24,
-          25,
-          26
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11725,
-          "endIndex": 11749,
-          "text": "と閃いたそうです"
-        },
-        "groundingChunkIndices": [
-          26
-        ]
-      },
-      {
-        "segment": {
-          "startIndex": 11752,
-          "endIndex": 11869,
-          "text": "まっすぐ伸ばすと約75センチもあり、ちょうど人の睡眠時間と同じ約7時間燃え続けます"
-        },
-        "groundingChunkIndices": [
-          22
+          1,
+          2,
+          0
         ]
       }
     ],
     "webSearchQueries": [
-      "蚊取り線香 渦巻き 誕生 理由 金鳥 時間",
-      "ガラ紡 臥雲辰致 愛知 三河 水車 特徴 糸",
-      "常滑 招き猫 生産量 日本一 右手 左手 違い 由来",
-      "三河 和ろうそく ハゼの実 岡崎 特徴 煙 芯"
+      "常滑焼 朱泥 急須 お茶 美味しい 理由 酸化鉄",
+      "石川丈山 安城市 和泉町 ししおどし 詩仙堂",
+      "鬼まんじゅう 由来 愛知県 農林水産省",
+      "干し柿 渋柿 なぜ甘くなる タンニン 糖度"
     ]
   }
 }
